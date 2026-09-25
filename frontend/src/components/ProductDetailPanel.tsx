@@ -24,6 +24,17 @@ function variantLabel(variant: VariantDetail) {
   return variant.sku ? `SKU ${variant.sku}` : 'Presentación estándar'
 }
 
+function descriptionToText(description: string | null) {
+  if (!description) {
+    return null
+  }
+
+  const parser = new DOMParser()
+  const document = parser.parseFromString(description, 'text/html')
+
+  return document.body.textContent?.trim() || null
+}
+
 function ProductDetailPanel({
   product,
   onClose,
@@ -42,6 +53,11 @@ function ProductDetailPanel({
         (variant) => variant.id === selectedVariantId,
       ) ?? product.variants[0],
     [product.variants, selectedVariantId],
+  )
+
+  const descriptionText = useMemo(
+    () => descriptionToText(product.description),
+    [product.description],
   )
 
   if (!selectedVariant) {
@@ -108,11 +124,10 @@ function ProductDetailPanel({
             {product.name}
           </h2>
 
-          {product.description && (
-            <div
-              className="mt-5 max-w-3xl text-sm leading-7 text-[var(--fm-text)]"
-              dangerouslySetInnerHTML={{ __html: product.description }}
-            />
+          {descriptionText && (
+            <p className="mt-5 max-w-3xl whitespace-pre-line text-sm leading-7 text-[var(--fm-text)]">
+              {descriptionText}
+            </p>
           )}
 
           <div className="mt-7 flex flex-wrap items-end gap-4">
