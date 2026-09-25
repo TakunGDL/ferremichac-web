@@ -89,9 +89,24 @@ async function ensureBucket() {
     return
   }
 
-  if (getResponse.status !== 404) {
+  const getBody = await getResponse.text()
+  let missingBucket = getResponse.status === 404
+
+  if (getBody) {
+    try {
+      const details = JSON.parse(getBody)
+      missingBucket =
+        missingBucket ||
+        details?.code === 'NoSuchBucket' ||
+        String(details?.statusCode) === '404'
+    } catch {
+      // Keep the HTTP status based result for non-JSON responses.
+    }
+  }
+
+  if (!missingBucket) {
     throw new Error(
-      `No se pudo consultar el bucket: ${await responseError(getResponse)}`,
+      `No se pudo consultar el bucket: HTTP ${getResponse.status}${getBody ? `: ${getBody}` : ''}`,
     )
   }
 
