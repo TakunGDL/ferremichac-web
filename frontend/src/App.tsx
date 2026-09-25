@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type FormEvent } from 'react'
 import AdminOrdersPage from './components/AdminOrdersPage'
+import BrandLogo from './components/BrandLogo'
 import CartDrawer from './components/CartDrawer'
 import CheckoutPanel from './components/CheckoutPanel'
 import ProductDetailPanel from './components/ProductDetailPanel'
@@ -69,6 +70,8 @@ function Storefront() {
   const [cart, setCart] = useState<CartItem[]>(() => loadCart())
   const [cartOpen, setCartOpen] = useState(false)
   const [checkoutOpen, setCheckoutOpen] = useState(false)
+  const [searchInput, setSearchInput] = useState('')
+  const [searchTerm, setSearchTerm] = useState('')
   const [error, setError] = useState<string | null>(null)
   const [productError, setProductError] = useState<string | null>(null)
   const [catalogLoading, setCatalogLoading] = useState(true)
@@ -83,7 +86,7 @@ function Storefront() {
 
     Promise.all([
       getCategories(),
-      getCatalogPreview(),
+      getCatalogPreview(undefined, ''),
     ])
       .then(([categoryRows, catalogData]) => {
         if (active) {
@@ -119,7 +122,10 @@ function Storefront() {
     setProductError(null)
 
     try {
-      const catalogData = await getCatalogPreview(category?.id)
+      const catalogData = await getCatalogPreview(
+        category?.id,
+        searchTerm,
+      )
       setCatalog(catalogData)
       document
         .getElementById('catalogo')
@@ -129,6 +135,62 @@ function Storefront() {
         requestError instanceof Error
           ? requestError.message
           : 'Ocurrió un error inesperado al consultar la categoría.',
+      )
+    } finally {
+      setCatalogLoading(false)
+    }
+  }
+
+  async function searchCatalog(
+    event: FormEvent<HTMLFormElement>,
+  ) {
+    event.preventDefault()
+
+    const nextSearch = searchInput.trim()
+
+    setCatalogLoading(true)
+    setError(null)
+    setSelectedProduct(null)
+    setProductError(null)
+
+    try {
+      const catalogData = await getCatalogPreview(
+        selectedCategory?.id,
+        nextSearch,
+      )
+      setSearchTerm(nextSearch)
+      setCatalog(catalogData)
+      document
+        .getElementById('catalogo')
+        ?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    } catch (requestError: unknown) {
+      setError(
+        requestError instanceof Error
+          ? requestError.message
+          : 'No se pudo realizar la búsqueda.',
+      )
+    } finally {
+      setCatalogLoading(false)
+    }
+  }
+
+  async function clearSearch() {
+    setSearchInput('')
+    setSearchTerm('')
+    setCatalogLoading(true)
+    setError(null)
+    setSelectedProduct(null)
+    setProductError(null)
+
+    try {
+      setCatalog(
+        await getCatalogPreview(selectedCategory?.id, ''),
+      )
+    } catch (requestError: unknown) {
+      setError(
+        requestError instanceof Error
+          ? requestError.message
+          : 'No se pudo limpiar la búsqueda.',
       )
     } finally {
       setCatalogLoading(false)
@@ -225,9 +287,13 @@ function Storefront() {
     ? new Intl.NumberFormat('es-MX').format(catalog.total)
     : '...'
 
-  const catalogTitle = selectedCategory
-    ? selectedCategory.name
-    : 'Todos los productos'
+  const catalogTitle = searchTerm
+    ? selectedCategory
+      ? `${selectedCategory.name}: “${searchTerm}”`
+      : `Resultados para “${searchTerm}”`
+    : selectedCategory
+      ? selectedCategory.name
+      : 'Todos los productos'
 
   return (
     <main data-theme="technical" className="brand-shell">
@@ -259,18 +325,8 @@ function Storefront() {
 
       <header className="sticky top-0 z-30 border-b border-[var(--fm-line)] bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-6 py-4">
-          <a href="#" className="flex items-center gap-3" aria-label="FerreMichac inicio">
-            <div className="flex h-12 w-12 items-center justify-center rounded-md bg-[var(--fm-accent)] font-display text-xl font-bold text-[var(--fm-on-accent)] shadow-[3px_3px_0_var(--fm-ink)]">
-              FM
-            </div>
-            <div className="leading-none">
-              <p className="font-display text-2xl font-bold tracking-tight text-[var(--fm-ink)]">
-                FerreMichac
-              </p>
-              <p className="mt-1 hidden text-xs font-semibold uppercase tracking-[0.18em] text-[var(--fm-muted)] sm:block">
-                Ferretería y materiales
-              </p>
-            </div>
+          <a href="#" aria-label="FerreMichac inicio">
+            <BrandLogo />
           </a>
 
           <div className="flex items-center gap-3">
@@ -388,6 +444,55 @@ function Storefront() {
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-14">
+        <form
+          onSubmit={searchCatalog}
+          className="mb-10 rounded-xl border border-[var(--fm-line)] bg-white p-4 shadow-sm sm:p-5"
+        >
+          <div className="flex flex-col gap-3 sm:flex-row">
+            <div className="relative flex-1">
+              <span className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[var(--fm-muted)]">
+                ⌕
+              </span>
+              <input
+                type="search"
+                value={searchInput}
+                onChange={(event) => setSearchInput(event.target.value)}
+                placeholder="Buscar producto, marca o SKU..."
+                className="w-full rounded-md border border-[var(--fm-line)] bg-[var(--fm-surface)] py-3 pl-10 pr-4 text-[var(--fm-ink)] outline-none transition focus:border-[var(--fm-accent)]"
+              />
+            </div>
+
+            <button
+              type="submit"
+              disabled={catalogLoading}
+              className="rounded-md bg-[var(--fm-ink)] px-6 py-3 font-bold text-white transition hover:bg-[var(--fm-text)] disabled:opacity-50"
+            >
+              Buscar
+            </button>
+
+            {searchTerm && (
+              <button
+                type="button"
+                onClick={() => void clearSearch()}
+                className="rounded-md border border-[var(--fm-line)] bg-white px-5 py-3 font-bold text-[var(--fm-text)] hover:border-[var(--fm-accent)]"
+              >
+                Limpiar
+              </button>
+            )}
+          </div>
+
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--fm-muted)]">
+            <span>
+              Busca por nombre, marca o SKU en todo el catálogo publicado.
+            </span>
+            {searchTerm && catalog && (
+              <span className="font-bold text-[var(--fm-accent-deep)]">
+                {new Intl.NumberFormat('es-MX').format(catalog.total)} resultados
+              </span>
+            )}
+          </div>
+        </form>
+
         {error && (
           <div className="mb-8 rounded-lg border border-red-200 bg-red-50 p-4 text-sm text-red-800">
             <p className="font-semibold">
@@ -479,16 +584,25 @@ function Storefront() {
                   key={product.id}
                   className="group flex min-h-72 flex-col overflow-hidden rounded-lg border border-[var(--fm-line)] bg-[var(--fm-surface)] transition duration-200 hover:-translate-y-1 hover:border-[var(--fm-accent)] hover:shadow-[6px_6px_0_var(--fm-accent-soft)]"
                 >
-                  <div className="flex items-center justify-between border-b border-[var(--fm-line)] bg-[var(--fm-panel)] px-5 py-4">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-md bg-[var(--fm-accent)] text-xl">
-                      🔧
-                    </div>
+                  <div className="relative flex h-48 items-center justify-center overflow-hidden border-b border-[var(--fm-line)] bg-[var(--fm-panel)]">
+                    {product.imageUrl ? (
+                      <img
+                        src={product.imageUrl}
+                        alt={product.imageAlt ?? product.name}
+                        loading="lazy"
+                        className="h-full w-full object-contain p-4 transition duration-300 group-hover:scale-[1.03]"
+                      />
+                    ) : (
+                      <div className="flex h-20 w-20 items-center justify-center rounded-xl border-2 border-dashed border-[var(--fm-line)] bg-white text-4xl">
+                        🔧
+                      </div>
+                    )}
 
                     <span
                       className={
                         inStock
-                          ? 'rounded-full bg-green-50 px-3 py-1 text-xs font-bold text-[var(--fm-success)]'
-                          : 'rounded-full bg-gray-100 px-3 py-1 text-xs font-bold text-[var(--fm-muted)]'
+                          ? 'absolute right-3 top-3 rounded-full bg-green-50/95 px-3 py-1 text-xs font-bold text-[var(--fm-success)] shadow-sm'
+                          : 'absolute right-3 top-3 rounded-full bg-gray-100/95 px-3 py-1 text-xs font-bold text-[var(--fm-muted)] shadow-sm'
                       }
                     >
                       {inStock ? 'Disponible' : 'Sin existencia'}
