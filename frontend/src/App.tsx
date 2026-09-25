@@ -1,4 +1,9 @@
-import { useEffect, useState, type FormEvent } from 'react'
+import {
+  useEffect,
+  useState,
+  type FormEvent,
+  type MouseEvent,
+} from 'react'
 import AdminOrdersPage from './components/AdminOrdersPage'
 import BrandLogo from './components/BrandLogo'
 import CartDrawer from './components/CartDrawer'
@@ -350,7 +355,21 @@ function Storefront() {
     navigateHome('catalogo')
   }
 
-  function openProduct(product: ProductPreview) {
+  function openProduct(
+    event: MouseEvent<HTMLAnchorElement>,
+    product: ProductPreview,
+  ) {
+    if (
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) {
+      return
+    }
+
+    event.preventDefault()
+
     window.history.pushState(
       { fromCatalog: true },
       '',
@@ -916,13 +935,13 @@ function Storefront() {
                         {product.variantCount === 1 ? 'variante' : 'variantes'}
                       </span>
 
-                      <button
-                        type="button"
-                        onClick={() => openProduct(product)}
+                      <a
+                        href={`/producto/${encodeURIComponent(product.slug)}`}
+                        onClick={(event) => openProduct(event, product)}
                         className="font-bold text-[var(--fm-text)] transition group-hover:text-[var(--fm-accent-deep)]"
                       >
                         Ver producto →
-                      </button>
+                      </a>
                     </div>
                   </div>
                 </article>
