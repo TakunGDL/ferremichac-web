@@ -228,6 +228,8 @@ export async function getCategories(): Promise<CategoryPreview[]> {
 export async function getCatalogPreview(
   categoryId?: string,
   searchTerm?: string,
+  offset = 0,
+  limit = 12,
 ): Promise<CatalogPreview> {
   const response = await fetch(`${API_BASE}/rpc/search_catalog`, {
     method: 'POST',
@@ -239,8 +241,8 @@ export async function getCatalogPreview(
     body: JSON.stringify({
       p_search: searchTerm?.trim() || null,
       p_category_id: categoryId ?? null,
-      p_limit: 12,
-      p_offset: 0,
+      p_limit: limit,
+      p_offset: offset,
     }),
   })
 
