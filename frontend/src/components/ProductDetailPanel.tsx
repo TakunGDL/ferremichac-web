@@ -113,6 +113,10 @@ function ProductDetailPanel({
   const inStock = selectedVariant.stock > 0
   const canAddToCart = inStock && salePrice !== null && salePrice > 0
   const attributeEntries = Object.entries(selectedVariant.attributes)
+  const whatsappMessage = encodeURIComponent(
+    `Hola, quiero consultar este producto de FerreMichac: ${product.name} — ${window.location.href}`,
+  )
+  const whatsappUrl = `https://wa.me/523348860410?text=${whatsappMessage}`
 
   function addSelectedVariant() {
     if (!canAddToCart || salePrice === null) {
@@ -155,7 +159,7 @@ function ProductDetailPanel({
           onClick={onClose}
           className="rounded-md border border-[var(--fm-line)] bg-[var(--fm-surface)] px-4 py-2 text-sm font-bold text-[var(--fm-text)] hover:border-[var(--fm-accent)]"
         >
-          Cerrar
+          Volver al catálogo
         </button>
       </div>
 
@@ -371,7 +375,7 @@ function ProductDetailPanel({
             </button>
 
             <a
-              href="https://wa.me/523348860410"
+              href={whatsappUrl}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center justify-center rounded-md bg-[var(--fm-accent)] px-5 py-3.5 font-bold text-[var(--fm-on-accent)] hover:bg-[var(--fm-accent-deep)] hover:text-white"
