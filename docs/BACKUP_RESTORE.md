@@ -100,3 +100,76 @@ La restauración completa debe hacerse sobre una instalación Supabase compatibl
 con la versión del backup. Los archivos de Storage se recuperan por separado de
 PostgreSQL; el dump conserva sus metadatos, pero no sustituye el archivo
 `storage.tar.gz`.
+
+## Automatización
+
+El repositorio incluye `scripts/backup-maintenance.sh`, que ejecuta en orden:
+
+1. backup de PostgreSQL + Storage;
+2. verificación SHA-256 y estructura;
+3. copia externa si `FERREMICHAC_OFFSITE_REMOTE` está configurado;
+4. rotación local 7 diarios / 4 semanales / 3 mensuales.
+
+La rotación nunca elimina el backup más reciente.
+
+### Probar la rotación sin borrar
+
+```bash
+python3 scripts/prune-backups.py --dry-run
+```
+
+### Copia externa
+
+La copia externa usa `rclone`. Las credenciales pertenecen a la configuración
+privada de rclone del sistema y no al repositorio.
+
+Después de configurar un remote de rclone:
+
+```bash
+export FERREMICHAC_OFFSITE_REMOTE='mi-remote:FerreMichac'
+bash scripts/sync-backup-offsite.sh
+```
+
+El script compara hashes SHA-256 entre la copia local y la remota.
+
+### systemd de usuario
+
+Las unidades de ejemplo están en `deploy/systemd/`.
+
+Instalación:
+
+```bash
+mkdir -p ~/.config/systemd/user ~/.config/ferremichac
+
+cp deploy/systemd/ferremichac-backup.service ~/.config/systemd/user/
+cp deploy/systemd/ferremichac-backup.timer ~/.config/systemd/user/
+cp deploy/systemd/ferremichac-restore-test.service ~/.config/systemd/user/
+cp deploy/systemd/ferremichac-restore-test.timer ~/.config/systemd/user/
+
+cp deploy/systemd/backup.env.example ~/.config/ferremichac/backup.env
+```
+
+Editar `~/.config/ferremichac/backup.env` si se requiere un destino externo.
+
+Activar:
+
+```bash
+systemctl --user daemon-reload
+systemctl --user enable --now ferremichac-backup.timer
+systemctl --user enable --now ferremichac-restore-test.timer
+```
+
+Consultar:
+
+```bash
+systemctl --user list-timers 'ferremichac-*'
+journalctl --user -u ferremichac-backup.service
+journalctl --user -u ferremichac-restore-test.service
+```
+
+El timer diario corre aproximadamente a las 03:15 y la restauración de prueba
+los domingos aproximadamente a las 04:30. `Persistent=true` permite recuperar
+una ejecución perdida cuando el equipo estuvo apagado.
+
+En el servidor productivo, ajustar las rutas de los servicios si el repositorio
+no vive bajo `~/TakunCode-LAB/projects/ferremichac-web`.
