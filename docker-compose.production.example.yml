@@ -1,0 +1,15 @@
+services:
+  ferremichac-web:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_FERREMICHAC_API_KEY: ${VITE_FERREMICHAC_API_KEY}
+        VITE_PUBLIC_SITE_URL: ${VITE_PUBLIC_SITE_URL:-https://www.ferremichac.com}
+    environment:
+      SUPABASE_UPSTREAM: ${SUPABASE_UPSTREAM}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${FERREMICHAC_WEB_PORT:-8088}:8080"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
