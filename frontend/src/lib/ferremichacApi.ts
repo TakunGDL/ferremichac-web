@@ -21,6 +21,27 @@ export type CategoryPreview = {
   productCount: number
 }
 
+export type VariantDetail = {
+  id: string
+  sku: string | null
+  barcode: string | null
+  attributes: Record<string, string>
+  price: number | null
+  promotionalPrice: number | null
+  currency: string
+  stock: number
+}
+
+export type ProductDetail = {
+  id: string
+  name: string
+  slug: string
+  brand: string | null
+  description: string | null
+  freeShipping: boolean
+  variants: VariantDetail[]
+}
+
 type ProductRow = {
   id: string
   name: string
@@ -28,11 +49,23 @@ type ProductRow = {
   brand: string | null
 }
 
+type ProductDetailRow = ProductRow & {
+  description: string | null
+  free_shipping: boolean
+}
+
 type VariantRow = {
   id: string
   product_id: string
   price: number | string | null
   promotional_price: number | string | null
+}
+
+type VariantDetailRow = VariantRow & {
+  sku: string | null
+  barcode: string | null
+  attributes: Record<string, string> | null
+  currency: string
 }
 
 type InventoryRow = {
@@ -267,5 +300,60 @@ export async function getCatalogPreview(
   return {
     total,
     products,
+  }
+}
+
+export async function getProductDetail(
+  productId: string,
+): Promise<ProductDetail> {
+  const encodedProductId = encodeURIComponent(productId)
+
+  const { data: products } = await fetchJson<ProductDetailRow[]>(
+    `/products?select=id,name,slug,brand,description,free_shipping&id=eq.${encodedProductId}&limit=1`,
+  )
+
+  const product = products[0]
+
+  if (!product) {
+    throw new Error('El producto solicitado no está disponible.')
+  }
+
+  const { data: variants } = await fetchJson<VariantDetailRow[]>(
+    `/variants?select=id,product_id,sku,barcode,attributes,price,promotional_price,currency&active=eq.true&product_id=eq.${encodedProductId}&order=source_row_number.asc`,
+  )
+
+  const variantIds = variants.map((variant) => variant.id)
+
+  let inventoryRows: InventoryRow[] = []
+
+  if (variantIds.length > 0) {
+    const inventoryResult = await fetchJson<InventoryRow[]>(
+      `/inventory?select=variant_id,quantity&variant_id=in.(${variantIds.join(',')})`,
+    )
+
+    inventoryRows = inventoryResult.data
+  }
+
+  const stockByVariant = new Map(
+    inventoryRows.map((row) => [row.variant_id, row.quantity]),
+  )
+
+  return {
+    id: product.id,
+    name: product.name,
+    slug: product.slug,
+    brand: product.brand,
+    description: product.description,
+    freeShipping: product.free_shipping,
+    variants: variants.map((variant) => ({
+      id: variant.id,
+      sku: variant.sku,
+      barcode: variant.barcode,
+      attributes: variant.attributes ?? {},
+      price: toNumber(variant.price),
+      promotionalPrice: toNumber(variant.promotional_price),
+      currency: variant.currency,
+      stock: stockByVariant.get(variant.id) ?? 0,
+    })),
   }
 }
