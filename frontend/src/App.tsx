@@ -1014,10 +1014,6 @@ function App() {
   )
 
   useEffect(() => {
-    if (adminMode) {
-      applyAdminSeo()
-    }
-
     const handleHashChange = () => {
       setAdminMode(window.location.hash === '#admin')
     }
@@ -1028,6 +1024,12 @@ function App() {
       window.removeEventListener('hashchange', handleHashChange)
     }
   }, [])
+
+  useEffect(() => {
+    if (adminMode) {
+      applyAdminSeo()
+    }
+  }, [adminMode])
 
   return adminMode ? <AdminOrdersPage /> : <Storefront />
 }
