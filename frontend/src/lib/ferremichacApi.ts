@@ -82,12 +82,20 @@ type OrderReceiptRow = {
   total: number | string
 }
 
-type ProductDetailRow = ProductRow & {
+type ProductDetailRow = {
+  id: string
+  name: string
+  slug: string
+  brand: string | null
   description: string | null
   free_shipping: boolean
 }
 
-type VariantDetailRow = VariantRow & {
+type VariantDetailRow = {
+  id: string
+  product_id: string
+  price: number | string | null
+  promotional_price: number | string | null
   sku: string | null
   barcode: string | null
   attributes: Record<string, string> | null
