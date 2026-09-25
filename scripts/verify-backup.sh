@@ -23,9 +23,19 @@ echo "Verificando checksums..."
 
 echo
 echo "Verificando archivo de PostgreSQL..."
-docker run --rm -i postgres:17-alpine   pg_restore --list   < "$BACKUP_DIR/database.dump"   >/dev/null
 
-echo "PostgreSQL dump: OK"
+DUMP_LIST="$(
+  docker run --rm -i postgres:17-alpine \
+    pg_restore --list \
+    < "$BACKUP_DIR/database.dump"
+)"
+
+if grep -Eq '(^|[[:space:]])vault([[:space:].]|$)' <<< "$DUMP_LIST"; then
+  echo "Error: el dump contiene objetos del esquema vault." >&2
+  exit 2
+fi
+
+echo "PostgreSQL dump: OK (vault excluido)"
 
 echo
 echo "Verificando archivo de Storage..."
