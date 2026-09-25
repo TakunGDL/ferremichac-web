@@ -9,4 +9,4 @@ services:
 networks:
   takunlab:
     external: true
-    name: ${SUPABASE_DOCKER_NETWORK}
+    name: ${SUPABASE_DOCKER_NETWORK:-supabase_default}
