@@ -42,6 +42,35 @@ export type ProductDetail = {
   variants: VariantDetail[]
 }
 
+export type PublicOrderInput = {
+  clientToken: string
+  customerName: string
+  phone: string
+  email: string | null
+  fulfillmentMethod: 'pickup' | 'local_delivery'
+  deliveryAddress: string | null
+  paymentMethod: 'cash' | 'bank_transfer'
+  notes: string | null
+  items: Array<{
+    variantId: string
+    quantity: number
+  }>
+}
+
+export type OrderReceipt = {
+  orderId: string
+  orderNumber: string
+  subtotal: number
+  total: number
+}
+
+type OrderReceiptRow = {
+  order_id: string
+  order_number: string
+  subtotal: number | string
+  total: number | string
+}
+
 type ProductRow = {
   id: string
   name: string
@@ -71,6 +100,7 @@ type VariantDetailRow = VariantRow & {
 type InventoryRow = {
   variant_id: string
   quantity: number
+  reserved_quantity: number
 }
 
 type CategoryRow = {
@@ -256,14 +286,17 @@ export async function getCatalogPreview(
 
   if (variantIds.length > 0) {
     const inventoryResult = await fetchJson<InventoryRow[]>(
-      `/inventory?select=variant_id,quantity&variant_id=in.(${variantIds.join(',')})`,
+      `/inventory?select=variant_id,quantity,reserved_quantity&variant_id=in.(${variantIds.join(',')})`,
     )
 
     inventoryRows = inventoryResult.data
   }
 
   const stockByVariant = new Map(
-    inventoryRows.map((row) => [row.variant_id, row.quantity]),
+    inventoryRows.map((row) => [
+      row.variant_id,
+      Math.max(0, row.quantity - row.reserved_quantity),
+    ]),
   )
 
   const variantsByProduct = new Map<string, VariantRow[]>()
@@ -328,14 +361,17 @@ export async function getProductDetail(
 
   if (variantIds.length > 0) {
     const inventoryResult = await fetchJson<InventoryRow[]>(
-      `/inventory?select=variant_id,quantity&variant_id=in.(${variantIds.join(',')})`,
+      `/inventory?select=variant_id,quantity,reserved_quantity&variant_id=in.(${variantIds.join(',')})`,
     )
 
     inventoryRows = inventoryResult.data
   }
 
   const stockByVariant = new Map(
-    inventoryRows.map((row) => [row.variant_id, row.quantity]),
+    inventoryRows.map((row) => [
+      row.variant_id,
+      Math.max(0, row.quantity - row.reserved_quantity),
+    ]),
   )
 
   return {
@@ -355,5 +391,57 @@ export async function getProductDetail(
       currency: variant.currency,
       stock: stockByVariant.get(variant.id) ?? 0,
     })),
+  }
+}
+
+
+export async function createPublicOrder(
+  input: PublicOrderInput,
+): Promise<OrderReceipt> {
+  const response = await fetch(`${API_BASE}/rpc/create_public_order`, {
+    method: 'POST',
+    headers: {
+      ...getHeaders(),
+      'Content-Type': 'application/json',
+      'Content-Profile': 'ferremichac',
+    },
+    body: JSON.stringify({
+      p_client_token: input.clientToken,
+      p_customer_name: input.customerName,
+      p_phone: input.phone,
+      p_email: input.email,
+      p_fulfillment_method: input.fulfillmentMethod,
+      p_delivery_address: input.deliveryAddress,
+      p_payment_method: input.paymentMethod,
+      p_notes: input.notes,
+      p_items: input.items.map((item) => ({
+        variant_id: item.variantId,
+        quantity: item.quantity,
+      })),
+    }),
+  })
+
+  if (!response.ok) {
+    const details = await response.json().catch(() => null)
+    const message =
+      details && typeof details.message === 'string'
+        ? details.message
+        : `No se pudo crear el pedido (HTTP ${response.status}).`
+
+    throw new Error(message)
+  }
+
+  const rows = (await response.json()) as OrderReceiptRow[]
+  const row = rows[0]
+
+  if (!row) {
+    throw new Error('La API no devolvió la confirmación del pedido.')
+  }
+
+  return {
+    orderId: row.order_id,
+    orderNumber: row.order_number,
+    subtotal: Number(row.subtotal),
+    total: Number(row.total),
   }
 }
