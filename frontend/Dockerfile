@@ -18,6 +18,9 @@ ENV VITE_PUBLIC_SITE_URL=${VITE_PUBLIC_SITE_URL}
 RUN test -n "$VITE_FERREMICHAC_API_KEY" \
   || (echo "VITE_FERREMICHAC_API_KEY es obligatorio para compilar." && exit 1)
 
+RUN test -s public/ferremichac-logo.png \
+  || (echo "Falta public/ferremichac-logo.png; el logo oficial debe formar parte del build." && exit 1)
+
 RUN npm run build
 
 FROM nginx:1.27-alpine AS runtime
