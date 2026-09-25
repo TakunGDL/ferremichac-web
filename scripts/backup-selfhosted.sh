@@ -55,6 +55,8 @@ cat > "$DEST/config/SECRETS-NOT-INCLUDED.txt" <<'EOF'
 Este backup NO contiene .env, contraseñas, JWT_SECRET, SERVICE_ROLE_KEY,
 claves publishable/anon, credenciales SMTP ni credenciales S3.
 
+El esquema interno vault también se excluye deliberadamente del dump.
+
 Esos secretos deben mantenerse en un gestor de contraseñas o bóveda separada.
 EOF
 
