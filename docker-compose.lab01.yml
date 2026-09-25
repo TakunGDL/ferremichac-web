@@ -1,0 +1,12 @@
+services:
+  ferremichac-web:
+    environment:
+      SUPABASE_UPSTREAM: http://takunlab-api:8080
+    networks:
+      - default
+      - takunlab
+
+networks:
+  takunlab:
+    external: true
+    name: ${SUPABASE_DOCKER_NETWORK}
