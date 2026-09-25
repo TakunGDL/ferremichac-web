@@ -7,6 +7,7 @@ type CartDrawerProps = {
   onSetQuantity: (key: string, quantity: number) => void
   onRemove: (key: string) => void
   onClear: () => void
+  onCheckout: () => void
 }
 
 const currencyFormatter = new Intl.NumberFormat('es-MX', {
@@ -27,6 +28,7 @@ function CartDrawer({
   onSetQuantity,
   onRemove,
   onClear,
+  onCheckout,
 }: CartDrawerProps) {
   const itemCount = items.reduce((total, item) => total + item.quantity, 0)
   const subtotal = items.reduce(
@@ -185,9 +187,10 @@ function CartDrawer({
           <button
             type="button"
             disabled={items.length === 0}
-            className="mt-4 w-full cursor-not-allowed rounded-md bg-[var(--fm-ink)] px-5 py-3.5 font-bold text-white opacity-50"
+            onClick={onCheckout}
+            className="mt-4 w-full rounded-md bg-[var(--fm-ink)] px-5 py-3.5 font-bold text-white hover:bg-[var(--fm-text)] disabled:cursor-not-allowed disabled:opacity-40"
           >
-            Continuar al checkout · siguiente fase
+            Continuar al checkout
           </button>
 
           {items.length > 0 && (
