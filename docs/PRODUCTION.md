@@ -79,3 +79,23 @@ Before launch, the production environment must have:
 The current self-hosted filesystem Storage is suitable for development but should
 be backed by durable replicated storage or an S3-compatible backend before the
 Tiendanube source is retired.
+
+
+## LAB01 local production test
+
+LAB01 publishes its Supabase gateway on host loopback only. A separate Docker
+container cannot reach that binding through `host.docker.internal`.
+
+For the local production simulation, attach the storefront container to the
+same Docker network as `takunlab-api` and use the gateway container directly:
+
+```text
+FerreMichac Nginx -> http://takunlab-api:8080
+```
+
+Use `docker-compose.lab01.yml` together with the production example and set
+`SUPABASE_DOCKER_NETWORK` to the Docker network that contains
+`takunlab-api`.
+
+This keeps LAB01 port 54321 bound to `127.0.0.1` instead of exposing it on
+all host interfaces.
