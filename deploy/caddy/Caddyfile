@@ -1,0 +1,18 @@
+{
+    email {$ACME_EMAIL}
+}
+
+{$FERREMICHAC_DOMAIN} {
+    redir https://www.{$FERREMICHAC_DOMAIN}{uri} permanent
+}
+
+www.{$FERREMICHAC_DOMAIN} {
+    encode zstd gzip
+
+    reverse_proxy ferremichac-web:8080
+
+    log {
+        output stdout
+        format json
+    }
+}
