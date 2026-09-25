@@ -1,12 +1,14 @@
+\set ON_ERROR_STOP on
+
 -- FerreMichac cross-product SKU triage
 -- Read-only recommendations based on the imported Tiendanube snapshot.
--- No catalog data is modified. A temporary table is used only for this session.
+-- No catalog data is modified. A temporary table is used only for this psql session.
 
 create temp table _sku_triage (
   sku text primary key,
   suggested_class text not null,
   rationale text not null
-) on commit drop;
+);
 
 insert into _sku_triage (sku, suggested_class, rationale) values
   ('10362','probable_duplicate','Same PVC coupling/size and same price; generic product has stock while specific duplicate has none.'),
