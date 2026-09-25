@@ -72,6 +72,10 @@ function setCanonical(url: string) {
   canonical.href = url
 }
 
+function clearJsonLd() {
+  document.head.querySelector(`#${JSON_LD_ID}`)?.remove()
+}
+
 function setJsonLd(value: Record<string, unknown>) {
   let script = document.head.querySelector<HTMLScriptElement>(
     `#${JSON_LD_ID}`,
@@ -198,7 +202,7 @@ export function applyProductSeo(product: ProductDetail) {
     }))
     .filter(
       (variant) =>
-        variant.salePrice !== null &&
+        typeof variant.salePrice === 'number' &&
         Number.isFinite(variant.salePrice) &&
         variant.salePrice > 0,
     )
@@ -282,12 +286,15 @@ export function applyProductSeo(product: ProductDetail) {
 
 export function applyUnavailableProductSeo() {
   document.title = 'Producto no disponible | FerreMichac'
+  setCanonical(`${SITE_URL}${window.location.pathname}`)
   setRobots('noindex,follow')
   removeMeta('meta[property="product:price:amount"]')
   removeMeta('meta[property="product:price:currency"]')
+  clearJsonLd()
 }
 
 export function applyAdminSeo() {
   document.title = 'Administración | FerreMichac'
   setRobots('noindex,nofollow')
+  clearJsonLd()
 }
