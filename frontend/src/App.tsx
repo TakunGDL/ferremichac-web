@@ -75,6 +75,7 @@ function Storefront() {
   const [error, setError] = useState<string | null>(null)
   const [productError, setProductError] = useState<string | null>(null)
   const [catalogLoading, setCatalogLoading] = useState(true)
+  const [loadingMore, setLoadingMore] = useState(false)
   const [productLoading, setProductLoading] = useState(false)
 
   useEffect(() => {
@@ -194,6 +195,55 @@ function Storefront() {
       )
     } finally {
       setCatalogLoading(false)
+    }
+  }
+
+  async function loadMoreCatalog() {
+    if (
+      !catalog ||
+      loadingMore ||
+      catalog.products.length >= catalog.total
+    ) {
+      return
+    }
+
+    setLoadingMore(true)
+    setError(null)
+
+    try {
+      const nextPage = await getCatalogPreview(
+        selectedCategory?.id,
+        searchTerm,
+        catalog.products.length,
+        12,
+      )
+
+      setCatalog((current) => {
+        if (!current) {
+          return nextPage
+        }
+
+        const productsById = new Map(
+          current.products.map((product) => [product.id, product]),
+        )
+
+        for (const product of nextPage.products) {
+          productsById.set(product.id, product)
+        }
+
+        return {
+          total: nextPage.total,
+          products: Array.from(productsById.values()),
+        }
+      })
+    } catch (requestError: unknown) {
+      setError(
+        requestError instanceof Error
+          ? requestError.message
+          : 'No se pudieron cargar más productos.',
+      )
+    } finally {
+      setLoadingMore(false)
     }
   }
 
@@ -558,7 +608,9 @@ function Storefront() {
                 {catalogTitle}
               </h2>
               <p className="mt-2 text-sm text-[var(--fm-muted)]">
-                Mostrando hasta 12 productos publicados.
+                {catalog
+                  ? `Mostrando ${catalog.products.length} de ${new Intl.NumberFormat('es-MX').format(catalog.total)} productos.`
+                  : 'Cargando productos...'}
               </p>
             </div>
 
@@ -645,6 +697,27 @@ function Storefront() {
               )
             })}
           </div>
+
+          {catalog &&
+            catalog.products.length < catalog.total &&
+            !catalogLoading && (
+              <div className="mt-9 flex flex-col items-center gap-3">
+                <button
+                  type="button"
+                  disabled={loadingMore}
+                  onClick={() => void loadMoreCatalog()}
+                  className="rounded-md bg-[var(--fm-ink)] px-7 py-3.5 font-bold text-white transition hover:bg-[var(--fm-text)] disabled:cursor-not-allowed disabled:opacity-50"
+                >
+                  {loadingMore ? 'Cargando más...' : 'Mostrar más productos'}
+                </button>
+                <p className="text-xs text-[var(--fm-muted)]">
+                  {new Intl.NumberFormat('es-MX').format(
+                    catalog.total - catalog.products.length,
+                  )}{' '}
+                  productos restantes
+                </p>
+              </div>
+            )}
         </section>
 
         {productLoading && (
