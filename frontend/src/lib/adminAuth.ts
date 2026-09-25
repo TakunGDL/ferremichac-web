@@ -98,6 +98,7 @@ export async function signInAdmin(
       method: 'POST',
       headers: {
         apikey: getApiKey(),
+        Authorization: `Bearer ${getApiKey()}`,
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({ email, password }),
@@ -126,6 +127,7 @@ async function refreshAdminSession(
       method: 'POST',
       headers: {
         apikey: getApiKey(),
+        Authorization: `Bearer ${getApiKey()}`,
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
