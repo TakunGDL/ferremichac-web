@@ -1,25 +1,47 @@
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 @import "tailwindcss";
 
 :root {
-  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  color: #1f2937;
-  background: #fffaf3;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
+}
 
-  /* FerreMichac · Propuesta visual 1 — Obra cálida */
-  --fm-orange: #f59e0b;
-  --fm-orange-deep: #d97706;
-  --fm-orange-soft: #fff1d6;
-  --fm-charcoal: #151515;
-  --fm-graphite: #374151;
-  --fm-steel: #6b7280;
-  --fm-concrete: #e5e7eb;
-  --fm-sand: #fffaf3;
-  --fm-white: #ffffff;
+/* Propuesta 01 — Obra cálida */
+[data-theme="warm"] {
+  --fm-accent: #f59e0b;
+  --fm-accent-deep: #d97706;
+  --fm-accent-soft: #fff1d6;
+  --fm-ink: #151515;
+  --fm-text: #374151;
+  --fm-muted: #6b7280;
+  --fm-line: #e5e7eb;
+  --fm-bg: #fffaf3;
+  --fm-surface: #ffffff;
+  --fm-panel: #f8f5ef;
+  --fm-on-accent: #111111;
   --fm-success: #15803d;
   --fm-danger: #b91c1c;
+  --fm-font-display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --fm-font-body: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Propuesta 02 — Taller técnico */
+[data-theme="technical"] {
+  --fm-accent: #ff8a00;
+  --fm-accent-deep: #c65d00;
+  --fm-accent-soft: #fff0df;
+  --fm-ink: #0f172a;
+  --fm-text: #334155;
+  --fm-muted: #64748b;
+  --fm-line: #cbd5e1;
+  --fm-bg: #f4f7fa;
+  --fm-surface: #ffffff;
+  --fm-panel: #eaf0f5;
+  --fm-on-accent: #0f172a;
+  --fm-success: #137a53;
+  --fm-danger: #b42318;
+  --fm-font-display: "Space Grotesk", system-ui, sans-serif;
+  --fm-font-body: "IBM Plex Sans", system-ui, sans-serif;
 }
 
 html {
@@ -30,7 +52,6 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  background: var(--fm-sand);
 }
 
 * {
@@ -42,13 +63,35 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
+.brand-shell {
+  min-height: 100vh;
+  background: var(--fm-bg);
+  color: var(--fm-ink);
+  font-family: var(--fm-font-body);
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
 .font-display {
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-family: var(--fm-font-display);
 }
 
 .brand-grid {
+  background-color: var(--fm-bg);
   background-image:
-    linear-gradient(rgba(21, 21, 21, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(21, 21, 21, 0.035) 1px, transparent 1px);
+    linear-gradient(color-mix(in srgb, var(--fm-ink) 4%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--fm-ink) 4%, transparent) 1px, transparent 1px);
   background-size: 24px 24px;
+}
+
+[data-theme="technical"] .brand-grid {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--fm-ink) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--fm-ink) 5%, transparent) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.theme-swatch {
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fm-ink) 16%, transparent);
 }
