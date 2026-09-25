@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState, type FormEvent } from 'react'
 import type { CartItem } from '../lib/cart'
 import {
   createPublicOrder,
@@ -52,18 +52,14 @@ function CheckoutPanel({
   )
 
   useEffect(() => {
-    if (!open) {
-      return
-    }
-
-    if (receipt) {
+    if (!open && receipt) {
       setClientToken(makeClientToken())
       setReceipt(null)
       setError(null)
     }
   }, [open, receipt])
 
-  async function submitOrder(event: React.FormEvent<HTMLFormElement>) {
+  async function submitOrder(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
 
     if (items.length === 0 || submitting) {
