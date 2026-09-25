@@ -42,6 +42,7 @@ PG_DUMP_ARGS=(
   --no-owner
   --no-privileges
   --exclude-schema=vault
+  --exclude-extension=supabase_vault
 )
 
 docker exec "$DB_CONTAINER" \
