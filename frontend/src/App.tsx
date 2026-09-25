@@ -7,6 +7,8 @@ import {
   type ProductPreview,
 } from './lib/ferremichacApi'
 
+type VisualTheme = 'warm' | 'technical'
+
 const currencyFormatter = new Intl.NumberFormat('es-MX', {
   style: 'currency',
   currency: 'MXN',
@@ -45,11 +47,32 @@ const trustItems = [
   },
 ]
 
+const themeMeta: Record<
+  VisualTheme,
+  {
+    label: string
+    concept: string
+    description: string
+  }
+> = {
+  warm: {
+    label: 'Propuesta 01',
+    concept: 'Obra cálida',
+    description: 'Naranja, carbón y fondo arena. Cercana, fuerte y familiar.',
+  },
+  technical: {
+    label: 'Propuesta 02',
+    concept: 'Taller técnico',
+    description: 'Naranja seguridad, azul acero y fondos fríos. Técnica y profesional.',
+  },
+}
+
 function App() {
   const [catalog, setCatalog] = useState<CatalogPreview | null>(null)
   const [categories, setCategories] = useState<CategoryPreview[]>([])
   const [selectedCategory, setSelectedCategory] =
     useState<CategoryPreview | null>(null)
+  const [visualTheme, setVisualTheme] = useState<VisualTheme>('warm')
   const [error, setError] = useState<string | null>(null)
   const [catalogLoading, setCatalogLoading] = useState(true)
 
@@ -116,37 +139,39 @@ function App() {
     ? selectedCategory.name
     : 'Todos los productos'
 
+  const activeTheme = themeMeta[visualTheme]
+
   return (
-    <main className="min-h-screen bg-[var(--fm-sand)] text-[var(--fm-charcoal)]">
-      <div className="bg-[var(--fm-charcoal)] px-6 py-2.5 text-center text-xs font-semibold tracking-wide text-white sm:text-sm">
+    <main data-theme={visualTheme} className="brand-shell">
+      <div className="bg-[var(--fm-ink)] px-6 py-2.5 text-center text-xs font-semibold tracking-wide text-white sm:text-sm">
         Atención por WhatsApp · Entregas locales · Compra fácil y segura
       </div>
 
-      <header className="sticky top-0 z-30 border-b border-black/10 bg-white/95 backdrop-blur">
+      <header className="sticky top-0 z-30 border-b border-[var(--fm-line)] bg-[color:var(--fm-surface)]/95 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-4">
           <a href="#" className="flex items-center gap-3" aria-label="FerreMichac inicio">
-            <div className="flex h-12 w-12 items-center justify-center rounded-md bg-[var(--fm-orange)] font-display text-2xl font-extrabold text-black shadow-[3px_3px_0_#151515]">
+            <div className="flex h-12 w-12 items-center justify-center rounded-md bg-[var(--fm-accent)] font-display text-2xl font-extrabold text-[var(--fm-on-accent)] shadow-[3px_3px_0_var(--fm-ink)]">
               FM
             </div>
             <div className="leading-none">
-              <p className="font-display text-2xl font-extrabold uppercase tracking-tight text-black">
+              <p className="font-display text-2xl font-extrabold uppercase tracking-tight text-[var(--fm-ink)]">
                 FerreMichac
               </p>
-              <p className="mt-1 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--fm-steel)]">
+              <p className="mt-1 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--fm-muted)]">
                 Ferretería y materiales
               </p>
             </div>
           </a>
 
-          <nav className="hidden items-center gap-6 text-sm font-semibold text-[var(--fm-graphite)] md:flex">
-            <a className="hover:text-[var(--fm-orange-deep)]" href="#categorias">
+          <nav className="hidden items-center gap-6 text-sm font-semibold text-[var(--fm-text)] md:flex">
+            <a className="hover:text-[var(--fm-accent-deep)]" href="#categorias">
               Categorías
             </a>
-            <a className="hover:text-[var(--fm-orange-deep)]" href="#catalogo">
+            <a className="hover:text-[var(--fm-accent-deep)]" href="#catalogo">
               Productos
             </a>
             <a
-              className="rounded-md bg-[var(--fm-orange)] px-4 py-2.5 text-black transition hover:bg-[var(--fm-orange-deep)] hover:text-white"
+              className="rounded-md bg-[var(--fm-accent)] px-4 py-2.5 text-[var(--fm-on-accent)] transition hover:bg-[var(--fm-accent-deep)] hover:text-white"
               href="https://wa.me/523348860410"
               target="_blank"
               rel="noreferrer"
@@ -156,7 +181,7 @@ function App() {
           </nav>
 
           <a
-            className="rounded-md bg-[var(--fm-orange)] px-3 py-2 text-sm font-bold text-black md:hidden"
+            className="rounded-md bg-[var(--fm-accent)] px-3 py-2 text-sm font-bold text-[var(--fm-on-accent)] md:hidden"
             href="#catalogo"
           >
             Catálogo
@@ -164,22 +189,22 @@ function App() {
         </div>
       </header>
 
-      <section className="brand-grid border-b border-black/10">
+      <section className="brand-grid border-b border-[var(--fm-line)]">
         <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:py-20">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-[var(--fm-orange)] bg-[var(--fm-orange-soft)] px-3 py-1.5 text-sm font-bold text-[#8a4a00]">
-              <span className="h-2 w-2 rounded-full bg-[var(--fm-orange)]" />
+            <div className="inline-flex items-center gap-2 rounded-full border border-[var(--fm-accent)] bg-[var(--fm-accent-soft)] px-3 py-1.5 text-sm font-bold text-[var(--fm-accent-deep)]">
+              <span className="h-2 w-2 rounded-full bg-[var(--fm-accent)]" />
               Ferretería cercana, ahora también en línea
             </div>
 
-            <h1 className="mt-6 max-w-4xl font-display text-5xl font-extrabold uppercase leading-[0.92] tracking-tight text-black sm:text-6xl lg:text-7xl">
+            <h1 className="mt-6 max-w-4xl font-display text-5xl font-extrabold uppercase leading-[0.94] tracking-tight text-[var(--fm-ink)] sm:text-6xl lg:text-7xl">
               Material correcto.
-              <span className="block text-[var(--fm-orange-deep)]">
+              <span className="block text-[var(--fm-accent-deep)]">
                 Trabajo sin detenerse.
               </span>
             </h1>
 
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-[var(--fm-graphite)]">
+            <p className="mt-6 max-w-2xl text-lg leading-8 text-[var(--fm-text)]">
               Herramientas, materiales, plomería, electricidad y pintura con
               atención cercana y soluciones prácticas para cada proyecto.
             </p>
@@ -187,7 +212,7 @@ function App() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a
                 href="#catalogo"
-                className="rounded-md bg-[var(--fm-charcoal)] px-6 py-3.5 font-bold text-white shadow-[4px_4px_0_var(--fm-orange)] transition hover:-translate-y-0.5"
+                className="rounded-md bg-[var(--fm-ink)] px-6 py-3.5 font-bold text-white shadow-[4px_4px_0_var(--fm-accent)] transition hover:-translate-y-0.5"
               >
                 Ver catálogo
               </a>
@@ -196,47 +221,90 @@ function App() {
                 href="https://wa.me/523348860410"
                 target="_blank"
                 rel="noreferrer"
-                className="rounded-md border-2 border-[var(--fm-charcoal)] bg-white px-6 py-3 font-bold text-[var(--fm-charcoal)] transition hover:bg-[var(--fm-orange-soft)]"
+                className="rounded-md border-2 border-[var(--fm-ink)] bg-[var(--fm-surface)] px-6 py-3 font-bold text-[var(--fm-ink)] transition hover:bg-[var(--fm-accent-soft)]"
               >
                 Cotizar por WhatsApp
               </a>
             </div>
           </div>
 
-          <aside className="relative overflow-hidden rounded-xl border-2 border-[var(--fm-charcoal)] bg-[var(--fm-orange)] p-7 shadow-[8px_8px_0_var(--fm-charcoal)]">
-            <p className="font-display text-xl font-bold uppercase tracking-wide text-black/70">
+          <aside className="relative overflow-hidden rounded-xl border-2 border-[var(--fm-ink)] bg-[var(--fm-accent)] p-7 shadow-[8px_8px_0_var(--fm-ink)]">
+            <p className="font-display text-xl font-bold uppercase tracking-wide text-[var(--fm-on-accent)]/70">
               Catálogo en línea
             </p>
-            <p className="mt-2 font-display text-7xl font-extrabold leading-none text-black">
+            <p className="mt-2 font-display text-7xl font-extrabold leading-none text-[var(--fm-on-accent)]">
               {formattedTotal}
             </p>
-            <p className="mt-2 max-w-xs font-semibold text-black/75">
+            <p className="mt-2 max-w-xs font-semibold text-[var(--fm-on-accent)]/75">
               {selectedCategory
                 ? `productos publicados en ${selectedCategory.name}`
                 : 'productos publicados disponibles para consultar.'}
             </p>
 
-            <div className="mt-8 border-t-2 border-black/20 pt-5">
-              <p className="text-sm font-bold uppercase tracking-wider text-black/60">
-                Propuesta visual 01
+            <div className="mt-8 border-t-2 border-[var(--fm-on-accent)]/20 pt-5">
+              <p className="text-sm font-bold uppercase tracking-wider text-[var(--fm-on-accent)]/60">
+                {activeTheme.label}
               </p>
-              <p className="mt-1 font-display text-2xl font-bold uppercase text-black">
-                Obra cálida
+              <p className="mt-1 font-display text-2xl font-bold uppercase text-[var(--fm-on-accent)]">
+                {activeTheme.concept}
+              </p>
+              <p className="mt-2 text-sm font-medium text-[var(--fm-on-accent)]/70">
+                {activeTheme.description}
               </p>
             </div>
           </aside>
         </div>
       </section>
 
-      <section className="border-b border-black/10 bg-white">
-        <div className="mx-auto grid max-w-7xl gap-px bg-[var(--fm-concrete)] sm:grid-cols-3">
+      <section className="border-b border-[var(--fm-line)] bg-[var(--fm-surface)]">
+        <div className="mx-auto max-w-7xl px-6 py-5">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--fm-muted)]">
+                Comparador temporal de identidad
+              </p>
+              <p className="mt-1 text-sm font-semibold text-[var(--fm-ink)]">
+                Cambia de propuesta sin alterar catálogo ni funciones.
+              </p>
+            </div>
+
+            <div className="flex rounded-lg border border-[var(--fm-line)] bg-[var(--fm-panel)] p-1">
+              <button
+                type="button"
+                onClick={() => setVisualTheme('warm')}
+                className={
+                  visualTheme === 'warm'
+                    ? 'rounded-md bg-[var(--fm-surface)] px-4 py-2 text-sm font-bold text-[var(--fm-ink)] shadow-sm'
+                    : 'rounded-md px-4 py-2 text-sm font-semibold text-[var(--fm-muted)]'
+                }
+              >
+                01 · Obra cálida
+              </button>
+              <button
+                type="button"
+                onClick={() => setVisualTheme('technical')}
+                className={
+                  visualTheme === 'technical'
+                    ? 'rounded-md bg-[var(--fm-surface)] px-4 py-2 text-sm font-bold text-[var(--fm-ink)] shadow-sm'
+                    : 'rounded-md px-4 py-2 text-sm font-semibold text-[var(--fm-muted)]'
+                }
+              >
+                02 · Taller técnico
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-b border-[var(--fm-line)] bg-[var(--fm-surface)]">
+        <div className="mx-auto grid max-w-7xl gap-px bg-[var(--fm-line)] sm:grid-cols-3">
           {trustItems.map((item) => (
-            <article key={item.title} className="bg-white px-6 py-7">
+            <article key={item.title} className="bg-[var(--fm-surface)] px-6 py-7">
               <div className="text-2xl">{item.icon}</div>
-              <h2 className="mt-3 font-display text-xl font-bold uppercase tracking-wide text-black">
+              <h2 className="mt-3 font-display text-xl font-bold uppercase tracking-wide text-[var(--fm-ink)]">
                 {item.title}
               </h2>
-              <p className="mt-2 text-sm leading-6 text-[var(--fm-steel)]">
+              <p className="mt-2 text-sm leading-6 text-[var(--fm-muted)]">
                 {item.text}
               </p>
             </article>
@@ -255,18 +323,16 @@ function App() {
         )}
 
         <section id="categorias" className="scroll-mt-28">
-          <p className="text-sm font-extrabold uppercase tracking-[0.18em] text-[var(--fm-orange-deep)]">
+          <p className="text-sm font-extrabold uppercase tracking-[0.18em] text-[var(--fm-accent-deep)]">
             Encuentra lo que necesitas
           </p>
-          <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h2 className="font-display text-4xl font-extrabold uppercase tracking-tight text-black">
-                Categorías
-              </h2>
-              <p className="mt-2 text-sm text-[var(--fm-steel)]">
-                Filtra el catálogo por tipo de material o herramienta.
-              </p>
-            </div>
+          <div className="mt-2">
+            <h2 className="font-display text-4xl font-extrabold uppercase tracking-tight text-[var(--fm-ink)]">
+              Categorías
+            </h2>
+            <p className="mt-2 text-sm text-[var(--fm-muted)]">
+              Filtra el catálogo por tipo de material o herramienta.
+            </p>
           </div>
 
           <div className="mt-6 flex flex-wrap gap-3">
@@ -275,8 +341,8 @@ function App() {
               onClick={() => selectCategory(null)}
               className={
                 selectedCategory === null
-                  ? 'rounded-md border-2 border-black bg-black px-4 py-2.5 text-sm font-bold text-white'
-                  : 'rounded-md border-2 border-black/15 bg-white px-4 py-2.5 text-sm font-bold text-[var(--fm-graphite)] transition hover:border-[var(--fm-orange)] hover:bg-[var(--fm-orange-soft)]'
+                  ? 'rounded-md border-2 border-[var(--fm-ink)] bg-[var(--fm-ink)] px-4 py-2.5 text-sm font-bold text-white'
+                  : 'rounded-md border-2 border-[var(--fm-line)] bg-[var(--fm-surface)] px-4 py-2.5 text-sm font-bold text-[var(--fm-text)] transition hover:border-[var(--fm-accent)] hover:bg-[var(--fm-accent-soft)]'
               }
             >
               Todos
@@ -289,8 +355,8 @@ function App() {
                 onClick={() => selectCategory(category)}
                 className={
                   selectedCategory?.id === category.id
-                    ? 'rounded-md border-2 border-[var(--fm-orange-deep)] bg-[var(--fm-orange)] px-4 py-2.5 text-sm font-bold text-black'
-                    : 'rounded-md border-2 border-black/15 bg-white px-4 py-2.5 text-sm font-bold text-[var(--fm-graphite)] transition hover:border-[var(--fm-orange)] hover:bg-[var(--fm-orange-soft)]'
+                    ? 'rounded-md border-2 border-[var(--fm-accent-deep)] bg-[var(--fm-accent)] px-4 py-2.5 text-sm font-bold text-[var(--fm-on-accent)]'
+                    : 'rounded-md border-2 border-[var(--fm-line)] bg-[var(--fm-surface)] px-4 py-2.5 text-sm font-bold text-[var(--fm-text)] transition hover:border-[var(--fm-accent)] hover:bg-[var(--fm-accent-soft)]'
                 }
               >
                 {category.name}
@@ -303,28 +369,28 @@ function App() {
         </section>
 
         <section id="catalogo" className="mt-16 scroll-mt-28">
-          <div className="flex flex-wrap items-end justify-between gap-6 border-b-2 border-black pb-4">
+          <div className="flex flex-wrap items-end justify-between gap-6 border-b-2 border-[var(--fm-ink)] pb-4">
             <div>
-              <p className="text-sm font-extrabold uppercase tracking-[0.18em] text-[var(--fm-orange-deep)]">
+              <p className="text-sm font-extrabold uppercase tracking-[0.18em] text-[var(--fm-accent-deep)]">
                 Catálogo real
               </p>
-              <h2 className="mt-1 font-display text-4xl font-extrabold uppercase tracking-tight text-black">
+              <h2 className="mt-1 font-display text-4xl font-extrabold uppercase tracking-tight text-[var(--fm-ink)]">
                 {catalogTitle}
               </h2>
-              <p className="mt-2 text-sm text-[var(--fm-steel)]">
+              <p className="mt-2 text-sm text-[var(--fm-muted)]">
                 Mostrando hasta 12 productos publicados.
               </p>
             </div>
 
             {catalogLoading && (
-              <span className="rounded-full bg-[var(--fm-orange-soft)] px-3 py-1.5 text-sm font-semibold text-[#8a4a00]">
+              <span className="rounded-full bg-[var(--fm-accent-soft)] px-3 py-1.5 text-sm font-semibold text-[var(--fm-accent-deep)]">
                 Cargando catálogo...
               </span>
             )}
           </div>
 
           {!catalogLoading && catalog?.products.length === 0 && !error && (
-            <div className="mt-6 rounded-lg border border-[var(--fm-concrete)] bg-white p-6 text-[var(--fm-graphite)]">
+            <div className="mt-6 rounded-lg border border-[var(--fm-line)] bg-[var(--fm-surface)] p-6 text-[var(--fm-text)]">
               No hay productos publicados en esta categoría.
             </div>
           )}
@@ -336,10 +402,10 @@ function App() {
               return (
                 <article
                   key={product.id}
-                  className="group flex min-h-72 flex-col overflow-hidden rounded-lg border border-black/10 bg-white transition duration-200 hover:-translate-y-1 hover:border-[var(--fm-orange)] hover:shadow-[6px_6px_0_var(--fm-orange-soft)]"
+                  className="group flex min-h-72 flex-col overflow-hidden rounded-lg border border-[var(--fm-line)] bg-[var(--fm-surface)] transition duration-200 hover:-translate-y-1 hover:border-[var(--fm-accent)] hover:shadow-[6px_6px_0_var(--fm-accent-soft)]"
                 >
-                  <div className="flex items-center justify-between border-b border-black/10 bg-[#f8f5ef] px-5 py-4">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-md bg-[var(--fm-orange)] text-xl">
+                  <div className="flex items-center justify-between border-b border-[var(--fm-line)] bg-[var(--fm-panel)] px-5 py-4">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-md bg-[var(--fm-accent)] text-xl">
                       🔧
                     </div>
 
@@ -347,7 +413,7 @@ function App() {
                       className={
                         inStock
                           ? 'rounded-full bg-green-50 px-3 py-1 text-xs font-bold text-[var(--fm-success)]'
-                          : 'rounded-full bg-gray-100 px-3 py-1 text-xs font-bold text-[var(--fm-steel)]'
+                          : 'rounded-full bg-gray-100 px-3 py-1 text-xs font-bold text-[var(--fm-muted)]'
                       }
                     >
                       {inStock ? 'Disponible' : 'Sin existencia'}
@@ -357,27 +423,27 @@ function App() {
                   <div className="flex flex-1 flex-col p-5">
                     <div className="flex-1">
                       {product.brand && (
-                        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--fm-orange-deep)]">
+                        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--fm-accent-deep)]">
                           {product.brand}
                         </p>
                       )}
 
-                      <h3 className="mt-2 text-lg font-bold leading-6 text-[var(--fm-charcoal)]">
+                      <h3 className="mt-2 text-lg font-bold leading-6 text-[var(--fm-ink)]">
                         {product.name}
                       </h3>
 
-                      <p className="mt-5 font-display text-2xl font-extrabold text-black">
+                      <p className="mt-5 font-display text-2xl font-extrabold text-[var(--fm-ink)]">
                         {formatPrice(product)}
                       </p>
                     </div>
 
-                    <div className="mt-5 flex items-center justify-between border-t border-black/10 pt-4 text-sm">
-                      <span className="font-medium text-[var(--fm-steel)]">
+                    <div className="mt-5 flex items-center justify-between border-t border-[var(--fm-line)] pt-4 text-sm">
+                      <span className="font-medium text-[var(--fm-muted)]">
                         {product.variantCount}{' '}
                         {product.variantCount === 1 ? 'variante' : 'variantes'}
                       </span>
 
-                      <span className="font-bold text-[var(--fm-charcoal)] transition group-hover:text-[var(--fm-orange-deep)]">
+                      <span className="font-bold text-[var(--fm-text)] transition group-hover:text-[var(--fm-accent-deep)]">
                         Ver producto →
                       </span>
                     </div>
@@ -388,10 +454,10 @@ function App() {
           </div>
         </section>
 
-        <section className="mt-16 rounded-xl bg-[var(--fm-charcoal)] px-7 py-8 text-white sm:px-9">
+        <section className="mt-16 rounded-xl bg-[var(--fm-ink)] px-7 py-8 text-white sm:px-9">
           <div className="grid gap-6 md:grid-cols-[1fr_auto] md:items-center">
             <div>
-              <p className="text-sm font-bold uppercase tracking-[0.18em] text-[var(--fm-orange)]">
+              <p className="text-sm font-bold uppercase tracking-[0.18em] text-[var(--fm-accent)]">
                 ¿No sabes exactamente qué necesitas?
               </p>
               <h2 className="mt-2 font-display text-3xl font-extrabold uppercase">
@@ -407,7 +473,7 @@ function App() {
               href="https://wa.me/523348860410"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex justify-center rounded-md bg-[var(--fm-orange)] px-5 py-3 font-bold text-black transition hover:bg-white"
+              className="inline-flex justify-center rounded-md bg-[var(--fm-accent)] px-5 py-3 font-bold text-[var(--fm-on-accent)] transition hover:bg-white"
             >
               Hablar por WhatsApp
             </a>
