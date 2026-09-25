@@ -147,19 +147,15 @@ results.push(
 
 results.push(
   await check('Imagen propia', async () => {
-    if (!sampleProduct?.id) {
-      throw new Error('sin producto de muestra')
-    }
-
     const response = await expectResponse(
-      `${BASE_URL}/api/rest/v1/product_images?select=url&product_id=eq.${encodeURIComponent(sampleProduct.id)}&active=eq.true&storage_path=not.is.null&order=sort_order.asc&limit=1`,
+      `${BASE_URL}/api/rest/v1/product_images?select=url,product_id&active=eq.true&storage_path=not.is.null&order=created_at.asc&limit=1`,
       { headers: apiHeaders },
     )
 
     const rows = await response.json()
 
     if (!Array.isArray(rows) || rows.length === 0) {
-      return 'producto de muestra sin imagen propia; omitida'
+      throw new Error('no hay imágenes activas migradas a Storage propio')
     }
 
     sampleImage = rows[0]?.url
