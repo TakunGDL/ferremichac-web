@@ -33,24 +33,11 @@ echo "Copiando backup $STAMP a $OFFSITE_REMOTE/$STAMP ..."
 
 rclone copy   "$BACKUP_DIR"   "$OFFSITE_REMOTE/$STAMP"   --checksum   --create-empty-src-dirs   --stats-one-line   --stats 30s
 
-echo "Verificando copia externa..."
+echo "Verificando copia externa leyendo ambos lados..."
 
-LOCAL_LIST="$(mktemp)"
-REMOTE_LIST="$(mktemp)"
-trap 'rm -f "$LOCAL_LIST" "$REMOTE_LIST"' EXIT
-
-(
-  cd "$BACKUP_DIR"
-  find . -type f -print0 | sort -z | xargs -0 sha256sum
-) > "$LOCAL_LIST"
-
-rclone hashsum SHA-256 "$OFFSITE_REMOTE/$STAMP"   | sed 's#  #  ./#'   | sort   > "$REMOTE_LIST"
-
-sort "$LOCAL_LIST" -o "$LOCAL_LIST"
-
-if ! diff -u "$LOCAL_LIST" "$REMOTE_LIST"; then
-  echo "Error: la copia externa no coincide con el backup local." >&2
-  exit 2
-fi
+rclone check \
+  "$BACKUP_DIR" \
+  "$OFFSITE_REMOTE/$STAMP" \
+  --download
 
 echo "Copia externa verificada: OK"
