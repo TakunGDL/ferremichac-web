@@ -48,6 +48,8 @@ export type ProductDetail = {
   slug: string
   brand: string | null
   description: string | null
+  seoTitle: string | null
+  seoDescription: string | null
   freeShipping: boolean
   images: ProductImage[]
   variants: VariantDetail[]
@@ -88,6 +90,8 @@ type ProductDetailRow = {
   slug: string
   brand: string | null
   description: string | null
+  seo_title: string | null
+  seo_description: string | null
   free_shipping: boolean
 }
 
@@ -314,6 +318,8 @@ async function buildProductDetail(
     slug: product.slug,
     brand: product.brand,
     description: product.description,
+    seoTitle: product.seo_title,
+    seoDescription: product.seo_description,
     freeShipping: product.free_shipping,
     images: images.map((image) => ({
       id: image.id,
@@ -341,7 +347,7 @@ export async function getProductDetail(
   const encodedProductId = encodeURIComponent(productId)
 
   const { data: products } = await fetchJson<ProductDetailRow[]>(
-    `/products?select=id,name,slug,brand,description,free_shipping&id=eq.${encodedProductId}&limit=1`,
+    `/products?select=id,name,slug,brand,description,seo_title,seo_description,free_shipping&id=eq.${encodedProductId}&limit=1`,
   )
 
   const product = products[0]
@@ -359,7 +365,7 @@ export async function getProductDetailBySlug(
   const encodedSlug = encodeURIComponent(slug)
 
   const { data: products } = await fetchJson<ProductDetailRow[]>(
-    `/products?select=id,name,slug,brand,description,free_shipping&slug=eq.${encodedSlug}&limit=1`,
+    `/products?select=id,name,slug,brand,description,seo_title,seo_description,free_shipping&slug=eq.${encodedSlug}&limit=1`,
   )
 
   const product = products[0]
