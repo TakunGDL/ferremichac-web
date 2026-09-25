@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState, type FormEvent } from 'react'
+import BrandLogo from './BrandLogo'
 import {
   getAdminOrder,
   listAdminOrders,
@@ -189,9 +190,7 @@ function AdminOrdersPage() {
           </a>
 
           <div className="mt-6">
-            <div className="flex h-12 w-12 items-center justify-center rounded-md bg-[var(--fm-accent)] font-display text-xl font-bold text-[var(--fm-on-accent)] shadow-[3px_3px_0_var(--fm-ink)]">
-              FM
-            </div>
+            <BrandLogo compact />
             <p className="mt-6 text-xs font-bold uppercase tracking-[0.18em] text-[var(--fm-accent-deep)]">
               Administración
             </p>
