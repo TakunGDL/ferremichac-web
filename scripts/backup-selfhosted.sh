@@ -33,7 +33,20 @@ mkdir -p "$DEST/config"
 echo "Creando backup: $DEST"
 
 echo "1/5 PostgreSQL..."
-docker exec "$DB_CONTAINER"   pg_dump     -U "$DB_USER"     -d "$DB_NAME"     -Fc     -Z 6     --no-owner     --no-privileges   > "$DEST/database.dump"
+
+PG_DUMP_ARGS=(
+  -U "$DB_USER"
+  -d "$DB_NAME"
+  -Fc
+  -Z 6
+  --no-owner
+  --no-privileges
+  --exclude-schema=vault
+)
+
+docker exec "$DB_CONTAINER" \
+  pg_dump "${PG_DUMP_ARGS[@]}" \
+  > "$DEST/database.dump"
 
 test -s "$DEST/database.dump"
 
