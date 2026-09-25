@@ -82,23 +82,9 @@ type OrderReceiptRow = {
   total: number | string
 }
 
-type ProductRow = {
-  id: string
-  name: string
-  slug: string
-  brand: string | null
-}
-
 type ProductDetailRow = ProductRow & {
   description: string | null
   free_shipping: boolean
-}
-
-type VariantRow = {
-  id: string
-  product_id: string
-  price: number | string | null
-  promotional_price: number | string | null
 }
 
 type VariantDetailRow = VariantRow & {
@@ -172,20 +158,6 @@ function getHeaders(includeExactCount = false): HeadersInit {
     'Accept-Profile': 'ferremichac',
     ...(includeExactCount ? { Prefer: 'count=exact' } : {}),
   }
-}
-
-function parseTotal(contentRange: string | null) {
-  if (!contentRange) {
-    throw new Error('La API no devolvió Content-Range')
-  }
-
-  const total = contentRange.split('/').at(-1)
-
-  if (!total || total === '*') {
-    throw new Error('La API no devolvió el total exacto del catálogo')
-  }
-
-  return Number(total)
 }
 
 function toNumber(value: number | string | null) {
