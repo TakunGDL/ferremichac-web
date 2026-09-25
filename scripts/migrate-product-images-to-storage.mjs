@@ -20,6 +20,7 @@
 
 import fs from 'node:fs/promises'
 import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 
 const SUPABASE_URL = (
   process.env.FERREMICHAC_SUPABASE_URL ??
@@ -37,7 +38,9 @@ const CONCURRENCY = Number(
   process.env.FERREMICHAC_IMAGE_MIGRATION_CONCURRENCY ?? 4,
 )
 const MAX_BYTES = 10 * 1024 * 1024
-const REPORT_DIR = path.resolve('database/audit')
+const scriptDir = path.dirname(fileURLToPath(import.meta.url))
+const repoRoot = path.resolve(scriptDir, '..')
+const REPORT_DIR = path.join(repoRoot, 'database/audit')
 const PUBLIC_PREFIX =
   `/api/storage/v1/object/public/${BUCKET}`
 
