@@ -92,7 +92,7 @@ function ProductDetailPanel({
     selectedVariant.price !== null &&
     selectedVariant.promotionalPrice < selectedVariant.price
   const inStock = selectedVariant.stock > 0
-  const canAddToCart = inStock && salePrice !== null
+  const canAddToCart = inStock && salePrice !== null && salePrice > 0
   const attributeEntries = Object.entries(selectedVariant.attributes)
 
   function addSelectedVariant() {
@@ -333,7 +333,7 @@ function ProductDetailPanel({
             </p>
           )}
 
-          {inStock && salePrice === null && (
+          {inStock && (salePrice === null || salePrice <= 0) && (
             <p className="mt-3 text-sm font-medium text-[var(--fm-muted)]">
               El precio de esta variante está pendiente de confirmar antes de agregarla al carrito.
             </p>
