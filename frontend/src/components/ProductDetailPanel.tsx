@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import type { AddCartItem } from '../lib/cart'
 import type {
   ProductDetail,
   VariantDetail,
@@ -7,6 +8,7 @@ import type {
 type ProductDetailPanelProps = {
   product: ProductDetail
   onClose: () => void
+  onAddToCart: (item: AddCartItem) => void
 }
 
 const currencyFormatter = new Intl.NumberFormat('es-MX', {
@@ -38,13 +40,18 @@ function descriptionToText(description: string | null) {
 function ProductDetailPanel({
   product,
   onClose,
+  onAddToCart,
 }: ProductDetailPanelProps) {
   const [selectedVariantId, setSelectedVariantId] = useState(
     product.variants[0]?.id ?? '',
   )
+  const [quantity, setQuantity] = useState(1)
+  const [added, setAdded] = useState(false)
 
   useEffect(() => {
     setSelectedVariantId(product.variants[0]?.id ?? '')
+    setQuantity(1)
+    setAdded(false)
   }, [product.id, product.variants])
 
   const selectedVariant = useMemo(
@@ -59,6 +66,11 @@ function ProductDetailPanel({
     () => descriptionToText(product.description),
     [product.description],
   )
+
+  useEffect(() => {
+    setQuantity(1)
+    setAdded(false)
+  }, [selectedVariantId])
 
   if (!selectedVariant) {
     return (
@@ -80,7 +92,29 @@ function ProductDetailPanel({
     selectedVariant.price !== null &&
     selectedVariant.promotionalPrice < selectedVariant.price
   const inStock = selectedVariant.stock > 0
+  const canAddToCart = inStock && salePrice !== null
   const attributeEntries = Object.entries(selectedVariant.attributes)
+
+  function addSelectedVariant() {
+    if (!canAddToCart || salePrice === null) {
+      return
+    }
+
+    onAddToCart({
+      productId: product.id,
+      productName: product.name,
+      productSlug: product.slug,
+      brand: product.brand,
+      variantId: selectedVariant.id,
+      sku: selectedVariant.sku,
+      attributes: selectedVariant.attributes,
+      unitPrice: salePrice,
+      quantity,
+      stock: selectedVariant.stock,
+    })
+
+    setAdded(true)
+  }
 
   return (
     <section
@@ -227,13 +261,60 @@ function ProductDetailPanel({
             )}
           </dl>
 
-          <div className="mt-8 grid gap-3 sm:grid-cols-2">
+          <div className="mt-8 rounded-lg border border-[var(--fm-line)] bg-[var(--fm-panel)] p-4">
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[var(--fm-muted)]">
+                  Cantidad
+                </p>
+                <div className="mt-2 inline-flex items-center rounded-md border border-[var(--fm-line)] bg-white">
+                  <button
+                    type="button"
+                    disabled={quantity <= 1}
+                    onClick={() => setQuantity((current) => Math.max(1, current - 1))}
+                    className="h-10 w-10 font-bold text-[var(--fm-text)] disabled:opacity-30"
+                  >
+                    −
+                  </button>
+                  <span className="min-w-12 text-center font-bold text-[var(--fm-ink)]">
+                    {quantity}
+                  </span>
+                  <button
+                    type="button"
+                    disabled={!inStock || quantity >= selectedVariant.stock}
+                    onClick={() =>
+                      setQuantity((current) =>
+                        Math.min(selectedVariant.stock, current + 1),
+                      )
+                    }
+                    className="h-10 w-10 font-bold text-[var(--fm-text)] disabled:opacity-30"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+
+              {salePrice !== null && (
+                <div className="text-right">
+                  <p className="text-xs font-bold uppercase tracking-[0.14em] text-[var(--fm-muted)]">
+                    Total
+                  </p>
+                  <p className="mt-1 font-display text-2xl font-bold text-[var(--fm-ink)]">
+                    {currencyFormatter.format(salePrice * quantity)}
+                  </p>
+                </div>
+              )}
+            </div>
+          </div>
+
+          <div className="mt-5 grid gap-3 sm:grid-cols-2">
             <button
               type="button"
-              disabled
-              className="cursor-not-allowed rounded-md bg-[var(--fm-ink)] px-5 py-3.5 font-bold text-white opacity-50"
+              disabled={!canAddToCart}
+              onClick={addSelectedVariant}
+              className="rounded-md bg-[var(--fm-ink)] px-5 py-3.5 font-bold text-white transition hover:bg-[var(--fm-text)] disabled:cursor-not-allowed disabled:opacity-40"
             >
-              Agregar al carrito · siguiente fase
+              {added ? 'Agregado al carrito ✓' : 'Agregar al carrito'}
             </button>
 
             <a
@@ -245,6 +326,18 @@ function ProductDetailPanel({
               Consultar por WhatsApp
             </a>
           </div>
+
+          {!inStock && (
+            <p className="mt-3 text-sm font-medium text-[var(--fm-muted)]">
+              No se puede agregar esta variante porque actualmente no tiene existencia.
+            </p>
+          )}
+
+          {inStock && salePrice === null && (
+            <p className="mt-3 text-sm font-medium text-[var(--fm-muted)]">
+              El precio de esta variante está pendiente de confirmar antes de agregarla al carrito.
+            </p>
+          )}
         </div>
       </div>
     </section>
