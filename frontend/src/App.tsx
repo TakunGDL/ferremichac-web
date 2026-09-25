@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react'
+import ProductDetailPanel from './components/ProductDetailPanel'
 import {
   getCatalogPreview,
   getCategories,
+  getProductDetail,
   type CatalogPreview,
   type CategoryPreview,
+  type ProductDetail,
   type ProductPreview,
 } from './lib/ferremichacApi'
-
-type VisualTheme = 'warm' | 'technical'
 
 const currencyFormatter = new Intl.NumberFormat('es-MX', {
   style: 'currency',
@@ -47,34 +48,17 @@ const trustItems = [
   },
 ]
 
-const themeMeta: Record<
-  VisualTheme,
-  {
-    label: string
-    concept: string
-    description: string
-  }
-> = {
-  warm: {
-    label: 'Propuesta 01',
-    concept: 'Obra cálida',
-    description: 'Naranja, carbón y fondo arena. Cercana, fuerte y familiar.',
-  },
-  technical: {
-    label: 'Propuesta 02',
-    concept: 'Taller técnico',
-    description: 'Naranja seguridad, azul acero y fondos fríos. Técnica y profesional.',
-  },
-}
-
 function App() {
   const [catalog, setCatalog] = useState<CatalogPreview | null>(null)
   const [categories, setCategories] = useState<CategoryPreview[]>([])
   const [selectedCategory, setSelectedCategory] =
     useState<CategoryPreview | null>(null)
-  const [visualTheme, setVisualTheme] = useState<VisualTheme>('warm')
+  const [selectedProduct, setSelectedProduct] =
+    useState<ProductDetail | null>(null)
   const [error, setError] = useState<string | null>(null)
+  const [productError, setProductError] = useState<string | null>(null)
   const [catalogLoading, setCatalogLoading] = useState(true)
+  const [productLoading, setProductLoading] = useState(false)
 
   useEffect(() => {
     let active = true
@@ -113,6 +97,8 @@ function App() {
     setSelectedCategory(category)
     setCatalogLoading(true)
     setError(null)
+    setSelectedProduct(null)
+    setProductError(null)
 
     try {
       const catalogData = await getCatalogPreview(category?.id)
@@ -131,6 +117,30 @@ function App() {
     }
   }
 
+  async function openProduct(product: ProductPreview) {
+    setProductLoading(true)
+    setProductError(null)
+
+    try {
+      const detail = await getProductDetail(product.id)
+      setSelectedProduct(detail)
+
+      window.setTimeout(() => {
+        document
+          .getElementById('producto')
+          ?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      }, 50)
+    } catch (requestError: unknown) {
+      setProductError(
+        requestError instanceof Error
+          ? requestError.message
+          : 'No se pudo cargar la ficha del producto.',
+      )
+    } finally {
+      setProductLoading(false)
+    }
+  }
+
   const formattedTotal = catalog
     ? new Intl.NumberFormat('es-MX').format(catalog.total)
     : '...'
@@ -139,22 +149,20 @@ function App() {
     ? selectedCategory.name
     : 'Todos los productos'
 
-  const activeTheme = themeMeta[visualTheme]
-
   return (
-    <main data-theme={visualTheme} className="brand-shell">
+    <main data-theme="technical" className="brand-shell">
       <div className="bg-[var(--fm-ink)] px-6 py-2.5 text-center text-xs font-semibold tracking-wide text-white sm:text-sm">
         Atención por WhatsApp · Entregas locales · Compra fácil y segura
       </div>
 
-      <header className="sticky top-0 z-30 border-b border-[var(--fm-line)] bg-[color:var(--fm-surface)]/95 backdrop-blur">
+      <header className="sticky top-0 z-30 border-b border-[var(--fm-line)] bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-4">
           <a href="#" className="flex items-center gap-3" aria-label="FerreMichac inicio">
-            <div className="flex h-12 w-12 items-center justify-center rounded-md bg-[var(--fm-accent)] font-display text-2xl font-extrabold text-[var(--fm-on-accent)] shadow-[3px_3px_0_var(--fm-ink)]">
+            <div className="flex h-12 w-12 items-center justify-center rounded-md bg-[var(--fm-accent)] font-display text-xl font-bold text-[var(--fm-on-accent)] shadow-[3px_3px_0_var(--fm-ink)]">
               FM
             </div>
             <div className="leading-none">
-              <p className="font-display text-2xl font-extrabold uppercase tracking-tight text-[var(--fm-ink)]">
+              <p className="font-display text-2xl font-bold tracking-tight text-[var(--fm-ink)]">
                 FerreMichac
               </p>
               <p className="mt-1 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--fm-muted)]">
@@ -197,7 +205,7 @@ function App() {
               Ferretería cercana, ahora también en línea
             </div>
 
-            <h1 className="mt-6 max-w-4xl font-display text-5xl font-extrabold uppercase leading-[0.94] tracking-tight text-[var(--fm-ink)] sm:text-6xl lg:text-7xl">
+            <h1 className="mt-6 max-w-4xl font-display text-5xl font-bold leading-[0.96] tracking-tight text-[var(--fm-ink)] sm:text-6xl lg:text-7xl">
               Material correcto.
               <span className="block text-[var(--fm-accent-deep)]">
                 Trabajo sin detenerse.
@@ -229,10 +237,10 @@ function App() {
           </div>
 
           <aside className="relative overflow-hidden rounded-xl border-2 border-[var(--fm-ink)] bg-[var(--fm-accent)] p-7 shadow-[8px_8px_0_var(--fm-ink)]">
-            <p className="font-display text-xl font-bold uppercase tracking-wide text-[var(--fm-on-accent)]/70">
+            <p className="font-display text-lg font-semibold uppercase tracking-wide text-[var(--fm-on-accent)]/70">
               Catálogo en línea
             </p>
-            <p className="mt-2 font-display text-7xl font-extrabold leading-none text-[var(--fm-on-accent)]">
+            <p className="mt-2 font-display text-7xl font-bold leading-none text-[var(--fm-on-accent)]">
               {formattedTotal}
             </p>
             <p className="mt-2 max-w-xs font-semibold text-[var(--fm-on-accent)]/75">
@@ -242,57 +250,14 @@ function App() {
             </p>
 
             <div className="mt-8 border-t-2 border-[var(--fm-on-accent)]/20 pt-5">
-              <p className="text-sm font-bold uppercase tracking-wider text-[var(--fm-on-accent)]/60">
-                {activeTheme.label}
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--fm-on-accent)]/60">
+                Identidad FerreMichac
               </p>
-              <p className="mt-1 font-display text-2xl font-bold uppercase text-[var(--fm-on-accent)]">
-                {activeTheme.concept}
-              </p>
-              <p className="mt-2 text-sm font-medium text-[var(--fm-on-accent)]/70">
-                {activeTheme.description}
+              <p className="mt-1 font-display text-2xl font-bold text-[var(--fm-on-accent)]">
+                Taller técnico
               </p>
             </div>
           </aside>
-        </div>
-      </section>
-
-      <section className="border-b border-[var(--fm-line)] bg-[var(--fm-surface)]">
-        <div className="mx-auto max-w-7xl px-6 py-5">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--fm-muted)]">
-                Comparador temporal de identidad
-              </p>
-              <p className="mt-1 text-sm font-semibold text-[var(--fm-ink)]">
-                Cambia de propuesta sin alterar catálogo ni funciones.
-              </p>
-            </div>
-
-            <div className="flex rounded-lg border border-[var(--fm-line)] bg-[var(--fm-panel)] p-1">
-              <button
-                type="button"
-                onClick={() => setVisualTheme('warm')}
-                className={
-                  visualTheme === 'warm'
-                    ? 'rounded-md bg-[var(--fm-surface)] px-4 py-2 text-sm font-bold text-[var(--fm-ink)] shadow-sm'
-                    : 'rounded-md px-4 py-2 text-sm font-semibold text-[var(--fm-muted)]'
-                }
-              >
-                01 · Obra cálida
-              </button>
-              <button
-                type="button"
-                onClick={() => setVisualTheme('technical')}
-                className={
-                  visualTheme === 'technical'
-                    ? 'rounded-md bg-[var(--fm-surface)] px-4 py-2 text-sm font-bold text-[var(--fm-ink)] shadow-sm'
-                    : 'rounded-md px-4 py-2 text-sm font-semibold text-[var(--fm-muted)]'
-                }
-              >
-                02 · Taller técnico
-              </button>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -301,7 +266,7 @@ function App() {
           {trustItems.map((item) => (
             <article key={item.title} className="bg-[var(--fm-surface)] px-6 py-7">
               <div className="text-2xl">{item.icon}</div>
-              <h2 className="mt-3 font-display text-xl font-bold uppercase tracking-wide text-[var(--fm-ink)]">
+              <h2 className="mt-3 font-display text-xl font-bold text-[var(--fm-ink)]">
                 {item.title}
               </h2>
               <p className="mt-2 text-sm leading-6 text-[var(--fm-muted)]">
@@ -327,7 +292,7 @@ function App() {
             Encuentra lo que necesitas
           </p>
           <div className="mt-2">
-            <h2 className="font-display text-4xl font-extrabold uppercase tracking-tight text-[var(--fm-ink)]">
+            <h2 className="font-display text-4xl font-bold tracking-tight text-[var(--fm-ink)]">
               Categorías
             </h2>
             <p className="mt-2 text-sm text-[var(--fm-muted)]">
@@ -374,7 +339,7 @@ function App() {
               <p className="text-sm font-extrabold uppercase tracking-[0.18em] text-[var(--fm-accent-deep)]">
                 Catálogo real
               </p>
-              <h2 className="mt-1 font-display text-4xl font-extrabold uppercase tracking-tight text-[var(--fm-ink)]">
+              <h2 className="mt-1 font-display text-4xl font-bold tracking-tight text-[var(--fm-ink)]">
                 {catalogTitle}
               </h2>
               <p className="mt-2 text-sm text-[var(--fm-muted)]">
@@ -432,7 +397,7 @@ function App() {
                         {product.name}
                       </h3>
 
-                      <p className="mt-5 font-display text-2xl font-extrabold text-[var(--fm-ink)]">
+                      <p className="mt-5 font-display text-2xl font-bold text-[var(--fm-ink)]">
                         {formatPrice(product)}
                       </p>
                     </div>
@@ -443,9 +408,13 @@ function App() {
                         {product.variantCount === 1 ? 'variante' : 'variantes'}
                       </span>
 
-                      <span className="font-bold text-[var(--fm-text)] transition group-hover:text-[var(--fm-accent-deep)]">
+                      <button
+                        type="button"
+                        onClick={() => openProduct(product)}
+                        className="font-bold text-[var(--fm-text)] transition group-hover:text-[var(--fm-accent-deep)]"
+                      >
                         Ver producto →
-                      </span>
+                      </button>
                     </div>
                   </div>
                 </article>
@@ -454,13 +423,32 @@ function App() {
           </div>
         </section>
 
+        {productLoading && (
+          <div className="mt-10 rounded-xl border border-[var(--fm-line)] bg-[var(--fm-surface)] p-6 text-sm font-semibold text-[var(--fm-muted)]">
+            Cargando ficha del producto...
+          </div>
+        )}
+
+        {productError && (
+          <div className="mt-10 rounded-xl border border-red-200 bg-red-50 p-5 text-sm text-red-800">
+            {productError}
+          </div>
+        )}
+
+        {selectedProduct && !productLoading && (
+          <ProductDetailPanel
+            product={selectedProduct}
+            onClose={() => setSelectedProduct(null)}
+          />
+        )}
+
         <section className="mt-16 rounded-xl bg-[var(--fm-ink)] px-7 py-8 text-white sm:px-9">
           <div className="grid gap-6 md:grid-cols-[1fr_auto] md:items-center">
             <div>
               <p className="text-sm font-bold uppercase tracking-[0.18em] text-[var(--fm-accent)]">
                 ¿No sabes exactamente qué necesitas?
               </p>
-              <h2 className="mt-2 font-display text-3xl font-extrabold uppercase">
+              <h2 className="mt-2 font-display text-3xl font-bold">
                 Te ayudamos a encontrar el material correcto.
               </h2>
               <p className="mt-3 max-w-2xl text-sm leading-6 text-white/70">
