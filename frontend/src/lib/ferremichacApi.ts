@@ -3,6 +3,8 @@ export type ProductPreview = {
   name: string
   slug: string
   brand: string | null
+  imageUrl: string | null
+  imageAlt: string | null
   minPrice: number | null
   maxPrice: number | null
   totalStock: number
@@ -32,6 +34,14 @@ export type VariantDetail = {
   stock: number
 }
 
+export type ProductImage = {
+  id: string
+  variantId: string | null
+  url: string
+  altText: string | null
+  sortOrder: number
+}
+
 export type ProductDetail = {
   id: string
   name: string
@@ -39,6 +49,7 @@ export type ProductDetail = {
   brand: string | null
   description: string | null
   freeShipping: boolean
+  images: ProductImage[]
   variants: VariantDetail[]
 }
 
@@ -112,6 +123,30 @@ type CategoryRow = {
 type ProductCategoryRow = {
   category_id: string
   product_id: string
+}
+
+type ProductImageRow = {
+  id: string
+  variant_id: string | null
+  url: string
+  alt_text: string | null
+  sort_order: number
+}
+
+type CatalogRpcResponse = {
+  total: number | string
+  products: Array<{
+    id: string
+    name: string
+    slug: string
+    brand: string | null
+    imageUrl: string | null
+    imageAlt: string | null
+    minPrice: number | string | null
+    maxPrice: number | string | null
+    totalStock: number
+    variantCount: number
+  }>
 }
 
 const API_BASE = '/api/rest/v1'
@@ -210,129 +245,51 @@ export async function getCategories(): Promise<CategoryPreview[]> {
   }))
 }
 
-async function getProductRows(
-  categoryId?: string,
-): Promise<{ products: ProductRow[]; total: number }> {
-  if (!categoryId) {
-    const {
-      data: products,
-      response,
-    } = await fetchJson<ProductRow[]>(
-      '/products?select=id,name,slug,brand&order=name.asc&limit=12',
-      true,
-    )
-
-    return {
-      products,
-      total: parseTotal(response.headers.get('content-range')),
-    }
-  }
-
-  const {
-    data: relationships,
-    response,
-  } = await fetchJson<ProductCategoryRow[]>(
-    `/product_categories?select=category_id,product_id&category_id=eq.${encodeURIComponent(categoryId)}&limit=12`,
-    true,
-  )
-
-  const total = parseTotal(response.headers.get('content-range'))
-
-  if (relationships.length === 0) {
-    return {
-      products: [],
-      total,
-    }
-  }
-
-  const productIds = relationships
-    .map((relationship) => relationship.product_id)
-    .join(',')
-
-  const { data: products } = await fetchJson<ProductRow[]>(
-    `/products?select=id,name,slug,brand&id=in.(${productIds})&order=name.asc`,
-  )
-
-  return {
-    products,
-    total,
-  }
-}
-
 export async function getCatalogPreview(
   categoryId?: string,
+  searchTerm?: string,
 ): Promise<CatalogPreview> {
-  const {
-    products: productRows,
-    total,
-  } = await getProductRows(categoryId)
-
-  if (productRows.length === 0) {
-    return {
-      total,
-      products: [],
-    }
-  }
-
-  const productIds = productRows.map((product) => product.id).join(',')
-
-  const { data: variantRows } = await fetchJson<VariantRow[]>(
-    `/variants?select=id,product_id,price,promotional_price&active=eq.true&product_id=in.(${productIds})`,
-  )
-
-  const variantIds = variantRows.map((variant) => variant.id)
-
-  let inventoryRows: InventoryRow[] = []
-
-  if (variantIds.length > 0) {
-    const inventoryResult = await fetchJson<InventoryRow[]>(
-      `/inventory?select=variant_id,quantity,reserved_quantity&variant_id=in.(${variantIds.join(',')})`,
-    )
-
-    inventoryRows = inventoryResult.data
-  }
-
-  const stockByVariant = new Map(
-    inventoryRows.map((row) => [
-      row.variant_id,
-      Math.max(0, row.quantity - row.reserved_quantity),
-    ]),
-  )
-
-  const variantsByProduct = new Map<string, VariantRow[]>()
-
-  for (const variant of variantRows) {
-    const productVariants = variantsByProduct.get(variant.product_id) ?? []
-    productVariants.push(variant)
-    variantsByProduct.set(variant.product_id, productVariants)
-  }
-
-  const products = productRows.map<ProductPreview>((product) => {
-    const variants = variantsByProduct.get(product.id) ?? []
-
-    const prices = variants
-      .map((variant) =>
-        toNumber(variant.promotional_price) ?? toNumber(variant.price),
-      )
-      .filter((price): price is number => price !== null)
-
-    const totalStock = variants.reduce(
-      (stock, variant) => stock + (stockByVariant.get(variant.id) ?? 0),
-      0,
-    )
-
-    return {
-      ...product,
-      minPrice: prices.length > 0 ? Math.min(...prices) : null,
-      maxPrice: prices.length > 0 ? Math.max(...prices) : null,
-      totalStock,
-      variantCount: variants.length,
-    }
+  const response = await fetch(`${API_BASE}/rpc/search_catalog`, {
+    method: 'POST',
+    headers: {
+      ...getHeaders(),
+      'Content-Type': 'application/json',
+      'Content-Profile': 'ferremichac',
+    },
+    body: JSON.stringify({
+      p_search: searchTerm?.trim() || null,
+      p_category_id: categoryId ?? null,
+      p_limit: 12,
+      p_offset: 0,
+    }),
   })
 
+  if (!response.ok) {
+    const details = await response.json().catch(() => null)
+    const message =
+      details && typeof details.message === 'string'
+        ? details.message
+        : `No se pudo buscar en el catálogo (HTTP ${response.status}).`
+
+    throw new Error(message)
+  }
+
+  const result = (await response.json()) as CatalogRpcResponse
+
   return {
-    total,
-    products,
+    total: Number(result.total),
+    products: result.products.map((product) => ({
+      id: product.id,
+      name: product.name,
+      slug: product.slug,
+      brand: product.brand,
+      imageUrl: product.imageUrl,
+      imageAlt: product.imageAlt,
+      minPrice: toNumber(product.minPrice),
+      maxPrice: toNumber(product.maxPrice),
+      totalStock: product.totalStock,
+      variantCount: product.variantCount,
+    })),
   }
 }
 
@@ -351,9 +308,14 @@ export async function getProductDetail(
     throw new Error('El producto solicitado no está disponible.')
   }
 
-  const { data: variants } = await fetchJson<VariantDetailRow[]>(
-    `/variants?select=id,product_id,sku,barcode,attributes,price,promotional_price,currency&active=eq.true&product_id=eq.${encodedProductId}&order=source_row_number.asc`,
-  )
+  const [{ data: variants }, { data: images }] = await Promise.all([
+    fetchJson<VariantDetailRow[]>(
+      `/variants?select=id,product_id,sku,barcode,attributes,price,promotional_price,currency&active=eq.true&product_id=eq.${encodedProductId}&order=source_row_number.asc`,
+    ),
+    fetchJson<ProductImageRow[]>(
+      `/product_images?select=id,variant_id,url,alt_text,sort_order&product_id=eq.${encodedProductId}&active=eq.true&order=sort_order.asc,id.asc`,
+    ),
+  ])
 
   const variantIds = variants.map((variant) => variant.id)
 
@@ -381,6 +343,13 @@ export async function getProductDetail(
     brand: product.brand,
     description: product.description,
     freeShipping: product.free_shipping,
+    images: images.map((image) => ({
+      id: image.id,
+      variantId: image.variant_id,
+      url: image.url,
+      altText: image.alt_text,
+      sortOrder: image.sort_order,
+    })),
     variants: variants.map((variant) => ({
       id: variant.id,
       sku: variant.sku,
