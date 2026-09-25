@@ -2,7 +2,28 @@ import { useEffect, useState } from 'react'
 import {
   getCatalogPreview,
   type CatalogPreview,
+  type ProductPreview,
 } from './lib/ferremichacApi'
+
+const currencyFormatter = new Intl.NumberFormat('es-MX', {
+  style: 'currency',
+  currency: 'MXN',
+})
+
+function formatPrice(product: ProductPreview) {
+  if (product.minPrice === null) {
+    return 'Precio por confirmar'
+  }
+
+  if (
+    product.maxPrice === null ||
+    product.minPrice === product.maxPrice
+  ) {
+    return currencyFormatter.format(product.minPrice)
+  }
+
+  return `${currencyFormatter.format(product.minPrice)} – ${currencyFormatter.format(product.maxPrice)}`
+}
 
 function App() {
   const [catalog, setCatalog] = useState<CatalogPreview | null>(null)
@@ -82,13 +103,16 @@ function App() {
           </div>
 
           <div className="mt-8 flex gap-4">
-            <button className="rounded-lg bg-slate-900 px-6 py-3 font-semibold text-white hover:bg-slate-700">
+            <a
+              href="#catalogo"
+              className="rounded-lg bg-slate-900 px-6 py-3 font-semibold text-white hover:bg-slate-700"
+            >
               Ver catálogo
-            </button>
+            </a>
 
-            <button className="rounded-lg border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-700 hover:bg-slate-100">
-              Categorías
-            </button>
+            <span className="rounded-lg border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-400">
+              Categorías próximamente
+            </span>
           </div>
 
           {error && (
@@ -103,15 +127,18 @@ function App() {
           )}
         </div>
 
-        <section className="mt-16">
+        <section id="catalogo" className="mt-16 scroll-mt-6">
           <div className="flex items-end justify-between gap-6">
             <div>
               <p className="font-medium text-emerald-700">
-                Conexión real
+                Catálogo real
               </p>
               <h3 className="mt-1 text-2xl font-bold text-slate-900">
-                Primeros productos de PostgreSQL
+                Productos desde PostgreSQL
               </h3>
+              <p className="mt-2 text-sm text-slate-500">
+                Primera muestra de 12 productos publicados.
+              </p>
             </div>
 
             {!catalog && !error && (
@@ -121,25 +148,60 @@ function App() {
             )}
           </div>
 
-          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {catalog?.products.map((product) => (
-              <article
-                key={product.id}
-                className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"
-              >
-                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-slate-100 text-xl">
-                  🔧
-                </div>
+          <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {catalog?.products.map((product) => {
+              const inStock = product.totalStock > 0
 
-                <h4 className="font-semibold text-slate-900">
-                  {product.name}
-                </h4>
+              return (
+                <article
+                  key={product.id}
+                  className="flex min-h-64 flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
+                >
+                  <div className="flex items-start justify-between gap-4">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-slate-100 text-xl">
+                      🔧
+                    </div>
 
-                <p className="mt-2 break-all text-xs text-slate-400">
-                  {product.slug}
-                </p>
-              </article>
-            ))}
+                    <span
+                      className={
+                        inStock
+                          ? 'rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-800'
+                          : 'rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-500'
+                      }
+                    >
+                      {inStock ? 'Disponible' : 'Sin existencia'}
+                    </span>
+                  </div>
+
+                  <div className="mt-5 flex-1">
+                    {product.brand && (
+                      <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">
+                        {product.brand}
+                      </p>
+                    )}
+
+                    <h4 className="mt-1 text-lg font-semibold leading-6 text-slate-900">
+                      {product.name}
+                    </h4>
+
+                    <p className="mt-4 text-xl font-bold text-slate-900">
+                      {formatPrice(product)}
+                    </p>
+                  </div>
+
+                  <div className="mt-5 flex items-center justify-between border-t border-slate-100 pt-4 text-sm text-slate-500">
+                    <span>
+                      {product.variantCount}{' '}
+                      {product.variantCount === 1 ? 'variante' : 'variantes'}
+                    </span>
+
+                    <span className="font-medium text-slate-700">
+                      Ver producto
+                    </span>
+                  </div>
+                </article>
+              )
+            })}
           </div>
         </section>
       </section>
