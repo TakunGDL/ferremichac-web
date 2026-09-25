@@ -248,7 +248,7 @@ begin
   )
   returning id into v_customer_id;
 
-  insert into ferremichac.orders (
+  insert into ferremichac.orders as new_order (
     client_token,
     customer_id,
     customer_name,
@@ -284,7 +284,7 @@ begin
     0,
     now()
   )
-  returning id, ferremichac.orders.order_number
+  returning new_order.id, new_order.order_number
     into v_order_id, v_order_number;
 
   for v_item in
