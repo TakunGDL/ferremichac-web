@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 @import "tailwindcss";
 
 :root {
@@ -6,26 +6,7 @@
   text-rendering: optimizeLegibility;
 }
 
-/* Propuesta 01 — Obra cálida */
-[data-theme="warm"] {
-  --fm-accent: #f59e0b;
-  --fm-accent-deep: #d97706;
-  --fm-accent-soft: #fff1d6;
-  --fm-ink: #151515;
-  --fm-text: #374151;
-  --fm-muted: #6b7280;
-  --fm-line: #e5e7eb;
-  --fm-bg: #fffaf3;
-  --fm-surface: #ffffff;
-  --fm-panel: #f8f5ef;
-  --fm-on-accent: #111111;
-  --fm-success: #15803d;
-  --fm-danger: #b91c1c;
-  --fm-font-display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  --fm-font-body: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-}
-
-/* Propuesta 02 — Taller técnico */
+/* FerreMichac · Identidad definitiva — Taller técnico */
 [data-theme="technical"] {
   --fm-accent: #ff8a00;
   --fm-accent-deep: #c65d00;
@@ -63,14 +44,15 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
+button {
+  font: inherit;
+}
+
 .brand-shell {
   min-height: 100vh;
   background: var(--fm-bg);
   color: var(--fm-ink);
   font-family: var(--fm-font-body);
-  transition:
-    background-color 180ms ease,
-    color 180ms ease;
 }
 
 .font-display {
@@ -80,18 +62,7 @@ a {
 .brand-grid {
   background-color: var(--fm-bg);
   background-image:
-    linear-gradient(color-mix(in srgb, var(--fm-ink) 4%, transparent) 1px, transparent 1px),
-    linear-gradient(90deg, color-mix(in srgb, var(--fm-ink) 4%, transparent) 1px, transparent 1px);
-  background-size: 24px 24px;
-}
-
-[data-theme="technical"] .brand-grid {
-  background-image:
     linear-gradient(color-mix(in srgb, var(--fm-ink) 5%, transparent) 1px, transparent 1px),
     linear-gradient(90deg, color-mix(in srgb, var(--fm-ink) 5%, transparent) 1px, transparent 1px);
   background-size: 32px 32px;
-}
-
-.theme-swatch {
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fm-ink) 16%, transparent);
 }
