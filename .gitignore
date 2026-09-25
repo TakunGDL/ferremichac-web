@@ -4,3 +4,10 @@
 
 data/imports/*
 !data/imports/.gitkeep
+
+# Local production/deployment secrets.
+deploy/*.env
+!deploy/*.env.example
+
+# Generated migration audit reports.
+database/audit/product-image-storage-*.json
