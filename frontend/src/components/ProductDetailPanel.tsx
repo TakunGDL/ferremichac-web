@@ -1,0 +1,239 @@
+import { useEffect, useMemo, useState } from 'react'
+import type {
+  ProductDetail,
+  VariantDetail,
+} from '../lib/ferremichacApi'
+
+type ProductDetailPanelProps = {
+  product: ProductDetail
+  onClose: () => void
+}
+
+const currencyFormatter = new Intl.NumberFormat('es-MX', {
+  style: 'currency',
+  currency: 'MXN',
+})
+
+function variantLabel(variant: VariantDetail) {
+  const values = Object.values(variant.attributes).filter(Boolean)
+
+  if (values.length > 0) {
+    return values.join(' · ')
+  }
+
+  return variant.sku ? `SKU ${variant.sku}` : 'Presentación estándar'
+}
+
+function ProductDetailPanel({
+  product,
+  onClose,
+}: ProductDetailPanelProps) {
+  const [selectedVariantId, setSelectedVariantId] = useState(
+    product.variants[0]?.id ?? '',
+  )
+
+  useEffect(() => {
+    setSelectedVariantId(product.variants[0]?.id ?? '')
+  }, [product.id, product.variants])
+
+  const selectedVariant = useMemo(
+    () =>
+      product.variants.find(
+        (variant) => variant.id === selectedVariantId,
+      ) ?? product.variants[0],
+    [product.variants, selectedVariantId],
+  )
+
+  if (!selectedVariant) {
+    return (
+      <section
+        id="producto"
+        className="mt-16 rounded-xl border border-[var(--fm-line)] bg-[var(--fm-surface)] p-7"
+      >
+        <p className="font-semibold text-[var(--fm-text)]">
+          Este producto no tiene variantes activas disponibles.
+        </p>
+      </section>
+    )
+  }
+
+  const salePrice =
+    selectedVariant.promotionalPrice ?? selectedVariant.price
+  const hasPromotion =
+    selectedVariant.promotionalPrice !== null &&
+    selectedVariant.price !== null &&
+    selectedVariant.promotionalPrice < selectedVariant.price
+  const inStock = selectedVariant.stock > 0
+  const attributeEntries = Object.entries(selectedVariant.attributes)
+
+  return (
+    <section
+      id="producto"
+      className="mt-16 scroll-mt-28 overflow-hidden rounded-xl border border-[var(--fm-line)] bg-[var(--fm-surface)] shadow-sm"
+    >
+      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[var(--fm-line)] bg-[var(--fm-panel)] px-6 py-4">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--fm-accent-deep)]">
+            Ficha de producto
+          </p>
+          <p className="mt-1 text-sm text-[var(--fm-muted)]">
+            Información en tiempo real desde FerreMichac.
+          </p>
+        </div>
+
+        <button
+          type="button"
+          onClick={onClose}
+          className="rounded-md border border-[var(--fm-line)] bg-[var(--fm-surface)] px-4 py-2 text-sm font-bold text-[var(--fm-text)] hover:border-[var(--fm-accent)]"
+        >
+          Cerrar
+        </button>
+      </div>
+
+      <div className="grid gap-0 lg:grid-cols-[0.8fr_1.2fr]">
+        <div className="flex min-h-80 items-center justify-center border-b border-[var(--fm-line)] bg-[var(--fm-panel)] p-8 lg:border-b-0 lg:border-r">
+          <div className="flex h-48 w-48 items-center justify-center rounded-2xl border-2 border-dashed border-[var(--fm-line)] bg-[var(--fm-surface)] text-6xl">
+            🔧
+          </div>
+        </div>
+
+        <div className="p-6 sm:p-8">
+          {product.brand && (
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--fm-accent-deep)]">
+              {product.brand}
+            </p>
+          )}
+
+          <h2 className="mt-2 font-display text-4xl font-bold tracking-tight text-[var(--fm-ink)]">
+            {product.name}
+          </h2>
+
+          {product.description && (
+            <div
+              className="mt-5 max-w-3xl text-sm leading-7 text-[var(--fm-text)]"
+              dangerouslySetInnerHTML={{ __html: product.description }}
+            />
+          )}
+
+          <div className="mt-7 flex flex-wrap items-end gap-4">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--fm-muted)]">
+                Precio
+              </p>
+              <div className="mt-1 flex items-baseline gap-3">
+                <p className="font-display text-4xl font-bold text-[var(--fm-ink)]">
+                  {salePrice === null
+                    ? 'Por confirmar'
+                    : currencyFormatter.format(salePrice)}
+                </p>
+
+                {hasPromotion && selectedVariant.price !== null && (
+                  <span className="text-sm font-semibold text-[var(--fm-muted)] line-through">
+                    {currencyFormatter.format(selectedVariant.price)}
+                  </span>
+                )}
+              </div>
+            </div>
+
+            <span
+              className={
+                inStock
+                  ? 'rounded-full bg-green-50 px-3 py-1.5 text-sm font-bold text-[var(--fm-success)]'
+                  : 'rounded-full bg-gray-100 px-3 py-1.5 text-sm font-bold text-[var(--fm-muted)]'
+              }
+            >
+              {inStock
+                ? `${selectedVariant.stock} en existencia`
+                : 'Sin existencia'}
+            </span>
+
+            {product.freeShipping && (
+              <span className="rounded-full bg-[var(--fm-accent-soft)] px-3 py-1.5 text-sm font-bold text-[var(--fm-accent-deep)]">
+                Envío gratis
+              </span>
+            )}
+          </div>
+
+          {product.variants.length > 1 && (
+            <div className="mt-8">
+              <p className="text-sm font-bold text-[var(--fm-ink)]">
+                Elige una variante
+              </p>
+
+              <div className="mt-3 flex flex-wrap gap-2">
+                {product.variants.map((variant) => (
+                  <button
+                    key={variant.id}
+                    type="button"
+                    onClick={() => setSelectedVariantId(variant.id)}
+                    className={
+                      selectedVariant.id === variant.id
+                        ? 'rounded-md border-2 border-[var(--fm-accent-deep)] bg-[var(--fm-accent)] px-4 py-2.5 text-sm font-bold text-[var(--fm-on-accent)]'
+                        : 'rounded-md border-2 border-[var(--fm-line)] bg-[var(--fm-surface)] px-4 py-2.5 text-sm font-semibold text-[var(--fm-text)] hover:border-[var(--fm-accent)]'
+                    }
+                  >
+                    {variantLabel(variant)}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <dl className="mt-8 grid gap-4 border-t border-[var(--fm-line)] pt-6 sm:grid-cols-2">
+            {attributeEntries.map(([key, value]) => (
+              <div key={key}>
+                <dt className="text-xs font-bold uppercase tracking-[0.14em] text-[var(--fm-muted)]">
+                  {key}
+                </dt>
+                <dd className="mt-1 font-semibold text-[var(--fm-ink)]">
+                  {value}
+                </dd>
+              </div>
+            ))}
+
+            <div>
+              <dt className="text-xs font-bold uppercase tracking-[0.14em] text-[var(--fm-muted)]">
+                SKU
+              </dt>
+              <dd className="mt-1 font-semibold text-[var(--fm-ink)]">
+                {selectedVariant.sku ?? 'Pendiente de asignar'}
+              </dd>
+            </div>
+
+            {selectedVariant.barcode && (
+              <div>
+                <dt className="text-xs font-bold uppercase tracking-[0.14em] text-[var(--fm-muted)]">
+                  Código de barras
+                </dt>
+                <dd className="mt-1 font-semibold text-[var(--fm-ink)]">
+                  {selectedVariant.barcode}
+                </dd>
+              </div>
+            )}
+          </dl>
+
+          <div className="mt-8 grid gap-3 sm:grid-cols-2">
+            <button
+              type="button"
+              disabled
+              className="cursor-not-allowed rounded-md bg-[var(--fm-ink)] px-5 py-3.5 font-bold text-white opacity-50"
+            >
+              Agregar al carrito · siguiente fase
+            </button>
+
+            <a
+              href="https://wa.me/523348860410"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center justify-center rounded-md bg-[var(--fm-accent)] px-5 py-3.5 font-bold text-[var(--fm-on-accent)] hover:bg-[var(--fm-accent-deep)] hover:text-white"
+            >
+              Consultar por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export default ProductDetailPanel
