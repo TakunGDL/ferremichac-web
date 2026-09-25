@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import CartDrawer from './components/CartDrawer'
+import CheckoutPanel from './components/CheckoutPanel'
 import ProductDetailPanel from './components/ProductDetailPanel'
 import {
   cartItemKey,
@@ -14,6 +15,7 @@ import {
   getProductDetail,
   type CatalogPreview,
   type CategoryPreview,
+  type OrderReceipt,
   type ProductDetail,
   type ProductPreview,
 } from './lib/ferremichacApi'
@@ -65,6 +67,7 @@ function App() {
     useState<ProductDetail | null>(null)
   const [cart, setCart] = useState<CartItem[]>(() => loadCart())
   const [cartOpen, setCartOpen] = useState(false)
+  const [checkoutOpen, setCheckoutOpen] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [productError, setProductError] = useState<string | null>(null)
   const [catalogLoading, setCatalogLoading] = useState(true)
@@ -234,6 +237,19 @@ function App() {
         onSetQuantity={setCartQuantity}
         onRemove={removeFromCart}
         onClear={() => setCart([])}
+        onCheckout={() => {
+          setCartOpen(false)
+          setCheckoutOpen(true)
+        }}
+      />
+
+      <CheckoutPanel
+        open={checkoutOpen}
+        items={cart}
+        onClose={() => setCheckoutOpen(false)}
+        onOrderCreated={(_receipt: OrderReceipt) => {
+          setCart([])
+        }}
       />
 
       <div className="bg-[var(--fm-ink)] px-6 py-2.5 text-center text-xs font-semibold tracking-wide text-white sm:text-sm">
