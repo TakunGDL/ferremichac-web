@@ -1,5 +1,13 @@
 import { useEffect, useState } from 'react'
+import CartDrawer from './components/CartDrawer'
 import ProductDetailPanel from './components/ProductDetailPanel'
+import {
+  cartItemKey,
+  loadCart,
+  saveCart,
+  type AddCartItem,
+  type CartItem,
+} from './lib/cart'
 import {
   getCatalogPreview,
   getCategories,
@@ -55,10 +63,16 @@ function App() {
     useState<CategoryPreview | null>(null)
   const [selectedProduct, setSelectedProduct] =
     useState<ProductDetail | null>(null)
+  const [cart, setCart] = useState<CartItem[]>(() => loadCart())
+  const [cartOpen, setCartOpen] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [productError, setProductError] = useState<string | null>(null)
   const [catalogLoading, setCatalogLoading] = useState(true)
   const [productLoading, setProductLoading] = useState(false)
+
+  useEffect(() => {
+    saveCart(cart)
+  }, [cart])
 
   useEffect(() => {
     let active = true
@@ -141,6 +155,68 @@ function App() {
     }
   }
 
+  function addToCart(item: AddCartItem) {
+    const key = cartItemKey(item.productId, item.variantId)
+
+    setCart((current) => {
+      const existing = current.find((cartItem) => cartItem.key === key)
+
+      if (!existing) {
+        return [
+          ...current,
+          {
+            ...item,
+            key,
+            quantity: Math.min(item.quantity, item.stock),
+          },
+        ]
+      }
+
+      return current.map((cartItem) =>
+        cartItem.key === key
+          ? {
+              ...cartItem,
+              ...item,
+              key,
+              quantity: Math.min(
+                cartItem.quantity + item.quantity,
+                item.stock,
+              ),
+            }
+          : cartItem,
+      )
+    })
+
+    setCartOpen(true)
+  }
+
+  function setCartQuantity(key: string, quantity: number) {
+    setCart((current) =>
+      current
+        .map((item) =>
+          item.key === key
+            ? {
+                ...item,
+                quantity: Math.min(
+                  item.stock,
+                  Math.max(0, quantity),
+                ),
+              }
+            : item,
+        )
+        .filter((item) => item.quantity > 0),
+    )
+  }
+
+  function removeFromCart(key: string) {
+    setCart((current) => current.filter((item) => item.key !== key))
+  }
+
+  const cartCount = cart.reduce(
+    (total, item) => total + item.quantity,
+    0,
+  )
+
   const formattedTotal = catalog
     ? new Intl.NumberFormat('es-MX').format(catalog.total)
     : '...'
@@ -151,12 +227,21 @@ function App() {
 
   return (
     <main data-theme="technical" className="brand-shell">
+      <CartDrawer
+        open={cartOpen}
+        items={cart}
+        onClose={() => setCartOpen(false)}
+        onSetQuantity={setCartQuantity}
+        onRemove={removeFromCart}
+        onClear={() => setCart([])}
+      />
+
       <div className="bg-[var(--fm-ink)] px-6 py-2.5 text-center text-xs font-semibold tracking-wide text-white sm:text-sm">
         Atención por WhatsApp · Entregas locales · Compra fácil y segura
       </div>
 
       <header className="sticky top-0 z-30 border-b border-[var(--fm-line)] bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-4">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-6 py-4">
           <a href="#" className="flex items-center gap-3" aria-label="FerreMichac inicio">
             <div className="flex h-12 w-12 items-center justify-center rounded-md bg-[var(--fm-accent)] font-display text-xl font-bold text-[var(--fm-on-accent)] shadow-[3px_3px_0_var(--fm-ink)]">
               FM
@@ -165,35 +250,43 @@ function App() {
               <p className="font-display text-2xl font-bold tracking-tight text-[var(--fm-ink)]">
                 FerreMichac
               </p>
-              <p className="mt-1 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--fm-muted)]">
+              <p className="mt-1 hidden text-xs font-semibold uppercase tracking-[0.18em] text-[var(--fm-muted)] sm:block">
                 Ferretería y materiales
               </p>
             </div>
           </a>
 
-          <nav className="hidden items-center gap-6 text-sm font-semibold text-[var(--fm-text)] md:flex">
-            <a className="hover:text-[var(--fm-accent-deep)]" href="#categorias">
-              Categorías
-            </a>
-            <a className="hover:text-[var(--fm-accent-deep)]" href="#catalogo">
-              Productos
-            </a>
-            <a
-              className="rounded-md bg-[var(--fm-accent)] px-4 py-2.5 text-[var(--fm-on-accent)] transition hover:bg-[var(--fm-accent-deep)] hover:text-white"
-              href="https://wa.me/523348860410"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Cotizar por WhatsApp
-            </a>
-          </nav>
+          <div className="flex items-center gap-3">
+            <nav className="hidden items-center gap-6 text-sm font-semibold text-[var(--fm-text)] lg:flex">
+              <a className="hover:text-[var(--fm-accent-deep)]" href="#categorias">
+                Categorías
+              </a>
+              <a className="hover:text-[var(--fm-accent-deep)]" href="#catalogo">
+                Productos
+              </a>
+              <a
+                className="rounded-md bg-[var(--fm-accent)] px-4 py-2.5 text-[var(--fm-on-accent)] transition hover:bg-[var(--fm-accent-deep)] hover:text-white"
+                href="https://wa.me/523348860410"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Cotizar por WhatsApp
+              </a>
+            </nav>
 
-          <a
-            className="rounded-md bg-[var(--fm-accent)] px-3 py-2 text-sm font-bold text-[var(--fm-on-accent)] md:hidden"
-            href="#catalogo"
-          >
-            Catálogo
-          </a>
+            <button
+              type="button"
+              onClick={() => setCartOpen(true)}
+              className="relative rounded-md border-2 border-[var(--fm-ink)] bg-white px-4 py-2.5 text-sm font-bold text-[var(--fm-ink)] hover:bg-[var(--fm-panel)]"
+            >
+              🛒 Carrito
+              {cartCount > 0 && (
+                <span className="absolute -right-2 -top-2 flex h-6 min-w-6 items-center justify-center rounded-full bg-[var(--fm-accent)] px-1.5 text-xs font-extrabold text-[var(--fm-on-accent)]">
+                  {cartCount}
+                </span>
+              )}
+            </button>
+          </div>
         </div>
       </header>
 
@@ -439,6 +532,7 @@ function App() {
           <ProductDetailPanel
             product={selectedProduct}
             onClose={() => setSelectedProduct(null)}
+            onAddToCart={addToCart}
           />
         )}
 
