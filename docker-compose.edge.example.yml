@@ -1,7 +1,4 @@
 services:
-  ferremichac-web:
-    ports: []
-
   caddy:
     image: caddy:2-alpine
     restart: unless-stopped
