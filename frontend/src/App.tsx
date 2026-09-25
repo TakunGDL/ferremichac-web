@@ -14,7 +14,7 @@ import {
 import {
   getCatalogPreview,
   getCategories,
-  getProductDetail,
+  getProductDetailBySlug,
   type CatalogPreview,
   type CategoryPreview,
   type OrderReceipt,
@@ -42,6 +42,20 @@ function formatPrice(product: ProductPreview) {
   return `${currencyFormatter.format(product.minPrice)} – ${currencyFormatter.format(product.maxPrice)}`
 }
 
+function getProductSlugFromPath() {
+  const match = window.location.pathname.match(/^\/producto\/([^/]+)\/?$/)
+
+  if (!match) {
+    return null
+  }
+
+  try {
+    return decodeURIComponent(match[1])
+  } catch {
+    return match[1]
+  }
+}
+
 const trustItems = [
   {
     title: 'Atención cercana',
@@ -67,6 +81,9 @@ function Storefront() {
     useState<CategoryPreview | null>(null)
   const [selectedProduct, setSelectedProduct] =
     useState<ProductDetail | null>(null)
+  const [productRouteSlug, setProductRouteSlug] = useState<string | null>(
+    () => getProductSlugFromPath(),
+  )
   const [cart, setCart] = useState<CartItem[]>(() => loadCart())
   const [cartOpen, setCartOpen] = useState(false)
   const [checkoutOpen, setCheckoutOpen] = useState(false)
@@ -81,6 +98,66 @@ function Storefront() {
   useEffect(() => {
     saveCart(cart)
   }, [cart])
+
+  useEffect(() => {
+    const handlePopState = () => {
+      setProductRouteSlug(getProductSlugFromPath())
+    }
+
+    window.addEventListener('popstate', handlePopState)
+
+    return () => {
+      window.removeEventListener('popstate', handlePopState)
+    }
+  }, [])
+
+  useEffect(() => {
+    let active = true
+
+    if (!productRouteSlug) {
+      setSelectedProduct(null)
+      setProductError(null)
+      document.title = 'FerreMichac | Ferretería y materiales'
+      return () => {
+        active = false
+      }
+    }
+
+    setProductLoading(true)
+    setProductError(null)
+
+    getProductDetailBySlug(productRouteSlug)
+      .then((detail) => {
+        if (!active) {
+          return
+        }
+
+        setSelectedProduct(detail)
+        document.title = `${detail.name} | FerreMichac`
+        window.scrollTo({ top: 0, behavior: 'smooth' })
+      })
+      .catch((requestError: unknown) => {
+        if (!active) {
+          return
+        }
+
+        setSelectedProduct(null)
+        setProductError(
+          requestError instanceof Error
+            ? requestError.message
+            : 'No se pudo cargar la ficha del producto.',
+        )
+      })
+      .finally(() => {
+        if (active) {
+          setProductLoading(false)
+        }
+      })
+
+    return () => {
+      active = false
+    }
+  }, [productRouteSlug])
 
   useEffect(() => {
     let active = true
@@ -247,28 +324,39 @@ function Storefront() {
     }
   }
 
-  async function openProduct(product: ProductPreview) {
-    setProductLoading(true)
-    setProductError(null)
+  function navigateHome(anchor?: 'categorias' | 'catalogo') {
+    const target = anchor ? `/#${anchor}` : '/'
 
-    try {
-      const detail = await getProductDetail(product.id)
-      setSelectedProduct(detail)
+    window.history.pushState({}, '', target)
+    setProductRouteSlug(null)
 
-      window.setTimeout(() => {
+    window.setTimeout(() => {
+      if (anchor) {
         document
-          .getElementById('producto')
+          .getElementById(anchor)
           ?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-      }, 50)
-    } catch (requestError: unknown) {
-      setProductError(
-        requestError instanceof Error
-          ? requestError.message
-          : 'No se pudo cargar la ficha del producto.',
-      )
-    } finally {
-      setProductLoading(false)
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' })
+      }
+    }, 0)
+  }
+
+  function closeProductPage() {
+    if (window.history.state?.fromCatalog) {
+      window.history.back()
+      return
     }
+
+    navigateHome('catalogo')
+  }
+
+  function openProduct(product: ProductPreview) {
+    window.history.pushState(
+      { fromCatalog: true },
+      '',
+      `/producto/${encodeURIComponent(product.slug)}`,
+    )
+    setProductRouteSlug(product.slug)
   }
 
   function addToCart(item: AddCartItem) {
@@ -345,6 +433,146 @@ function Storefront() {
       ? selectedCategory.name
       : 'Todos los productos'
 
+  if (productRouteSlug) {
+    return (
+      <main data-theme="technical" className="brand-shell">
+        <CartDrawer
+          open={cartOpen}
+          items={cart}
+          onClose={() => setCartOpen(false)}
+          onSetQuantity={setCartQuantity}
+          onRemove={removeFromCart}
+          onClear={() => setCart([])}
+          onCheckout={() => {
+            setCartOpen(false)
+            setCheckoutOpen(true)
+          }}
+        />
+
+        <CheckoutPanel
+          open={checkoutOpen}
+          items={cart}
+          onClose={() => setCheckoutOpen(false)}
+          onOrderCreated={(_receipt: OrderReceipt) => {
+            setCart([])
+          }}
+        />
+
+        <div className="bg-[var(--fm-ink)] px-6 py-2.5 text-center text-xs font-semibold tracking-wide text-white sm:text-sm">
+          Atención por WhatsApp · Entregas locales · Compra fácil y segura
+        </div>
+
+        <header className="sticky top-0 z-30 border-b border-[var(--fm-line)] bg-white/95 backdrop-blur">
+          <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-6 py-4">
+            <button
+              type="button"
+              onClick={() => navigateHome()}
+              aria-label="FerreMichac inicio"
+            >
+              <BrandLogo />
+            </button>
+
+            <div className="flex items-center gap-3">
+              <nav className="hidden items-center gap-6 text-sm font-semibold text-[var(--fm-text)] lg:flex">
+                <button
+                  type="button"
+                  onClick={() => navigateHome('categorias')}
+                  className="hover:text-[var(--fm-accent-deep)]"
+                >
+                  Categorías
+                </button>
+                <button
+                  type="button"
+                  onClick={() => navigateHome('catalogo')}
+                  className="hover:text-[var(--fm-accent-deep)]"
+                >
+                  Productos
+                </button>
+                <a
+                  className="rounded-md bg-[var(--fm-accent)] px-4 py-2.5 text-[var(--fm-on-accent)] transition hover:bg-[var(--fm-accent-deep)] hover:text-white"
+                  href="https://wa.me/523348860410"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Cotizar por WhatsApp
+                </a>
+              </nav>
+
+              <button
+                type="button"
+                onClick={() => setCartOpen(true)}
+                className="relative rounded-md border-2 border-[var(--fm-ink)] bg-white px-4 py-2.5 text-sm font-bold text-[var(--fm-ink)] hover:bg-[var(--fm-panel)]"
+              >
+                🛒 Carrito
+                {cartCount > 0 && (
+                  <span className="absolute -right-2 -top-2 flex h-6 min-w-6 items-center justify-center rounded-full bg-[var(--fm-accent)] px-1.5 text-xs font-extrabold text-[var(--fm-on-accent)]">
+                    {cartCount}
+                  </span>
+                )}
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <section className="mx-auto max-w-7xl px-6 py-8 sm:py-10">
+          <nav className="flex flex-wrap items-center gap-2 text-sm text-[var(--fm-muted)]">
+            <button
+              type="button"
+              onClick={() => navigateHome()}
+              className="font-bold text-[var(--fm-text)] hover:text-[var(--fm-accent-deep)]"
+            >
+              Inicio
+            </button>
+            <span>/</span>
+            <button
+              type="button"
+              onClick={() => navigateHome('catalogo')}
+              className="font-bold text-[var(--fm-text)] hover:text-[var(--fm-accent-deep)]"
+            >
+              Productos
+            </button>
+            {selectedProduct && (
+              <>
+                <span>/</span>
+                <span className="max-w-md truncate">
+                  {selectedProduct.name}
+                </span>
+              </>
+            )}
+          </nav>
+
+          {productLoading && (
+            <div className="mt-8 rounded-xl border border-[var(--fm-line)] bg-white p-8 text-sm font-semibold text-[var(--fm-muted)]">
+              Cargando producto...
+            </div>
+          )}
+
+          {productError && (
+            <div className="mt-8 rounded-xl border border-red-200 bg-red-50 p-6 text-sm text-red-800">
+              <p className="font-bold">No se pudo abrir este producto.</p>
+              <p className="mt-2">{productError}</p>
+              <button
+                type="button"
+                onClick={() => navigateHome('catalogo')}
+                className="mt-5 rounded-md bg-[var(--fm-ink)] px-5 py-3 font-bold text-white"
+              >
+                Volver al catálogo
+              </button>
+            </div>
+          )}
+
+          {selectedProduct && !productLoading && (
+            <ProductDetailPanel
+              product={selectedProduct}
+              onClose={closeProductPage}
+              onAddToCart={addToCart}
+            />
+          )}
+        </section>
+      </main>
+    )
+  }
+
   return (
     <main data-theme="technical" className="brand-shell">
       <CartDrawer
@@ -375,9 +603,13 @@ function Storefront() {
 
       <header className="sticky top-0 z-30 border-b border-[var(--fm-line)] bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-6 py-4">
-          <a href="#" aria-label="FerreMichac inicio">
+          <button
+            type="button"
+            onClick={() => navigateHome()}
+            aria-label="FerreMichac inicio"
+          >
             <BrandLogo />
-          </a>
+          </button>
 
           <div className="flex items-center gap-3">
             <nav className="hidden items-center gap-6 text-sm font-semibold text-[var(--fm-text)] lg:flex">
@@ -719,26 +951,6 @@ function Storefront() {
               </div>
             )}
         </section>
-
-        {productLoading && (
-          <div className="mt-10 rounded-xl border border-[var(--fm-line)] bg-[var(--fm-surface)] p-6 text-sm font-semibold text-[var(--fm-muted)]">
-            Cargando ficha del producto...
-          </div>
-        )}
-
-        {productError && (
-          <div className="mt-10 rounded-xl border border-red-200 bg-red-50 p-5 text-sm text-red-800">
-            {productError}
-          </div>
-        )}
-
-        {selectedProduct && !productLoading && (
-          <ProductDetailPanel
-            product={selectedProduct}
-            onClose={() => setSelectedProduct(null)}
-            onAddToCart={addToCart}
-          />
-        )}
 
         <section className="mt-16 rounded-xl bg-[var(--fm-ink)] px-7 py-8 text-white sm:px-9">
           <div className="grid gap-6 md:grid-cols-[1fr_auto] md:items-center">
