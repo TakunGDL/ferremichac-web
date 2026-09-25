@@ -17,6 +17,12 @@ import {
   type CartItem,
 } from './lib/cart'
 import {
+  applyAdminSeo,
+  applyHomeSeo,
+  applyProductSeo,
+  applyUnavailableProductSeo,
+} from './lib/seo'
+import {
   getCatalogPreview,
   getCategories,
   getProductDetailBySlug,
@@ -122,7 +128,7 @@ function Storefront() {
     if (!productRouteSlug) {
       setSelectedProduct(null)
       setProductError(null)
-      document.title = 'FerreMichac | Ferretería y materiales'
+      applyHomeSeo()
       return () => {
         active = false
       }
@@ -138,7 +144,7 @@ function Storefront() {
         }
 
         setSelectedProduct(detail)
-        document.title = `${detail.name} | FerreMichac`
+        applyProductSeo(detail)
         window.scrollTo({ top: 0, behavior: 'smooth' })
       })
       .catch((requestError: unknown) => {
@@ -147,6 +153,7 @@ function Storefront() {
         }
 
         setSelectedProduct(null)
+        applyUnavailableProductSeo()
         setProductError(
           requestError instanceof Error
             ? requestError.message
@@ -1007,6 +1014,10 @@ function App() {
   )
 
   useEffect(() => {
+    if (adminMode) {
+      applyAdminSeo()
+    }
+
     const handleHashChange = () => {
       setAdminMode(window.location.hash === '#admin')
     }
