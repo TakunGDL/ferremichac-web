@@ -275,20 +275,10 @@ export async function getCatalogPreview(
   }
 }
 
-export async function getProductDetail(
-  productId: string,
+async function buildProductDetail(
+  product: ProductDetailRow,
 ): Promise<ProductDetail> {
-  const encodedProductId = encodeURIComponent(productId)
-
-  const { data: products } = await fetchJson<ProductDetailRow[]>(
-    `/products?select=id,name,slug,brand,description,free_shipping&id=eq.${encodedProductId}&limit=1`,
-  )
-
-  const product = products[0]
-
-  if (!product) {
-    throw new Error('El producto solicitado no está disponible.')
-  }
+  const encodedProductId = encodeURIComponent(product.id)
 
   const [{ data: variants }, { data: images }] = await Promise.all([
     fetchJson<VariantDetailRow[]>(
@@ -345,6 +335,41 @@ export async function getProductDetail(
   }
 }
 
+export async function getProductDetail(
+  productId: string,
+): Promise<ProductDetail> {
+  const encodedProductId = encodeURIComponent(productId)
+
+  const { data: products } = await fetchJson<ProductDetailRow[]>(
+    `/products?select=id,name,slug,brand,description,free_shipping&id=eq.${encodedProductId}&limit=1`,
+  )
+
+  const product = products[0]
+
+  if (!product) {
+    throw new Error('El producto solicitado no está disponible.')
+  }
+
+  return buildProductDetail(product)
+}
+
+export async function getProductDetailBySlug(
+  slug: string,
+): Promise<ProductDetail> {
+  const encodedSlug = encodeURIComponent(slug)
+
+  const { data: products } = await fetchJson<ProductDetailRow[]>(
+    `/products?select=id,name,slug,brand,description,free_shipping&slug=eq.${encodedSlug}&limit=1`,
+  )
+
+  const product = products[0]
+
+  if (!product) {
+    throw new Error('El producto solicitado no está disponible.')
+  }
+
+  return buildProductDetail(product)
+}
 
 export async function createPublicOrder(
   input: PublicOrderInput,
