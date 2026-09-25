@@ -43,6 +43,23 @@ function decodeHtml(value) {
     .replaceAll('&gt;', '>')
 }
 
+function isLikelyProductImage(value) {
+  if (!value || value.includes('empty-placeholder')) {
+    return false
+  }
+
+  try {
+    const url = new URL(value)
+
+    return (
+      url.protocol === 'https:' &&
+      url.pathname.includes('/products/')
+    )
+  } catch {
+    return false
+  }
+}
+
 function extractMeta(html, property) {
   const escaped = property.replace(/[.*+?^$()|[\]{}\\]/g, '\\$&')
   const patterns = [
@@ -123,15 +140,23 @@ async function fetchProductImage(product) {
     }
 
     const html = await response.text()
-    const imageUrl =
+    const candidateImage =
       extractMeta(html, 'og:image:secure_url') ??
       extractMeta(html, 'og:image')
+
+    const imageUrl = isLikelyProductImage(candidateImage)
+      ? candidateImage
+      : null
 
     return {
       product,
       sourceUrl: url,
       imageUrl,
-      error: imageUrl ? null : 'Sin og:image',
+      error: imageUrl
+        ? null
+        : candidateImage
+          ? 'og:image no corresponde a una imagen de producto'
+          : 'Sin og:image',
     }
   } catch (error) {
     return {
