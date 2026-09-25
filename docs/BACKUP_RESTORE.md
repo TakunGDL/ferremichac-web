@@ -64,7 +64,9 @@ Esta prueba no modifica la base `postgres` activa.
 
 ## Secretos
 
-Los backups no copian `.env`.
+Los backups no copian `.env` y excluyen deliberadamente el esquema interno
+`vault`. Esto evita incluir secretos almacenados por Supabase Vault y evita
+errores de permisos durante una restauración aislada.
 
 Conservar fuera del servidor, idealmente en un gestor de secretos:
 
