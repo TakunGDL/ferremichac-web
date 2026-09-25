@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
 import {
   getCatalogPreview,
+  getCategories,
   type CatalogPreview,
+  type CategoryPreview,
   type ProductPreview,
 } from './lib/ferremichacApi'
 
@@ -27,15 +29,23 @@ function formatPrice(product: ProductPreview) {
 
 function App() {
   const [catalog, setCatalog] = useState<CatalogPreview | null>(null)
+  const [categories, setCategories] = useState<CategoryPreview[]>([])
+  const [selectedCategory, setSelectedCategory] =
+    useState<CategoryPreview | null>(null)
   const [error, setError] = useState<string | null>(null)
+  const [catalogLoading, setCatalogLoading] = useState(true)
 
   useEffect(() => {
     let active = true
 
-    getCatalogPreview()
-      .then((data) => {
+    Promise.all([
+      getCategories(),
+      getCatalogPreview(),
+    ])
+      .then(([categoryRows, catalogData]) => {
         if (active) {
-          setCatalog(data)
+          setCategories(categoryRows)
+          setCatalog(catalogData)
         }
       })
       .catch((requestError: unknown) => {
@@ -47,15 +57,46 @@ function App() {
           )
         }
       })
+      .finally(() => {
+        if (active) {
+          setCatalogLoading(false)
+        }
+      })
 
     return () => {
       active = false
     }
   }, [])
 
+  async function selectCategory(category: CategoryPreview | null) {
+    setSelectedCategory(category)
+    setCatalogLoading(true)
+    setError(null)
+
+    try {
+      const catalogData = await getCatalogPreview(category?.id)
+      setCatalog(catalogData)
+      document
+        .getElementById('catalogo')
+        ?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    } catch (requestError: unknown) {
+      setError(
+        requestError instanceof Error
+          ? requestError.message
+          : 'Ocurrió un error inesperado al consultar la categoría.',
+      )
+    } finally {
+      setCatalogLoading(false)
+    }
+  }
+
   const formattedTotal = catalog
     ? new Intl.NumberFormat('es-MX').format(catalog.total)
     : '...'
+
+  const catalogTitle = selectedCategory
+    ? selectedCategory.name
+    : 'Todos los productos'
 
   return (
     <main className="min-h-screen bg-slate-50">
@@ -97,12 +138,14 @@ function App() {
                 {formattedTotal}
               </p>
               <p className="text-sm text-slate-500">
-                productos publicados disponibles por API
+                {selectedCategory
+                  ? `productos en ${selectedCategory.name}`
+                  : 'productos publicados disponibles por API'}
               </p>
             </div>
           </div>
 
-          <div className="mt-8 flex gap-4">
+          <div className="mt-8 flex flex-wrap gap-4">
             <a
               href="#catalogo"
               className="rounded-lg bg-slate-900 px-6 py-3 font-semibold text-white hover:bg-slate-700"
@@ -110,9 +153,12 @@ function App() {
               Ver catálogo
             </a>
 
-            <span className="rounded-lg border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-400">
-              Categorías próximamente
-            </span>
+            <a
+              href="#categorias"
+              className="rounded-lg border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-700 hover:bg-slate-100"
+            >
+              Categorías
+            </a>
           </div>
 
           {error && (
@@ -127,6 +173,52 @@ function App() {
           )}
         </div>
 
+        <section id="categorias" className="mt-16 scroll-mt-6">
+          <div>
+            <p className="font-medium text-emerald-700">
+              Explora
+            </p>
+            <h3 className="mt-1 text-2xl font-bold text-slate-900">
+              Categorías
+            </h3>
+            <p className="mt-2 text-sm text-slate-500">
+              Selecciona una categoría para filtrar el catálogo.
+            </p>
+          </div>
+
+          <div className="mt-6 flex flex-wrap gap-3">
+            <button
+              type="button"
+              onClick={() => selectCategory(null)}
+              className={
+                selectedCategory === null
+                  ? 'rounded-full bg-slate-900 px-4 py-2 text-sm font-semibold text-white'
+                  : 'rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100'
+              }
+            >
+              Todos
+            </button>
+
+            {categories.map((category) => (
+              <button
+                key={category.id}
+                type="button"
+                onClick={() => selectCategory(category)}
+                className={
+                  selectedCategory?.id === category.id
+                    ? 'rounded-full bg-emerald-700 px-4 py-2 text-sm font-semibold text-white'
+                    : 'rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100'
+                }
+              >
+                {category.name}
+                <span className="ml-2 text-xs opacity-70">
+                  {category.productCount}
+                </span>
+              </button>
+            ))}
+          </div>
+        </section>
+
         <section id="catalogo" className="mt-16 scroll-mt-6">
           <div className="flex items-end justify-between gap-6">
             <div>
@@ -134,19 +226,25 @@ function App() {
                 Catálogo real
               </p>
               <h3 className="mt-1 text-2xl font-bold text-slate-900">
-                Productos desde PostgreSQL
+                {catalogTitle}
               </h3>
               <p className="mt-2 text-sm text-slate-500">
-                Primera muestra de 12 productos publicados.
+                Mostrando hasta 12 productos publicados.
               </p>
             </div>
 
-            {!catalog && !error && (
+            {catalogLoading && (
               <span className="text-sm text-slate-500">
                 Cargando catálogo...
               </span>
             )}
           </div>
+
+          {!catalogLoading && catalog?.products.length === 0 && !error && (
+            <div className="mt-6 rounded-xl border border-slate-200 bg-white p-6 text-slate-600">
+              No hay productos publicados en esta categoría.
+            </div>
+          )}
 
           <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {catalog?.products.map((product) => {
