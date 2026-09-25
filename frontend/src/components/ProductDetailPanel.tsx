@@ -47,12 +47,16 @@ function ProductDetailPanel({
   )
   const [quantity, setQuantity] = useState(1)
   const [added, setAdded] = useState(false)
+  const [selectedImageId, setSelectedImageId] = useState(
+    product.images[0]?.id ?? '',
+  )
 
   useEffect(() => {
     setSelectedVariantId(product.variants[0]?.id ?? '')
+    setSelectedImageId(product.images[0]?.id ?? '')
     setQuantity(1)
     setAdded(false)
-  }, [product.id, product.variants])
+  }, [product.id, product.images, product.variants])
 
   const selectedVariant = useMemo(
     () =>
@@ -67,10 +71,25 @@ function ProductDetailPanel({
     [product.description],
   )
 
+  const selectedImage = useMemo(
+    () =>
+      product.images.find((image) => image.id === selectedImageId) ??
+      product.images[0] ??
+      null,
+    [product.images, selectedImageId],
+  )
+
   useEffect(() => {
     setQuantity(1)
     setAdded(false)
-  }, [selectedVariantId])
+
+    const variantImage =
+      product.images.find(
+        (image) => image.variantId === selectedVariantId,
+      ) ?? product.images[0]
+
+    setSelectedImageId(variantImage?.id ?? '')
+  }, [product.images, selectedVariantId])
 
   if (!selectedVariant) {
     return (
@@ -141,10 +160,44 @@ function ProductDetailPanel({
       </div>
 
       <div className="grid gap-0 lg:grid-cols-[0.8fr_1.2fr]">
-        <div className="flex min-h-80 items-center justify-center border-b border-[var(--fm-line)] bg-[var(--fm-panel)] p-8 lg:border-b-0 lg:border-r">
-          <div className="flex h-48 w-48 items-center justify-center rounded-2xl border-2 border-dashed border-[var(--fm-line)] bg-[var(--fm-surface)] text-6xl">
-            🔧
+        <div className="border-b border-[var(--fm-line)] bg-[var(--fm-panel)] p-5 lg:border-b-0 lg:border-r">
+          <div className="flex min-h-80 items-center justify-center overflow-hidden rounded-xl bg-white">
+            {selectedImage ? (
+              <img
+                src={selectedImage.url}
+                alt={selectedImage.altText ?? product.name}
+                className="max-h-[28rem] w-full object-contain p-5"
+              />
+            ) : (
+              <div className="flex h-48 w-48 items-center justify-center rounded-2xl border-2 border-dashed border-[var(--fm-line)] bg-[var(--fm-surface)] text-6xl">
+                🔧
+              </div>
+            )}
           </div>
+
+          {product.images.length > 1 && (
+            <div className="mt-4 grid grid-cols-4 gap-2">
+              {product.images.slice(0, 8).map((image) => (
+                <button
+                  key={image.id}
+                  type="button"
+                  onClick={() => setSelectedImageId(image.id)}
+                  className={
+                    selectedImage?.id === image.id
+                      ? 'aspect-square overflow-hidden rounded-md border-2 border-[var(--fm-accent)] bg-white'
+                      : 'aspect-square overflow-hidden rounded-md border border-[var(--fm-line)] bg-white'
+                  }
+                >
+                  <img
+                    src={image.url}
+                    alt={image.altText ?? product.name}
+                    loading="lazy"
+                    className="h-full w-full object-contain p-1"
+                  />
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
         <div className="p-6 sm:p-8">
