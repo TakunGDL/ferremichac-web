@@ -14,6 +14,13 @@ export type CatalogPreview = {
   products: ProductPreview[]
 }
 
+export type CategoryPreview = {
+  id: string
+  name: string
+  slug: string
+  productCount: number
+}
+
 type ProductRow = {
   id: string
   name: string
@@ -31,6 +38,17 @@ type VariantRow = {
 type InventoryRow = {
   variant_id: string
   quantity: number
+}
+
+type CategoryRow = {
+  id: string
+  name: string
+  slug: string
+}
+
+type ProductCategoryRow = {
+  category_id: string
+  product_id: string
 }
 
 const API_BASE = '/api/rest/v1'
@@ -104,18 +122,91 @@ async function fetchJson<T>(
   }
 }
 
-export async function getCatalogPreview(): Promise<CatalogPreview> {
+export async function getCategories(): Promise<CategoryPreview[]> {
+  const [{ data: categories }, { data: relationships }] = await Promise.all([
+    fetchJson<CategoryRow[]>(
+      '/categories?select=id,name,slug&active=eq.true&order=name.asc',
+    ),
+    fetchJson<ProductCategoryRow[]>(
+      '/product_categories?select=category_id,product_id',
+    ),
+  ])
+
+  const productCounts = new Map<string, number>()
+
+  for (const relationship of relationships) {
+    productCounts.set(
+      relationship.category_id,
+      (productCounts.get(relationship.category_id) ?? 0) + 1,
+    )
+  }
+
+  return categories.map((category) => ({
+    ...category,
+    productCount: productCounts.get(category.id) ?? 0,
+  }))
+}
+
+async function getProductRows(
+  categoryId?: string,
+): Promise<{ products: ProductRow[]; total: number }> {
+  if (!categoryId) {
+    const {
+      data: products,
+      response,
+    } = await fetchJson<ProductRow[]>(
+      '/products?select=id,name,slug,brand&order=name.asc&limit=12',
+      true,
+    )
+
+    return {
+      products,
+      total: parseTotal(response.headers.get('content-range')),
+    }
+  }
+
   const {
-    data: productRows,
-    response: productsResponse,
-  } = await fetchJson<ProductRow[]>(
-    '/products?select=id,name,slug,brand&order=name.asc&limit=12',
+    data: relationships,
+    response,
+  } = await fetchJson<ProductCategoryRow[]>(
+    `/product_categories?select=category_id,product_id&category_id=eq.${encodeURIComponent(categoryId)}&limit=12`,
     true,
   )
 
+  const total = parseTotal(response.headers.get('content-range'))
+
+  if (relationships.length === 0) {
+    return {
+      products: [],
+      total,
+    }
+  }
+
+  const productIds = relationships
+    .map((relationship) => relationship.product_id)
+    .join(',')
+
+  const { data: products } = await fetchJson<ProductRow[]>(
+    `/products?select=id,name,slug,brand&id=in.(${productIds})&order=name.asc`,
+  )
+
+  return {
+    products,
+    total,
+  }
+}
+
+export async function getCatalogPreview(
+  categoryId?: string,
+): Promise<CatalogPreview> {
+  const {
+    products: productRows,
+    total,
+  } = await getProductRows(categoryId)
+
   if (productRows.length === 0) {
     return {
-      total: parseTotal(productsResponse.headers.get('content-range')),
+      total,
       products: [],
     }
   }
@@ -160,7 +251,7 @@ export async function getCatalogPreview(): Promise<CatalogPreview> {
       .filter((price): price is number => price !== null)
 
     const totalStock = variants.reduce(
-      (total, variant) => total + (stockByVariant.get(variant.id) ?? 0),
+      (stock, variant) => stock + (stockByVariant.get(variant.id) ?? 0),
       0,
     )
 
@@ -174,7 +265,7 @@ export async function getCatalogPreview(): Promise<CatalogPreview> {
   })
 
   return {
-    total: parseTotal(productsResponse.headers.get('content-range')),
+    total,
     products,
   }
 }
