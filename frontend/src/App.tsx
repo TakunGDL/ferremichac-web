@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import AdminOrdersPage from './components/AdminOrdersPage'
 import CartDrawer from './components/CartDrawer'
 import CheckoutPanel from './components/CheckoutPanel'
 import ProductDetailPanel from './components/ProductDetailPanel'
@@ -58,7 +59,7 @@ const trustItems = [
   },
 ]
 
-function App() {
+function Storefront() {
   const [catalog, setCatalog] = useState<CatalogPreview | null>(null)
   const [categories, setCategories] = useState<CategoryPreview[]>([])
   const [selectedCategory, setSelectedCategory] =
@@ -580,6 +581,26 @@ function App() {
       </section>
     </main>
   )
+}
+
+function App() {
+  const [adminMode, setAdminMode] = useState(
+    () => window.location.hash === '#admin',
+  )
+
+  useEffect(() => {
+    const handleHashChange = () => {
+      setAdminMode(window.location.hash === '#admin')
+    }
+
+    window.addEventListener('hashchange', handleHashChange)
+
+    return () => {
+      window.removeEventListener('hashchange', handleHashChange)
+    }
+  }, [])
+
+  return adminMode ? <AdminOrdersPage /> : <Storefront />
 }
 
 export default App
