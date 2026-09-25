@@ -35,7 +35,12 @@ if grep -Eq '(^|[[:space:]])vault([[:space:].]|$)' <<< "$DUMP_LIST"; then
   exit 2
 fi
 
-echo "PostgreSQL dump: OK (vault excluido)"
+if grep -Fq 'supabase_vault' <<< "$DUMP_LIST"; then
+  echo "Error: el dump contiene la extensión supabase_vault." >&2
+  exit 2
+fi
+
+echo "PostgreSQL dump: OK (vault y supabase_vault excluidos)"
 
 echo
 echo "Verificando archivo de Storage..."
