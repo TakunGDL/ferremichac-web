@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "seo:sitemap": "node ../scripts/generate-sitemap.mjs"
+    "seo:sitemap": "node ../scripts/generate-sitemap.mjs",
+    "media:migrate": "node ../scripts/migrate-product-images-to-storage.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
