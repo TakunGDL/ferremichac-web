@@ -1,4 +1,6 @@
 import type { CartItem } from '../lib/cart'
+import { quoteUrl, quoteMessage } from '../lib/quote'
+import { useState } from 'react'
 
 type CartDrawerProps = {
   open: boolean
@@ -7,7 +9,6 @@ type CartDrawerProps = {
   onSetQuantity: (key: string, quantity: number) => void
   onRemove: (key: string) => void
   onClear: () => void
-  onCheckout: () => void
 }
 
 const currencyFormatter = new Intl.NumberFormat('es-MX', {
@@ -28,9 +29,10 @@ function CartDrawer({
   onSetQuantity,
   onRemove,
   onClear,
-  onCheckout,
 }: CartDrawerProps) {
+  const [copyStatus, setCopyStatus] = useState('')
   const itemCount = items.reduce((total, item) => total + item.quantity, 0)
+  const hasUnpriced = items.some(item => item.unitPrice <= 0)
   const subtotal = items.reduce(
     (total, item) => total + item.unitPrice * item.quantity,
     0,
@@ -40,7 +42,7 @@ function CartDrawer({
     <>
       <button
         type="button"
-        aria-label="Cerrar carrito"
+        aria-label="Cerrar lista"
         onClick={onClose}
         className={
           open
@@ -60,10 +62,10 @@ function CartDrawer({
         <div className="flex items-center justify-between border-b border-[var(--fm-line)] px-5 py-5">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--fm-accent-deep)]">
-              Tu compra
+              Tu cotización
             </p>
             <h2 className="mt-1 font-display text-2xl font-bold text-[var(--fm-ink)]">
-              Carrito · {itemCount}
+              Lista · {itemCount}
             </h2>
           </div>
 
@@ -81,7 +83,7 @@ function CartDrawer({
             <div className="rounded-xl border border-dashed border-[var(--fm-line)] bg-[var(--fm-panel)] p-8 text-center">
               <div className="text-4xl">🛒</div>
               <p className="mt-4 font-display text-xl font-bold text-[var(--fm-ink)]">
-                Tu carrito está vacío
+                Tu lista está vacía
               </p>
               <p className="mt-2 text-sm leading-6 text-[var(--fm-muted)]">
                 Abre un producto, elige su variante y agrega la cantidad que necesitas.
@@ -153,16 +155,16 @@ function CartDrawer({
 
                     <div className="text-right">
                       <p className="text-xs text-[var(--fm-muted)]">
-                        {currencyFormatter.format(item.unitPrice)} c/u
+                        {item.unitPrice > 0 ? currencyFormatter.format(item.unitPrice) + ' c/u' : 'Precio por confirmar'}
                       </p>
                       <p className="font-display text-lg font-bold text-[var(--fm-ink)]">
-                        {currencyFormatter.format(item.unitPrice * item.quantity)}
+                        {item.unitPrice > 0 ? currencyFormatter.format(item.unitPrice * item.quantity) : 'Por confirmar'}
                       </p>
                     </div>
                   </div>
 
                   <p className="mt-2 text-right text-xs text-[var(--fm-muted)]">
-                    Máximo disponible: {item.stock}
+                    Existencia por confirmar
                   </p>
                 </article>
               ))}
@@ -173,7 +175,7 @@ function CartDrawer({
         <div className="border-t border-[var(--fm-line)] bg-[var(--fm-panel)] px-5 py-5">
           <div className="flex items-center justify-between">
             <span className="font-semibold text-[var(--fm-text)]">
-              Subtotal
+              {hasUnpriced ? 'Subtotal de precios conocidos' : 'Subtotal orientativo'}
             </span>
             <span className="font-display text-2xl font-bold text-[var(--fm-ink)]">
               {currencyFormatter.format(subtotal)}
@@ -181,18 +183,25 @@ function CartDrawer({
           </div>
 
           <p className="mt-2 text-xs leading-5 text-[var(--fm-muted)]">
-            Envío y disponibilidad final se validarán antes de confirmar el pedido.
+            Precios, existencias y entrega se confirmarán por WhatsApp. La solicitud no constituye una compra.
           </p>
 
           <button
             type="button"
             disabled={items.length === 0}
-            onClick={onCheckout}
+            onClick={() => window.open(quoteUrl(items), '_blank', 'noopener,noreferrer')}
             className="mt-4 w-full rounded-md bg-[var(--fm-ink)] px-5 py-3.5 font-bold text-white hover:bg-[var(--fm-text)] disabled:cursor-not-allowed disabled:opacity-40"
           >
-            Continuar al checkout
+            Enviar lista por WhatsApp
           </button>
 
+          {items.length > 0 && (
+            <button type="button" className="mt-3 text-sm font-bold" onClick={async () => {
+              try { await navigator.clipboard.writeText(quoteMessage(items)); setCopyStatus('Lista copiada') }
+              catch { setCopyStatus('No se pudo copiar. Utiliza el botón de WhatsApp.') }
+            }}>Copiar lista</button>
+          )}
+          <p role="status" className="text-xs">{copyStatus}</p>
           {items.length > 0 && (
             <div className="mt-3 flex items-center justify-between">
               <button
@@ -200,7 +209,7 @@ function CartDrawer({
                 onClick={onClose}
                 className="text-sm font-bold text-[var(--fm-text)]"
               >
-                Seguir comprando
+                Seguir explorando
               </button>
 
               <button
@@ -208,7 +217,7 @@ function CartDrawer({
                 onClick={onClear}
                 className="text-sm font-bold text-[var(--fm-danger)]"
               >
-                Vaciar carrito
+                Vaciar lista
               </button>
             </div>
           )}

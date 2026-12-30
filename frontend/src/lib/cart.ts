@@ -16,7 +16,7 @@ export type AddCartItem = Omit<CartItem, 'key' | 'quantity'> & {
   quantity: number
 }
 
-const STORAGE_KEY = 'ferremichac.cart.v1'
+const STORAGE_KEY = 'ferremichac.quote.v1'
 
 export function cartItemKey(productId: string, variantId: string) {
   return `${productId}:${variantId}`

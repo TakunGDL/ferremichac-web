@@ -4,10 +4,8 @@ import {
   type FormEvent,
   type MouseEvent,
 } from 'react'
-import AdminOrdersPage from './components/AdminOrdersPage'
 import BrandLogo from './components/BrandLogo'
 import CartDrawer from './components/CartDrawer'
-import CheckoutPanel from './components/CheckoutPanel'
 import ProductDetailPanel from './components/ProductDetailPanel'
 import {
   cartItemKey,
@@ -17,21 +15,18 @@ import {
   type CartItem,
 } from './lib/cart'
 import {
-  applyAdminSeo,
   applyHomeSeo,
   applyProductSeo,
   applyUnavailableProductSeo,
 } from './lib/seo'
 import {
-  getCatalogPreview,
-  getCategories,
-  getProductDetailBySlug,
   type CatalogPreview,
   type CategoryPreview,
-  type OrderReceipt,
   type ProductDetail,
   type ProductPreview,
 } from './lib/ferremichacApi'
+import { getCatalogPreview, getCategories, getProductDetailBySlug } from './lib/staticCatalog'
+import { banner } from './config/banner'
 
 const currencyFormatter = new Intl.NumberFormat('es-MX', {
   style: 'currency',
@@ -97,7 +92,6 @@ function Storefront() {
   )
   const [cart, setCart] = useState<CartItem[]>(() => loadCart())
   const [cartOpen, setCartOpen] = useState(false)
-  const [checkoutOpen, setCheckoutOpen] = useState(false)
   const [searchInput, setSearchInput] = useState('')
   const [searchTerm, setSearchTerm] = useState('')
   const [error, setError] = useState<string | null>(null)
@@ -469,23 +463,10 @@ function Storefront() {
           onSetQuantity={setCartQuantity}
           onRemove={removeFromCart}
           onClear={() => setCart([])}
-          onCheckout={() => {
-            setCartOpen(false)
-            setCheckoutOpen(true)
-          }}
-        />
-
-        <CheckoutPanel
-          open={checkoutOpen}
-          items={cart}
-          onClose={() => setCheckoutOpen(false)}
-          onOrderCreated={(_receipt: OrderReceipt) => {
-            setCart([])
-          }}
         />
 
         <div className="bg-[var(--fm-ink)] px-6 py-2.5 text-center text-xs font-semibold tracking-wide text-white sm:text-sm">
-          Atención por WhatsApp · Entregas locales · Compra fácil y segura
+          Atención por WhatsApp · Entregas locales · Cotiza sin compromiso
         </div>
 
         <header className="sticky top-0 z-30 border-b border-[var(--fm-line)] bg-white/95 backdrop-blur">
@@ -529,7 +510,7 @@ function Storefront() {
                 onClick={() => setCartOpen(true)}
                 className="relative rounded-md border-2 border-[var(--fm-ink)] bg-white px-4 py-2.5 text-sm font-bold text-[var(--fm-ink)] hover:bg-[var(--fm-panel)]"
               >
-                🛒 Carrito
+                Lista de cotización
                 {cartCount > 0 && (
                   <span className="absolute -right-2 -top-2 flex h-6 min-w-6 items-center justify-center rounded-full bg-[var(--fm-accent)] px-1.5 text-xs font-extrabold text-[var(--fm-on-accent)]">
                     {cartCount}
@@ -608,23 +589,10 @@ function Storefront() {
         onSetQuantity={setCartQuantity}
         onRemove={removeFromCart}
         onClear={() => setCart([])}
-        onCheckout={() => {
-          setCartOpen(false)
-          setCheckoutOpen(true)
-        }}
-      />
-
-      <CheckoutPanel
-        open={checkoutOpen}
-        items={cart}
-        onClose={() => setCheckoutOpen(false)}
-        onOrderCreated={(_receipt: OrderReceipt) => {
-          setCart([])
-        }}
       />
 
       <div className="bg-[var(--fm-ink)] px-6 py-2.5 text-center text-xs font-semibold tracking-wide text-white sm:text-sm">
-        Atención por WhatsApp · Entregas locales · Compra fácil y segura
+        Atención por WhatsApp · Entregas locales · Cotiza sin compromiso
       </div>
 
       <header className="sticky top-0 z-30 border-b border-[var(--fm-line)] bg-white/95 backdrop-blur">
@@ -660,7 +628,7 @@ function Storefront() {
               onClick={() => setCartOpen(true)}
               className="relative rounded-md border-2 border-[var(--fm-ink)] bg-white px-4 py-2.5 text-sm font-bold text-[var(--fm-ink)] hover:bg-[var(--fm-panel)]"
             >
-              🛒 Carrito
+              Lista de cotización
               {cartCount > 0 && (
                 <span className="absolute -right-2 -top-2 flex h-6 min-w-6 items-center justify-center rounded-full bg-[var(--fm-accent)] px-1.5 text-xs font-extrabold text-[var(--fm-on-accent)]">
                   {cartCount}
@@ -671,6 +639,14 @@ function Storefront() {
         </div>
       </header>
 
+      {banner.enabled && (
+        <section className="mx-auto max-w-7xl px-6 py-5">
+          <a href="https://wa.me/523348860410" target="_blank" rel="noreferrer" className="flex flex-wrap items-center justify-between gap-4 rounded-lg bg-[var(--fm-accent)] p-6 text-[var(--fm-on-accent)]">
+            <div><h2 className="font-display text-2xl font-bold">{banner.title}</h2><p>{banner.description}</p></div>
+            {banner.image && <img src={banner.image} alt={banner.title} className="max-h-40 max-w-full object-contain" />}
+          </a>
+        </section>
+      )}
       <section className="brand-grid border-b border-[var(--fm-line)]">
         <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:py-20">
           <div>
@@ -725,10 +701,10 @@ function Storefront() {
 
             <div className="mt-8 border-t-2 border-[var(--fm-on-accent)]/20 pt-5">
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--fm-on-accent)]/60">
-                Identidad FerreMichac
+                Atención en Michac
               </p>
               <p className="mt-1 font-display text-2xl font-bold text-[var(--fm-on-accent)]">
-                Taller técnico
+                Ferretería y materiales
               </p>
             </div>
           </aside>
@@ -791,7 +767,7 @@ function Storefront() {
 
           <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--fm-muted)]">
             <span>
-              Busca por nombre, marca o SKU en todo el catálogo publicado.
+              Busca por nombre, marca o SKU. Precios orientativos; confirma existencias por WhatsApp.
             </span>
             {searchTerm && catalog && (
               <span className="font-bold text-[var(--fm-accent-deep)]">
@@ -804,7 +780,7 @@ function Storefront() {
         {error && (
           <div className="mb-8 rounded-lg border border-red-200 bg-red-50 p-4 text-sm text-red-800">
             <p className="font-semibold">
-              No se pudo conectar con el catálogo.
+              No se pudo cargar el catálogo.
             </p>
             <p className="mt-1 break-words">{error}</p>
           </div>
@@ -887,7 +863,6 @@ function Storefront() {
 
           <div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {catalog?.products.map((product) => {
-              const inStock = product.totalStock > 0
 
               return (
                 <article
@@ -909,13 +884,9 @@ function Storefront() {
                     )}
 
                     <span
-                      className={
-                        inStock
-                          ? 'absolute right-3 top-3 rounded-full bg-green-50/95 px-3 py-1 text-xs font-bold text-[var(--fm-success)] shadow-sm'
-                          : 'absolute right-3 top-3 rounded-full bg-gray-100/95 px-3 py-1 text-xs font-bold text-[var(--fm-muted)] shadow-sm'
-                      }
+                      className="absolute right-3 top-3 rounded-full bg-gray-100/95 px-3 py-1 text-xs font-bold text-[var(--fm-muted)] shadow-sm"
                     >
-                      {inStock ? 'Disponible' : 'Sin existencia'}
+                      Consultar existencia
                     </span>
                   </div>
 
@@ -1008,30 +979,4 @@ function Storefront() {
   )
 }
 
-function App() {
-  const [adminMode, setAdminMode] = useState(
-    () => window.location.hash === '#admin',
-  )
-
-  useEffect(() => {
-    const handleHashChange = () => {
-      setAdminMode(window.location.hash === '#admin')
-    }
-
-    window.addEventListener('hashchange', handleHashChange)
-
-    return () => {
-      window.removeEventListener('hashchange', handleHashChange)
-    }
-  }, [])
-
-  useEffect(() => {
-    if (adminMode) {
-      applyAdminSeo()
-    }
-  }, [adminMode])
-
-  return adminMode ? <AdminOrdersPage /> : <Storefront />
-}
-
-export default App
+export default Storefront

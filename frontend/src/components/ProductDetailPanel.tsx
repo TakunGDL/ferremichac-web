@@ -110,19 +110,13 @@ function ProductDetailPanel({
     selectedVariant.promotionalPrice !== null &&
     selectedVariant.price !== null &&
     selectedVariant.promotionalPrice < selectedVariant.price
-  const inStock = selectedVariant.stock > 0
-  const canAddToCart = inStock && salePrice !== null && salePrice > 0
   const attributeEntries = Object.entries(selectedVariant.attributes)
   const whatsappMessage = encodeURIComponent(
-    `Hola, quiero consultar este producto de FerreMichac: ${product.name} — ${window.location.href}`,
+    `Hola, quiero consultar este producto de FerreMichac: ${product.name} — ${variantLabel(selectedVariant)} — Cantidad: ${quantity} — ${window.location.href}`,
   )
   const whatsappUrl = `https://wa.me/523348860410?text=${whatsappMessage}`
 
   function addSelectedVariant() {
-    if (!canAddToCart || salePrice === null) {
-      return
-    }
-
     onAddToCart({
       productId: product.id,
       productName: product.name,
@@ -131,7 +125,7 @@ function ProductDetailPanel({
       variantId: selectedVariant.id,
       sku: selectedVariant.sku,
       attributes: selectedVariant.attributes,
-      unitPrice: salePrice,
+      unitPrice: salePrice !== null && salePrice > 0 ? salePrice : 0,
       quantity,
       stock: selectedVariant.stock,
     })
@@ -150,7 +144,7 @@ function ProductDetailPanel({
             Ficha de producto
           </p>
           <p className="mt-1 text-sm text-[var(--fm-muted)]">
-            Información en tiempo real desde FerreMichac.
+            Precios orientativos y existencia por confirmar.
           </p>
         </div>
 
@@ -228,7 +222,7 @@ function ProductDetailPanel({
               </p>
               <div className="mt-1 flex items-baseline gap-3">
                 <p className="font-display text-4xl font-bold text-[var(--fm-ink)]">
-                  {salePrice === null
+                  {salePrice === null || salePrice <= 0
                     ? 'Por confirmar'
                     : currencyFormatter.format(salePrice)}
                 </p>
@@ -241,23 +235,7 @@ function ProductDetailPanel({
               </div>
             </div>
 
-            <span
-              className={
-                inStock
-                  ? 'rounded-full bg-green-50 px-3 py-1.5 text-sm font-bold text-[var(--fm-success)]'
-                  : 'rounded-full bg-gray-100 px-3 py-1.5 text-sm font-bold text-[var(--fm-muted)]'
-              }
-            >
-              {inStock
-                ? `${selectedVariant.stock} en existencia`
-                : 'Sin existencia'}
-            </span>
-
-            {product.freeShipping && (
-              <span className="rounded-full bg-[var(--fm-accent-soft)] px-3 py-1.5 text-sm font-bold text-[var(--fm-accent-deep)]">
-                Envío gratis
-              </span>
-            )}
+            <span className="rounded-full bg-gray-100 px-3 py-1.5 text-sm font-bold text-[var(--fm-muted)]">Consultar existencia</span>
           </div>
 
           {product.variants.length > 1 && (
@@ -338,7 +316,7 @@ function ProductDetailPanel({
                   </span>
                   <button
                     type="button"
-                    disabled={!inStock || quantity >= selectedVariant.stock}
+                    disabled={quantity >= selectedVariant.stock}
                     onClick={() =>
                       setQuantity((current) =>
                         Math.min(selectedVariant.stock, current + 1),
@@ -351,10 +329,10 @@ function ProductDetailPanel({
                 </div>
               </div>
 
-              {salePrice !== null && (
+              {salePrice !== null && salePrice > 0 && (
                 <div className="text-right">
                   <p className="text-xs font-bold uppercase tracking-[0.14em] text-[var(--fm-muted)]">
-                    Total
+                    Importe orientativo
                   </p>
                   <p className="mt-1 font-display text-2xl font-bold text-[var(--fm-ink)]">
                     {currencyFormatter.format(salePrice * quantity)}
@@ -367,11 +345,10 @@ function ProductDetailPanel({
           <div className="mt-5 grid gap-3 sm:grid-cols-2">
             <button
               type="button"
-              disabled={!canAddToCart}
               onClick={addSelectedVariant}
               className="rounded-md bg-[var(--fm-ink)] px-5 py-3.5 font-bold text-white transition hover:bg-[var(--fm-text)] disabled:cursor-not-allowed disabled:opacity-40"
             >
-              {added ? 'Agregado al carrito ✓' : 'Agregar al carrito'}
+              {added ? 'Agregado a la lista ✓' : 'Agregar a cotización'}
             </button>
 
             <a
@@ -384,15 +361,9 @@ function ProductDetailPanel({
             </a>
           </div>
 
-          {!inStock && (
+          {(salePrice === null || salePrice <= 0) && (
             <p className="mt-3 text-sm font-medium text-[var(--fm-muted)]">
-              No se puede agregar esta variante porque actualmente no tiene existencia.
-            </p>
-          )}
-
-          {inStock && (salePrice === null || salePrice <= 0) && (
-            <p className="mt-3 text-sm font-medium text-[var(--fm-muted)]">
-              El precio de esta variante está pendiente de confirmar antes de agregarla al carrito.
+              Precio pendiente: puedes agregarla a tu lista y solicitar cotización.
             </p>
           )}
         </div>

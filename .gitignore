@@ -11,3 +11,7 @@ deploy/*.env
 
 # Generated migration audit reports.
 database/audit/product-image-storage-*.json
+
+# Local export staging and previous snapshots.
+data/.catalog-export-*
+data/static-export-previous/
