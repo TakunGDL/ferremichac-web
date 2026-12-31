@@ -50,7 +50,7 @@ function BrandLogo({
       onError={() => setImageFailed(true)}
       className={
         compact
-          ? 'h-auto w-28 object-contain'
+          ? 'h-auto w-24 object-contain sm:w-28'
           : 'h-auto w-36 object-contain sm:w-44'
       }
     />

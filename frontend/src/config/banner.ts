@@ -1,4 +1,4 @@
-// Editar textos de temporada. Dejar enabled: true para ocultar el banner.
+// Editar textos de temporada. Dejar enabled: false para ocultar el banner.
 export const banner = {
   enabled: false,
   title: 'Catálogo en actualización',

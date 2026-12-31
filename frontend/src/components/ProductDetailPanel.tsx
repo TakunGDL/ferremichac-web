@@ -1,3 +1,4 @@
+import CatalogImage from './CatalogImage'
 import { WHATSAPP } from '../lib/quote'
 import { useEffect, useMemo, useState } from 'react'
 import type { AddCartItem } from '../lib/cart'
@@ -137,7 +138,7 @@ function ProductDetailPanel({
   return (
     <section
       id="producto"
-      className="mt-16 scroll-mt-28 overflow-hidden rounded-xl border border-[var(--fm-line)] bg-[var(--fm-surface)] shadow-sm"
+      className="mt-5 scroll-mt-32 overflow-hidden rounded-xl border border-[var(--fm-line)] bg-[var(--fm-surface)] shadow-sm"
     >
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[var(--fm-line)] bg-[var(--fm-panel)] px-6 py-4">
         <div>
@@ -160,18 +161,8 @@ function ProductDetailPanel({
 
       <div className="grid gap-0 lg:grid-cols-[0.8fr_1.2fr]">
         <div className="border-b border-[var(--fm-line)] bg-[var(--fm-panel)] p-5 lg:border-b-0 lg:border-r">
-          <div className="flex min-h-80 items-center justify-center overflow-hidden rounded-xl bg-white">
-            {selectedImage ? (
-              <img
-                src={selectedImage.url}
-                alt={selectedImage.altText ?? product.name}
-                className="max-h-[28rem] w-full object-contain p-5"
-              />
-            ) : (
-              <div className="flex h-48 w-48 items-center justify-center rounded-2xl border-2 border-dashed border-[var(--fm-line)] bg-[var(--fm-surface)] text-6xl">
-                🔧
-              </div>
-            )}
+          <div className="flex aspect-[4/3] items-center justify-center overflow-hidden rounded-xl bg-white lg:aspect-square">
+            <CatalogImage src={selectedImage?.url} alt={selectedImage?.altText ?? product.name} eager className="h-full w-full object-contain p-3 sm:p-5" />
           </div>
 
           {product.images.length > 1 && (

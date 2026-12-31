@@ -5,7 +5,8 @@ import {
   type FormEvent,
   type MouseEvent,
 } from 'react'
-import BrandLogo from './components/BrandLogo'
+import StoreHeader from './components/StoreHeader'
+import CatalogImage from './components/CatalogImage'
 import CartDrawer from './components/CartDrawer'
 import ProductDetailPanel from './components/ProductDetailPanel'
 import {
@@ -63,23 +64,33 @@ function getProductSlugFromPath() {
   }
 }
 
-const trustItems = [
-  {
-    title: 'Atención cercana',
-    text: 'Te ayudamos a encontrar el material correcto para tu proyecto.',
-    icon: '🤝',
-  },
-  {
-    title: 'Entregas locales',
-    text: 'Servicio para Michac, Chignahuapan y zonas cercanas.',
-    icon: '🚚',
-  },
-  {
-    title: 'Compra práctica',
-    text: 'Consulta existencia, precio y opciones de compra sin complicarte.',
-    icon: '🧰',
-  },
-]
+const featuredSlugs = ['taladro-percutor-1-2-600w-stanley', 'flexometro-gripper-contra-impactos-3-m-1oalt', 'llave-ajustable-perico-pavonado-10-pretul']
+
+function FeaturedTools() {
+  const [items, setItems] = useState<ProductDetail[]>([])
+  useEffect(() => {
+    let active = true
+    Promise.allSettled(featuredSlugs.map(getProductDetailBySlug)).then(results => {
+      if (active) setItems(results.flatMap(result => result.status === 'fulfilled' && result.value.images.length ? [result.value] : []))
+    })
+    return () => { active = false }
+  }, [])
+  if (!items.length) return null
+  return <aside className="rounded-xl border border-[var(--fm-line)] bg-white p-3 shadow-sm sm:p-4">
+    <h2 className="mb-3 font-display text-lg font-bold">Herramientas para tu proyecto</h2>
+    <div className="grid grid-cols-3 gap-2 sm:gap-3">
+      {items.map(item => <a key={item.id} href={`/producto/${encodeURIComponent(item.slug)}`} className="group min-w-0 overflow-hidden rounded-lg border border-[var(--fm-line)] bg-white hover:border-[var(--fm-accent)]">
+        <div className="aspect-square overflow-hidden bg-white"><CatalogImage src={item.images[0]?.url} alt={item.name} eager className="h-full w-full object-contain p-1 group-hover:scale-[1.03]" /></div>
+        <p className="border-t border-[var(--fm-line)] p-2 text-xs font-semibold leading-4 text-[var(--fm-ink)] sm:text-sm">{item.name}</p>
+      </a>)}
+    </div>
+  </aside>
+}
+
+function FloatingContact({ hidden }: { hidden: boolean }) {
+  if (hidden) return null
+  return <a href={WHATSAPP} target="_blank" rel="noreferrer" aria-label="Hablar con FerreMichac por WhatsApp" className="fixed bottom-4 right-4 z-35 rounded-full bg-[#137a53] px-5 py-3 text-sm font-bold text-white shadow-lg hover:bg-[#0e6040] focus-visible:outline-2 focus-visible:outline-offset-4 sm:bottom-6 sm:right-6">WhatsApp</a>
+}
 
 function Storefront() {
   const [catalog, setCatalog] = useState<CatalogPreview | null>(null)
@@ -331,7 +342,7 @@ function Storefront() {
     }
   }
 
-  function navigateHome(anchor?: 'categorias' | 'catalogo') {
+  function navigateHome(anchor?: 'buscar' | 'categorias' | 'catalogo') {
     const target = anchor ? `/#${anchor}` : '/'
 
     window.history.pushState({}, '', target)
@@ -442,10 +453,6 @@ function Storefront() {
     0,
   )
 
-  const formattedTotal = catalog
-    ? new Intl.NumberFormat('es-MX').format(catalog.total)
-    : '...'
-
   const catalogTitle = searchTerm
     ? selectedCategory
       ? `${selectedCategory.name}: “${searchTerm}”`
@@ -456,7 +463,7 @@ function Storefront() {
 
   if (productRouteSlug) {
     return (
-      <main data-theme="technical" className="brand-shell">
+      <main data-theme="technical" className="brand-shell pb-20">
         <CartDrawer
           open={cartOpen}
           items={cart}
@@ -466,63 +473,10 @@ function Storefront() {
           onClear={() => setCart([])}
         />
 
-        <div className="bg-[var(--fm-ink)] px-6 py-2.5 text-center text-xs font-semibold tracking-wide text-white sm:text-sm">
-          Atención por WhatsApp · Entregas locales · Cotiza sin compromiso
-        </div>
+        <StoreHeader count={cartCount} onHome={navigateHome} onQuote={() => setCartOpen(true)} />
+        <FloatingContact hidden={cartOpen} />
 
-        <header className="sticky top-0 z-30 border-b border-[var(--fm-line)] bg-white/95 backdrop-blur">
-          <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-6 py-4">
-            <button
-              type="button"
-              onClick={() => navigateHome()}
-              aria-label="FerreMichac inicio"
-            >
-              <BrandLogo />
-            </button>
-
-            <div className="flex items-center gap-3">
-              <nav className="hidden items-center gap-6 text-sm font-semibold text-[var(--fm-text)] lg:flex">
-                <button
-                  type="button"
-                  onClick={() => navigateHome('categorias')}
-                  className="hover:text-[var(--fm-accent-deep)]"
-                >
-                  Categorías
-                </button>
-                <button
-                  type="button"
-                  onClick={() => navigateHome('catalogo')}
-                  className="hover:text-[var(--fm-accent-deep)]"
-                >
-                  Productos
-                </button>
-                <a
-                  className="rounded-md bg-[var(--fm-accent)] px-4 py-2.5 text-[var(--fm-on-accent)] transition hover:bg-[var(--fm-accent-deep)] hover:text-white"
-                  href={WHATSAPP}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Cotizar por WhatsApp
-                </a>
-              </nav>
-
-              <button
-                type="button"
-                onClick={() => setCartOpen(true)}
-                className="relative rounded-md border-2 border-[var(--fm-ink)] bg-white px-4 py-2.5 text-sm font-bold text-[var(--fm-ink)] hover:bg-[var(--fm-panel)]"
-              >
-                Lista de cotización
-                {cartCount > 0 && (
-                  <span className="absolute -right-2 -top-2 flex h-6 min-w-6 items-center justify-center rounded-full bg-[var(--fm-accent)] px-1.5 text-xs font-extrabold text-[var(--fm-on-accent)]">
-                    {cartCount}
-                  </span>
-                )}
-              </button>
-            </div>
-          </div>
-        </header>
-
-        <section className="mx-auto max-w-7xl px-6 py-8 sm:py-10">
+        <section className="mx-auto max-w-7xl px-3 py-5 sm:px-6 sm:py-8">
           <nav className="flex flex-wrap items-center gap-2 text-sm text-[var(--fm-muted)]">
             <button
               type="button"
@@ -582,7 +536,7 @@ function Storefront() {
   }
 
   return (
-    <main data-theme="technical" className="brand-shell">
+    <main data-theme="technical" className="brand-shell pb-20">
       <CartDrawer
         open={cartOpen}
         items={cart}
@@ -592,53 +546,8 @@ function Storefront() {
         onClear={() => setCart([])}
       />
 
-      <div className="bg-[var(--fm-ink)] px-6 py-2.5 text-center text-xs font-semibold tracking-wide text-white sm:text-sm">
-        Atención por WhatsApp · Entregas locales · Cotiza sin compromiso
-      </div>
-
-      <header className="sticky top-0 z-30 border-b border-[var(--fm-line)] bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-6 py-4">
-          <button
-            type="button"
-            onClick={() => navigateHome()}
-            aria-label="FerreMichac inicio"
-          >
-            <BrandLogo />
-          </button>
-
-          <div className="flex items-center gap-3">
-            <nav className="hidden items-center gap-6 text-sm font-semibold text-[var(--fm-text)] lg:flex">
-              <a className="hover:text-[var(--fm-accent-deep)]" href="#categorias">
-                Categorías
-              </a>
-              <a className="hover:text-[var(--fm-accent-deep)]" href="#catalogo">
-                Productos
-              </a>
-              <a
-                className="rounded-md bg-[var(--fm-accent)] px-4 py-2.5 text-[var(--fm-on-accent)] transition hover:bg-[var(--fm-accent-deep)] hover:text-white"
-                href={WHATSAPP}
-                target="_blank"
-                rel="noreferrer"
-              >
-                Cotizar por WhatsApp
-              </a>
-            </nav>
-
-            <button
-              type="button"
-              onClick={() => setCartOpen(true)}
-              className="relative rounded-md border-2 border-[var(--fm-ink)] bg-white px-4 py-2.5 text-sm font-bold text-[var(--fm-ink)] hover:bg-[var(--fm-panel)]"
-            >
-              Lista de cotización
-              {cartCount > 0 && (
-                <span className="absolute -right-2 -top-2 flex h-6 min-w-6 items-center justify-center rounded-full bg-[var(--fm-accent)] px-1.5 text-xs font-extrabold text-[var(--fm-on-accent)]">
-                  {cartCount}
-                </span>
-              )}
-            </button>
-          </div>
-        </div>
-      </header>
+      <StoreHeader count={cartCount} onHome={navigateHome} onQuote={() => setCartOpen(true)} />
+        <FloatingContact hidden={cartOpen} />
 
       {banner.enabled && (
         <section className="mx-auto max-w-7xl px-6 py-5">
@@ -649,89 +558,24 @@ function Storefront() {
         </section>
       )}
       <section className="brand-grid border-b border-[var(--fm-line)]">
-        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:py-20">
+        <div className="mx-auto grid max-w-7xl gap-5 px-4 py-7 sm:px-6 sm:py-10 lg:grid-cols-[1fr_1fr] lg:items-center lg:gap-10">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-[var(--fm-accent)] bg-[var(--fm-accent-soft)] px-3 py-1.5 text-sm font-bold text-[var(--fm-accent-deep)]">
-              <span className="h-2 w-2 rounded-full bg-[var(--fm-accent)]" />
-              Ferretería cercana, ahora también en línea
-            </div>
-
-            <h1 className="mt-6 max-w-4xl font-display text-5xl font-bold leading-[0.96] tracking-tight text-[var(--fm-ink)] sm:text-6xl lg:text-7xl">
-              Material correcto.
-              <span className="block text-[var(--fm-accent-deep)]">
-                Trabajo sin detenerse.
-              </span>
-            </h1>
-
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-[var(--fm-text)]">
-              Herramientas, materiales, plomería, electricidad y pintura con
-              atención cercana y soluciones prácticas para cada proyecto.
-            </p>
-
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a
-                href="#catalogo"
-                className="rounded-md bg-[var(--fm-ink)] px-6 py-3.5 font-bold text-white shadow-[4px_4px_0_var(--fm-accent)] transition hover:-translate-y-0.5"
-              >
-                Ver catálogo
-              </a>
-
-              <a
-                href={WHATSAPP}
-                target="_blank"
-                rel="noreferrer"
-                className="rounded-md border-2 border-[var(--fm-ink)] bg-[var(--fm-surface)] px-6 py-3 font-bold text-[var(--fm-ink)] transition hover:bg-[var(--fm-accent-soft)]"
-              >
-                Cotizar por WhatsApp
-              </a>
+            <p className="mb-2 text-sm font-bold text-[var(--fm-accent-deep)]">Ferretería en Michac, Chignahuapan</p>
+            <h1 className="font-display text-4xl font-bold leading-[1.06] tracking-tight text-[var(--fm-ink)] sm:text-5xl lg:text-6xl">Material correcto.<span className="block text-[var(--fm-accent-deep)]">Trabajo sin detenerse.</span></h1>
+            <p className="mt-3 max-w-xl text-base leading-6 text-[var(--fm-text)] sm:text-lg">Herramientas, materiales, plomería, electricidad y pintura. Consulta precios y cotiza lo que necesitas.</p>
+            <div className="mt-5 flex flex-wrap gap-2">
+              <a href="#buscar" className="rounded-md bg-[var(--fm-ink)] px-5 py-3 text-sm font-bold text-white hover:bg-[var(--fm-text)]">Explorar catálogo</a>
+              <a href={WHATSAPP} target="_blank" rel="noreferrer" className="rounded-md border border-[var(--fm-ink)] bg-white px-5 py-3 text-sm font-bold text-[var(--fm-ink)] hover:bg-[var(--fm-accent-soft)]">Solicitar cotización</a>
             </div>
           </div>
-
-          <aside className="relative overflow-hidden rounded-xl border-2 border-[var(--fm-ink)] bg-[var(--fm-accent)] p-7 shadow-[8px_8px_0_var(--fm-ink)]">
-            <p className="font-display text-lg font-semibold uppercase tracking-wide text-[var(--fm-on-accent)]/70">
-              Catálogo en línea
-            </p>
-            <p className="mt-2 font-display text-7xl font-bold leading-none text-[var(--fm-on-accent)]">
-              {formattedTotal}
-            </p>
-            <p className="mt-2 max-w-xs font-semibold text-[var(--fm-on-accent)]/75">
-              {selectedCategory
-                ? `productos publicados en ${selectedCategory.name}`
-                : 'productos publicados disponibles para consultar.'}
-            </p>
-
-            <div className="mt-8 border-t-2 border-[var(--fm-on-accent)]/20 pt-5">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--fm-on-accent)]/60">
-                Atención en Michac
-              </p>
-              <p className="mt-1 font-display text-2xl font-bold text-[var(--fm-on-accent)]">
-                Ferretería y materiales
-              </p>
-            </div>
-          </aside>
+          <FeaturedTools />
         </div>
       </section>
 
-      <section className="border-b border-[var(--fm-line)] bg-[var(--fm-surface)]">
-        <div className="mx-auto grid max-w-7xl gap-px bg-[var(--fm-line)] sm:grid-cols-3">
-          {trustItems.map((item) => (
-            <article key={item.title} className="bg-[var(--fm-surface)] px-6 py-7">
-              <div className="text-2xl">{item.icon}</div>
-              <h2 className="mt-3 font-display text-xl font-bold text-[var(--fm-ink)]">
-                {item.title}
-              </h2>
-              <p className="mt-2 text-sm leading-6 text-[var(--fm-muted)]">
-                {item.text}
-              </p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-7xl px-6 py-14">
+      <section id="buscar" className="mx-auto max-w-7xl scroll-mt-32 px-3 py-6 sm:px-6 sm:py-8">
         <form
           onSubmit={searchCatalog}
-          className="mb-10 rounded-xl border border-[var(--fm-line)] bg-white p-4 shadow-sm sm:p-5"
+          className="mb-6 rounded-xl border border-[var(--fm-line)] bg-white p-3 shadow-sm sm:p-4"
         >
           <div className="flex flex-col gap-3 sm:flex-row">
             <div className="relative flex-1">
@@ -740,6 +584,7 @@ function Storefront() {
               </span>
               <input
                 type="search"
+                aria-label="Buscar por producto, marca o SKU"
                 value={searchInput}
                 onChange={(event) => setSearchInput(event.target.value)}
                 placeholder="Buscar producto, marca o SKU..."
@@ -749,7 +594,7 @@ function Storefront() {
 
             <button
               type="submit"
-              disabled={catalogLoading}
+              disabled={catalogLoading || loadingMore}
               className="rounded-md bg-[var(--fm-ink)] px-6 py-3 font-bold text-white transition hover:bg-[var(--fm-text)] disabled:opacity-50"
             >
               Buscar
@@ -768,7 +613,7 @@ function Storefront() {
 
           <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--fm-muted)]">
             <span>
-              Busca por nombre, marca o SKU. Precios orientativos; confirma existencias por WhatsApp.
+              Precios orientativos en MXN. Confirma precio y existencia por WhatsApp.
             </span>
             {searchTerm && catalog && (
               <span className="font-bold text-[var(--fm-accent-deep)]">
@@ -787,27 +632,23 @@ function Storefront() {
           </div>
         )}
 
-        <section id="categorias" className="scroll-mt-28">
-          <p className="text-sm font-extrabold uppercase tracking-[0.18em] text-[var(--fm-accent-deep)]">
-            Encuentra lo que necesitas
-          </p>
+        <section id="categorias" className="scroll-mt-32">
           <div className="mt-2">
-            <h2 className="font-display text-4xl font-bold tracking-tight text-[var(--fm-ink)]">
+            <h2 className="font-display text-2xl font-bold tracking-tight text-[var(--fm-ink)] sm:text-3xl">
               Categorías
             </h2>
-            <p className="mt-2 text-sm text-[var(--fm-muted)]">
-              Filtra el catálogo por tipo de material o herramienta.
-            </p>
           </div>
 
-          <div className="mt-6 flex flex-wrap gap-3">
+          <div className="mt-3 flex flex-wrap gap-2">
             <button
               type="button"
               onClick={() => selectCategory(null)}
+              aria-pressed={selectedCategory === null}
+              disabled={catalogLoading || loadingMore}
               className={
                 selectedCategory === null
-                  ? 'rounded-md border-2 border-[var(--fm-ink)] bg-[var(--fm-ink)] px-4 py-2.5 text-sm font-bold text-white'
-                  : 'rounded-md border-2 border-[var(--fm-line)] bg-[var(--fm-surface)] px-4 py-2.5 text-sm font-bold text-[var(--fm-text)] transition hover:border-[var(--fm-accent)] hover:bg-[var(--fm-accent-soft)]'
+                  ? 'rounded-md border-2 border-[var(--fm-ink)] bg-[var(--fm-ink)] px-3 py-2 text-sm font-bold text-white'
+                  : 'rounded-md border-2 border-[var(--fm-line)] bg-[var(--fm-surface)] px-3 py-2 text-sm font-bold text-[var(--fm-text)] transition hover:border-[var(--fm-accent)] hover:bg-[var(--fm-accent-soft)]'
               }
             >
               Todos
@@ -818,10 +659,12 @@ function Storefront() {
                 key={category.id}
                 type="button"
                 onClick={() => selectCategory(category)}
+                aria-pressed={selectedCategory?.id === category.id}
+                disabled={catalogLoading || loadingMore}
                 className={
                   selectedCategory?.id === category.id
-                    ? 'rounded-md border-2 border-[var(--fm-accent-deep)] bg-[var(--fm-accent)] px-4 py-2.5 text-sm font-bold text-[var(--fm-on-accent)]'
-                    : 'rounded-md border-2 border-[var(--fm-line)] bg-[var(--fm-surface)] px-4 py-2.5 text-sm font-bold text-[var(--fm-text)] transition hover:border-[var(--fm-accent)] hover:bg-[var(--fm-accent-soft)]'
+                    ? 'rounded-md border-2 border-[var(--fm-accent-deep)] bg-[var(--fm-accent)] px-3 py-2 text-sm font-bold text-[var(--fm-on-accent)]'
+                    : 'rounded-md border-2 border-[var(--fm-line)] bg-[var(--fm-surface)] px-3 py-2 text-sm font-bold text-[var(--fm-text)] transition hover:border-[var(--fm-accent)] hover:bg-[var(--fm-accent-soft)]'
                 }
               >
                 {category.name}
@@ -833,13 +676,10 @@ function Storefront() {
           </div>
         </section>
 
-        <section id="catalogo" className="mt-16 scroll-mt-28">
+        <section id="catalogo" className="mt-7 scroll-mt-32">
           <div className="flex flex-wrap items-end justify-between gap-6 border-b-2 border-[var(--fm-ink)] pb-4">
             <div>
-              <p className="text-sm font-extrabold uppercase tracking-[0.18em] text-[var(--fm-accent-deep)]">
-                Catálogo real
-              </p>
-              <h2 className="mt-1 font-display text-4xl font-bold tracking-tight text-[var(--fm-ink)]">
+              <h2 className="font-display text-2xl font-bold tracking-tight text-[var(--fm-ink)] sm:text-3xl">
                 {catalogTitle}
               </h2>
               <p className="mt-2 text-sm text-[var(--fm-muted)]">
@@ -862,70 +702,22 @@ function Storefront() {
             </div>
           )}
 
-          <div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {catalog?.products.map((product) => {
-
-              return (
-                <article
-                  key={product.id}
-                  className="group flex min-h-72 flex-col overflow-hidden rounded-lg border border-[var(--fm-line)] bg-[var(--fm-surface)] transition duration-200 hover:-translate-y-1 hover:border-[var(--fm-accent)] hover:shadow-[6px_6px_0_var(--fm-accent-soft)]"
-                >
-                  <div className="relative flex h-48 items-center justify-center overflow-hidden border-b border-[var(--fm-line)] bg-[var(--fm-panel)]">
-                    {product.imageUrl ? (
-                      <img
-                        src={product.imageUrl}
-                        alt={product.imageAlt ?? product.name}
-                        loading="lazy"
-                        className="h-full w-full object-contain p-4 transition duration-300 group-hover:scale-[1.03]"
-                      />
-                    ) : (
-                      <div className="flex h-20 w-20 items-center justify-center rounded-xl border-2 border-dashed border-[var(--fm-line)] bg-white text-4xl">
-                        🔧
-                      </div>
-                    )}
-
-                    <span
-                      className="absolute right-3 top-3 rounded-full bg-gray-100/95 px-3 py-1 text-xs font-bold text-[var(--fm-muted)] shadow-sm"
-                    >
-                      Consultar existencia
-                    </span>
-                  </div>
-
-                  <div className="flex flex-1 flex-col p-5">
-                    <div className="flex-1">
-                      {product.brand && (
-                        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--fm-accent-deep)]">
-                          {product.brand}
-                        </p>
-                      )}
-
-                      <h3 className="mt-2 text-lg font-bold leading-6 text-[var(--fm-ink)]">
-                        {product.name}
-                      </h3>
-
-                      <p className="mt-5 font-display text-2xl font-bold text-[var(--fm-ink)]">
-                        {formatPrice(product)}
-                      </p>
-                    </div>
-
-                    <div className="mt-5 flex items-center justify-between border-t border-[var(--fm-line)] pt-4 text-sm">
-                      <span className="font-medium text-[var(--fm-muted)]">
-                        {product.variantCount}{' '}
-                        {product.variantCount === 1 ? 'variante' : 'variantes'}
-                      </span>
-
-                      <a
-                        href={`/producto/${encodeURIComponent(product.slug)}`}
-                        onClick={(event) => openProduct(event, product)}
-                        className="font-bold text-[var(--fm-text)] transition group-hover:text-[var(--fm-accent-deep)]"
-                      >
-                        Ver producto →
-                      </a>
-                    </div>
-                  </div>
-                </article>
-              )
-            })}
+          <div className="mt-4 grid grid-cols-1 gap-3 min-[360px]:grid-cols-2 sm:gap-4 lg:grid-cols-3 xl:grid-cols-4">
+            {catalog?.products.map(product => <a key={product.id} href={`/producto/${encodeURIComponent(product.slug)}`} onClick={event => openProduct(event,product)} className="group flex min-w-0 flex-col overflow-hidden rounded-lg border border-[var(--fm-line)] bg-white transition hover:border-[var(--fm-accent)] hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--fm-accent-deep)]">
+              <div className="aspect-[5/4] overflow-hidden border-b border-[var(--fm-line)] bg-white sm:aspect-[4/3]">
+                <CatalogImage src={product.imageUrl} alt={product.imageAlt ?? product.name} className="h-full w-full object-contain p-2 transition duration-300 group-hover:scale-[1.03]" />
+              </div>
+              <div className="flex flex-1 flex-col p-3 sm:p-4">
+                {product.brand && <p className="mb-1 text-xs font-semibold text-[var(--fm-muted)]">{product.brand}</p>}
+                <h3 className="flex-1 text-sm font-bold leading-5 text-[var(--fm-ink)] sm:text-base">{product.name}</h3>
+                <p className="mt-2 font-display text-lg font-bold leading-tight text-[var(--fm-ink)] sm:text-xl">{formatPrice(product)}</p>
+                <p className="mt-1 text-xs text-[var(--fm-muted)]">Existencia por confirmar</p>
+                <div className="mt-3 flex flex-wrap items-center justify-between gap-1 border-t border-[var(--fm-line)] pt-2 text-xs">
+                  <span className="text-[var(--fm-muted)]">{product.variantCount} {product.variantCount === 1 ? 'variante' : 'variantes'}</span>
+                  <span className="font-bold text-[var(--fm-text)] group-hover:text-[var(--fm-accent-deep)]">Ver producto →</span>
+                </div>
+              </div>
+            </a>)}
           </div>
 
           {catalog &&
@@ -950,31 +742,13 @@ function Storefront() {
             )}
         </section>
 
-        <section className="mt-16 rounded-xl bg-[var(--fm-ink)] px-7 py-8 text-white sm:px-9">
-          <div className="grid gap-6 md:grid-cols-[1fr_auto] md:items-center">
-            <div>
-              <p className="text-sm font-bold uppercase tracking-[0.18em] text-[var(--fm-accent)]">
-                ¿No sabes exactamente qué necesitas?
-              </p>
-              <h2 className="mt-2 font-display text-3xl font-bold">
-                Te ayudamos a encontrar el material correcto.
-              </h2>
-              <p className="mt-3 max-w-2xl text-sm leading-6 text-white/70">
-                Atención cercana, recomendaciones claras y soluciones prácticas
-                para que puedas seguir con tu proyecto.
-              </p>
-            </div>
-
-            <a
-              href={WHATSAPP}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex justify-center rounded-md bg-[var(--fm-accent)] px-5 py-3 font-bold text-[var(--fm-on-accent)] transition hover:bg-white"
-            >
-              Hablar por WhatsApp
-            </a>
+        <footer className="mt-8 rounded-xl bg-[var(--fm-ink)] p-5 text-white sm:p-7">
+          <div className="grid gap-5 sm:grid-cols-[1fr_1fr_auto] sm:items-center">
+            <div><h2 className="font-display text-xl font-bold">FerreMichac</h2><p className="mt-1 text-sm text-white/80">Michac, Chignahuapan, Puebla</p><p className="mt-2 text-sm text-white/80">Recolección y entregas locales previa confirmación.</p></div>
+            <div><h3 className="font-semibold">Formas de pago</h3><p className="mt-1 text-sm text-white/80">Efectivo, tarjeta, transferencia o CoDi. Confirma tu pedido por WhatsApp.</p></div>
+            <a href={WHATSAPP} target="_blank" rel="noreferrer" className="inline-flex justify-center rounded-md bg-[var(--fm-accent)] px-4 py-3 text-sm font-bold text-[var(--fm-ink)] hover:bg-white">Contactar a FerreMichac</a>
           </div>
-        </section>
+        </footer>
       </section>
     </main>
   )
