@@ -1,3 +1,4 @@
+import { WHATSAPP } from '../lib/quote'
 import { useEffect, useMemo, useState } from 'react'
 import type { AddCartItem } from '../lib/cart'
 import type {
@@ -114,7 +115,7 @@ function ProductDetailPanel({
   const whatsappMessage = encodeURIComponent(
     `Hola, quiero consultar este producto de FerreMichac: ${product.name} — ${variantLabel(selectedVariant)} — Cantidad: ${quantity} — ${window.location.href}`,
   )
-  const whatsappUrl = `https://wa.me/523348860410?text=${whatsappMessage}`
+  const whatsappUrl = `${WHATSAPP}?text=${whatsappMessage}`
 
   function addSelectedVariant() {
     onAddToCart({

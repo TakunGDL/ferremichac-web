@@ -54,8 +54,7 @@ Cloudflare Pages: conectar el repositorio privado y conceder acceso solo a
 ferremichac-web. Proyecto de prueba, rama de producción temporal
 feature/catalogo-estatico, raíz frontend, comando npm run build, salida dist,
 NODE_VERSION=22 (versión actual). No configurar variables de Supabase. Usar URL
-pages.dev del proyecto y no conectar DNS de ferremichac.com todavía. Confirmar
-número de WhatsApp heredado del código (523348860410) antes de difundir el sitio.
+pages.dev del proyecto y no conectar DNS de ferremichac.com todavía. Número oficial de WhatsApp confirmado: +52 797 145 3184 (configuración única en frontend/src/lib/quote.ts).
 
 La web conserva el diseño y sus rutas de producto, con búsqueda y filtrado local,
 lista en el navegador, envío/copia del texto para WhatsApp. Las disponibilidades

@@ -1,3 +1,4 @@
+import { WHATSAPP } from './lib/quote'
 import {
   useEffect,
   useState,
@@ -497,7 +498,7 @@ function Storefront() {
                 </button>
                 <a
                   className="rounded-md bg-[var(--fm-accent)] px-4 py-2.5 text-[var(--fm-on-accent)] transition hover:bg-[var(--fm-accent-deep)] hover:text-white"
-                  href="https://wa.me/523348860410"
+                  href={WHATSAPP}
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -615,7 +616,7 @@ function Storefront() {
               </a>
               <a
                 className="rounded-md bg-[var(--fm-accent)] px-4 py-2.5 text-[var(--fm-on-accent)] transition hover:bg-[var(--fm-accent-deep)] hover:text-white"
-                href="https://wa.me/523348860410"
+                href={WHATSAPP}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -641,7 +642,7 @@ function Storefront() {
 
       {banner.enabled && (
         <section className="mx-auto max-w-7xl px-6 py-5">
-          <a href="https://wa.me/523348860410" target="_blank" rel="noreferrer" className="flex flex-wrap items-center justify-between gap-4 rounded-lg bg-[var(--fm-accent)] p-6 text-[var(--fm-on-accent)]">
+          <a href={WHATSAPP} target="_blank" rel="noreferrer" className="flex flex-wrap items-center justify-between gap-4 rounded-lg bg-[var(--fm-accent)] p-6 text-[var(--fm-on-accent)]">
             <div><h2 className="font-display text-2xl font-bold">{banner.title}</h2><p>{banner.description}</p></div>
             {banner.image && <img src={banner.image} alt={banner.title} className="max-h-40 max-w-full object-contain" />}
           </a>
@@ -676,7 +677,7 @@ function Storefront() {
               </a>
 
               <a
-                href="https://wa.me/523348860410"
+                href={WHATSAPP}
                 target="_blank"
                 rel="noreferrer"
                 className="rounded-md border-2 border-[var(--fm-ink)] bg-[var(--fm-surface)] px-6 py-3 font-bold text-[var(--fm-ink)] transition hover:bg-[var(--fm-accent-soft)]"
@@ -965,7 +966,7 @@ function Storefront() {
             </div>
 
             <a
-              href="https://wa.me/523348860410"
+              href={WHATSAPP}
               target="_blank"
               rel="noreferrer"
               className="inline-flex justify-center rounded-md bg-[var(--fm-accent)] px-5 py-3 font-bold text-[var(--fm-on-accent)] transition hover:bg-white"

@@ -1,5 +1,5 @@
 import type { CartItem } from './cart'
-export const WHATSAPP = 'https://wa.me/523348860410'
+export const WHATSAPP = 'https://wa.me/527971453184'
 const format = new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN' })
 export function quoteMessage(items: CartItem[]) {
   const lines = items.map(item => {

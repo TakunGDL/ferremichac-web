@@ -1,3 +1,4 @@
+import { WHATSAPP } from '../lib/quote'
 import { useEffect, useMemo, useState, type FormEvent } from 'react'
 import type { CartItem } from '../lib/cart'
 import {
@@ -159,7 +160,7 @@ function CheckoutPanel({
 
               <div className="mt-7 flex flex-wrap justify-center gap-3">
                 <a
-                  href="https://wa.me/523348860410"
+                  href={WHATSAPP}
                   target="_blank"
                   rel="noreferrer"
                   className="rounded-md bg-[var(--fm-accent)] px-5 py-3 font-bold text-[var(--fm-on-accent)]"

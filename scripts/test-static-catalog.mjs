@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { getCatalogPreview, getCategories, getProductDetailBySlug, QUOTE_LIMIT } from '../frontend/src/lib/staticCatalog.ts'
-import { quoteMessage, quoteUrl } from '../frontend/src/lib/quote.ts'
+import { WHATSAPP, quoteMessage, quoteUrl } from '../frontend/src/lib/quote.ts'
 const p = { id:'test', slug:'valvula', name:'Válvula PVC', brand:'Prueba', description:null, seoTitle:null, seoDescription:null, freeShipping:false, categoryIds:['cat'], images:[], variants:[{id:'v',sku:'ABC123',barcode:null,attributes:{Medida:'1/2'},price:100,promotionalPrice:80,currency:'MXN'}] }
 let calls = 0
 globalThis.fetch = async url => {
@@ -20,4 +20,6 @@ const item={key:'a',productId:'test',productName:'Válvula PVC',productSlug:'val
 assert.match(quoteMessage([item]),/ABC123/)
 assert.match(quoteMessage([{...item,unitPrice:0}]),/Precio por confirmar/)
 assert.match(decodeURIComponent(quoteUrl([item])),/3 × Válvula PVC/)
+assert.equal(WHATSAPP, 'https://wa.me/527971453184')
+assert.equal(new URL(quoteUrl([item])).pathname, '/527971453184')
 console.log('Pruebas de catálogo estático, paginación, búsqueda y WhatsApp: OK')
