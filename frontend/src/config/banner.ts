@@ -1,7 +1,7 @@
-// Editar textos de temporada. Dejar enabled: false para ocultar el banner.
+// Editar textos de temporada. Dejar enabled: true para ocultar el banner.
 export const banner = {
   enabled: false,
-  title: 'Promociones de temporada',
-  description: 'Consulta nuestras ofertas y disponibilidad por WhatsApp.',
+  title: 'Catálogo en actualización',
+  description: 'Estamos revisando fotografías y precios. Confirma toda la información por WhatsApp.',
   image: '', // Ruta local opcional, por ejemplo /banners/temporada.webp
 }

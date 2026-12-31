@@ -1,0 +1,1331 @@
+[
+  {
+    "id": "1c11cb00-bfa6-5818-9d07-63599230335c",
+    "name": "Recogedor plastico con baston de madera",
+    "slug": "recogedor-plastico-con-baston-de-madera",
+    "brand": null,
+    "description": "Este recogedor de plástico de alta resistencia incluye un bastón de madera de longitud cómoda, ofreciendo la combinación perfecta entre ligereza y durabilidad para facilitar la limpieza diaria en cualquier tipo de superficie sin necesidad de agacharse",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "3c905740-0af9-5ff7-ac40-aa8bd1594021",
+        "sku": "57024",
+        "barcode": "7506240636441",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 56.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "545896a3-a306-5620-8522-4d53a2d93410",
+    "name": "Reduccion 3/4\"-1/2\" PPR",
+    "slug": "reduccion-3-4-1-2-ppr",
+    "brand": null,
+    "description": "Esta reducción de PPR de 3/4\" a 1/2\" es la pieza clave para sistemas de termofusión, garantizando uniones totalmente herméticas, sin fugas y con alta resistencia a la presión y temperaturas extremas en instalaciones hidráulicas modernas",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "1e08cd5d-3f23-5683-8aa1-405654f8ef73",
+        "sku": "49822",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "77a7831e-15d9-5953-8536-dac66808cbb4",
+    "name": "reduccion bushing 1-1/4\" - 3/4\"",
+    "slug": "reduccion-bushing-1-1-4-3-41",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "8f1743ef-2d4f-58a5-8cae-cca365b61bf8",
+        "sku": "48775",
+        "barcode": null,
+        "attributes": {},
+        "price": 29.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0efba718-d580-5c73-b124-5f62e32bc69d",
+    "name": "Reduccion Bushing cpvc",
+    "slug": "reduccion-bushing-cpvc",
+    "brand": null,
+    "description": "Esta reducción bushing de CPVC es el conector compacto ideal para reducir el diámetro de tuberías en espacios reducidos, garantizando una unión hermética y resistente a altas presiones en sistemas de agua fría o caliente.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "c1468496-624c-5f7e-8735-b43a4a0521a7",
+        "sku": "45062",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\" a 1/2\""
+        },
+        "price": 3.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "576f0f94-1426-5959-bd18-8a650f26410d",
+        "sku": "45063",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\" a 1/2\""
+        },
+        "price": 6.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ee7b870d-a08c-5452-aa43-baf593b75817",
+    "name": "reduccion bushing de Galvanizado",
+    "slug": "reduccion-bushing-de-galvanizado",
+    "brand": null,
+    "description": "Esta reducción bushing de fierro galvanizado es la solución robusta para instalaciones hidráulicas y de gas, diseñada con una rosca externa e interna de alta precisión que asegura una conexión firme, duradera y resistente a la oxidación en ambientes exigentes.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "5e1fb2b4-1195-5cab-a1a7-b3c8664bbb18",
+        "sku": "47503",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\" a 1/2\""
+        },
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6bae6d08-99e7-5243-b28d-db1f02b12fba",
+        "sku": "47504",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\" a 1/2\""
+        },
+        "price": 27.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "ee943915-9469-5c3f-a0ab-07f20ecee36d",
+        "sku": "47505",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\" a 3/4\""
+        },
+        "price": 25.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "07767956-961d-55b7-a397-e4f267025c5b",
+        "sku": "48774",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/4\" a 1/2\""
+        },
+        "price": 41.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0ffd6694-66eb-58ab-8aa2-52164b9374cb",
+    "name": "Reduccion Campana de galvanizado",
+    "slug": "reduccion-campana-de-galvanizado",
+    "brand": null,
+    "description": "Esta reducción campana de fierro galvanizado es perfecta para unir tuberías de diferentes diámetros en sistemas de agua o gas, ofreciendo una estructura reforzada y un recubrimiento de zinc que evita la corrosión, asegurando una conexión hermética y de larga vida útil.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "da938956-0014-5f10-9a1f-82cfb595f2cd",
+        "sku": "47506",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\" a 1/2\""
+        },
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "34b8344b-edc1-5b5e-ab1d-3134844a7858",
+        "sku": "47507",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\" a 3/4\""
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "112c108a-faaf-52ab-b53b-02dcf8efbda7",
+        "sku": "48761",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/4\" a 1/2\""
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "2bc5fbe9-f1da-5656-b3c4-44fa77fd3e53",
+        "sku": "48762",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/4\" a 3/4\""
+        },
+        "price": 55.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "09b3de71-5e23-5ea6-94de-83e47777b2e7",
+    "name": "Reducción Bushing de PVC",
+    "slug": "reduccion-bushing-de-pvc1",
+    "brand": null,
+    "description": "Optimiza y adapta tus instalaciones hidráulicas con nuestra línea completa de Reducciones Bushing de PVC. Esta pieza es la solución ideal para realizar transiciones de diámetro en tuberías de forma compacta, permitiendo reducir la salida de una conexión mayor a una menor con total seguridad y hermeticidad. ¿Por qué elegir nuestras reducciones bushing? Diseño Inteligente: Se inserta directamente dentro de otra conexión (como coples, codos o tes), ahorrando espacio en la instalación en comparación con las reducciones de campana. Material de Alta Resistencia: Fabricadas en PVC hidráulico de alta calidad, resistente a la corrosión, al sarro y a los impactos. Paredes Lisas: Su acabado interno liso minimiza la pérdida de presión y evita la acumulación de sedimentos. Instalación Segura: Compatible con cementado solvente para PVC, garantizando uniones permanentes libres de fugas. Especificaciones Técnicas: Tipo de pieza: Reducción Bushing (Tipo inserción). Cédula: 40 (Uso para agua fría). Compatibilidad: Tubería y conexiones de PVC hidráulico milimétrico o estándar (según selección). Aplicaciones: Sistemas de riego, redes de agua potable doméstica, albercas y proyectos de plomería en general.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "3af6b5a2-a077-5385-aca0-0b2437ab8f7e",
+        "sku": "45426",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\" a 1/2\""
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f5bede43-81e0-5c51-972f-d2a8d181ddf0",
+        "sku": "45427",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\" a 1/2\""
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "ba9d43e0-9161-5f33-a619-573911fc0df1",
+        "sku": "10559",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\" a 1-1/2\""
+        },
+        "price": 8.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "30407281-5613-53a3-8cb0-fe30356bbb58",
+        "sku": "10399",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3\" a 2\""
+        },
+        "price": 17.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "e95e0675-9730-524c-ab73-2de131a99ccb",
+        "sku": "10363",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "4\" a 2\""
+        },
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "74ca4a57-a342-59a8-8c89-472f00fbdda4",
+        "sku": "10398",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "4\" a 3\""
+        },
+        "price": 17.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "9ba2c4a4-2055-5a1b-91ea-4b225a675781",
+        "sku": "10459",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "6\" a 4\""
+        },
+        "price": 47.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "bbf8de7a-7608-548f-9d6a-ee2a5f05262c",
+    "name": "Reducción bushing PVC 3\" a 2\"",
+    "slug": "reduccion-bushing-pvc-3-a-21",
+    "brand": null,
+    "description": "Transición directa y compacta: Permite reducir el diámetro de una línea de conducción de 3 pulgadas a 2 pulgadas de forma rápida y dentro de la misma conexión, optimizando el espacio. Desalojo fluido y continuo: Su diseño interno cónico facilita el paso rápido de los líquidos, minimizando las turbulencias, atascos o la acumulación de sedimentos. Alta resistencia química: Fabricada en PVC de alta ingeniería que no se oxida, es inmune a la corrosión del subsuelo y soporta el impacto de limpiadores químicos o aguas residuales. Unión hermética permanente: Se instala de forma segura mediante cementación con pegamento para PVC, garantizando una soldadura en frío 100% libre de fugas y malos olores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "f859d308-4261-546c-b3e4-82fcb2a1549b",
+        "sku": "10399",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3\" a 2\""
+        },
+        "price": 17.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f02c3664-3d36-5108-9574-319bd43ffcdb",
+        "sku": "10363",
+        "barcode": null,
+        "attributes": {
+          "Medida": "4\" a 2\""
+        },
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f5714265-c3ae-5178-8933-65e7dd595874",
+        "sku": "10398",
+        "barcode": null,
+        "attributes": {
+          "Medida": "4\" a 3\""
+        },
+        "price": 17.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "a3e9a6f5-3806-5b8d-9302-45581e6569fc",
+        "sku": "10459",
+        "barcode": null,
+        "attributes": {
+          "Medida": "6\" a 4\""
+        },
+        "price": 47.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c0e1db2f-cfc5-53ef-9948-2f58df075026",
+    "name": "Reflector delgado de LED luz de día",
+    "slug": "reflector-delgado-de-led-luz-de-dia",
+    "brand": null,
+    "description": "Este reflector LED ultra delgado de luz de día ofrece una iluminación potente, clara y natural con un diseño compacto y elegante, ideal para exteriores o bodegas gracias a su alta eficiencia energética y resistencia a la intemperie",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "1522eacf-0e96-54d7-8c67-4a25145843ef",
+        "sku": "48218",
+        "barcode": null,
+        "attributes": {
+          "Medida": "10W / 700lm"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "53f79ff0-7d47-57c8-a549-df2a4630f827",
+        "sku": "48219",
+        "barcode": null,
+        "attributes": {
+          "Medida": "20W / 1700lm"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "8e908876-7fd0-52bd-a48c-7f730b108acb",
+        "sku": "48220",
+        "barcode": null,
+        "attributes": {
+          "Medida": "30W / 2800lm"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "163bcc78-95df-5a11-a004-e3e27f3209de",
+        "sku": "48221",
+        "barcode": null,
+        "attributes": {
+          "Medida": "50W / 3900lm"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a0675a72-4f9b-5902-a06b-10fa59c497ac",
+    "name": "Reflector LED 100W",
+    "slug": "reflector-led-100w1",
+    "brand": null,
+    "description": "Máximo alcance lumínico: Desarrolla una iluminación masiva y de gran apertura, ideal para cubrir grandes superficies exteriores con un consumo de energía altamente eficiente. Hermeticidad total: Construcción sellada a prueba de agua y polvo (certificación IP65), diseñada para soportar lluvias torrenciales y climas exteriores severos. Cuerpo de uso rudo: Carcasa de aluminio inyectado de alta densidad con aletas traseras de ventilación que disipan el calor de forma óptima, prolongando la vida de los LEDs. Uso comercial y de seguridad: La solución perfecta para iluminar estacionamientos, canchas deportivas, bodegas, fachadas de negocios, patios industriales y áreas de vigilancia.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "25260214-f549-5df9-a500-4d5ad962fd9f",
+        "sku": "28016",
+        "barcode": null,
+        "attributes": {},
+        "price": 620.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "20ff61c5-48e7-5e19-8ceb-2f9138e46537",
+    "name": "Reflector LED 10W",
+    "slug": "reflector-led-10w1",
+    "brand": null,
+    "description": "Gran ahorro energético: Consume solo 10W pero ofrece una iluminación intensa y brillante, ideal para sustituir antiguos reflectores halógenos de alto consumo. Resistencia a la intemperie: Diseñado con protección hermética (IP65 o similar) que soporta lluvia, polvo y condiciones climáticas exigentes en exteriores. Cuerpo de alta disipación: Fabricado con una estructura robusta (generalmente de aluminio) que disipa el calor de forma eficiente, prolongando la vida útil de los LEDs. Uso versátil: Cuenta con un soporte metálico ajustable para instalarse fácilmente en fachadas, jardines, entradas, pasillos exteriores o cocheras.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "d5d0f0ec-8da1-5ed8-990b-232531100c43",
+        "sku": "22040",
+        "barcode": null,
+        "attributes": {},
+        "price": 130.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b1958cab-345e-5d12-8b64-e37c082cb193",
+    "name": "Reflector LED 20W",
+    "slug": "reflector-led-20w1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "927e88df-6021-547c-90bc-c26903b85d19",
+        "sku": "22041",
+        "barcode": null,
+        "attributes": {},
+        "price": 170.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f845e49f-9c6f-54ba-ae30-0afb8aafb1fd",
+    "name": "Reflector LED 50W",
+    "slug": "reflector-led-50w1",
+    "brand": null,
+    "description": "Iluminación de gran alcance: Desarrolla una potente luminosidad de 50W ideal para cubrir áreas amplias, ofreciendo una luz brillante con un consumo eléctrico mínimo. Resistencia total a la intemperie: Construcción hermética con certificación de protección contra polvo y lluvia, diseñada para soportar condiciones climáticas exigentes en exteriores. Disipación de calor profesional: Carcasa robusta de aluminio que disipa el calor eficientemente, protegiendo los componentes internos y garantizando una larga vida útil del equipo. Instalación versátil: Equipado con un soporte metálico dirigible, perfecto para empotrar en paredes o techos de estacionamientos, patios grandes, fachadas comerciales y zonas de seguridad.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "673da438-0926-5b3c-9dfc-548f57b4e3d0",
+        "sku": "22043",
+        "barcode": null,
+        "attributes": {},
+        "price": 345.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5b5a6d12-c125-58e4-a763-047c9916ea9a",
+    "name": "Reflector ultra delgado de LED, 30 W",
+    "slug": "reflector-ultra-delgado-de-led-30-w1",
+    "brand": null,
+    "description": "Diseño ultra delgado: Perfil estético, compacto y ligero que facilita una instalación discreta y moderna sin ocupar mucho espacio. Potencia e iluminación: Desarrolla 30W de potencia LED que brindan una luz intensa y uniforme, ideal para sustituir reflectores halógenos antiguos y ahorrar energía. Alta resistencia exterior: Fabricado con un cuerpo hermético (generalmente IP65 o superior) que soporta lluvia, polvo y variaciones del clima sin dañar sus circuitos. Disipación eficiente: Estructura de aluminio inyectado de alta calidad que disipa el calor rápidamente, asegurando una larga vida útil de los LEDs. Montaje ajustable: Incluye un soporte metálico tipo horquilla para dirigir el haz de luz fácilmente hacia pasillos, jardines, fachadas o cocheras.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "c71df6fd-70cc-5c39-9b21-25a5f6428f74",
+        "sku": "22042",
+        "barcode": null,
+        "attributes": {},
+        "price": 240.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "bd9a7c2b-83af-56cf-beeb-08013fa312f3",
+    "name": "Regadera cuadrada 4\" ABS",
+    "slug": "regadera-cuadrada-4-abs",
+    "brand": null,
+    "description": "Esta regadera cuadrada de 4 pulgadas fabricada en ABS de alta resistencia combina un diseño moderno y minimalista con una caída de agua tipo lluvia, ofreciendo durabilidad contra el sarro y una estética elegante para renovar tu baño sin complicaciones.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "ec9a8c66-530f-5cf7-863f-0fd982c33c17",
+        "sku": "46733",
+        "barcode": "7506240694892",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 129.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "03510b0e-8acd-51fc-9d94-8da9666f21ce",
+    "name": "Regadera cuadrada 4\", acero inox, con brazo",
+    "slug": "regadera-cuadrada-4-acero-inox-con-brazo",
+    "brand": null,
+    "description": "Esta regadera cuadrada de 4 pulgadas en acero inoxidable incluye su propio brazo, ofreciendo un conjunto completo de alta gama con acabado tipo espejo y boquillas antisarro que garantizan una experiencia de baño tipo spa con máxima durabilidad y resistencia a la corrosión",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "18de6c47-86b3-5041-9c07-2ad5e9d8c012",
+        "sku": "47734",
+        "barcode": "7506240698821",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 325.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e10d51f1-c172-51f2-b9cf-d25e2b9c01ec",
+    "name": "Regadera cuadrada 4', ABS, con brazo, cromo, Aqua",
+    "slug": "regadera-cuadrada-4-abs-con-brazo-cromo-aqua",
+    "brand": null,
+    "description": "Disfruta de una ducha renovadora con esta regadera cuadrada de 4\" marca Aqua, fabricada en ABS de alta calidad con un elegante acabado en cromo. El paquete incluye su propio brazo, ofreciendo una solución completa, ligera y resistente al sarro que aporta un toque moderno y brillante a cualquier cuarto de baño.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "7696710f-a40b-5ce4-916f-7473e0417e20",
+        "sku": "46732",
+        "barcode": "7506240694885",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 215.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0080c0d5-cf15-5516-9ae7-9d59ca6d474a",
+    "name": "Regadera de 3\" de ABS",
+    "slug": "regadera-de-3-de-abs",
+    "brand": null,
+    "description": "Esta regadera de 3 pulgadas fabricada en ABS es la opción práctica y económica para tu baño, ofreciendo un chorro de agua uniforme y una gran resistencia a la acumulación de sarro, ideal para quienes buscan funcionalidad y durabilidad en un diseño compacto.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "f4bb33f2-6960-500d-b46c-137fb8ff7759",
+        "sku": "49413",
+        "barcode": "7506240607663",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 99.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "84f3d348-ff4f-5217-8135-8e4998eca780",
+    "name": "Regadera de cabeza metalica",
+    "slug": "regadera-de-cabeza-metalica",
+    "brand": null,
+    "description": "Esta regadera de cabeza metálica destaca por su robustez y elegancia, ofreciendo una larga vida útil y resistencia a la corrosión con un flujo de agua constante y potente, ideal para quienes buscan calidad tradicional y un acabado premium en su baño.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "82cbcd72-ed57-5d1a-a277-87e06bbc95d0",
+        "sku": "49449",
+        "barcode": "7506240610366",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 109.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "93ac5758-f9a2-5938-afb5-969d19daf6f4",
+    "name": "Regadera electrica, 4 temperaturas",
+    "slug": "regadera-electrica-4-temperaturas",
+    "brand": null,
+    "description": "Esta regadera eléctrica de 4 temperaturas te permite ajustar el nivel de calor ideal para cada época del año, ofreciendo agua caliente al instante con un sistema seguro, eficiente y de fácil instalación que garantiza máximo confort en cada ducha",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "d6109e64-d46f-5a25-95f2-9f506b940610",
+        "sku": "49491",
+        "barcode": "7506240608639",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 415.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c9a303ce-bdda-5086-83c1-ead23c46a7c6",
+    "name": "Regadera redonda ABS",
+    "slug": "regadera-redonda-abs",
+    "brand": null,
+    "description": "Esta regadera redonda de ABS combina un diseño clásico con alta durabilidad, ofreciendo un flujo de agua suave y constante mientras resiste la acumulación de sarro y la corrosión, convirtiéndose en la opción práctica y ligera ideal para cualquier proyecto de renovación en Ferremichac.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "370a3f13-5e4e-56de-9e9e-88acf39fea43",
+        "sku": "45068",
+        "barcode": "7506240651369",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 129.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a9df6931-fe91-5fb1-8406-a8ac1bc93590",
+    "name": "Regadera redonda de 5 funciones ABS",
+    "slug": "regadera-redonda-de-5-funciones-abs",
+    "brand": null,
+    "description": "Personaliza tu experiencia de baño con esta regadera redonda de ABS que cuenta con 5 funciones de rociado, permitiéndote elegir desde un masaje relajante hasta una lluvia vigorizante, todo en un diseño ligero, resistente al sarro y muy fácil de instalar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "24252392-808f-58dd-9594-2a693e599c63",
+        "sku": "49415",
+        "barcode": "7506240611394",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 139.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "36c291d6-744b-554e-b78b-1d1aef3a1fe2",
+    "name": "Regadera redonda, cabeza 3-1/2', Aqua, blister",
+    "slug": "regadera-redonda-cabeza-3-1-2-aqua-blister",
+    "brand": null,
+    "description": "Esta regadera redonda Aqua con cabeza de 3-1/2\" ofrece un diseño compacto y funcional que asegura una distribución uniforme del agua; viene protegida en empaque blister, garantizando que recibas un producto impecable y listo para instalar en tu baño.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "77827963-7081-51c4-b481-65b9f830df91",
+        "sku": "49284",
+        "barcode": "7506240637004",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 175.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "403c906e-2f52-5f70-a7f2-71ac732678f0",
+    "name": "Regadera redonda, cabeza ABS, 3', Basic",
+    "slug": "regadera-redonda-cabeza-abs-3-basic",
+    "brand": null,
+    "description": "Esta regadera redonda de 3\" de la línea Basic es la opción ideal para quienes buscan funcionalidad y ahorro, ofreciendo una cabeza de ABS ligera y resistente al sarro que garantiza un flujo de agua constante y una instalación rápida en cualquier baño.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "863b571f-41d0-539a-86fe-848392f9f601",
+        "sku": "49246",
+        "barcode": "7501206697368",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 165.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "1861d120-8835-5df1-a3b5-f250f3952c33",
+    "name": "Regleta calibradora de tuercas y tornillos, 22 cm",
+    "slug": "regleta-calibradora-de-tuercas-y-tornillos-22-cm",
+    "brand": null,
+    "description": "Esta regleta calibradora de 22 cm es la herramienta de precisión indispensable para identificar rápidamente el diámetro y paso de rosca de tus tuercas y tornillos, fabricada con marcas claras y duraderas para facilitar la organización en tu taller o ferretería.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "ed170b8a-566d-515e-9aee-72d24a9fd9ee",
+        "sku": "10811",
+        "barcode": "7506240639183",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 32.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "02b472d8-1638-58a2-8132-effc8b90508e",
+    "name": "REGULADOR DE FLUJO DE AIRE CON MANOMETRO 1/4 NPT",
+    "slug": "regulador-de-flujo-de-aire-con-manometro-1-4-npt",
+    "brand": null,
+    "description": "Este regulador de flujo de aire con entrada de 1/4 NPT es esencial para controlar con precisión la presión en tus herramientas neumáticas; incluye un manómetro de fácil lectura que garantiza un rendimiento óptimo y protege tus equipos contra sobrepresiones en el taller.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "8a56f360-d302-5f76-a926-41ff33957ebe",
+        "sku": "19239",
+        "barcode": "7501206628676",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 180.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "13733b72-5968-5357-8f75-9345ae9bb885",
+    "name": "Regulador de gas L.P. de 1 vía",
+    "slug": "regulador-de-gas-l-p-de-1-via",
+    "brand": null,
+    "description": "Este regulador de gas L.P. de 1 vía es el componente esencial para garantizar un flujo de combustible seguro y constante en instalaciones domésticas, diseñado con materiales de alta durabilidad que resisten la corrosión y aseguran un control preciso de la presión hacia estufas o calentadores",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "52ae7c5d-45e3-52ce-85d1-6f0b5fbc0365",
+        "sku": "49225",
+        "barcode": "7506240600183",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 165.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6dad22d5-f5c2-5ab5-9266-a67ace64f595",
+    "name": "regulador de voltaje 800VA",
+    "slug": "regulador-de-voltaje-800va",
+    "brand": null,
+    "description": "Este regulador de voltaje de 800VA es la protección ideal para tus equipos electrónicos y de cómputo en Ferremichac, diseñado para estabilizar picos de energía y variaciones de voltaje, prolongando la vida útil de tus dispositivos con un rendimiento confiable y seguro",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "7629fa3d-134a-5f32-bbb6-a563f6f402f3",
+        "sku": "45572",
+        "barcode": "7506610203341",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 365.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e070c5fc-43ab-547f-a2d9-6d934f797a5f",
+    "name": "Rejilla acero inoxidable 5', 3 tornillos",
+    "slug": "rejilla-acero-inoxidable-5-3-tornillos",
+    "brand": null,
+    "description": "Esta rejilla de acero inoxidable de 5\" ofrece la máxima durabilidad y resistencia a la corrosión para tus drenajes, contando con un sistema de fijación de 3 tornillos que garantiza una instalación firme, segura y estética en cualquier área de baño o patio",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "4cfe5a36-3b3e-5027-8b9a-232c633c3845",
+        "sku": "46047",
+        "barcode": "7506240672777",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 49.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c2b1ed1c-6d74-59f1-9340-5d4c9a201e5f",
+    "name": "REMACHADORA",
+    "slug": "remachadora",
+    "brand": null,
+    "description": "Esta remachadora manual de alta resistencia es la herramienta indispensable para fijar piezas de forma permanente en metal, cuero o plástico; cuenta con un diseño ergonómico para un agarre cómodo y boquillas intercambiables que se adaptan a diferentes medidas de remaches en tus proyectos de Ferremichac",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "aae89659-5feb-526e-80b3-4a81e4990d29",
+        "sku": "17960",
+        "barcode": "7501206640654",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 196.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "71da41d0-857e-5a44-87d9-91bde37304ee",
+    "name": "Remaches con espiga, 1/8' x 1/4', bolsa con 50 pzas",
+    "slug": "remaches-con-espiga-1-8-x-1-4-bolsa-con-50-pzas1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "68e10806-07c5-53ed-a168-9fd29f4d58c7",
+        "sku": "44520",
+        "barcode": null,
+        "attributes": {},
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "cb01fecb-04d2-59f1-900b-33424b9eae78",
+    "name": "Remaches con espiga, 3/16' x 1/2', bolsa con 50 pzas",
+    "slug": "remaches-con-espiga-3-16-x-1-2-bolsa-con-50-pzas1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "1bd83fdc-5552-5021-951b-4f2b0c3dc408",
+        "sku": "44538",
+        "barcode": null,
+        "attributes": {},
+        "price": 45.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "1ee990ec-aa58-5c71-a4d7-d70c3f306817",
+    "name": "Remaches con espiga, 3/16' x 3/8', bolsa con 50 pzas",
+    "slug": "remaches-con-espiga-3-16-x-3-8-bolsa-con-50-pzas1",
+    "brand": null,
+    "description": "Unión permanente y firme: Diseñados para fijar de forma rápida y definitiva dos o más piezas de metal, aluminio, plástico o cuero donde no se tiene acceso por la parte trasera. Medidas precisas: Diámetro de 3/16\" y un agarre largo de 3/8\", ideales para proyectos de herrería ligera, reparación de carrocerías, ductos de ventilación y fijación de láminas. Alta resistencia: Fabricados con un cuerpo de aluminio ligero y una espiga de acero reforzado que se quiebra de manera limpia al aplicar la presión exacta con la remachadora. Paquete práctico: Presentación en bolsa sellada de 50 piezas, la cantidad perfecta para reparaciones domésticas, mantenimiento automotriz y talleres de manualidades.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "f88895f6-d5cc-51b0-976c-c8ee9065f522",
+        "sku": "44537",
+        "barcode": null,
+        "attributes": {},
+        "price": 45.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3d61c03b-6f2a-5885-8e48-96312c5e49b0",
+    "name": "Remaches con espiga, 5/32' x 1/4', bolsa con 50 pzas",
+    "slug": "remaches-con-espiga-5-32-x-1-4-bolsa-con-50-pzas1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "da38068c-5d33-53e9-98d1-07f9bd240c5c",
+        "sku": "44525",
+        "barcode": null,
+        "attributes": {},
+        "price": 25.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "4a4d19b9-ffdb-59ad-97be-2bcc7ed02f9a",
+    "name": "Remaches con espiga, Diametro 1/8\" ala 1/4\", bolsa con 50 pzas",
+    "slug": "remaches-con-espiga-diametro-1-8-ala-1-4-bolsa-con-50-pzas",
+    "brand": null,
+    "description": "Este paquete de 50 remaches con espiga es la solución ideal para fijaciones permanentes y seguras en diversos materiales; fabricados con materiales de alta calidad, garantizan una unión firme y profesional en reparaciones domésticas o proyectos industriales de Ferremichac.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "86569f0b-de77-573d-83fc-1f55608e4b37",
+        "sku": "44521",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "5/16\""
+        },
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "5df8947f-3f55-5d2f-9f76-c86f8d009760",
+        "sku": "44522",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/8\""
+        },
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "87294bb5-0174-5392-81fb-bdc6571cdc93",
+        "sku": "44523",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "711dbc4e-aed7-5ae3-aa4d-161c86b0596f",
+    "name": "Remaches con espiga, Diametro 3/16\" ala 3/8\", bolsa con 50 pzas",
+    "slug": "remaches-con-espiga-diametro-3-16-ala-3-8-bolsa-con-50-pzas",
+    "brand": null,
+    "description": "Este paquete de 50 remaches con espiga es la solución ideal para fijaciones permanentes y seguras en diversos materiales; fabricados con materiales de alta calidad, garantizan una unión firme y profesional en reparaciones domésticas o proyectos industriales de Ferremichac.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "05d85c61-8211-5c40-a236-84f20bb4dedb",
+        "sku": "44529",
+        "barcode": "7501206699683",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/4\""
+        },
+        "price": 31.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "d5732e71-cfa9-50ea-9a8e-a6c0bf5fcf2b",
+        "sku": "44530",
+        "barcode": "7501206699683",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/8\""
+        },
+        "price": 38.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "1ee75bad-8d92-537e-a26f-85d8433d06ff",
+        "sku": "44531",
+        "barcode": "7501206699683",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "cf08bbb4-fd59-5ffd-82a1-f136327822eb",
+    "name": "Remaches con espiga, Diametro 5/32\" ala 5/16\", bolsa con 50 pzas",
+    "slug": "remaches-con-espiga-diametro-5-32-ala-5-16-bolsa-con-50-pzas",
+    "brand": null,
+    "description": "Este paquete de 50 remaches con espiga es la solución ideal para fijaciones permanentes y seguras en diversos materiales; fabricados con materiales de alta calidad, garantizan una unión firme y profesional en reparaciones domésticas o proyectos industriales de Ferremichac.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "6fe79185-1d3b-5018-a346-238fcb718e87",
+        "sku": "44526",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/8\""
+        },
+        "price": 25.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "82dfbd21-932f-512c-8763-782f2268c23c",
+        "sku": "44527",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 25.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "175c1cee-22b1-5654-8e10-cb9b350fcfde",
+    "name": "Reparador plástico para manguera",
+    "slug": "reparador-plastico-para-manguera",
+    "brand": null,
+    "description": "Este reparador plástico para manguera es la solución rápida y económica para eliminar fugas o unir tramos dañados, diseñado con un sistema de ensamble sencillo y hermético que devuelve la funcionalidad a tu equipo de riego en cuestión de segundos",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "885a1442-1120-566b-9ff9-d8245e9d786f",
+        "sku": "12714",
+        "barcode": "7501206652435",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 22.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "bb3296b7-c3b6-5a3f-a6ec-127e38962df5",
+    "name": "repuesto de conectores macho",
+    "slug": "repuesto-de-conectores-macho",
+    "brand": null,
+    "description": "Este repuesto de conectores macho es ideal para renovar las terminales de tu reparador de manguera, ofreciendo una conexión hermética y resistente que evita goteos y asegura un flujo de agua constante en todo tu sistema de riego.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "f452854c-15f6-5527-9bea-210e33362cff",
+        "sku": "12730",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "11bdb5f6-16a9-509e-bb84-0dbc9fa478c3",
+    "name": "Repuesto de cuchillas para cortador de tubo COT-16-50, 2pzas",
+    "slug": "repuesto-de-cuchillas-para-cortador-de-tubo-cot-16-50-2pzas",
+    "brand": null,
+    "description": "Mantén la precisión de tus cortes con este juego de 2 cuchillas de repuesto para el cortador de tubo COT-16-50, fabricadas en acero de alta resistencia para garantizar cortes limpios, rápidos y sin rebabas en tuberías de cobre, aluminio y latón",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "8985f944-7361-595d-83bc-4c1364c2fa61",
+        "sku": "12862",
+        "barcode": "7501206642405",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  }
+]

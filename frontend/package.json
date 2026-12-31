@@ -4,15 +4,16 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "npm run catalog:validate && tsc -b && vite build",
+    "dev": "npm run catalog:prepare && vite",
+    "build": "npm run catalog:prepare && npm run catalog:validate && tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
     "seo:sitemap": "node ../scripts/generate-sitemap.mjs",
     "media:migrate": "node ../scripts/migrate-product-images-to-storage.mjs",
     "prod:smoke": "node ../scripts/production-smoke-test.mjs",
     "catalog:export": "node ../scripts/export-static-catalog.mjs",
-    "catalog:validate": "node ../scripts/validate-static-catalog.mjs"
+    "catalog:validate": "node ../scripts/validate-static-catalog.mjs",
+    "catalog:prepare": "node ../scripts/prepare-cloud-catalog.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",

@@ -1,0 +1,1051 @@
+[
+  {
+    "id": "c38c534b-1fd0-5c2b-a002-c8b8a48892c0",
+    "name": "Megabrillo Azul 1/2L",
+    "slug": "megabrillo-azul-1-2l1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a4163409-bd87-55b2-8bac-7a96a51e940b"
+    ],
+    "variants": [
+      {
+        "id": "515d858f-9587-5ae0-852a-08f6eeadecd9",
+        "sku": "10118",
+        "barcode": null,
+        "attributes": {},
+        "price": 88.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "35a4c04f-bd2c-5ea3-81a1-603ce9bc0476",
+    "name": "Megabrillo Azul 1L",
+    "slug": "megabrillo-azul-1l1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a4163409-bd87-55b2-8bac-7a96a51e940b"
+    ],
+    "variants": [
+      {
+        "id": "8fb56987-bbdc-56e9-9126-10ee05aa5961",
+        "sku": "10117",
+        "barcode": null,
+        "attributes": {},
+        "price": 160.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ff992e1b-e89c-58ed-b51a-d514ee6a6e46",
+    "name": "Mensula reforzada, 8 x 12', blanca",
+    "slug": "mensula-reforzada-8-x-12-blanca",
+    "brand": null,
+    "description": "Nuestra ménsula reforzada es la solución definitiva para quienes buscan máxima estabilidad sin sacrificar la estética. Con unas dimensiones de 8 x 12 pulgadas , este soporte está diseñado con una barra transversal de refuerzo que incrementa significativamente su capacidad de carga, permitiéndote instalar repisas pesadas en talleres, bodegas o áreas de exhibición con total seguridad. Su acabado en pintura electrostática blanca no solo le otorga un aspecto limpio y profesional que se adapta a cualquier entorno, sino que también ofrece una capa de protección superior contra la corrosión y el rayado. Es la pieza clave para optimizar tus espacios verticales, brindando la confianza técnica de una estructura firme y la calidez de un acabado bien cuidado. Capacidad: Diseño reforzado para soportar cargas pesadas de forma segura. Medidas: 8 pulgadas (20 cm) de alto por 12 pulgadas (30 cm) de fondo. Acabado: Recubrimiento en polvo blanco de alta durabilidad y fácil limpieza. Usos ideales: Instalación de repisas en cocinas, organización de almacenes, estantería en garajes y proyectos de exhibición comercial.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "ffe0c754-b0d0-58de-a7c0-c5baf6ddfa84",
+        "sku": "44670",
+        "barcode": "7506240608738",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 87.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8890d9ff-c237-58bd-abbf-11eb70a86a44",
+    "name": "Mensulas de acero, 12 x 14', blanco",
+    "slug": "mensulas-de-acero-12-x-14-blanco1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "2ca68480-eb6e-5e6e-8135-c2f36522b735",
+        "sku": "44014",
+        "barcode": null,
+        "attributes": {},
+        "price": 29.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "422aadee-3e5a-5c68-b635-2b21d9145754",
+    "name": "Mensulas de acero, 4 x 5', blanco",
+    "slug": "mensulas-de-acero-4-x-5-blanco1",
+    "brand": null,
+    "description": "La solución ideal para organizar, optimizar espacios y crear repisas firmes en cualquier habitación. Estas ménsulas (o soportes) de acero de 4\" x 5\" ofrecen la combinación perfecta entre resistencia estructural y estética limpia. Su acabado en pintura blanca horneada no solo les da un aspecto moderno y discreto que combina con cualquier pared, sino que también las protege contra la corrosión y el desgaste diario. Construcción robusta: Fabricadas en acero de alta calidad que soporta peso sin doblarse ni deformarse. Medidas compactas: Dimensiones de 4 pulgadas por 5 pulgadas, ideales para repisas de profundidad moderada en cocinas, recámaras u oficinas. Acabado estético: Pintura blanca de alta resistencia que disimula los rayones y es muy fácil de limpiar. Instalación sencilla: Cuentan con orificios preperforados listos para fijarse rápidamente a la pared y a la madera de la repisa.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "32ffc03e-6d66-551e-92cc-6d779dd18f22",
+        "sku": "44000",
+        "barcode": null,
+        "attributes": {},
+        "price": 10.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "be1b9d07-04af-5f40-bec4-afcc5ee73725",
+    "name": "Mensulas de acero, 5 X 6\", blanco",
+    "slug": "mensulas-de-acero-5-x-6-blanco1",
+    "brand": null,
+    "description": "El soporte estructural perfecto para crear repisas más amplias, seguras y con un diseño limpio. Estas ménsulas de acero de 5\" x 6\" ofrecen una mayor capacidad de carga y alcance, siendo la solución ideal para organizar espacios grandes en el hogar, taller u oficina. Su acabado en pintura blanca horneada les otorga una apariencia moderna y discreta que se integra con cualquier pared, protegiendo al mismo tiempo el metal contra el óxido y los rayones. Mayor soporte y estabilidad: Fabricadas en acero reforzado de alta resistencia, diseñadas para sostener repisas de mediana y gran profundidad sin doblarse. Medidas ampliadas: Dimensiones de 5 pulgadas por 6 pulgadas (125 mm x 150 mm), ideales para organizar libros, herramientas, electrodomésticos o decoración pesada. Acabado limpio y duradero: Capa de pintura blanca de alta resistencia al desgaste que facilita la limpieza y previene la corrosión en zonas húmedas. Instalación rápida: Orificios preperforados de fábrica que garantizan un montaje firme y exacto tanto en el muro como en la madera de la repisa.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "f65f82f2-7e11-5709-bda8-a3683b2e41ac",
+        "sku": "44003",
+        "barcode": null,
+        "attributes": {},
+        "price": 12.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9726abc4-0f7b-5727-bbb3-eb8638d9e739",
+    "name": "Mensulas de acero, 6 x 8', blanco",
+    "slug": "mensulas-de-acero-6-x-8-blanco1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "f1f886f3-93a5-57c3-824a-4e0624e2930b",
+        "sku": "44006",
+        "barcode": null,
+        "attributes": {},
+        "price": 14.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b9284dcf-b844-55bb-af27-b53f85fbed97",
+    "name": "Mezcladora 4' lavabo, ABS, cuello bar, palanca, BASIC",
+    "slug": "mezcladora-4-lavabo-abs-cuello-bar-palanca-basic",
+    "brand": null,
+    "description": "Renueva tu baño con la mezcladora de la línea BASIC, diseñada para ofrecer un equilibrio perfecto entre economía y durabilidad. Su cuerpo fabricado en ABS de alta resistencia garantiza una excelente tolerancia a la corrosión y al sarro, asegurando una larga vida útil incluso en zonas con agua dura. Con un elegante acabado tipo cromo, aporta una apariencia limpia y profesional a cualquier lavabo. Este modelo cuenta con un cuello tipo bar , cuya altura y forma facilitan el lavado de manos y el llenado de recipientes con mayor comodidad. Gracias a su sistema de manerales tipo palanca , el control de la temperatura y el flujo de agua es suave y preciso, permitiendo una operación sencilla incluso con las manos húmedas. Es la opción ideal para quienes buscan una solución confiable, ligera y de fácil mantenimiento para el hogar o proyectos de renta. Medida: Entrada estándar de 4 pulgadas (10 cm). Material: Cuerpo de ABS de alto impacto, resistente a la oxidación. Diseño: Cuello alto tipo bar y manerales de palanca para mayor ergonomía. Instalación: Sencilla y rápida, compatible con la mayoría de los lavabos estándar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "8c9ebd8b-14e2-54a6-b70c-e78a583311b7",
+        "sku": "45513",
+        "barcode": "57506240652842",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 225.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f5df9f79-54e5-5923-8299-cf574b305b9d",
+    "name": "Mezcladora 8' fregadero, ABS, cuello corto, hexagonal, BASIC",
+    "slug": "mezcladora-8-fregadero-abs-cuello-corto-hexagonal-basic",
+    "brand": null,
+    "description": "Optimiza tu área de lavado con la mezcladora de la línea BASIC, una solución eficiente diseñada para el uso diario. Fabricada en ABS de alta resistencia , esta pieza es inmune a la corrosión y a la acumulación de sarro, lo que la convierte en una opción duradera y de bajo mantenimiento. Su acabado cromado ofrece un aspecto profesional que se integra perfectamente a cualquier estilo de cocina. Este modelo cuenta con un cuello corto ideal para espacios donde se busca funcionalidad sin obstrucciones, facilitando el manejo de trastos grandes. Los manerales con diseño hexagonal no solo aportan un toque estético moderno, sino que ofrecen un agarre firme y antideslizante, permitiendo un control preciso del flujo de agua con total comodidad. Medida: Estándar de 8 pulgadas (20 cm) para fregadero. Material: Cuerpo de ABS de alto impacto, resistente a químicos domésticos y oxidación. Diseño: Cuello corto giratorio y manerales hexagonales ergonómicos. Instalación: Sistema ligero y sencillo, ideal para renovaciones rápidas y económicas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "a04fa767-0333-5135-9c09-92c600d3b203",
+        "sku": "49289",
+        "barcode": "7506240609254",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 255.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "11cdf72f-ec95-5528-b9a6-a3c4402f3a74",
+    "name": "Mezcladora 8' fregadero, ABS, cuello largo, hexagonal, BASIC",
+    "slug": "mezcladora-8-fregadero-abs-cuello-largo-hexagonal-basic",
+    "brand": null,
+    "description": "Lleva la funcionalidad de tu cocina al siguiente nivel con la mezcladora de la línea BASIC, diseñada para quienes necesitan versatilidad en el área de lavado. Fabricada íntegramente en ABS de alta resistencia , esta mezcladora es la solución ideal contra la corrosión y el sarro, manteniendo su desempeño profesional incluso en condiciones de uso constante y agua dura. Su cuello largo y giratorio proporciona un alcance superior, facilitando el lavado de ollas voluminosas y permitiendo una mayor libertad de movimiento en el fregadero. Equipada con manerales de diseño hexagonal , ofrece un control de flujo preciso y un agarre cómodo que evita deslizamientos, combinando la calidez de un uso ergonómico con la eficiencia técnica que tu hogar requiere. Medida: Conexión estándar de 8 pulgadas (20 cm). Material: ABS de alto impacto con acabado cromado de larga duración. Diseño: Cuello alto/largo giratorio para máxima cobertura y manerales hexagonales. Ventaja: Material ligero que facilita la instalación y evita la formación de óxido.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "6ed2f5c6-3470-5656-a2a3-0f77bbdc2e6f",
+        "sku": "49283",
+        "barcode": "57506240606029",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 270.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "965c93e8-70a6-5164-8cb1-396c37f3c79b",
+    "name": "Mezcladora 8' fregadero, ABS, cuello largo, palanca, BASIC",
+    "slug": "mezcladora-plastica-para-fregadero-81",
+    "brand": null,
+    "description": "Aquí tienes la descripción para la Mezcladora de Fregadero con Manerales de Palanca , destacando su ergonomía y durabilidad para ferremichac.com : Mezcladora para Fregadero 8\" Cuello Largo y Palanca – Ergonomía y fluidez en tu cocina Facilita las tareas diarias con la mezcladora de la línea BASIC, diseñada para ofrecer la máxima comodidad sin complicaciones. Fabricada en ABS de alta resistencia , esta pieza es totalmente inmune a la corrosión y al sarro, garantizando un funcionamiento suave y una apariencia impecable por mucho más tiempo. Su acabado cromado profesional aporta brillo y limpieza a tu fregadero. Este modelo destaca por sus manerales tipo palanca , que permiten controlar el flujo y la temperatura del agua con un movimiento ligero, ideal para operar incluso cuando tienes las manos ocupadas o húmedas. Su cuello largo giratorio ofrece un amplio rango de movimiento y la altura necesaria para manipular utensilios grandes con total libertad, convirtiéndose en la opción técnica y accesible que tu cocina necesita. Medida: Conexión estándar de 8 pulgadas (20 cm). Material: Cuerpo de ABS de alto impacto, ligero y altamente duradero. Diseño: Cuello alto para mayor alcance y manerales de palanca de fácil apertura. Beneficios: Instalación rápida, resistente a químicos domésticos y libre de óxido.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "6429b5cc-5375-5c87-bdd8-86884c267fa9",
+        "sku": "45515",
+        "barcode": "57506240652866",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 270.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "53901e00-b146-5572-8f09-6f27871c7f54",
+    "name": "Mezcladora de ABS p/fregadero, cuello alto, palanca, Basic",
+    "slug": "mezcladora-de-abs-p-fregadero-cuello-alto-palanca-basic",
+    "brand": null,
+    "description": "Simplifica las tareas en tu cocina con la mezcladora de la línea BASIC, diseñada para quienes buscan funcionalidad y durabilidad en un solo producto. Fabricada en ABS de alta resistencia , esta pieza ofrece una protección natural contra la corrosión, el óxido y la acumulación de sarro, lo que la convierte en la opción técnica ideal para zonas con agua dura, garantizando un flujo constante y una larga vida útil. Su diseño cuenta con un cuello alto giratorio que brinda una mayor área de maniobra, perfecta para lavar ollas y recipientes voluminosos sin obstáculos. Además, sus manerales tipo palanca permiten un control suave y ergonómico del agua, facilitando su apertura y cierre incluso con las manos húmedas. Con su acabado cromado, aporta un toque de limpieza y profesionalismo a cualquier fregadero. Medida: Conexión estándar de 8 pulgadas (20 cm). Material: Cuerpo de ABS de alto impacto con acabado tipo cromo. Diseño: Cuello alto ergonómico y manerales de palanca de 1/4 de vuelta. Ventajas: Instalación ligera, mantenimiento mínimo y resistencia superior a químicos domésticos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "a3555a6d-7c52-57e8-bf1f-400c6b35da6d",
+        "sku": "48194",
+        "barcode": "7506240683780",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 285.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b1057218-21dc-542f-b64e-e28b1e16dff5",
+    "name": "Mezcladora para fregadero, manerales cono,cuello cobra,Basic",
+    "slug": "mezcladora-para-fregadero-manerales-conocuello-cobrabasic",
+    "brand": null,
+    "description": "Añade un toque de elegancia y gran funcionalidad a tu cocina con la mezcladora de la línea BASIC con cuello tipo cobra . Su diseño de cuello alto y estilizado no solo mejora la estética de tu fregadero, sino que proporciona un arco de caída de agua ideal para lavar utensilios de gran tamaño y facilitar las tareas de limpieza profunda con total libertad de movimiento. Fabricada en ABS de alta resistencia , esta mezcladora es la solución técnica perfecta contra la corrosión y el sarro, manteniendo un desempeño impecable en el tiempo. Sus manerales con diseño de cono ofrecen un agarre ergonómico y firme, permitiendo una regulación precisa del agua con suavidad. Es la combinación ideal entre un estilo moderno, durabilidad profesional y la calidez que buscas para el corazón de tu hogar. Medida: Conexión estándar de 8 pulgadas (20 cm). Material: Cuerpo de ABS de alto impacto con acabado cromado brillante. Diseño: Cuello tipo cobra (alto y curvo) con manerales cónicos de fácil sujeción. Instalación: Compatible con fregaderos estándar de 3 orificios, ligera y de montaje rápido.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "622917e3-b0f7-5ad6-ada9-59cd8c50228a",
+        "sku": "49180",
+        "barcode": "7506240612643",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 632.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3fd60de8-fbec-5afe-8130-ac2e1d6c95b1",
+    "name": "Mezcladora para lavabo",
+    "slug": "mezcladora-para-lavabo",
+    "brand": null,
+    "description": "Añade un toque de elegancia y gran funcionalidad a tu cocina con la mezcladora de la línea BASIC con cuello tipo cobra . Su diseño de cuello alto y estilizado no solo mejora la estética de tu fregadero, sino que proporciona un arco de caída de agua ideal para lavar utensilios de gran tamaño y facilitar las tareas de limpieza profunda con total libertad de movimiento. Fabricada en ABS de alta resistencia , esta mezcladora es la solución técnica perfecta contra la corrosión y el sarro, manteniendo un desempeño impecable en el tiempo. Sus manerales con diseño de cono ofrecen un agarre ergonómico y firme, permitiendo una regulación precisa del agua con suavidad. Es la combinación ideal entre un estilo moderno, durabilidad profesional y la calidez que buscas para el corazón de tu hogar. Medida: Conexión estándar de 8 pulgadas (20 cm). Material: Cuerpo de ABS de alto impacto con acabado cromado brillante. Diseño: Cuello tipo cobra (alto y curvo) con manerales cónicos de fácil sujeción. Instalación: Compatible con fregaderos estándar de 3 orificios, ligera y de montaje rápido.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "0b0414a0-665d-5ab9-92e3-fd2de491ba3d",
+        "sku": "45512",
+        "barcode": "7506240652830",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 225.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "614ec539-291e-5dae-867b-42eed18d2d89",
+    "name": "Mezcladora plastica lavabo, cuello curvo, manerales estandar",
+    "slug": "mezcladora-plastica-lavabo-cuello-curvo-manerales-estandar",
+    "brand": null,
+    "description": "Nuestra mezcladora plástica para lavabo es la solución técnica perfecta para quienes buscan durabilidad y un rendimiento confiable en el hogar. Fabricada en polímeros de alta resistencia , esta pieza es totalmente inmune a la corrosión y a la acumulación de sarro, lo que garantiza un flujo de agua constante y una vida útil prolongada incluso en zonas con agua dura. Su diseño cuenta con un cuello curvo de altura estándar que facilita el lavado de manos cotidiano de forma cómoda y eficiente. Equipada con manerales estándar de fácil agarre , permite una regulación suave de la temperatura, combinando una instalación ligera y sencilla con la calidez de un diseño funcional que se adapta a cualquier cuarto de baño. Medida: Conexión estándar de 4 pulgadas (10 cm). Material: Cuerpo plástico de ingeniería (ABS/Polipropileno) de alto impacto. Diseño: Cuello curvo tradicional y manerales ergonómicos para un control preciso. Ventajas: No se oxida, es fácil de limpiar y resistente a los limpiadores domésticos comunes.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "e246c4b6-9fe4-535f-9e0b-230e90790593",
+        "sku": "49282",
+        "barcode": "7506240606017",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 225.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "97932c13-18bd-5db4-8596-5fba530a9073",
+    "name": "Mezcladora plastica para Fregadero",
+    "slug": "mezcladora-plastica-para-fregadero",
+    "brand": null,
+    "description": "Optimiza tu cocina con nuestra mezcladora plástica para fregadero, diseñada para ofrecer un rendimiento superior en entornos de uso constante. Fabricada con polímeros de ingeniería de alta resistencia , esta pieza es la solución definitiva contra la corrosión y el sarro, manteniendo su funcionalidad intacta y un flujo de agua higiénico sin importar la dureza del agua en tu zona. Cuenta con un cuello giratorio que brinda una excelente cobertura sobre la tina, facilitando las tareas de limpieza y el manejo de utensilios grandes. Sus manerales están diseñados para un giro suave y preciso, combinando una estructura ligera de fácil instalación con la robustez técnica necesaria para el trabajo diario en el hogar. Medida: Conexión estándar de 8 pulgadas (20 cm). Material: Cuerpo plástico (ABS) de alto impacto con acabado tipo cromo. Diseño: Cuello alto giratorio para mayor alcance y manerales ergonómicos. Ventajas: Instalación rápida, resistente a la oxidación y compatible con la mayoría de los fregaderos de tres orificios.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "466aa4fc-c423-5a89-91da-c121e8c7c164",
+        "sku": "45514",
+        "barcode": "7506240652854",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 255.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "d6fdb693-c7b8-5667-a739-7a73d4ddacd2",
+    "name": "Mezcladora plastica para lavabo, cuello tipo bar, Basic",
+    "slug": "mezcladora-plastica-para-lavabo-cuello-tipo-bar-basic",
+    "brand": null,
+    "description": "Eleva la experiencia en tu cuarto de baño con la mezcladora de la línea BASIC, diseñada con un cuello tipo bar que ofrece una altura superior al estándar. Este diseño no solo aporta un toque estético moderno, sino que facilita significativamente el lavado de manos y el llenado de recipientes, brindando un área de uso más amplia y cómoda. Fabricada en ABS de alta resistencia , esta mezcladora es la opción técnica perfecta para olvidar los problemas de óxido y corrosión. Su estructura ligera y duradera es especialmente resistente a la acumulación de sarro, garantizando un flujo de agua limpio y constante. Es la combinación ideal de practicidad profesional y la calidez que tu hogar necesita para renovar el baño con eficiencia. Medida: Conexión estándar de 4 pulgadas (10 cm). Material: Cuerpo de ABS de alto impacto con acabado cromado. Diseño: Cuello alto tipo bar y manerales ergonómicos de suave apertura. Ventajas: Fácil instalación, mantenimiento mínimo y alta resistencia a la humedad y químicos domésticos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "7b873bd9-948a-5580-9c02-b1aa050f7563",
+        "sku": "49288",
+        "barcode": "7506240609247",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 240.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "124100a3-6894-51e9-bf46-0ea02f5314f6",
+    "name": "Microfibra Amarilla 40cm x 40cm",
+    "slug": "microfibra-amarilla-40cm-x-40cm1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "d771e106-e347-58b9-9f31-54955328a04b",
+        "sku": "343",
+        "barcode": null,
+        "attributes": {},
+        "price": 25.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "bd6aa742-1cc5-5412-ac36-c04d76533a37",
+    "name": "Mini arco 12\" de plástico para segueta",
+    "slug": "mini-arco-12-de-plastico-para-segueta",
+    "brand": null,
+    "description": "Nuestro mini arco de plástico es la herramienta técnica ideal para realizar cortes rápidos y precisos en lugares donde un arco convencional no puede llegar. Diseñado para alojar seguetas estándar de 12 pulgadas , permite ajustar la longitud de la hoja expuesta, brindando una rigidez excepcional para cortar tubos de PVC, cobre o perfiles metálicos delgados con total facilidad. Fabricado en polímero de alta resistencia , este arco es extremadamente ligero y duradero, lo que lo hace perfecto para llevar en cualquier caja de herramientas sin añadir peso excesivo. Su mango ergonómico ha sido moldeado para adaptarse cómodamente a la mano, ofreciendo un agarre firme y cálido que reduce la fatiga durante trabajos de mantenimiento, fontanería o manualidades. Capacidad: Compatible con seguetas estándar de 12\" (300 mm). Material: Cuerpo de plástico de ingeniería de alto impacto. Diseño: Perfil compacto y ultra delgado para máxima accesibilidad. Usos ideales: Cortes en espacios estrechos, fontanería, electricidad y reparaciones rápidas en el hogar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "eb915c53-3612-50cb-a236-e519de6782cd",
+        "sku": "20002",
+        "barcode": "7501206627495",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "18aaf35b-9e59-54b3-9e25-b46e6dee9d92",
+    "name": "Mini bomba manual para inflar balones, 14.5 PSI",
+    "slug": "mini-bomba-manual-para-inflar-balones-14-5-psi",
+    "brand": null,
+    "description": "Mantén tus balones siempre listos para el juego con nuestra mini bomba manual de alta eficiencia. Diseñada para ofrecer una presión de hasta 14.5 PSI , es la herramienta técnica perfecta para inflar balones de fútbol, básquetbol, voleibol y más, garantizando la presión exacta que necesitas para un rendimiento óptimo en la cancha sin riesgo de sobreinflado. Su estructura ligera y compacta está fabricada en materiales de alta resistencia , lo que la hace fácil de transportar en cualquier mochila deportiva o kit de entrenamiento. Gracias a su diseño ergonómico, ofrece un bombeo suave y constante, brindándote la comodidad y rapidez que buscas para volver a la acción en cuestión de segundos. Capacidad de presión: 14.5 PSI, ideal para todo tipo de pelotas deportivas. Diseño: Ultraligera y portátil, con mango ergonómico de fácil agarre. Material: Cuerpo de polímero reforzado para mayor durabilidad. Incluye: Aguja metálica estándar de alta resistencia.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "38d9b091-bbd0-5544-ac85-f8eafa4c5f33",
+        "sku": "21695",
+        "barcode": "7506240640240",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 50.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ac40209b-8460-5909-a2e1-6dd010dccb06",
+    "name": "MINI ESMERILADORA ANGULAR 4-1/2",
+    "slug": "mini-esmeriladora-angular-4-1-2",
+    "brand": null,
+    "description": "Lleva la eficiencia industrial a tus manos con la mini esmeriladora Bosch de 4-1/2 pulgadas, una herramienta diseñada para profesionales que buscan un rendimiento incansable. Su motor de alto desempeño ofrece la fuerza necesaria para cortar metal, desbastar soldaduras o pulir piedra, manteniendo una velocidad constante incluso bajo carga pesada, gracias a su sistema de ventilación optimizado que evita el sobrecalentamiento. Destaca por su diseño compacto y ergonómico , que permite trabajar con una sola mano en espacios reducidos con total seguridad. Además, cuenta con un interruptor de seguridad y una guarda de protección ajustable que resguarda al usuario de chispas y residuos. Es la inversión técnica perfecta para quienes valoran la precisión de Bosch y la durabilidad de una herramienta construida para durar años en el taller. Capacidad del disco: 4-1/2\" (115 mm). Seguridad: Guarda de protección con ajuste rápido y sistema de protección contra rearranque. Ergonomía: Cuerpo delgado para un agarre firme y cómodo, reduciendo la fatiga. Durabilidad: Carbones de larga vida y bobinado protegido contra el polvo metálico.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "bd40068e-48ce-52b2-99af-040d88a244ca",
+        "sku": "310",
+        "barcode": "4059952603445",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 1350.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0aa9f251-5904-5cfd-9e42-e17da215a9e1",
+    "name": "Mini raspador",
+    "slug": "mini-raspador",
+    "brand": null,
+    "description": "Nuestro mini raspador es la solución técnica perfecta para eliminar residuos difíciles en superficies delicadas sin causar daños. Diseñado para ofrecer un control total en la palma de tu mano, este práctico accesorio permite remover pegatinas, restos de pintura, selladores o suciedad incrustada en vidrio, azulejo y metal con una precisión milimétrica que las herramientas grandes no pueden alcanzar. Fabricado con un cuerpo de polímero ergonómico y resistente , cuenta con un sistema de cambio rápido que asegura la navaja firmemente, brindándote la confianza necesaria para aplicar la presión justa en cada pasada. Su diseño compacto y ligero lo convierte en el compañero indispensable para trabajos de detallado automotriz, limpieza de ventanas o preparación de superficies antes de pintar, asegurando acabados impecables con el menor esfuerzo. Diseño: Perfil ultra compacto para acceso a esquinas y espacios reducidos. Seguridad: Sujeción firme de la navaja y tapa protectora (en modelos aplicables) para un almacenamiento seguro. Material: Estructura de alta durabilidad con agarre antideslizante. Usos ideales: Remoción de calcomanías en cristales, limpieza de estufas cerámicas, eliminación de excesos de silicón y detallado fino.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "55216dd8-048d-5109-b56f-496b5857abb1",
+        "sku": "12352",
+        "barcode": "7506240620617",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 17.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "caf0f300-c8ed-5d8b-ac74-201f5d44246d",
+    "name": "Mini rodillo para pintar, felpa de nylon, 4 x 3/8'",
+    "slug": "mini-rodillo-para-pintar-felpa-de-nylon-4-x-3-8",
+    "brand": null,
+    "description": "Lleva la precisión a cada rincón con nuestro mini rodillo de felpa de nylon de 4 pulgadas. Diseñado específicamente para ofrecer un acabado profesional en superficies lisas y semirrugosas, su felpa de nylon de alta densidad garantiza una aplicación uniforme de la pintura, reduciendo el salpicado y evitando la formación de burbujas o texturas indeseadas. Con una densidad de 3/8\" , este rodillo tiene la capacidad ideal de retención de pintura, permitiéndote cubrir más área con menos recargas, lo que optimiza tu tiempo de trabajo. Su tamaño compacto lo convierte en la herramienta técnica esencial para pintar molduras, esquinas, marcos de puertas o el interior de muebles, brindándote la calidez de un trabajo bien detallado y la eficiencia que tus proyectos exigen. Medidas: 4 pulgadas (10 cm) de largo con felpa de 3/8\" de espesor. Material: Felpa de nylon de alta calidad, resistente a solventes. Compatibilidad: Ideal para pinturas vinílicas, esmaltes y barnices. Ventaja técnica: Gran capacidad de transferencia de pintura para un acabado suave y profesional.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "371a6d49-ff5c-5b3d-97f3-aa1f4fc46919"
+    ],
+    "variants": [
+      {
+        "id": "877a9b39-c593-5d0a-b567-8bfe5170aa08",
+        "sku": "13905",
+        "barcode": "7506240645122",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7e86df24-363e-5753-bf06-3de40a2b1808",
+    "name": "Mini rodillo para pintar, felpa de poliester, 4 x 3/4'",
+    "slug": "mini-rodillo-para-pintar-felpa-de-poliester-4-x-3-4",
+    "brand": null,
+    "description": "Logra una cobertura impecable incluso en las áreas más difíciles con nuestro mini rodillo de poliéster. Gracias a su felpa de 3/4\" de espesor , este rodillo tiene una capacidad superior de retención de pintura, permitiéndote penetrar profundamente en superficies rugosas o porosas como ladrillo, bloques o acabados rústicos con total facilidad. Su tamaño compacto de 4 pulgadas lo hace ideal para detallar muros pequeños, columnas o vallas, ofreciendo la potencia de carga de un rodillo grande en un formato mucho más manejable. Fabricado con fibras de poliéster de alta resistencia , garantiza una aplicación uniforme y duradera, resistiendo el uso constante sin perder su forma, brindándote la confianza de un acabado profesional en cada pasada. Medidas: 4 pulgadas (10 cm) de largo con una felpa extra gruesa de 3/4\" (19 mm). Material: Fibras de poliéster de alta densidad que minimizan el goteo. Compatibilidad: Excelente para pinturas vinílicas, acrílicas y recubrimientos de base agua. Uso ideal: Superficies rugosas, fachadas, paredes de cemento y áreas de difícil acceso que requieren carga extra de pintura.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "371a6d49-ff5c-5b3d-97f3-aa1f4fc46919"
+    ],
+    "variants": [
+      {
+        "id": "7afe5dbe-41df-5e72-b609-c022000353d3",
+        "sku": "13896",
+        "barcode": "7506240645375",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 55.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6bad8704-0237-56bf-ab8b-d18994afca27",
+    "name": "Mini Soldadura solida 95/5 para tuberia",
+    "slug": "mini-soldadura-solida-95-5-para-tuberia1",
+    "brand": null,
+    "description": "Esta mini soldadura sólida 95/5 está formulada especialmente para la unión de tuberías de cobre en instalaciones hidráulicas de agua fría y caliente. Su composición libre de plomo garantiza un trabajo seguro y un flujo fluido que sella herméticamente las conexiones, soportando altas presiones y previniendo filtraciones de forma duradera.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "fe5c65c8-455a-5a5a-847e-1970904801dd",
+        "sku": "13289",
+        "barcode": null,
+        "attributes": {},
+        "price": 155.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a5f4ca67-f1bf-5708-8286-f76fa058abac",
+    "name": "Mini Temporizador analógico 1 evento, intervalos de 15 min.",
+    "slug": "mini-temporizador-analogico-1-evento-intervalos-de-15-min",
+    "brand": null,
+    "description": "Automatiza tu hogar o negocio de forma sencilla con nuestro mini temporizador analógico. Esta herramienta técnica es la solución ideal para programar el encendido y apagado de luces, electrodomésticos o sistemas de riego, brindándote la tranquilidad de que tus equipos funcionarán solo cuando sea necesario. Su diseño compacto no obstruye el segundo contacto de la toma de corriente, optimizando el espacio en tu pared. Gracias a su sistema de programación por pestañas, permite configurar intervalos de 15 minutos con una precisión mecánica confiable durante las 24 horas del día. Es extremadamente fácil de usar: solo baja las pestañas para los horarios de encendido y gira el dial. Es la opción profesional para mejorar la seguridad de tu hogar simulando presencia o para reducir el consumo eléctrico de dispositivos que no necesitan estar encendidos todo el tiempo. Programación: Ciclo de 24 horas con intervalos mínimos de 15 min. Capacidad: Soporta un evento diario repetitivo de alta fidelidad. Diseño: Formato \"Mini\" que ahorra espacio en el contacto eléctrico. Usos ideales: Lámparas decorativas, acuarios, ventiladores, cargadores y letreros comerciales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5",
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "0c058f64-860f-5d93-8dd2-662e1031effb",
+        "sku": "46996",
+        "barcode": "7502309733021",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 125.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f6a46f3b-3ad6-5592-94a1-2b16fcfbf135",
+    "name": "Miniesmeriladora angular Makita 115mm - 4-1/2",
+    "slug": "miniesmeriladora-angular-makita-115mm-4-1-2",
+    "brand": null,
+    "description": "La miniesmeriladora Makita es el referente técnico para los profesionales que exigen fiabilidad en las condiciones más duras. Equipada con un motor de alto rendimiento y una construcción laberíntica que sella y protege los baleros y el motor contra el polvo y los restos de material, esta herramienta está diseñada para ofrecer una vida útil superior en trabajos de corte, desbaste y pulido en metal o piedra. Su cuerpo de diámetro pequeño ofrece una ergonomía excepcional , permitiendo un agarre firme y cómodo que facilita maniobras precisas con el menor esfuerzo. Además, su diseño de engranajes helicoidales proporciona una transmisión de energía más eficiente y silenciosa. Es la herramienta cálida y confiable que te acompaña en cada jornada, garantizando que cada acabado cumpla con los más altos estándares de calidad profesional. Capacidad del disco: 4-1/2\" (115 mm). Protección: Construcción de sellado que evita la entrada de contaminantes al motor. Comodidad: Mango lateral ajustable en dos posiciones para un control total. Seguridad: Interruptor deslizable de fácil acceso y guarda de protección ajustable.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "38c67b66-a1d4-5cff-8d88-4a9bd3567509",
+        "sku": "m0901b",
+        "barcode": "88381729062",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 1350.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "529eee10-47c9-5cb8-b3d7-8cfeb6556e38",
+    "name": "Mirilla de seguridad de cromo",
+    "slug": "mirilla-de-seguridad-de-cromo",
+    "brand": null,
+    "description": "Refuerza la seguridad de tu entrada con nuestra mirilla de alta definición, el accesorio técnico indispensable para mantener el control total sobre quién toca a tu puerta. Fabricada con un lente de cristal de gran ángulo, ofrece una visión panorámica nítida , permitiéndote identificar visitantes con total claridad antes de abrir, brindando esa invaluable sensación de tranquilidad y protección para tu familia. Su cuerpo de acero con un elegante acabado en cromo pulido no solo garantiza una alta resistencia a la corrosión y al paso del tiempo, sino que también aporta un toque profesional y moderno a cualquier puerta de madera o metal. Es de fácil instalación y cuenta con una tapa de privacidad interna que evita miradas no deseadas desde el exterior, combinando funcionalidad técnica con un diseño discreto y sofisticado. Ángulo de visión: Gran angular para una cobertura completa del exterior. Material: Cuerpo metálico robusto con acabado cromado de alta durabilidad. Instalación: Compatible con puertas estándar, ajustable al grosor de la madera. Privacidad: Incluye pestaña interna para bloquear la visibilidad cuando no está en uso.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "993f0609-18cf-5e34-a9ea-dc05a0ad4ec7",
+        "sku": "43674",
+        "barcode": "7501206678565",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 149.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "77f2f6d0-dda8-5b5f-a0f8-27d9cc9e2b2b",
+    "name": "Mortero Tolteca bulto 25kg",
+    "slug": "mortero-tolteca-bulto-25kg1",
+    "brand": null,
+    "description": "Este mortero Tolteca en presentación de bulto de 25 kg es la mezcla lista ideal para trabajos de albañilería como el pegado de blocks, ladrillos, acabados y aplanados de alta calidad. Su fórmula garantiza una excelente trabajabilidad, máxima adherencia y un menor desperdicio en la obra, asegurando estructuras firmes, resistentes y duraderas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "def2820f-e78f-55e7-999e-ad1d2d4e15da"
+    ],
+    "variants": [
+      {
+        "id": "29c0bc10-2fd6-56e5-9274-b4aea37908f3",
+        "sku": "10328",
+        "barcode": null,
+        "attributes": {},
+        "price": 130.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e0e705b9-a16b-5c4a-b0d8-ecb828dc1a4e",
+    "name": "Multiconector polipropileno para tinaco, con válvula",
+    "slug": "multiconector-polipropileno-para-tinaco-con-valvula",
+    "brand": null,
+    "description": "Optimiza la instalación de tu sistema hidráulico con nuestro multiconector de polipropileno de alta densidad. Esta pieza técnica \"todo en uno\" está diseñada para centralizar las conexiones de salida del tinaco, eliminando la necesidad de múltiples uniones y reduciendo drásticamente el riesgo de filtraciones. Su fabricación en polipropileno de grado alimenticio garantiza que el agua se mantenga pura, siendo altamente resistente a la corrosión, al sarro y a la exposición solar (rayos UV). Este modelo incluye una válvula de esfera integrada que permite realizar labores de mantenimiento o limpieza de forma rápida y sencilla, cortando el flujo de agua con un simple giro. Además, cuenta con una salida para jarro de aire y un tapón de drenado, brindándote una solución profesional, hermética y duradera que asegura la presión y calidez del servicio de agua en todo tu hogar. Material: Polipropileno de alta resistencia, libre de óxido y corrosión. Componentes: Incluye válvula de cierre rápido, salida para jarro de aire y conexión de descarga. Instalación: Diseño de rosca suave que asegura un sellado hermético sin herramientas pesadas. Compatibilidad: Entrada estándar compatible con la mayoría de los tinacos del mercado.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "5bf896c3-b120-5ae4-855e-9b71d9304b44",
+        "sku": "48081",
+        "barcode": "7506240674566",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 135.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "42bba2a4-17c1-5f5f-be9f-71d34bd0da61",
+    "name": "Multiconector polipropileno para tinaco, sin válvula",
+    "slug": "multiconector-polipropileno-para-tinaco-sin-valvula",
+    "brand": null,
+    "description": "Asegura la eficiencia de tu instalación hidráulica con nuestro multiconector de polipropileno de alta resistencia. Esta pieza técnica esencial está diseñada para facilitar la conexión de salida de tu tinaco, permitiendo una distribución de agua fluida y organizada. Al estar fabricado en polipropileno de ingeniería , es totalmente inmune a la corrosión y evita la acumulación de sarro, garantizando que la calidad del agua se mantenga intacta a través de los años. Su diseño compacto integra las salidas necesarias para el jarro de aire y el sistema de distribución en una sola pieza sólida, lo que minimiza el número de uniones y, por lo tanto, reduce cualquier posibilidad de goteos o fugas. Es la opción profesional para instalaciones donde ya se cuenta con una llave de paso independiente o se busca una configuración de flujo directo con la máxima durabilidad ante la exposición a la intemperie y rayos UV. Material: Polipropileno de alta densidad, resistente a impactos y agentes químicos. Diseño: Cuerpo monobloque que elimina puntos de fuga innecesarios. Mantenimiento: Superficies lisas que evitan incrustaciones de minerales. Compatibilidad: Rosca estándar de fácil acoplamiento para la mayoría de los depósitos de agua.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "c12248fe-1bf4-51a3-ae70-72799a97e265",
+        "sku": "48070",
+        "barcode": "7506240681182",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "d6b0bed7-44c9-55ba-a300-d4dc79f4e10b",
+    "name": "Multicontacto 16 AWG doméstico 6 entradas, colores varios",
+    "slug": "multicontacto-16-awg-domestico-6-entradas-colores-varios",
+    "brand": null,
+    "description": "Su diseño compacto integra las salidas necesarias para el jarro de aire y el sistema de distribución en una sola pieza sólida, lo que minimiza el número de uniones y, por lo tanto, reduce cualquier posibilidad de goteos o fugas. Es la opción profesional para instalaciones donde ya se cuenta con una llave de paso independiente o se busca una configuración de flujo directo con la máxima durabilidad ante la exposición a la intemperie y rayos UV. Material: Polipropileno de alta densidad, resistente a impactos y agentes químicos. Diseño: Cuerpo monobloque que elimina puntos de fuga innecesarios. Mantenimiento: Superficies lisas que evitan incrustaciones de minerales. Compatibilidad: Rosca estándar de fácil acoplamiento para la mayoría de los depósitos de agua.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "98165feb-3e98-5d87-ad94-a9d2b84eb2c9",
+        "sku": "46021",
+        "barcode": "7506240646099",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 70.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2eb49d58-dbb6-5dc1-9480-5b45e4b28f4b",
+    "name": "Multicontacto tipo bisagra",
+    "slug": "multicontacto-tipo-bisagra",
+    "brand": null,
+    "description": "Lleva la gestión de energía a otro nivel con nuestro multicontacto tipo bisagra, la solución técnica definitiva para esos espacios difíciles detrás de muebles, escritorios o centros de entretenimiento. Su innovador diseño articulado permite girar las tomas de corriente en diferentes ángulos, facilitando la conexión de adaptadores voluminosos sin obstruir los enchufes adyacentes y permitiendo que el cable se adapte a la forma de tu mobiliario. Fabricado con materiales retardantes a la flama y componentes de alta conductividad, este dispositivo ofrece una conexión segura y estable para tus aparatos electrónicos. Es la herramienta profesional que combina la calidez de un hogar ordenado con la flexibilidad necesaria para aprovechar cada rincón, eliminando las tensiones innecesarias en los cables y protegiendo la vida útil de tus conexiones. Movilidad: Cuerpo ajustable tipo bisagra para orientar los enchufes según tu necesidad. Capacidad: Múltiples salidas de corriente con diseño compacto y funcional. Seguridad: Construcción robusta con protección contra sobrecalentamiento. Uso ideal: Conexiones detrás de sofás, escritorios, camas y áreas con espacio limitado.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "f0a0a3a1-b1d2-5d4d-b12e-24017b4bf4d1",
+        "sku": "46801",
+        "barcode": "7501206657409",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 55.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "59d96978-6263-5e9e-ae80-86a41a7ff4d9",
+    "name": "Multicontacto triple aterrizado, tipo 'T' reforzado, Volteck",
+    "slug": "multicontacto-triple-aterrizado-tipo-t-reforzado-volteck",
+    "brand": null,
+    "description": "Lleva la gestión de energía a otro nivel con nuestro multicontacto tipo bisagra, la solución técnica definitiva para esos espacios difíciles detrás de muebles, escritorios o centros de entretenimiento. Su innovador diseño articulado permite girar las tomas de corriente en diferentes ángulos, facilitando la conexión de adaptadores voluminosos sin obstruir los enchufes adyacentes y permitiendo que el cable se adapte a la forma de tu mobiliario. Fabricado con materiales retardantes a la flama y componentes de alta conductividad, este dispositivo ofrece una conexión segura y estable para tus aparatos electrónicos. Es la herramienta profesional que combina la calidez de un hogar ordenado con la flexibilidad necesaria para aprovechar cada rincón, eliminando las tensiones innecesarias en los cables y protegiendo la vida útil de tus conexiones. Movilidad: Cuerpo ajustable tipo bisagra para orientar los enchufes según tu necesidad. Capacidad: Múltiples salidas de corriente con diseño compacto y funcional. Seguridad: Construcción robusta con protección contra sobrecalentamiento. Uso ideal: Conexiones detrás de sofás, escritorios, camas y áreas con espacio limitado.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "33261da1-c9eb-595d-9bff-9aa70a5c1c17",
+        "sku": "46804",
+        "barcode": "7501206657393",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 50.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7131f101-33f6-5826-9bd2-6400759ef3f5",
+    "name": "Multicontacto triple aterrizado, tipo 'Y',reforzado, Volteck",
+    "slug": "multicontacto-triple-aterrizado-tipo-yreforzado-volteck",
+    "brand": null,
+    "description": "Optimiza tus tomas de corriente con el multicontacto tipo \"Y\" de Volteck, diseñado para ofrecer una distribución de energía práctica en espacios reducidos. Su geometría en forma de Y es la solución técnica perfecta para conectar hasta tres dispositivos simultáneamente, evitando que los cables se estorben entre sí y permitiendo un acceso cómodo desde distintos ángulos, lo que lo hace ideal para áreas de trabajo o centros de entretenimiento. Construido con un cuerpo de policarbonato de alto impacto y terminales de aleación de cobre, este adaptador reforzado garantiza una conducción eléctrica eficiente y una gran durabilidad ante el uso constante. Al contar con conexión aterrizada , asegura que tus equipos cuenten con la protección necesaria contra descargas, brindando la confianza y profesionalismo que solo Volteck ofrece para tu hogar o taller. Configuración: Triple salida aterrizada en diseño tipo \"Y\" para mayor accesibilidad. Material: Cuerpo reforzado retardante a la flama de alta seguridad. Diseño: Compacto y ergonómico, ideal para maximizar el uso de un solo contacto de pared. Calidad: Componentes internos diseñados para un ajuste firme que evita falsos contactos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "d082dbd2-8c3b-5a74-9d35-505b52c25440",
+        "sku": "46805",
+        "barcode": "7501206657423",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 50.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "faba5b4a-81f0-5493-890f-ed4efe4f5f64",
+    "name": "Multicontacto triple para extension",
+    "slug": "multicontacto-triple-para-extension",
+    "brand": null,
+    "description": "Aumenta la utilidad de tus extensiones y cables de alimentación con nuestro multicontacto triple, la herramienta técnica ideal para centralizar la conexión de múltiples equipos en un solo punto. Diseñado para acoplarse firmemente al extremo de cualquier extensión estándar, este adaptador convierte una salida sencilla en tres, permitiéndote alimentar herramientas, lámparas o dispositivos electrónicos de forma organizada y segura. Fabricado en vinilo de alta resistencia , este multicontacto destaca por su flexibilidad y durabilidad, soportando el uso rudo tanto en el hogar como en el taller. Su diseño compacto y ligero evita que la conexión se vuelva voluminosa o pesada, mientras que sus componentes internos de cobre aseguran una excelente conductividad, brindándote la calidez de un espacio bien aprovechado con la eficiencia que tus proyectos demandan. Capacidad: 3 entradas de corriente polarizadas (opcional: especificar si es aterrizado). Material: Cuerpo de PVC/Vinilo de alta resistencia, retardante a la flama. Diseño: Formato compacto de fácil transporte y conexión rápida. Uso ideal: Talleres, oficinas, eventos y mantenimiento del hogar donde se requiere ampliar el alcance de una sola toma.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "3d80cfb3-563d-5fe5-ad47-cf8a6874faf7",
+        "sku": "46813",
+        "barcode": "7506240634553",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 19.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "70f12665-d4e1-5a12-a029-440da27ab493",
+    "name": "Multicontacto triple, 2 polos + tierra",
+    "slug": "multicontacto-triple-2-polos-tierra",
+    "brand": null,
+    "description": "Expande tus opciones de energía con nuestro multicontacto triple de diseño compacto, la solución técnica ideal para convertir un solo contacto de pared en tres fuentes de alimentación seguras. Este adaptador cuenta con una configuración de 2 polos y tierra física , lo que garantiza una protección esencial para tus electrodomésticos y dispositivos digitales, desviando cualquier descarga eléctrica para mantener tu equipo siempre protegido. Fabricado con materiales retardantes a la flama y contactos internos de alta conductividad, asegura una conexión firme que evita falsos contactos y sobrecalentamientos. Su diseño ergonómico permite que los cables se distribuyan de forma ordenada, brindándote la calidez de un espacio libre de enredos y la tranquilidad profesional de una instalación eléctrica confiable en cualquier habitación. Configuración: 3 entradas aterrizadas (2P+T) con pines polarizados. Seguridad: Construcción robusta en policarbonato resistente a altos impactos. Capacidad: Diseñado para voltajes domésticos estándar (127V). Usos ideales: Áreas de oficina, centros de entretenimiento, cocinas y talleres ligeros.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "5f4bbef9-fcae-515a-9f6b-fc21af0923ba",
+        "sku": "46814",
+        "barcode": "7506240634560",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 24.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "4111be60-406e-5b2c-a0cb-b18065b245b3",
+    "name": "Multicontacto triple,tipo bisagra,entradas laterales,Volteck",
+    "slug": "multicontacto-tripletipo-bisagraentradas-lateralesvolteck",
+    "brand": null,
+    "description": "Optimiza cada centímetro de tu hogar u oficina con este innovador multicontacto de Volteck. Su diseño único con cuerpo articulado tipo bisagra permite que las entradas giren hasta 180°, adaptándose perfectamente a espacios reducidos o detrás de muebles. Al contar con entradas laterales , evita que los cables se doblen de forma forzada, prolongando la vida útil de tus cargadores y electrodomésticos mientras mantienes un aspecto limpio y organizado. Fabricado en policarbonato retardante a la flama , este adaptador no solo es estético, sino extremadamente seguro. Sus terminales internas de aleación de cobre aseguran una conductividad excelente y un ajuste firme que evita falsos contactos. Es la solución profesional ideal para convertir un contacto sencillo en tres salidas versátiles, brindando la calidez de un espacio libre de enredos con la garantía de durabilidad que solo Volteck ofrece. Capacidad: Convierte 1 contacto en 3 salidas polarizadas. Movilidad: Diseño tipo bisagra ajustable para orientar las conexiones según necesites. Seguridad: Construcción robusta en material autoextinguible. Uso ideal: Conexiones detrás de escritorios, sofás, centros de entretenimiento y áreas con poco espacio de maniobra.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "4c7ba031-0cf6-584a-8842-eb3f554a5e2b",
+        "sku": "46812",
+        "barcode": "7501206657379",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 27.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "d1bf380f-5b5e-51a9-abcd-c5be131ee2a2",
+    "name": "Multicontacto, 2 entradas,con 2 entradas USB, aterrizado",
+    "slug": "multicontacto-2-entradascon-2-entradas-usb-aterrizado",
+    "brand": null,
+    "description": "Moderniza tus espacios con este multicontacto híbrido, diseñado para satisfacer las necesidades tecnológicas actuales. Esta solución técnica te permite mantener conectados dos equipos eléctricos estándar mientras cargas simultáneamente tus dispositivos móviles a través de sus 2 puertos USB integrados , eliminando la necesidad de adaptadores o cubos de carga estorbosos y manteniendo tus superficies despejadas. Fabricado con un cuerpo de policarbonato retardante a la flama , este adaptador garantiza una operación segura y duradera. Su diseño aterrizado protege tus aparatos electrónicos contra descargas, brindando una conexión firme y estable. Es la pieza profesional ideal para escritorios, burós o estaciones de trabajo, combinando la eficiencia de la carga rápida con la calidez de un espacio organizado y funcional. Capacidad: 2 contactos aterrizados (2P+T) y 2 puertos USB para carga de dispositivos. Seguridad: Construcción robusta con materiales autoextinguibles y protección contra sobrecarga. Diseño: Formato compacto que se conecta directamente a la pared sin cables adicionales. Usos ideales: Carga de smartphones, tablets, lámparas de escritorio y equipos de cómputo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "91e85205-5e47-5364-a5dd-031ef6eaf70a",
+        "sku": "46088",
+        "barcode": "7506240621270",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 245.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "36f1685a-d094-5a32-8854-ea24bff78063",
+    "name": "Multimetro para mantenimiento industrial con gancho",
+    "slug": "multimetro-para-mantenimiento-industrial-con-gancho",
+    "brand": null,
+    "description": "Lleva el diagnóstico eléctrico al siguiente nivel con nuestro multímetro de gancho profesional, la herramienta técnica definitiva para el mantenimiento industrial y comercial. Su característica principal es el sensor de pinza , que permite medir la corriente (amperaje) en conductores vivos sin necesidad de interrumpir el circuito o pelar cables, garantizando una operación segura y eficiente en tableros eléctricos, motores y sistemas de climatización. Construido para soportar el uso rudo, este equipo ofrece una alta precisión en la medición de voltaje, resistencia, continuidad y frecuencia , con una pantalla digital de gran visibilidad que facilita la lectura en entornos de baja iluminación. Su diseño ergonómico permite operarlo con una sola mano, brindándote la confianza técnica y la calidez de una herramienta diseñada para proteger tu integridad mientras optimizas el rendimiento de tu maquinaria. Capacidad de Gancho: Medición de corriente alterna (AC) por inducción sin contacto directo. Funciones Avanzadas: Voltaje AC/DC, resistencia, prueba de diodos y continuidad con alerta sonora. Seguridad Industrial: Protección contra sobrecargas y cumplimiento de categorías de seguridad (CAT III/IV según modelo). Extras: Función de retención de datos (Data Hold) y puntas de prueba profesionales de alta resistencia incluidas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "6ec42418-db2c-57b5-a66f-6a5de6d9a790",
+        "sku": "10404",
+        "barcode": "7501206625484",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 1015.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  }
+]

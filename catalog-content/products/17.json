@@ -1,0 +1,1389 @@
+[
+  {
+    "id": "6a7c2fcf-96a9-5312-b43e-321816c5c862",
+    "name": "llana con remaches",
+    "slug": "llana-con-remaches",
+    "brand": null,
+    "description": "Llana con Remaches Máxima durabilidad y resistencia para trabajos pesados. Esta llana cuenta con una hoja de acero firmemente unida mediante remaches de alta resistencia, garantizando una estructura sólida que soporta la presión constante al aplicar morteros o adhesivos en superficies extensas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "9504bbf8-c9ce-5a0e-90eb-770a6006d6e6",
+        "sku": "15406",
+        "barcode": "7501206633762",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 135.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "fcc013f6-4d8f-5216-9811-5f15eb669d98",
+    "name": "Llana con tornillos",
+    "slug": "llana-con-tornillos",
+    "brand": null,
+    "description": "Llana con Tornillos Ideal para trabajos de precisión y mantenimiento sencillo. Esta llana destaca por su sistema de sujeción mediante tornillos, lo que permite una estructura firme y la posibilidad de ajustar o reemplazar componentes, asegurando una aplicación uniforme de recubrimientos con una herramienta de larga vida útil.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "3f88ee2b-59a8-5749-818b-2ca0374cddd7",
+        "sku": "11392",
+        "barcode": "7506240666813",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 77.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "66c0206f-518f-53fa-9c13-200de2e3de4f",
+    "name": "Llave ajustable (perico), pavonado 10' Pretul",
+    "slug": "llave-ajustable-perico-pavonado-10-pretul",
+    "brand": null,
+    "description": "Llave ajustable (perico) de 10\" pavonado - Pretul Versatilidad y resistencia en una sola pieza. Esta llave de 10 pulgadas cuenta con un acabado pavonado que la protege contra la corrosión y el desgaste. Su mandíbula ajustable de precisión es ideal para apretar o aflojar tuercas de distintos tamaños, convirtiéndose en un básico indispensable para cualquier caja de herramientas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "aa347c1e-be58-565f-a870-12282cca0cbe",
+        "sku": "21824",
+        "barcode": "7501206629352",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 165.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5bfb124a-b60c-57bf-b1d1-5a8b0948e2f8",
+    "name": "Llave angular 1/2\" x 1/2\", 1/4 de vuelta",
+    "slug": "llave-angular-1-2-x-1-2-1-4-de-vuelta",
+    "brand": null,
+    "description": "Llave Angular 1/2\" x 1/2\" (1/4 de Vuelta) Control preciso y duradero para tus instalaciones hidráulicas. Esta válvula de control permite abrir o cerrar el paso de agua de forma rápida y sencilla con solo un cuarto de giro. Su diseño compacto y resistente es ideal para conectar lavabos, sanitarios o fregaderos con un acabado profesional y sin fugas",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "1d1163ff-7fd5-5ecc-bfc5-c6ddd14b8fde",
+        "sku": "48286",
+        "barcode": "7506240697749",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "cc5de257-1b64-5ca8-ade7-eabe31692511",
+    "name": "Llave angular de 1/4 de vuelta",
+    "slug": "llave-angular-de-1-4-de-vuelta",
+    "brand": null,
+    "description": "Llave Angular de 1/4 de Vuelta Optimiza tus instalaciones con esta válvula de control de flujo rápido. Su mecanismo de apertura y cierre de un cuarto de giro garantiza una operación suave y sin esfuerzo, ideal para cortes de agua preventivos en lavabos o sanitarios, ofreciendo mayor durabilidad y resistencia al desgaste que las llaves de compresión tradicionales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "a1d87afe-c499-53e1-888d-61766d33c927",
+        "sku": "48028",
+        "barcode": "7506240679066",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 32.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "fb61ddff-6094-5b90-94dd-13e2fe147a41",
+    "name": "Llave combinada 11/16\"",
+    "slug": "llave-combinada-11-161",
+    "brand": null,
+    "description": "La herramienta indispensable para el taller mecánico, la industria o el hogar, diseñada para apretar o aflojar tuercas y tornillos hexagonales de medida estándar. Combina dos cabezas del mismo tamaño: una boca de llave española (abierta) para un acceso rápido y trabajos de baja torsión, y una boca de estrella (estriada) de 12 puntas que abraza firmemente la tuerca para aplicar un torque máximo sin deformar las esquinas de la pieza. Mayor Torque y Precisión: La corona estriada cuenta con un ángulo de inclinación ergonómico que facilita el acceso a espacios reducidos y protege tus manos durante el empuje. Alta Resistencia: Fabricada en acero al cromo vanadio de grueso calibre con tratamiento térmico especial, lo que garantiza una máxima dureza y evita que las puntas se abran bajo presión extrema. Acabado Profesional: Recubierta con un acabado cromado pulido espejo que no solo facilita la limpieza de grasa y aceite, sino que también brinda una protección superior contra el óxido y la corrosión",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "7f9fa3eb-fa6a-5418-bfa6-9a2cf6f1e51c",
+        "sku": "21887",
+        "barcode": null,
+        "attributes": {},
+        "price": 55.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c98e333f-26ec-54c1-a545-c68efa9eb9fc",
+    "name": "Llave combinada milimetrica PRETUL",
+    "slug": "llave-combinada-milimetrica-pretul",
+    "brand": null,
+    "description": "Llave Combinada Milimétrica - Pretul La herramienta versátil que no puede faltar en tu taller. Fabricada en acero resistente con un diseño de doble propósito, ofrece una boca fija y una de corona con medidas milimétricas precisas para un ajuste perfecto en tornillos y tuercas, garantizando durabilidad y un torque eficiente en cada uso.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "3fa48e8e-2e44-5d05-a264-f1cbf989a006",
+        "sku": "21904",
+        "barcode": "7501206648940",
+        "attributes": {
+          "Medida": "10mm",
+          "Presentación": "Pieza"
+        },
+        "price": 29.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "23f7eca4-7075-52db-88c0-5f4d229a3c57",
+        "sku": "21909",
+        "barcode": "7501206648940",
+        "attributes": {
+          "Medida": "15mm",
+          "Presentación": "Pieza"
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "21a169fd-82e8-5c5a-8ddf-25434484e461",
+        "sku": "21972",
+        "barcode": "7501206648940",
+        "attributes": {
+          "Medida": "10mm  X  11mm",
+          "Presentación": "Pieza"
+        },
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "32f02e91-9776-5bd8-a470-c2f92e96e33c",
+    "name": "Llave combinada std PRETUL",
+    "slug": "llave-combinada-std-pretul",
+    "brand": null,
+    "description": "Llave Combinada Estándar (STD) - Pretul Rendimiento y precisión para trabajos mecánicos y de mantenimiento. Fabricada en acero de alta calidad, esta llave combina una boca abierta y una corona con medidas en pulgadas, asegurando un ajuste firme y seguro sobre tornillería estándar para aplicar el torque necesario sin barrer las piezas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "a2ed10cd-15a2-5618-aff3-76cb02e89908",
+        "sku": "21880",
+        "barcode": "7501206645116",
+        "attributes": {
+          "Medida": "1/4\"",
+          "Presentación": "Pieza"
+        },
+        "price": 27.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "af655678-751a-54a8-a430-91cf4f4114ec",
+        "sku": "21881",
+        "barcode": "7501206645116",
+        "attributes": {
+          "Medida": "5/16\"",
+          "Presentación": "Pieza"
+        },
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "ac7948df-e754-5c00-a640-f64318f2a648",
+        "sku": "21882",
+        "barcode": "7501206645116",
+        "attributes": {
+          "Medida": "3/8\"",
+          "Presentación": "Pieza"
+        },
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "ac4c2443-bc17-560b-90fc-ce79ba7a4e8e",
+        "sku": "21883",
+        "barcode": "7501206645116",
+        "attributes": {
+          "Medida": "7/16\"",
+          "Presentación": "Pieza"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "39176234-656d-5de0-8e47-8df1b8a9ff91",
+        "sku": "21884",
+        "barcode": "7501206645116",
+        "attributes": {
+          "Medida": "1/2\"",
+          "Presentación": "Pieza"
+        },
+        "price": 36.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "50f2aaec-eea5-50cb-a300-f9449ee9497b",
+        "sku": "21885",
+        "barcode": "7501206645116",
+        "attributes": {
+          "Medida": "9/16\"",
+          "Presentación": "Pieza"
+        },
+        "price": 42.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "fcc0c521-a138-5903-9700-8a27b0d6bae8",
+        "sku": "21950",
+        "barcode": "7501206645116",
+        "attributes": {
+          "Medida": "5/16\" - 1/4\"",
+          "Presentación": "Pieza"
+        },
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "37e13e81-3315-597a-8a6d-db39a70bdf7a",
+        "sku": "21951",
+        "barcode": "7501206645116",
+        "attributes": {
+          "Medida": "5/16\" - 3/8\"",
+          "Presentación": "Pieza"
+        },
+        "price": 31.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "3d7cf8c3-a52b-5cee-a0d8-70b8a39f9560",
+        "sku": "21952",
+        "barcode": "7501206645116",
+        "attributes": {
+          "Medida": "3/8\" - 7/16\"",
+          "Presentación": "Pieza"
+        },
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "90430285-6298-5dd7-b971-ef84bf39bf51",
+        "sku": "21953",
+        "barcode": "7501206645116",
+        "attributes": {
+          "Medida": "7/16\" - 1/2\"",
+          "Presentación": "Pieza"
+        },
+        "price": 45.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "a9b6c427-9e2c-52d8-bdad-857ad7c4ff1e",
+        "sku": "21954",
+        "barcode": "7501206645116",
+        "attributes": {
+          "Medida": "1/2\" - 9/16\"",
+          "Presentación": "Pieza"
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c5ebb8bf-1a96-597f-aeb5-0f579ef88a6c",
+    "name": "Llave de cruz 14\" Pretul",
+    "slug": "llave-de-cruz-14-pretul",
+    "brand": null,
+    "description": "Llave de Cruz de 14\" - Pretul El accesorio indispensable para tu vehículo. Esta llave de 14 pulgadas está fabricada en acero al carbono de alta resistencia con un acabado galvanizado que evita la corrosión. Sus cuatro bocas de distintas medidas permiten un ajuste preciso para cambiar neumáticos con facilidad, ofreciendo el brazo de palanca ideal para aplicar fuerza sin esfuerzo excesivo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "e06d0b96-064f-5e0e-a863-95cd35a19fe4",
+        "sku": "21800",
+        "barcode": "7501206643624",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 175.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "092f25a0-7903-5277-b108-a4fbf8755315",
+    "name": "Llave de jardín de nariz 1/2\"",
+    "slug": "llave-de-jardin-de-nariz-1-2",
+    "brand": null,
+    "description": "Llave de Jardín de Nariz (1/2\") Resistente y funcional, esta llave es perfecta para exteriores y áreas de lavado. Fabricada con materiales de alta durabilidad para resistir la corrosión, cuenta con una entrada de 1/2\" y una salida diseñada para conectar mangueras de riego o llenar cubetas con un flujo de agua constante y seguro",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "77312115-8884-5000-919d-2238cb6fd686",
+        "sku": "49074",
+        "barcode": "7506240652625",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 65.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0d21db6f-812d-5d08-a0f9-3e612a096b62",
+    "name": "Llave de Laton para Manguera de Jardin",
+    "slug": "llave-de-laton-para-manguera-de-jardin1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "146f834b-84cf-521c-9d00-a626be7d8327",
+        "sku": "10158",
+        "barcode": null,
+        "attributes": {},
+        "price": 75.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a96526e3-cf1d-502e-ba7a-0799fe6259a2",
+    "name": "Llave de plomero",
+    "slug": "llave-de-plomero",
+    "brand": null,
+    "description": "Esta llave para plomero de 12\" ofrece un agarre firme y seguro en tubos y conexiones cilíndricas gracias a sus mordazas dentadas de alta resistencia. Su diseño robusto y brazo largo permiten aplicar el torque necesario con menor esfuerzo, siendo una herramienta indispensable para instalaciones hidráulicas y reparaciones de fontanería.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "65bdc916-0d91-5f65-8bd8-7a36f6297de3",
+        "sku": "12874",
+        "barcode": "7501206640937",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 205.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ed9563ac-3266-5d16-8c51-a86ebed33cb1",
+    "name": "Llave de repuesto para esmeriladora 4-1/2\"",
+    "slug": "llave-de-repuesto-para-esmeriladora-4-1-21",
+    "brand": null,
+    "description": "La solución perfecta para cambiar discos de corte, desbaste o lamas de forma rápida y segura en tu mini esmeriladora. Diseñada con una distancia entre pernos estandarizada, esta llave es compatible con la mayoría de las esmeriladoras de 4-1/2 pulgadas del mercado, convirtiéndose en un accesorio indispensable para cualquier taller o caja de herramientas. Compatibilidad Universal: Funciona de manera excelente con las marcas más populares como Truper, Pretul, Makita, DeWalt, Bosch y Black & Decker. Construcción de Alta Resistencia: Fabricada en acero al carbono troquelado de grueso calibre que resiste la presión y evita que los pernos se doblen al aflojar tuercas muy apretadas. Diseño Seguro: Sus pernos encajan con precisión milimétrica en los orificios de la contratuerca, reduciendo el riesgo de resbalones accidentales que puedan dañar la herramienta o lastimar tus manos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "e5f02066-ce37-5529-b81f-4857b6725ad5",
+        "sku": "103014",
+        "barcode": null,
+        "attributes": {},
+        "price": 65.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6f6ff511-1b19-5453-89a5-03c999c032d9",
+    "name": "Llave individual para lavabo, ABS, maneral hexagonal, Basic",
+    "slug": "llave-individual-para-lavabo-abs-maneral-hexagonal-basic",
+    "brand": null,
+    "description": "Llave individual para lavabo (Maneral Hexagonal) - Basic Funcionalidad y ahorro para tu baño. Fabricada en ABS de alta resistencia para evitar la corrosión y el sarro, esta llave cuenta con un maneral hexagonal de fácil agarre y un acabado cromado que se adapta a cualquier decoración, siendo la solución ideal y económica para una instalación rápida y duradera",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "5e2298a6-0349-504c-b766-d86ea3cbf5f8",
+        "sku": "49309",
+        "barcode": "7506240644422",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 115.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2cc8364f-c8af-5747-ac0e-231482ce85a6",
+    "name": "Llave para broquero de 1/2', Pretul",
+    "slug": "llave-para-broquero-de-1-2-pretul",
+    "brand": null,
+    "description": "Llave para Broquero de 1/2\" - Pretul Asegura tus brocas con total firmeza y seguridad. Esta llave de repuesto está fabricada en acero sólido con un diseño de alta precisión, compatible con mandriles de 1/2 pulgada. Es la pieza indispensable para apretar o aflojar el broquero de tu taladro de forma rápida, evitando deslizamientos durante el trabajo",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "bc355322-a269-5a0c-86f8-40c892f22efc",
+        "sku": "27036",
+        "barcode": "7506240600633",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "deb87673-5231-5330-93ce-3601d5ace3d3",
+    "name": "Llave para tanque de gas",
+    "slug": "llave-para-tanque-de-gas",
+    "brand": null,
+    "description": "Llave para Tanque de Gas Diseñada para un manejo seguro y sin esfuerzo de tus cilindros de gas. Esta llave ofrece el ajuste perfecto para abrir o cerrar válvulas y apretar conexiones de reguladores, evitando fugas y daños en las roscas gracias a su diseño ergonómico que maximiza el torque con el mínimo esfuerzo",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "6e9eb935-fef2-5c4d-b9f7-e1bdc10097eb",
+        "sku": "15490",
+        "barcode": "7501206643488",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 83.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "41c547d2-ee1c-542b-b47f-e20efba08187",
+    "name": "Llave para tubo, Stilson, 12', Pretul",
+    "slug": "llave-para-tubo-stilson-12-pretul1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "9948377b-af4e-5292-aba1-f2b38c183261",
+        "sku": "22012",
+        "barcode": null,
+        "attributes": {},
+        "price": 195.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "664e11a5-3153-587f-b888-7c38f89cc0ee",
+    "name": "Llave stilson 10\" TopForge",
+    "slug": "llave-stilson-10-topforge1",
+    "brand": null,
+    "description": "Esta llave Stilson de 10\" TopForge ofrece un agarre firme y seguro en tubos y conexiones cilíndricas gracias a sus mordazas de acero forjado con dientes endurecidos. Su diseño clásico de alta resistencia cuenta con una tuerca de ajuste suave, siendo la herramienta ideal para trabajos de plomería, mantenimiento y reparaciones generales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "73dd8c25-e486-5e12-9e6d-6bc8f72c712f",
+        "sku": "10443",
+        "barcode": null,
+        "attributes": {},
+        "price": 127.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "68161007-4ad4-5b84-9bb8-fc706ac68a99",
+    "name": "Llave stilson 12\" Surtek",
+    "slug": "llave-stilson-12-surtek1",
+    "brand": null,
+    "description": "Esta llave Stilson de 12\" Surtek ofrece un agarre firme y seguro en tubos y conexiones cilíndricas gracias a sus mordazas de acero forjado con dientes endurecidos. Su diseño clásico de alta resistencia cuenta con una tuerca de ajuste suave, siendo la herramienta ideal para trabajos de plomería, mantenimiento y reparaciones generales",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "f7e16d2a-b113-5b2f-b615-ba1dc094702b",
+        "sku": "10442",
+        "barcode": null,
+        "attributes": {},
+        "price": 295.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "85692a30-2a0b-5fda-ad5c-f7c45189622b",
+    "name": "Llaves tipo Navaja Torx 8pz",
+    "slug": "llaves-tipo-navaja-torx-8pz",
+    "brand": null,
+    "description": "Llaves tipo Navaja Torx (8 piezas) Versatilidad y orden en un diseño compacto. Este juego incluye 8 medidas de llaves Torx integradas en un mango tipo navaja que facilita el almacenamiento y evita la pérdida de piezas. Fabricadas en acero de alta resistencia, son ideales para trabajos de mecánica, electrónica y mantenimiento que requieren precisión en tornillería de seguridad.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "947ed0c3-2006-594a-844d-654abd3c36b8",
+        "sku": "15569",
+        "barcode": "7501206640579",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 120.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b80b6878-7a61-54a9-a48a-f5feb6ba647e",
+    "name": "Lona de polietileno de 110 g/m2 PRETUL",
+    "slug": "lona-de-polietileno-de-110-g-m2-pretul",
+    "brand": null,
+    "description": "Protección ligera y resistente para múltiples usos. Fabricada con tejido de polietileno de alta densidad, esta lona es impermeable y cuenta con refuerzo de cuerda en las orillas para mayor durabilidad. Incluye ojales de aluminio resistentes a la oxidación, lo que la hace perfecta para cubrir mercancía, vehículos o crear sombra temporal en exteriores",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "bbc631c8-5927-507e-8ecd-377cdd765242",
+        "sku": "23731",
+        "barcode": "7502309733397",
+        "attributes": {
+          "Color": "Azul",
+          "Medida": "2 X 3 m"
+        },
+        "price": 120.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "267cb300-992c-5431-9100-6b3e2a3dcf90",
+        "sku": "23733",
+        "barcode": "7502309733397",
+        "attributes": {
+          "Color": "Azul",
+          "Medida": "3 X 4 m"
+        },
+        "price": 210.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "c6405d72-e153-5b85-8b5c-1719a1137da4",
+        "sku": "23734",
+        "barcode": "7502309733397",
+        "attributes": {
+          "Color": "Azul",
+          "Medida": "4 X 5 m"
+        },
+        "price": 345.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f7ff0966-9f25-5f53-ac89-b0e4f2d110c8",
+        "sku": "23735",
+        "barcode": "7502309733397",
+        "attributes": {
+          "Color": "Azul",
+          "Medida": "4 X 6 m"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "2e50308d-9ab3-57ba-b219-5cf064b325af",
+        "sku": "23736",
+        "barcode": "7502309733397",
+        "attributes": {
+          "Color": "Azul",
+          "Medida": "5 X 6 m"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "24cbac7e-12fd-5912-b15d-375c52aaaec5",
+        "sku": "23737",
+        "barcode": "7502309733397",
+        "attributes": {
+          "Color": "Azul",
+          "Medida": "6 X 12 m"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b93e2168-61d0-508e-b822-23ae38ec18cd",
+    "name": "Lona Roja 3m x 3m",
+    "slug": "lona-roja-3m-x-3m1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "a6716ec6-d831-5739-93b8-77c1065f6fcb",
+        "sku": "23764",
+        "barcode": null,
+        "attributes": {},
+        "price": 165.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "d6faada0-e75a-508f-8248-46a0cc6213d6",
+    "name": "Lubricante multiusos en aerosol - Aflojatodo",
+    "slug": "lubricante-multiusos-en-aerosol-aflojatodo",
+    "brand": null,
+    "description": "La solución indispensable para piezas trabadas y oxidadas. Su fórmula de alta penetración desplaza la humedad, detiene chirridos y libera mecanismos atascados por el óxido o la suciedad. Además, deja una capa protectora que previene la corrosión futura, siendo ideal para tornillos, bisagras, herramientas y piezas metálicas en general.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "2a609b41-6030-5e02-8ea2-a8d170a958e3",
+        "sku": "13468",
+        "barcode": "7506240653271",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "110ml"
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "fd650dc9-90d0-524c-b51d-54d06a1cfeac",
+        "sku": "13469",
+        "barcode": "7506240653271",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "235ml"
+        },
+        "price": 59.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6d4fe008-6bf3-5ebe-b356-1374c525124f",
+        "sku": "13471",
+        "barcode": "7506240653271",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "400ml"
+        },
+        "price": 87.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7624ee5b-8910-5e20-9fab-ee4b1ba741d8",
+    "name": "Luminaria tipo plafon 18w",
+    "slug": "luminaria-tipo-plafon-18w1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "859c7cb6-5ceb-5b7e-bf7a-9c48f158dc41",
+        "sku": "47348",
+        "barcode": null,
+        "attributes": {},
+        "price": 160.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a487fc9c-2af0-544f-82df-35d25878bbfa",
+    "name": "Luminaria tipo plafon 6w",
+    "slug": "luminaria-tipo-plafon-6w1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "c9c0ece6-220e-54a2-8270-80268efca99a",
+        "sku": "46711",
+        "barcode": null,
+        "attributes": {},
+        "price": 85.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e056122f-d9b1-558e-b74f-67c4801f6a97",
+    "name": "Luminario LED tipo plafón, luz de día, blanco",
+    "slug": "luminario-led-tipo-plafon-luz-de-dia-blanco",
+    "brand": null,
+    "description": "Dale un aspecto moderno y limpio a tus interiores con este plafón de diseño minimalista. Su tecnología LED ofrece una iluminación potente en tono luz de día (blanco frío), ideal para cocinas, oficinas o baños donde se requiere máxima claridad. Es de fácil instalación, altamente ahorrador y su acabado blanco combina perfectamente con cualquier techo",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "6c657ee8-2604-5c92-a779-780be14e9478",
+        "sku": "46713",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Redondo 12W / 950lm",
+          "Presentación": "Pieza"
+        },
+        "price": 120.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "2fd025a0-ca36-510f-9d9b-e839d98ee2cd",
+        "sku": "46715",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Redondo 18W / 1600lm",
+          "Presentación": "Pieza"
+        },
+        "price": 160.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "69213b1d-59a8-57be-be4b-5377ee92f331",
+        "sku": "46717",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Redondo 24W / 2000lm",
+          "Presentación": "Pieza"
+        },
+        "price": 230.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "dc350bff-08cf-5c3a-8b3b-3774da09ee52",
+        "sku": "47443",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Cuadrado 12w / 1000lm",
+          "Presentación": "Pieza"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "ed68f591-67a7-54cc-af2c-ce207b8cf3ac",
+        "sku": "47444",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Cuadrado 18W / 1600lm",
+          "Presentación": "Pieza"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "110e737b-6ea8-5a47-839c-79ee5af69b35",
+        "sku": "47445",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Cuadrado 24W / 2000lm",
+          "Presentación": "Pieza"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "93483b07-582f-5305-a986-70512c4f39cf",
+    "name": "Luminario lineal delgado de LED",
+    "slug": "luminario-lineal-delgado-de-led",
+    "brand": null,
+    "description": "Optimiza el espacio con un diseño ultra delgado y elegante. Este luminario proporciona una luz uniforme y sin sombras, perfecta para instalar bajo gabinetes, en pasillos o áreas de trabajo que requieren una iluminación discreta pero potente. Es de fácil montaje y ofrece un ahorro energético superior con una estética contemporánea.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "99e149c9-5eff-5b7e-9842-b3313bbb9865",
+        "sku": "48390",
+        "barcode": null,
+        "attributes": {
+          "Medida": "18w / 1,800lm",
+          "Presentación": "Pieza"
+        },
+        "price": 180.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "07df8bc5-dc2f-58e7-a1a7-bbe1077d2fa6",
+        "sku": "48391",
+        "barcode": null,
+        "attributes": {
+          "Medida": "36w / 3,600lm",
+          "Presentación": "Pieza"
+        },
+        "price": 290.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "402bc966-66d1-52d8-b04e-2823a9241cab",
+    "name": "Lámpara de LED tipo barra 8 W luz de día, blíster, Volteck",
+    "slug": "lampara-de-led-tipo-barra-8-w-luz-de-dia-blister-volteck",
+    "brand": null,
+    "description": "Ilumina tus espacios con eficiencia y estilo con esta Lámpara de LED tipo Barra Volteck de 8 W . Su diseño lineal y delgado la hace ideal para instalarse bajo gabinetes de cocina, clósets, escritorios o estantes, proporcionando una iluminación clara y directa sin ocupar espacio. Características principales: Luz de Día (Fría): Crea ambientes dinámicos y bien iluminados, perfectos para áreas de trabajo o lectura donde se requiere máxima visibilidad. Tecnología LED de 8 W: Ofrece un alto brillo con un consumo energético mínimo, ayudándote a ahorrar en tu recibo de luz. Diseño Tipo Barra: Estructura ligera y fácil de montar que se adapta a cualquier superficie plana. Presentación en Blíster: Empaque que asegura la integridad del producto y facilita su exhibición.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "da6d0dc5-fec6-5a87-86f3-df1e1bbc25d6",
+        "sku": "46039",
+        "barcode": "7506240666202",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 44.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "d3c1aaa6-12cb-5e4e-95bd-22d97b778758",
+    "name": "Líquido destapacaños de 946 ml",
+    "slug": "liquido-destapacanos-de-946-ml",
+    "brand": null,
+    "description": "Líquido Destapacaños (946 ml) Elimina obstrucciones difíciles de forma rápida y efectiva. Su potente fórmula química disuelve grasa, residuos orgánicos y cabello en tuberías y drenajes, garantizando el flujo libre de agua sin dañar tus instalaciones en una práctica presentación de casi un litro.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "6aea2ac0-cce9-54c5-8b41-db820a1565c3",
+        "sku": "56030",
+        "barcode": "7506240692164",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 109.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "97694f00-939c-53cc-885b-85a2cddb1114",
+    "name": "Machete 18\" estandar",
+    "slug": "machete-18-estandar",
+    "brand": null,
+    "description": "Una herramienta robusta y equilibrada para el trabajo rudo en el campo o jardín. Su hoja de 18 pulgadas, fabricada en acero de alta calidad, ofrece un corte preciso y potente para deshierbar, podar o limpiar terrenos, garantizando resistencia al impacto y una larga vida útil del filo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "196540a2-a733-59fe-8418-bb0c32369df9",
+        "sku": "15865",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 97.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "d179c709-0efd-52d2-8a75-195ab956bc54",
+    "name": "Machete Gavilan 20\" Natural",
+    "slug": "machete-gavilan-20-natural1",
+    "brand": null,
+    "description": "La herramienta de corte agrícola definitiva, reconocida mundialmente por su calidad y resistencia superior en el trabajo de campo. Fabricado por Incolma con acero al carbono de la más alta calidad, este machete de 20 pulgadas (50 cm) ofrece el equilibrio perfecto entre peso, flexibilidad y potencia de corte, siendo ideal para jornadas intensas de desmonte y cosecha. Acero Natural Tratado: Su hoja de acero natural cuenta con un tratamiento térmico especial que garantiza un filo duradero, facilitando un reafilado rápido directamente en el campo. Flexibilidad Inigualable: Diseñado estructuralmente para absorber los impactos contra maderas duras sin quebrarse ni doblarse, garantizando la seguridad del operario. Mango Ergonómico: Ensamblado con cachas de polímero de alta resistencia y remaches de aluminio, ofreciendo un agarre firme, cómodo y altamente resistente a la humedad y los golpes. Aplicaciones: Perfecto para el corte de maleza pesada, caña de azúcar, ramas y la apertura de senderos en terrenos agrícolas o selváticos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "d68f5309-f60e-516d-9506-f88c551d21c9",
+        "sku": "10426",
+        "barcode": null,
+        "attributes": {},
+        "price": 78.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "cc52ace9-e76e-571d-8bbb-c2fe935e875c",
+    "name": "Machete Gavilan 20\" Pulido",
+    "slug": "machete-gavilan-20-pulido1",
+    "brand": null,
+    "description": "La herramienta agrícola de corte definitivo, que combina la legendaria resistencia de Incolma con un acabado pulido espejo de alta calidad. Su hoja de 20 pulgadas (50 cm) está diseñada para reducir la fricción al cortar, lo que permite atravesar maleza, caña y ramas gruesas de forma más fluida, limpia y con menor fatiga para el usuario. Acabado Pulido Espejo: Su superficie lisa evita que la savia y los residuos de las plantas se adhieran a la hoja, facilitando enormemente la limpieza y ofreciendo una mayor resistencia a la oxidación . Flexibilidad Certificada: Sometido a un tratamiento térmico óptimo que le permite doblarse ante impactos severos sin quebrarse, regresando siempre a su forma original . Mango Ergonómico de Polímero: Equipado con cachas de alta resistencia unidas por remaches de seguridad, ofreciendo un agarre firme y cómodo incluso bajo condiciones de sudor o lluvia Filo Máximo: Listo para usarse desde el primer momento, manteniendo su capacidad de corte por largas jornadas de trabajo .",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "8818dae1-ae7f-5ad8-9365-d85acc58e14c",
+        "sku": "10428",
+        "barcode": null,
+        "attributes": {},
+        "price": 82.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "1b96e71e-fa6c-5621-b0b9-a5fa09967168",
+    "name": "Machete Gavilan 22\" Natural",
+    "slug": "machete-gavilan-22-natural1",
+    "brand": null,
+    "description": "La herramienta agrícola por excelencia, diseñada con una longitud extendida de 22 pulgadas (55 cm) que maximiza el radio de corte y la fuerza de impacto por cada golpe. Fabricado con acero al carbono de grado industrial, este machete es la opción preferida por los profesionales del campo para limpiar terrenos densos y realizar cortes pesados con menor esfuerzo físico. Mayor Alcance: Sus dos pulgadas adicionales respecto al modelo estándar permiten avanzar más rápido en el desmonte de maleza alta y protegen mejor al usuario al mantenerlo más alejado de espinas o ramas. Hoja de Acero Templado: Sometida a un tratamiento térmico estricto que le otorga una flexibilidad superior, evitando fracturas al impactar contra maderas duras o troncos gruesos. Filo de Larga Duración: Mantiene su capacidad de corte por más tiempo y permite un reafilado sencillo en el lugar de trabajo con una lima o piedra de afilar. Cachas de Alta Resistencia: Mango ergonómico inyectado directamente sobre la hoja y asegurado con remaches de acero, garantizando que no se afloje ni se rompa ante el uso rudo diario.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "4f17e9f3-e6b0-58d0-8a63-f2e9b96f3e80",
+        "sku": "10427",
+        "barcode": null,
+        "attributes": {},
+        "price": 78.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "eede4f1b-d24a-5f11-835b-32cdb7cfc3bb",
+    "name": "Machete Gavilan 22\" Pulido",
+    "slug": "machete-gavilan-22-pulido1",
+    "brand": null,
+    "description": "La herramienta de corte agrícola definitiva que combina un alcance extendido de 22 pulgadas (55 cm) con un acabado pulido espejo de alta calidad . Este tratamiento en la hoja reduce drásticamente la fricción al impactar, lo que permite deslizar el corte de forma más fluida a través de maleza densa, caña de azúcar y ramas, disminuyendo el esfuerzo físico del operario Acabado Espejo Antiadherente: Su superficie ultra lisa evita que la savia, resina y residuos vegetales se peguen a la hoja, facilitando la limpieza y otorgando una capa extra de protección contra el óxido Flexibilidad y Seguridad: Fabricado con acero al carbono templado que absorbe los impactos contra maderas duras sin agrietarse ni curvarse, garantizando una larga vida útil en condiciones extremas Mango Confortable de Alta Resistencia: Equipado con cachas de polímero ergonómico firmemente remachadas, diseñadas para ofrecer un control total y un agarre seguro que evita deslizamientos por sudor Rendimiento en Campo: Maximiza el radio de golpeo gracias a su longitud, permitiendo limpiar terrenos grandes en menor tiempo y manteniendo al usuario a una distancia segura de espinas",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "2dd5eaa3-af42-579d-90d3-6138de077641",
+        "sku": "10429",
+        "barcode": null,
+        "attributes": {},
+        "price": 82.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "71bcc007-a9b2-567c-9d0f-3053620f1d7f",
+    "name": "Machuelo semiconico cuerda gruesa",
+    "slug": "machuelo-semiconico-cuerda-gruesa",
+    "brand": null,
+    "description": "La herramienta ideal para crear o reparar roscas internas con precisión. Su diseño semicónico facilita el inicio del roscado al centrarse suavemente en el barreno, mientras que su paso de cuerda gruesa asegura una sujeción firme y resistente en aplicaciones de mecánica y mantenimiento industrial.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "b2ae9bd7-fe87-5533-b1dc-17d8abdd2520",
+        "sku": "11407",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "5/16 x 18"
+        },
+        "price": 99.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "180c521b-d8d6-5dac-a8fe-c7da21f2b092",
+        "sku": "11413",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\" x 13"
+        },
+        "price": 195.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6f258f4e-2bb5-5bc4-8a8b-5c12d7a50bfc",
+        "sku": "11415",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/8\" x 40"
+        },
+        "price": 60.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a6ed3aed-ea64-5b9d-9139-47eb7fa6d38b",
+    "name": "Maleta flexible portaherramientas 14\"",
+    "slug": "maleta-flexible-portaherramientas-14",
+    "brand": null,
+    "description": "La solución ideal para transportar tus herramientas con comodidad y orden. Fabricada en tela de alta resistencia al desgaste, esta maleta de 14 pulgadas cuenta con múltiples compartimentos para organizar piezas pequeñas y un amplio espacio central para herramientas manuales. Su diseño ligero y asas reforzadas la convierten en el accesorio perfecto para técnicos y entusiastas del bricolaje que necesitan movilidad.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "516b17b2-8641-5bcf-9031-4ad6bebf5de6",
+        "sku": "27216",
+        "barcode": "7506240617457",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 240.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5faea14d-bc32-5eee-92e2-21a3dbfd523b",
+    "name": "Malla mosquitera de fibra de vidrio 30mts",
+    "slug": "malla-mosquitera-de-fibra-de-vidrio-30mts",
+    "brand": null,
+    "description": "Protege tus espacios de insectos sin sacrificar la ventilación ni la vista. Fabricada con fibra de vidrio de alta calidad, esta malla es flexible, resistente a la corrosión y no se deforma con el sol. Su presentación en rollo de 30 metros es ideal para proyectos grandes o para contratistas, permitiendo cortes a la medida exacta de ventanas y puertas con un acabado discreto y duradero.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "da5f2d05-e3b9-518a-8e59-18363d938ad4",
+        "sku": "44949",
+        "barcode": "7506240638612",
+        "attributes": {
+          "Medida": "Altura de 60cm"
+        },
+        "price": 17.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "2f56f29a-767b-5dbe-a0bb-297f303a14cc",
+        "sku": "44982",
+        "barcode": "7506240638612",
+        "attributes": {
+          "Medida": "Altura de 120cm"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "3c268d63-0e4f-55b5-8583-fde8069e3807",
+        "sku": "44983",
+        "barcode": "7506240638612",
+        "attributes": {
+          "Medida": "Altura de 150cm"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "67919d76-2321-50e2-829c-8536a6858039",
+    "name": "Maneral de 4 para rodillo",
+    "slug": "maneral-de-4-para-rodillo1",
+    "brand": null,
+    "description": "Control en espacios reducidos: Tamaño compacto de 4 pulgadas diseñado para albergar mini rodillos, ideal para pintar con precisión marcos, esquinas, molduras, muebles y áreas de difícil acceso. Giro suave y continuo: Eje de acero galvanizado que permite una rotación uniforme del rodillo, distribuyendo la pintura de manera homogénea y evitando salpicaduras o atascos. Mango ergonómico: Estructura plástica moldeada que ofrece un agarre cómodo y firme, reduciendo la fatiga en las manos durante jornadas de trabajo prolongadas. Compatibilidad con extensiones: Cuenta con una base hueca roscada en el mango que permite acoplar extensiones o palos de escoba estándar para alcanzar zonas altas o techos sin esfuerzo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "371a6d49-ff5c-5b3d-97f3-aa1f4fc46919"
+    ],
+    "variants": [
+      {
+        "id": "9a1f6d4d-0627-57c7-82f0-7905e2d2c00c",
+        "sku": "10742",
+        "barcode": null,
+        "attributes": {},
+        "price": 27.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "4c0e82b2-43c7-5c54-b0a3-1437166398fe",
+    "name": "Maneral de 9 con jaula para rodillo",
+    "slug": "maneral-de-9-con-jaula-para-rodillo1",
+    "brand": null,
+    "description": "Soporte profesional: Sistema de jaula (armazón de costillas metálicas) que sujeta con firmeza el rodillo desde el interior, evitando que la felpa se resbale, se doble o se rompa durante el uso. Giro ultra suave: Rodamientos internos de alta calidad que garantizan una rotación fluida y constante, permitiendo una aplicación de pintura uniforme y sin esfuerzo sobre cualquier muro. Estructura de alta resistencia: Varilla de acero reforzado que soporta la presión constante del arrastre en trabajos pesados, resistiendo la flexión y la corrosión por solventes. Mango ergonómico adaptable: Puño antideslizante moldeado para un agarre cómodo que reduce la fatiga; incluye entrada roscada en la base para acoplar cualquier extensión o cabo de escoba estándar para alcanzar techos y zonas altas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "371a6d49-ff5c-5b3d-97f3-aa1f4fc46919"
+    ],
+    "variants": [
+      {
+        "id": "f0a05b12-f406-575f-acbd-804985a4402a",
+        "sku": "19225",
+        "barcode": null,
+        "attributes": {},
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "1d761da3-fdc8-59d3-bb7a-4fdf0d32d331",
+    "name": "Maneral de repuesto",
+    "slug": "maneral-de-repuesto1",
+    "brand": null,
+    "description": "Restauración inmediata: La solución perfecta para reemplazar manerales rotos, oxidados o desgastados, devolviéndole la funcionalidad y estética a tus llaves sin cambiar toda la instalación. Gran durabilidad: Fabricado con materiales de alta resistencia (metal cromado o plástico de ingeniería) que soportan el uso diario constante y la humedad del baño o cocina. Agarre cómodo y suave: Diseño ergonómico que facilita la apertura y cierre del paso de agua de manera suave, precisa y sin esfuerzo. Fácil instalación: Sistema de montaje estándar que se acopla rápidamente a los cartuchos o valvuletas más comunes del mercado.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "8f75b3dd-2fd4-59a4-8a74-581778ec6eab",
+        "sku": "48535",
+        "barcode": null,
+        "attributes": {},
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  }
+]

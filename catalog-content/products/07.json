@@ -1,0 +1,1626 @@
+[
+  {
+    "id": "aea47c6d-9c44-5947-a417-5536b88403d4",
+    "name": "Cinta delimitadora 'Peligro', 304.8 m",
+    "slug": "cinta-delimitadora-peligro-304-8-m",
+    "brand": null,
+    "description": "Cinta de señalización fabricada en polietileno de alta resistencia con 304.8 metros de longitud, diseñada para restringir el paso y advertir sobre zonas de riesgo o áreas de construcción. Su color amarillo brillante con leyenda en negro garantiza una alta visibilidad a larga distancia, incluso en condiciones de poca luz. Es resistente a la intemperie, la humedad y el estiramiento, siendo la herramienta indispensable para garantizar la seguridad perimetral en obras, excavaciones o eventos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "047c22dc-aa02-5446-a092-04a5ee5a37a0",
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "c6b5e9fe-3d19-54ca-8e3d-c86d34f73d60",
+        "sku": "12585",
+        "barcode": "7501206673911",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 155.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "aa919195-5815-551d-b32d-6ed2c8378fc4",
+    "name": "Cinta delimitadora 'Prohibido', 304.8 m",
+    "slug": "cinta-delimitadora-prohibido-304-8-m",
+    "brand": null,
+    "description": "Cinta de advertencia fabricada en polietileno de alta densidad, diseñada para bloquear accesos y delimitar áreas restringidas o de alta peligrosidad. Su color rojo intenso con leyenda en negro ofrece un contraste de alta visibilidad que comunica una prohibición inmediata y clara. Es resistente a la exposición solar, vientos fuertes y humedad, lo que la hace ideal para el control de perímetros en obras, zonas de accidentes o áreas de mantenimiento industrial.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "047c22dc-aa02-5446-a092-04a5ee5a37a0"
+    ],
+    "variants": [
+      {
+        "id": "4646f3e5-47bc-5756-b3d3-b0f614381a61",
+        "sku": "12579",
+        "barcode": "7501206650424",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 179.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a5624845-a6e9-5ea6-951a-fee3060bb243",
+    "name": "Cinta delimitadora, amarilla / negro,33m",
+    "slug": "cinta-delimitadora-amarilla-negro33m",
+    "brand": null,
+    "description": "Cinta de señalización fabricada en PVC de alta resistencia con adhesivo de gran sujeción, diseñada para marcar áreas de precaución, pasillos, escalones o zonas de riesgo en pisos y paredes. Su diseño de franjas diagonales en amarillo y negro garantiza una alta visibilidad inmediata para prevenir accidentes. Es resistente al tránsito peatonal, al desgaste y a la humedad, lo que la hace ideal para uso en almacenes, talleres, plantas industriales y áreas comerciales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "cb6bd59c-f8dc-505e-b487-0c4587d04490",
+        "sku": "12597",
+        "barcode": "7501206655832",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 89.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3b305f3a-6f4d-508c-9b51-0bde676bb351",
+    "name": "Cinta doble cara de 19 mm",
+    "slug": "cinta-doble-cara-de-19-mm-x-1-5-m1",
+    "brand": null,
+    "description": "Cinta con adhesivo por ambos lados fabricada en espuma de polietileno, ideal para montajes ligeros en interiores sobre superficies lisas como metal, madera y plástico. Su ancho de 19 mm ofrece una superficie de contacto segura para fijar adornos, manualidades o accesorios de oficina sin necesidad de clavos ni herramientas. Es fácil de aplicar y proporciona una unión limpia y rápida para proyectos domésticos y escolares.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "96b3f85f-5f24-5df5-8ee7-5dde4237a03f",
+        "sku": "20004",
+        "barcode": "7506240657385",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1.5m"
+        },
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "5f83ad3e-4e5e-570b-a72e-c5dbc87c00da",
+        "sku": "20005",
+        "barcode": "7506240657385",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "5m"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b5951584-4751-5f84-8a10-6496d884bf83",
+    "name": "Cinta doble cara de 19 mm x 1.5 m",
+    "slug": "cinta-doble-cara-de-19-mm-x-1-5-m2",
+    "brand": null,
+    "description": "Esta cinta de doble cara de 19 mm de ancho y 1.5 metros de largo es la solución ideal para fijar y montar objetos de forma rápida y limpia sin necesidad de perforar superficies. Su adhesivo de alta adherencia por ambos lados garantiza una unión firme y duradera en una gran variedad de materiales lisos, siendo perfecta para manualidades, decoración y reparaciones rápidas en el hogar o la oficina",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "630c2e0b-01b3-58df-a9f9-1ab102ffce6f",
+        "sku": "11724",
+        "barcode": null,
+        "attributes": {},
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "524ca104-d629-56c7-9f0b-86addfbc2e39",
+    "name": "Cinta masking azul 1\"",
+    "slug": "cinta-masking-azul-1",
+    "brand": null,
+    "description": "Líneas de pintura perfectas: Diseñada especialmente para trabajos de pintura residencial y automotriz, evitando que la pintura se filtre y logrando bordes limpios y profesionales. Remoción limpia sin residuos: Adhesivo de adherencia media que se puede despegar con total facilidad hasta 14 días después de su aplicación sin dejar rastros pegajosos ni levantar la pintura base. Resistencia a los rayos UV: Soporta la exposición directa al sol sin cristalizarse ni adherirse de más al muro, lo que la hace ideal tanto para proyectos interiores como exteriores. Gran versatilidad: El ancho de 1 pulgada (24 mm) es el tamaño estándar y más práctico para proteger marcos de ventanas, zoclos, molduras, apagadores y esquinas de las paredes. Fácil de cortar: Se corta con las manos de forma rápida y limpia, agilizando el proceso de preparación antes de comenzar a pintar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "371a6d49-ff5c-5b3d-97f3-aa1f4fc46919"
+    ],
+    "variants": [
+      {
+        "id": "89632756-46f7-5ebe-96ee-d5cb2be3e705",
+        "sku": "12621",
+        "barcode": "7501206693315",
+        "attributes": {
+          "Medida": "3/4\"",
+          "Marca": "TRUPER"
+        },
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "afd560c1-75e4-51f6-9994-1b0ad330abc6",
+        "sku": "CAZ75",
+        "barcode": "7501206693315",
+        "attributes": {
+          "Medida": "3/4\"",
+          "Marca": "BYP"
+        },
+        "price": 55.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "bf69d9c5-fc1c-5f8c-b46e-419a2e13f12e",
+        "sku": "12622",
+        "barcode": "7501206693315",
+        "attributes": {
+          "Medida": "1\"",
+          "Marca": "TRUPER"
+        },
+        "price": 77.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "b5700675-ed26-5e00-ade2-b6b1c6251937",
+        "sku": "CAZ00",
+        "barcode": "7501206693315",
+        "attributes": {
+          "Medida": "1\"",
+          "Marca": "BYP"
+        },
+        "price": 73.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e20bc11d-f702-501e-a763-5d50c3ee6470",
+    "name": "Cinta masking TRUPER",
+    "slug": "cinta-masking-truper",
+    "brand": null,
+    "description": "Cinta de papel crepé con adhesivo de caucho natural de alta adhesión, diseñada para sujetar, sellar y realizar trabajos de pintura que no requieren precisión extrema. Su estructura flexible permite una fácil aplicación en superficies curvas y se corta manualmente sin dificultad. Es resistente a la humedad y no deja residuos pegajosos si se retira en un periodo corto, lo que la hace ideal para etiquetado, embalaje ligero y protección de áreas en proyectos de mantenimiento y hogar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "d6fa2314-a125-5c12-802e-91f1229f002f",
+        "sku": "12589",
+        "barcode": "7501206679203",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 22.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f4fb4f21-aa75-5bed-bb02-61d507715962",
+        "sku": "12590",
+        "barcode": "7501206679203",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 32.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "7d7a4c98-c546-5f1e-8c89-8ae6e58760ee",
+        "sku": "12591",
+        "barcode": "7501206679203",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\""
+        },
+        "price": 42.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "91f81a43-9f8e-54bb-a4cb-022b00909601",
+        "sku": "12592",
+        "barcode": "7501206679203",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/2\""
+        },
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "0b9c71d1-f443-5b23-992a-212900e2bfbf",
+        "sku": "12593",
+        "barcode": "7501206679203",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": 83.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "309c708b-d5d0-5407-8df5-f869f2eba58a",
+    "name": "Cinta masking TUK",
+    "slug": "cinta-masking-tuk",
+    "brand": null,
+    "description": "Cinta de papel crepé con adhesivo de caucho natural de alta adhesión, diseñada para sujetar, sellar y realizar trabajos de pintura que no requieren precisión extrema. Su estructura flexible permite una fácil aplicación en superficies curvas y se corta manualmente sin dificultad. Es resistente a la humedad y no deja residuos pegajosos si se retira en un periodo corto, lo que la hace ideal para etiquetado, embalaje ligero y protección de áreas en proyectos de mantenimiento y hogar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "c906580a-7768-5a02-b972-8012efb85e1c",
+        "sku": "10178",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": 67.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "ade39691-ab1b-5ba8-88dd-eb86a6e56b19",
+        "sku": "10250",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 18.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "a234d71e-7f55-51e3-a782-1061d0fcabff",
+        "sku": "10251",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 25.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "04384a25-f49f-5c03-81f9-9029c34b6bad",
+        "sku": "10252",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\""
+        },
+        "price": 36.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f26f29c9-cb04-5183-a8ff-9975ea3fa6d8",
+        "sku": "10253",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/2\""
+        },
+        "price": 42.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "15cf82e5-a67f-5e59-b785-21a1430620b5",
+    "name": "Cinta para ducto",
+    "slug": "cinta-para-ducto",
+    "brand": null,
+    "description": "Cinta reforzada con malla de algodón y adhesivo de alta adherencia, diseñada para reparaciones rápidas, sellado de ductos y sujeción de objetos pesados. Su respaldo de polietileno la hace 100% impermeable y resistente a la tensión, permitiendo un uso eficiente en interiores y exteriores. Es fácil de cortar manualmente y se adhiere con firmeza a superficies de metal, plástico, concreto y madera, siendo una herramienta indispensable para el mantenimiento general y el taller.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "5b33c89c-8f70-53da-923a-251cc5a7831d",
+        "sku": "20528",
+        "barcode": "7506240612803",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "10m"
+        },
+        "price": 33.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "266fbe0c-c3d9-5528-90f1-44630471bcba",
+        "sku": "20529",
+        "barcode": "7506240612803",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "30m"
+        },
+        "price": 87.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "cd210f63-536a-5f50-99e4-29a812d273fb",
+        "sku": "20530",
+        "barcode": "7506240612803",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "50m"
+        },
+        "price": 135.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "876cfdad-5b36-5749-97bc-9b64320b9690",
+    "name": "Cinta sella roscas 1/2\" X 7 m de largo, industrial",
+    "slug": "cinta-sella-roscas-1-2-x-7-m-de-largo-industrial",
+    "brand": null,
+    "description": "Cinta de PTFE (teflón) de alta densidad diseñada para garantizar sellados herméticos en conexiones roscadas de metal o plástico. Su grado industrial ofrece una mayor resistencia a la presión, químicos y variaciones de temperatura, evitando fugas de agua, aire o gas de forma permanente. Es fácil de aplicar, no se endurece y permite un ensamble suave y preciso en instalaciones hidráulicas y neumáticas exigentes.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "76bec1d5-c770-5a14-bd18-e784f44b99a6",
+        "sku": "12515",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 18.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8ff4a251-afc1-5f0a-b5bb-7ab10a33bd26",
+    "name": "Cinta sella roscas de 1/2\" (13mm)",
+    "slug": "cinta-sella-roscas-de-1-2-13mm",
+    "brand": null,
+    "description": "Esta cinta sella roscas de 1/2\" (13 mm) es ideal para asegurar un sellado hermético y prevenir fugas de agua o gas en conexiones metálicas y plásticas. Su composición de teflón de alta calidad permite una aplicación suave y flexible alrededor de las cuerdas, garantizando uniones seguras y de nivel profesional en cualquier trabajo de plomería doméstico o comercial",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c",
+      "b69c05c0-c82f-56be-afc3-8319e9412111",
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "7178bda6-f676-59cd-8eca-e4e38a3786c5",
+        "sku": "12520",
+        "barcode": "7501206641675",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 8.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "cab9aa7c-8423-5641-9088-850f920cdfa1",
+    "name": "Clavija de hule individual",
+    "slug": "clavija-de-hule-individual1",
+    "brand": null,
+    "description": "Máxima resistencia: Cuerpo de hule flexible que amortigua golpes, caídas y evita fracturas. Seguridad garantizada: Material aislante que reduce el riesgo de descargas eléctricas y cortocircuitos. Fácil instalación: Bornes internos de tornillo que aseguran una sujeción firme del cableado. Uso rudo: Ideal para extensiones, herramientas eléctricas, talleres y uso doméstico exigente.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "c15c294c-5407-5289-b353-2958515d0385",
+        "sku": "10243",
+        "barcode": null,
+        "attributes": {},
+        "price": 12.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b380311a-41d9-5190-a627-e5ebc444f1ff",
+    "name": "Clavija de hule, bolsa con 2 pzas, Volteck",
+    "slug": "clavija-de-hule-bolsa-con-2-pzas-volteck1",
+    "brand": null,
+    "description": "Máxima resistencia: Cuerpo fabricado en hule flexible por Volteck que amortigua caídas, impactos y evita fracturas por uso rudo. Seguridad dieléctrica: Material altamente aislante que reduce el riesgo de descargas eléctricas, corto circuitos y accidentes. Instalación firme: Cuenta con abrazadera metálica de seguridad y bornes internos de tornillo para sujetar el cable fuertemente. Excelente valor: Presentación conveniente en bolsa de 2 unidades, ideal para renovar extensiones, herramientas o electrodomésticos en talleres y el hogar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "f0f5efbb-299e-5639-b6b5-fd745b12eae3",
+        "sku": "46122",
+        "barcode": null,
+        "attributes": {},
+        "price": 24.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "55337e77-1cef-5a6f-99b2-89d19d9b8ac6",
+    "name": "Clavija electrica",
+    "slug": "clavija-electrica",
+    "brand": null,
+    "description": "Conector eléctrico de alta resistencia fabricado en PVC o nailon resistente a impactos, diseñado para sustituir clavijas dañadas en herramientas y extensiones de uso rudo. Disponible en modelos de 2 polos (sin tierra) o 3 polos (con tierra), cuenta con terminales de aleación de cobre que garantizan una conducción eléctrica óptima y segura. Su estructura reforzada incluye una abrazadera de sujeción para el cable, evitando desprendimientos y asegurando un desempeño confiable en talleres, industrias o el hogar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "08c4284b-ead7-5a2a-8ba9-99d53f196096",
+        "sku": "46122",
+        "barcode": "7501206658680",
+        "attributes": {
+          "Presentación": "Plastica",
+          "Medida": "Sin tierra"
+        },
+        "price": 24.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "4cc43eb8-7b01-546a-bdd6-342fd665b6c0",
+        "sku": "46205",
+        "barcode": "7501206658680",
+        "attributes": {
+          "Presentación": "Plastica",
+          "Medida": "Dos polos + tierra"
+        },
+        "price": 19.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "8b48ebc1-304c-5a39-bdf7-711e3298cf97",
+        "sku": "46201",
+        "barcode": "7501206658680",
+        "attributes": {
+          "Presentación": "Reforzada",
+          "Medida": "Sin tierra"
+        },
+        "price": 18.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "8f317811-9436-5ef6-bfab-ba039958b4a6",
+        "sku": "46207",
+        "barcode": "7501206658680",
+        "attributes": {
+          "Presentación": "Reforzada",
+          "Medida": "Dos polos + tierra"
+        },
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "4e499b58-c38b-50ef-aaa7-470296fd1add",
+        "sku": "46200",
+        "barcode": "7501206658680",
+        "attributes": {
+          "Presentación": "industrial",
+          "Medida": "Sin tierra"
+        },
+        "price": 18.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "26dc31d1-e658-5466-8774-e9f6089c766e",
+        "sku": "46202",
+        "barcode": "7501206658680",
+        "attributes": {
+          "Presentación": "industrial",
+          "Medida": "Dos polos + tierra"
+        },
+        "price": 19.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b5090b6e-5ec4-54b6-9e22-fc5defd2f63b",
+    "name": "Clavija sin tierra industrial",
+    "slug": "clavija-sin-tierra-industrial1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "47e664ca-7398-59f2-97b3-fa0b7c58dee2",
+        "sku": "46200",
+        "barcode": null,
+        "attributes": {},
+        "price": 18.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6b00b050-98c7-5050-8dea-d87fb3291c14",
+    "name": "Clavija y contacto de hule, bolsa con 2 pzas, Volteck",
+    "slug": "clavija-y-contacto-de-hule-bolsa-con-2-pzas-volteck",
+    "brand": null,
+    "description": "Kit de dos piezas fabricado en hule de alta resistencia a impactos y al desgaste, diseñado para armar o reparar extensiones de uso rudo. Su cuerpo flexible y robusto protege las conexiones contra la humedad y el polvo, garantizando una larga vida útil en talleres o exteriores. Cuenta con terminales de aleación de cobre para una conducción eléctrica segura y una sujeción firme que evita desconexiones accidentales durante el trabajo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "9a012961-c772-5c5f-add1-b746b44a7fb0",
+        "sku": "48074",
+        "barcode": "7501206690765",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 25.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f8345b89-c65d-5461-afe0-652ffa0c0c8e",
+    "name": "Clavo alfiler sin cabeza 3/4\"",
+    "slug": "clavo-alfiler-sin-cabeza-3-41",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "339dbb19-3721-5a0c-b536-6abd46acf314",
+        "sku": "44504",
+        "barcode": null,
+        "attributes": {},
+        "price": 85.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5946b7a2-22a6-549f-80db-c4140d261747",
+    "name": "Clavo de concreto",
+    "slug": "clavo-de-concreto",
+    "brand": null,
+    "description": "Clavo fabricado en acero de alto carbono con tratamiento térmico y acabado galvanizado para prevenir la corrosión. Su cuerpo estriado o liso y su punta de diamante están diseñados para penetrar superficies duras como concreto, ladrillo, block y mampostería sin doblarse ni quebrarse. Es la solución ideal para fijar marcos, tuberías o estructuras de madera directamente sobre muros de construcción, garantizando una sujeción firme y permanente",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "fa06dc5b-caff-5eda-9b7a-a33a7e9b54d8",
+        "sku": "44131",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1\"",
+          "Presentación": "Kilo"
+        },
+        "price": 85.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "2192229d-967f-5d54-b29a-32fdab0fa997",
+        "sku": "44133",
+        "barcode": null,
+        "attributes": {
+          "Medida": "2\"",
+          "Presentación": "Kilo"
+        },
+        "price": 58.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "c6e9c641-b95d-5c6a-b5b5-584e591a6280",
+        "sku": "44134",
+        "barcode": null,
+        "attributes": {
+          "Medida": "2-1/2\"",
+          "Presentación": "Kilo"
+        },
+        "price": 68.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "406fd147-dc3d-5487-ab23-dee7da7e9f68",
+        "sku": "44135",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3\"",
+          "Presentación": "Kilo"
+        },
+        "price": 72.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2b1e4814-7c23-5b11-84f2-8b286287132d",
+    "name": "Clavo paraguas/ Lamina",
+    "slug": "clavo-paraguas-lamina1",
+    "brand": null,
+    "description": "Sellado hermético: Cabeza ancha y convexa en forma de paraguas que cubre por completo la perforación, impidiendo filtraciones de agua de lluvia hacia el interior. Cuerpo galvanizado: Cuenta con un recubrimiento de zinc de alta calidad que protege el clavo contra la corrosión y el óxido causados por la humedad exterior. Sujeción de alta seguridad: El diseño de su cabeza distribuye la fuerza de sujeción sobre una mayor superficie de la lámina, evitando que los vientos fuertes la levanten o desgarren. Uso rudo en techados: La solución indispensable para la instalación segura de láminas de asbesto, galvanizadas, de PVC o de fibra de vidrio en techos y cobertizos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "353ec295-a4e2-5919-9765-26836ee2b51c",
+        "sku": "10507",
+        "barcode": null,
+        "attributes": {},
+        "price": 115.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2fa1d651-a92b-58e5-8d8f-635868587f5d",
+    "name": "Clavos standart por kilo",
+    "slug": "clavos-standart-por-kilo",
+    "brand": null,
+    "description": "Clavo fabricado en acero de bajo carbono con acabado pulido, diseñado especialmente para trabajos de carpintería, construcción de cimbras y reparaciones generales en madera. Cuenta con una cabeza plana para un clavado firme y una punta de diamante que facilita la penetración sin abrir la veta del material. Es la opción más versátil y resistente para unir piezas de madera de forma segura y eficiente en cualquier proyecto estructural o artesanal",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "ac3826f3-6057-5842-8103-01ad5b4b1a72",
+        "sku": "44813",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1\"",
+          "Presentación": "Kilo"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "d3554574-56f4-5f62-aab7-777e9dabbaa4",
+        "sku": "44815",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1-1/2\"",
+          "Presentación": "Kilo"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "d6f2bc1c-274d-564d-8787-201bab678221",
+        "sku": "45021",
+        "barcode": null,
+        "attributes": {
+          "Medida": "2\"",
+          "Presentación": "Kilo"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "24d62b6c-2c65-50cb-bd85-8cf137cebca4",
+        "sku": "45022",
+        "barcode": null,
+        "attributes": {
+          "Medida": "2-1/2\"",
+          "Presentación": "Kilo"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "a6613124-5547-594a-aeb9-036684f273ab",
+        "sku": "45023",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3\"",
+          "Presentación": "Kilo"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "44def92b-f4b9-5fb3-867f-67c4aebfe0ed",
+        "sku": "45024",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3-1/2\"",
+          "Presentación": "Kilo"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "fb4f58ac-b4d4-5bba-a24c-97291330c295",
+        "sku": "45025",
+        "barcode": null,
+        "attributes": {
+          "Medida": "4\"",
+          "Presentación": "Kilo"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a1f9e442-dab6-5e1b-a42b-6cbc5678dfc8",
+    "name": "Codo 45° de PVC",
+    "slug": "codo-45-de-pvc",
+    "brand": null,
+    "description": "Accesorio de conexión fabricado en PVC de alta resistencia, diseñado para realizar cambios de dirección suaves en sistemas de tuberías hidráulicas o sanitarias. Su ángulo de 45° reduce la pérdida de presión y facilita el flujo constante de líquidos, evitando acumulaciones. Es resistente a la corrosión, ligero y de fácil instalación mediante cementado solvente, garantizando una unión hermética y duradera en proyectos de plomería residencial o industrial.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "fd7832c0-8713-512f-b481-73b2a11e2772",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Medida": "1/2\"",
+          "Presentación": "Pieza"
+        },
+        "price": 5.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "74df30de-07b2-53d8-b268-d4aaf00c67cc",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Medida": "3/4\"",
+          "Presentación": "Pieza"
+        },
+        "price": 10.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "5d429c55-fbac-576d-a579-afbb9afc3365",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Medida": "1\"",
+          "Presentación": "Pieza"
+        },
+        "price": 23.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "5a819060-eba1-5eb7-85f7-391f4aa78b2a",
+        "sku": "10071",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1-1/2\"",
+          "Presentación": "Pieza"
+        },
+        "price": 6.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "ccb4995c-1218-58a5-b475-8f96cc1b35d0",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Medida": "2\"",
+          "Presentación": "Pieza"
+        },
+        "price": 8.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "2d80339b-41f9-58ee-8360-1894fc99c408",
+        "sku": "10560",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3\"",
+          "Presentación": "Pieza"
+        },
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "58bafd1f-5458-5d1a-9cdc-99942037de6f",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Medida": "4\"",
+          "Presentación": "Pieza"
+        },
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "b8069c72-c37f-58be-8dcf-aa3f3605f413",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Medida": "6\"",
+          "Presentación": "Pieza"
+        },
+        "price": 37.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f4afafff-7a2c-5f68-ada3-55c8541f9546",
+    "name": "Codo 90° CPVC",
+    "slug": "codo-90-cpvc",
+    "brand": null,
+    "description": "Conector de alta resistencia diseñado para realizar cambios de dirección en ángulo recto en sistemas de distribución de agua fría y caliente. Fabricado en CPVC (Policloruro de Vinilo Clorado), soporta altas presiones y temperaturas elevadas, siendo resistente a la corrosión y a la acumulación de sarro. Su instalación mediante cementado solvente garantiza uniones herméticas y seguras, ideales para instalaciones hidráulicas residenciales y comerciales de larga duración.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "9ab99a5d-2fd1-5b24-bb29-7e15fd1a48d2",
+        "sku": "45082",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 3.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "1dd68e4d-8bc0-596e-b2ac-2121e636afb2",
+        "sku": "45083",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 5.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0b77a2cc-f1c7-5210-82ed-f039179d16f2",
+    "name": "Codo 90° de PVC",
+    "slug": "codo-90-de-pvc",
+    "brand": null,
+    "description": "Accesorio de conexión fabricado en PVC de alta resistencia, diseñado para realizar cambios de dirección en ángulo recto en sistemas de tuberías hidráulicas o sanitarias. Su estructura lisa interna permite un flujo de agua eficiente y minimiza la pérdida de presión. Es altamente resistente a la corrosión, ligero y fácil de instalar mediante cementado solvente, garantizando una unión hermética y permanente en instalaciones de plomería y construcción.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "57b1b57d-2ab4-5d1d-9bd9-1c4cf106e2cc",
+        "sku": "45411",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1/2\""
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "e24cc3c3-36d0-5210-a423-452c9b60b5c2",
+        "sku": "45412",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3/4\""
+        },
+        "price": 6.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6cd7744f-150b-5f3f-8c12-39287aa33f5a",
+        "sku": "45413",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1\""
+        },
+        "price": 12.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "75e1e1a5-ff2d-54f0-973a-6aa3b2e2eeb1",
+        "sku": "10008",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1-1/2\""
+        },
+        "price": 7.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "fdc7bfb8-aebc-54a6-a383-7da0362d6748",
+        "sku": "10017",
+        "barcode": null,
+        "attributes": {
+          "Medida": "2\""
+        },
+        "price": 11.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "1ff56bdc-bb7d-5a6b-9bca-5ed3659bb633",
+        "sku": "10360",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3\""
+        },
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6635cf88-1441-5020-99c3-0da33115d4a9",
+        "sku": "10205",
+        "barcode": null,
+        "attributes": {
+          "Medida": "4\""
+        },
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "63419456-005c-5704-9ae4-836b405c8277",
+        "sku": "10397",
+        "barcode": null,
+        "attributes": {
+          "Medida": "6\""
+        },
+        "price": 90.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2ef37b29-8748-50c3-9ee0-bd510b12bd30",
+    "name": "Codo 90° PPR, 1/2\", rosca hembra con inserto metálico",
+    "slug": "codo-90-ppr-1-2-rosca-hembra-con-inserto-metalico1",
+    "brand": null,
+    "description": "Transición segura a metal: Equipado con un inserto metálico con rosca hembra de 1/2\" ideal para conectar de forma directa y segura llaves de jardín, mezcladoras o mangueras flexibles. Unión por termofusión: El extremo de plástico se une mediante calor al tubo de PPR (Polipropileno Copolímero Random), creando una sola pieza continua que elimina por completo el riesgo de fugas. Cero corrosión y sarro: El cuerpo de PPR cuenta con paredes internas ultra lisas que evitan la acumulación de sarro y resisten la corrosión química y galvánica. Resistencia térmica y de presión: Soporta altas presiones hidráulicas y es apto tanto para agua fría como para agua caliente en instalaciones residenciales y comerciales",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "34dfe0f2-5d08-5473-80ef-10a4d9eb592e",
+        "sku": "10447",
+        "barcode": null,
+        "attributes": {},
+        "price": 29.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e675be7f-f94f-501e-93fa-e486aaf1cc61",
+    "name": "Codo 90° PPR, 1/2\", rosca macho con inserto metálico",
+    "slug": "codo-90-ppr-1-2-rosca-macho-con-inserto-metalico1",
+    "brand": null,
+    "description": "Conexión directa a equipos: Equipado con un inserto metálico con rosca macho de 1/2\" que facilita la conexión directa a tuercas hembra, mangueras de boiler, filtros o mezcladoras sin requerir niples adicionales. Cero fugas por termofusión: El extremo plástico se une molecularmente al tubo de PPR mediante calor, creando una sola pieza continua que elimina por completo el riesgo de filtraciones. Inserto de alta resistencia: La rosca metálica robusta soporta el torque de apriete con llave mecánica, evitando deformaciones, fisuras o barridos en la cuerda. Resistencia a presión y temperatura: Diseñado para soportar altas presiones hidráulicas y flujos constantes de agua fría o agua caliente en proyectos residenciales y comerciales. Paredes internas lisas: El cuerpo de PPR previene la formación de sarro, óxido y obstrucciones, manteniendo el caudal de agua limpio y constante por años",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "f4a066f6-528b-5c8f-b445-af35cb9f8528",
+        "sku": "10446",
+        "barcode": null,
+        "attributes": {},
+        "price": 36.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "18bc67af-cca9-54f7-9e80-6d36496afa01",
+    "name": "Codo 90° Tuboplus - PPR",
+    "slug": "codo-90-tuboplus-ppr",
+    "brand": null,
+    "description": "Accesorio de unión fabricado en polipropileno de alta densidad (PPR), diseñado para realizar cambios de dirección en ángulo recto en sistemas de conducción de agua fría o caliente. Gracias a su avanzada tecnología de unión por termofusión, crea una sola pieza con el tubo, garantizando cero fugas y una resistencia total a la corrosión y altas presiones. Es ideal para instalaciones hidráulicas modernas en casas y edificios, asegurando higiene y durabilidad por décadas",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "31f5a0e4-caba-5710-acf7-9d876e581b47",
+        "sku": "49849",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 5.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "4a392cf5-1015-548b-a127-0f83e920cccd",
+        "sku": "49850",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 7.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "65838d26-05fc-5b54-a16e-f6e4559c6047",
+    "name": "Codo 90º de polipropileno",
+    "slug": "codo-90-de-polipropileno",
+    "brand": null,
+    "description": "Accesorio de conexión fabricado en polipropileno de alta resistencia, diseñado para realizar cambios de dirección en ángulo recto en sistemas de conducción de agua. Su material ligero y duradero es resistente a la corrosión, al sarro y a diversos productos químicos, lo que garantiza un flujo constante y libre de contaminantes. Es ideal para instalaciones hidráulicas rurales, domésticas o de riego, ofreciendo una unión segura y de fácil instalación.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "65b42324-d01c-54f4-94dc-69558d7eff0d",
+        "sku": "48562",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/8\""
+        },
+        "price": 10.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "51d79dc0-4389-5b62-8f79-509e54ee3312",
+        "sku": "48561",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 10.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ba8f35d8-35e2-5747-bd47-14d60968f801",
+    "name": "Codo 90º Macho-Hembra Tuboplus - PPR",
+    "slug": "codo-90-macho-hembra-tuboplus-ppr",
+    "brand": null,
+    "description": "Accesorio de termofusión diseñado para realizar cambios de dirección en ángulo recto, permitiendo la conexión directa a otro accesorio sin necesidad de tramos cortos de tubo. Fabricado en polipropileno de alta densidad (PPR), garantiza una unión molecular permanente con cero fugas y alta resistencia a presiones extremas y temperaturas elevadas. Su diseño macho-hembra optimiza el espacio en la instalación y mantiene la máxima higiene en la conducción de agua fría o caliente.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "e3646fce-2fc5-5742-ac7d-fb318bf572f8",
+        "sku": "45551",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 5.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "16433a1a-6632-5caf-afe0-b3e837da8dde",
+        "sku": "45552",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 8.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "81b24afc-9dc0-5b89-8f6e-3f8831c1b775",
+    "name": "Codo 90º Reduccion 3/4\"-1/2\" CPVC",
+    "slug": "codo-90-reduccion-3-4-1-2-cpvc",
+    "brand": null,
+    "description": "Accesorio de alta resistencia diseñado para realizar cambios de dirección en ángulo recto y reducir simultáneamente el diámetro de la tubería. Fabricado en CPVC (Policloruro de Vinilo Clorado), es ideal para sistemas de conducción de agua fría y caliente, soportando altas presiones y temperaturas elevadas. Su instalación mediante cementado solvente garantiza uniones herméticas, seguras y libres de corrosión en instalaciones hidráulicas residenciales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "ac2880d8-c557-57fe-824c-9154a42325be",
+        "sku": "45085",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 5.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ddde4143-14d4-5685-9e0c-2fa012eeee9d",
+    "name": "Codo 90º, acero galvanizado",
+    "slug": "codo-90-acero-galvanizado",
+    "brand": null,
+    "description": "Accesorio de conexión fabricado en acero de alta resistencia con recubrimiento galvanizado que ofrece una protección superior contra la corrosión y el óxido. Su diseño de ángulo recto es ideal para sistemas de conducción de agua, aire o gas en instalaciones hidráulicas y neumáticas exigentes. Cuenta con roscas de precisión que garantizan un sellado hermético y una estructura robusta capaz de soportar altas presiones y condiciones de uso rudo en construcción e industria.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "0cef0bfb-7b54-5e63-aa80-cd2e7f556422",
+        "sku": "47557",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 14.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "9fe8403b-1c66-598e-8df0-0bd015522cf2",
+        "sku": "47558",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6b3d3196-9a75-5bfb-9ac1-ecad4570e97f",
+    "name": "Codo para Estufa 90º 3/8\" x 1/2\"",
+    "slug": "codo-para-estufa-90-3-8-x-1-2",
+    "brand": null,
+    "description": "Conector angular fabricado en latón de alta resistencia, diseñado para realizar la conexión entre la línea de gas y la estufa en espacios reducidos. Su diseño de 90° evita que la manguera se doble o se dañe, garantizando un flujo de gas constante y seguro. Cuenta con roscas de precisión (3/8\" Flare x 1/2\" NPT) que aseguran un sellado hermético y una larga vida útil sin riesgo de fugas en instalaciones domésticas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "c2080e3c-618a-500c-8ef0-924c598a1fa3",
+        "sku": "47404",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6dba562a-4db9-5e66-8bf1-28859e1d3c82",
+    "name": "Codo para Estufa a 90º 3/8\" x 3/8\"",
+    "slug": "codo-para-estufa-a-90-3-8-x-3-81",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "91350a16-360a-5e6a-8a55-066673ce977a",
+        "sku": "47403",
+        "barcode": null,
+        "attributes": {},
+        "price": 25.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "91c9fe5f-f6c8-5195-a7d1-dd5623b889a4",
+    "name": "Codo terminal 13x10",
+    "slug": "codo-terminal-13x101",
+    "brand": null,
+    "description": "Transición y cambio de dirección: Diseñado para desviar la línea de conducción a 90 grados y adaptar una tubería o conexión de 1/2\" (13 mm) a una salida de 3/8\" (10 mm). Roscado limpio y hermético: Cuenta con cuerdas maquinadas de alta precisión que aseguran un acoplamiento firme, reduciendo el riesgo de fugas bajo presión. Cuerpo de alta resistencia: Fabricado con metales robustos que soportan el torque durante el apriete con llave, vibraciones mecánicas y variaciones de temperatura. Uso en gas y plomería: La pieza ideal para rematar instalaciones y conectar de forma segura reguladores, estufas, calentadores o equipos de medición.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "4ee042d4-8bd2-510e-bf6b-e66653087b61",
+        "sku": "10478",
+        "barcode": null,
+        "attributes": {},
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a464c3b7-af20-5dc3-9907-c224c50b81b4",
+    "name": "Coladera de ABS con rejilla cromada 5\", con tornillos",
+    "slug": "coladera-de-abs-con-rejilla-cromada-5-con-tornillos",
+    "brand": null,
+    "description": "Accesorio de drenaje fabricado con cuerpo de ABS de alta resistencia y rejilla metálica con acabado cromado, diseñada para ofrecer un flujo de agua eficiente y una estética impecable. Su sistema de fijación mediante tornillos incluidos garantiza que la rejilla permanezca en su lugar, evitando desprendimientos y facilitando el mantenimiento. Es ideal para su instalación en baños, patios o cuartos de lavado, proporcionando durabilidad y resistencia a la corrosión en zonas húmedas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "8c23f763-cd28-50cb-a32f-357995e00f3a",
+        "sku": "46023",
+        "barcode": "7506240672753",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 102.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "bd3060ff-39d8-55bc-bb17-8ae2fd4538d5",
+    "name": "Coladera de ABS salida lateral y rejilla 5\", con tornillos",
+    "slug": "coladera-de-abs-salida-lateral-y-rejilla-5-con-tornillos",
+    "brand": null,
+    "description": "Solución de drenaje diseñada específicamente para instalaciones en losas delgadas o lugares con poco espacio de profundidad. Fabricada en ABS de alta resistencia, cuenta con una salida lateral que facilita la conexión a la red sanitaria y una rejilla metálica de 5\" con acabado estético. Incluye tornillos para una fijación segura, garantizando que la rejilla se mantenga firme y permitiendo un mantenimiento rápido en baños, lavanderías o áreas exteriores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "487fcaae-38b4-58da-9930-f2c18163485a",
+        "sku": "46024",
+        "barcode": "7506240672760",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 109.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7a51e094-355f-59bb-9b07-cf8b2d7b4277",
+    "name": "Coladera para fregadero plastico chico",
+    "slug": "coladera-para-fregadero-plastico-chico1",
+    "brand": null,
+    "description": "Filtrado eficiente: Rejilla diseñada con perforaciones ideales para retener restos de comida y residuos sólidos, evitando que tapen las tuberías del drenaje. Material higiénico: Fabricada en plástico de alta resistencia que no se oxida, es fácil de lavar y resiste el uso constante de detergentes y agua caliente. Ajuste perfecto: Tamaño chico ideal para contracanastas o desagües de fregaderos estándar en cocinas compactas, barras o lavabos de servicio. Flujo continuo: Permite el paso rápido y fluido del agua mientras retiene la basura, manteniendo el área de lavado limpia y funcional.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "8cfe7a65-e007-5384-aff3-5608ad7c779b",
+        "sku": "351",
+        "barcode": null,
+        "attributes": {},
+        "price": 5.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "4aa77197-61c7-5b9c-8e57-91a418e76078",
+    "name": "Coladera para fregadero plastico grande",
+    "slug": "coladera-para-fregadero-plastico-grande1",
+    "brand": null,
+    "description": "Máxima retención: Rejilla de amplio diámetro diseñada para capturar eficazmente una mayor cantidad de restos de comida y desechos, previniendo obstrucciones en el drenaje. Plástico de alta durabilidad: Fabricada con materiales plásticos resistentes que no se corroen, no se oxidan con la humedad y soportan el agua caliente y limpiadores domésticos. Flujo de agua rápido: Su diseño permite un drenado fluido y continuo del agua hacia la tubería, evitando encharcamientos molestos en la tina del fregadero. Compatibilidad ideal: Tamaño grande perfecto para contracanastas anchas y fregaderos de cocina modernos, tarjas de restaurantes o zonas de lavado pesado.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "d4e14e20-3734-588e-b911-4e455dab4aab",
+        "sku": "352",
+        "barcode": null,
+        "attributes": {},
+        "price": 5.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ed7b7ba3-568f-5c78-9ba0-53dd02bc6350",
+    "name": "Combo Makita",
+    "slug": "combo-makita",
+    "brand": null,
+    "description": "Kit de herramientas inalámbricas de alto rendimiento diseñado para perforación y corte profesional en metal, concreto y madera. El taladro percutor ofrece una fuerza de torsión superior con control de velocidad variable, mientras que el esmeril angular cuenta con un motor robusto y un diseño ergonómico para cortes y desbastes precisos en espacios reducidos. Este combo garantiza máxima durabilidad y potencia constante, siendo la solución integral para contratistas y talleres de mantenimiento exigentes.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "7d69261b-00c0-54d0-8781-89229c83eb01",
+        "sku": "MTK0003B",
+        "barcode": "88381730242",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 2900.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f5d45084-39c6-5ac0-a476-342ab235d4f0",
+    "name": "Combo Rotomartillo 650W con brocas y lentes de seguridad",
+    "slug": "combo-rotomartillo-650w-con-brocas-y-lentes-de-seguridad",
+    "brand": null,
+    "description": "Kit completo de perforación diseñado para trabajos de mantenimiento en el hogar y taller. El rotomartillo de 650 W cuenta con selector de función (taladro o rotomartillo) y velocidad variable reversible para un control total sobre madera, metal y concreto. Incluye un juego de brocas de diversas medidas para uso inmediato y lentes de seguridad con protección contra impactos, ofreciendo una solución integral, potente y segura en un solo paquete.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "9f77bf97-d52d-577b-8a2e-cd6d91a080d3",
+        "sku": "100292",
+        "barcode": "7506240676416",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 1300.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "d3662301-3b18-590b-bc44-3ed3bdc93f8e",
+    "name": "Conector 'Y' plastico, entrada 3/4', Pretul",
+    "slug": "conector-y-plastico-entrada-3-4-pretul",
+    "brand": null,
+    "description": "Accesorio fabricado en polipropileno de alta resistencia diseñado para derivar una sola toma de agua en dos salidas independientes. Cuenta con una entrada estándar de 3/4\" y válvulas de cierre individual (tipo mariposa) en cada brazo, permitiendo controlar el flujo o cerrar cada salida de forma separada. Es ideal para conectar simultáneamente dos mangueras o sistemas de riego al mismo grifo, garantizando una instalación rápida, hermética y sin herramientas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "1306f13e-519a-5654-98be-e9912eb2be77",
+        "sku": "20050",
+        "barcode": "7501206655412",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 40.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  }
+]

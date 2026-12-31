@@ -1,0 +1,1724 @@
+[
+  {
+    "id": "10c6fe29-733f-5dec-95ae-3b3817dbcd33",
+    "name": "Abrazadera reforzada sin fin",
+    "slug": "abrazadera-reforzada-sin-fin",
+    "brand": null,
+    "description": "¡Olvídate de las fugas! Abrazadera Fiero de Acero Inoxidable ¿Buscas un sellado perfecto? La abrazadera Fiero es la solución estándar para quienes necesitan máxima sujeción. Al ser de acero inoxidable, no se oxida, lo que la hace perfecta para reparaciones duraderas en el motor, el jardín o instalaciones hidráulicas. Resistente: Soporta alta presión sin barrerse. Versátil: Contamos con todas las medidas. Calidad Fiero: Herramienta confiable respaldada por los expertos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "ee87daa8-727e-5a33-bc86-3d92bf4b72cf",
+        "sku": "44232",
+        "barcode": "7501206694015",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "3/8\" - 5/8\""
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "fca83988-dae8-54ae-8773-c7814c2bb4ef",
+        "sku": "44233",
+        "barcode": "7501206694015",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "1/2\" - 3/4\""
+        },
+        "price": 12.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "fac80ba1-7351-5a50-ad6a-d271c09dd7ce",
+        "sku": "44234",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "5/8\" - 7/8\""
+        },
+        "price": 12.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "b8189b59-981b-5d37-ae6b-7e20796dbe97",
+        "sku": "10528",
+        "barcode": "7501206694015",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "5/8\" -   1\""
+        },
+        "price": 10.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "81ec48e6-6cc2-5896-9941-911a1ddb5679",
+        "sku": "44235",
+        "barcode": "7501206694015",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "3/4\" -   1-1/16\""
+        },
+        "price": 12.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "057c3b17-c916-560d-9d0d-c61866e8d778",
+        "sku": "44237",
+        "barcode": "7501206694015",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "3/4\" -   1-1/2\""
+        },
+        "price": 13.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6ed32bb0-3e13-56ac-88c2-194410413a45",
+        "sku": "44239",
+        "barcode": "7501206694015",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "1-1/4\"  -  2\""
+        },
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "77766914-d3e5-59b5-851f-79161a45e887",
+    "name": "Abrazadera tipo omega",
+    "slug": "abrazadera-tipo-omega",
+    "brand": null,
+    "description": "Abrazadera Tipo Omega de Acero Galvanizado - Marca Volteck Optimiza tus instalaciones eléctricas e hidráulicas con la abrazadera omega de Volteck. Diseñada específicamente para fijar tubos conduit (pared delgada o gruesa), PVC o cobre directamente a paredes, techos o vigas. Su acabado galvanizado ofrece una protección confiable contra la oxidación, haciéndola ideal para interiores y exteriores protegidos. Material: Acero al carbono con acabado galvanizado electrolítico. Diseño: Forma de \"Ω\" con dos puntos de fijación para mayor estabilidad y soporte doble. Aplicación: Sujeción de tubería conduit, sanitaria, hidráulica y sistemas contra incendios. Instalación: Rápida y sencilla mediante pijas o tornillos sobre concreto, ladrillo o madera.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "bc75db6d-751d-5797-9bfc-e87409dfdc12",
+        "sku": "46032",
+        "barcode": "7501206659540",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "2\""
+        },
+        "price": 10.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "d212e070-d1cc-5367-9baf-1fccc486ca7b",
+        "sku": "46923",
+        "barcode": "7501206659540",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 3.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6402baf2-2e7f-570f-b5b7-b5170ee81197",
+        "sku": "46924",
+        "barcode": "7501206659540",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 3.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "a04c708f-0109-58f2-82fa-b7a64817f05b",
+        "sku": "46925",
+        "barcode": "7501206659540",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "1\""
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "99329d69-e9db-5a72-ae92-20fb6b01a37d",
+    "name": "Abrazadera tipo uña",
+    "slug": "abrazadera-tipo-una",
+    "brand": null,
+    "description": "Abrazadera de Acero Galvanizado Tipo Uña - Calidad Volteck Garantiza la estabilidad de tus conductos con piezas fabricadas bajo estrictos estándares de calidad. Esta abrazadera Volteck ofrece una sujeción firme que evita movimientos no deseados o vibraciones en la tubería. Gracias a su espesor reforzado (según la medida), soporta el peso de la instalación de manera segura sobre diversas superficies. Acabado: Galvanizado electrolítico de alta durabilidad. Uso Recomendado: Soportería de tubos conduit en muros y techos. Compatibilidad: Diseñada para ajustar perfectamente al diámetro exterior del tubo conduit estándar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "dcbeb36c-a796-58d6-af80-31a4cac3ff2e",
+        "sku": "46920",
+        "barcode": "7501206659502",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 2.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "7d680ea5-cea2-5b07-84ac-a880dd66313f",
+        "sku": "46921",
+        "barcode": "7501206659502",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 3.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "980fc66b-1bba-588e-a5b9-e572e5738d27",
+        "sku": "46922",
+        "barcode": "7501206659502",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "1\""
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "13aa5347-117f-599b-a1ed-17da5c1da383",
+        "sku": "46927",
+        "barcode": "7501206659502",
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "3/8\""
+        },
+        "price": 2.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8ccc35e2-aa9a-5c97-a052-04c4c332cc60",
+    "name": "Aceite multiusos",
+    "slug": "aceite-multiusos",
+    "brand": null,
+    "description": "Aceite Lubricante Multiusos Truper - Máxima Protección Anticorrosiva Asegura el funcionamiento fluido de tus herramientas y maquinaria con la fórmula avanzada de Truper. Este aceite penetra en los mecanismos más estrechos para reducir la fricción y el desgaste, extendiendo la vida útil de tus componentes metálicos sin dejar residuos pegajosos. Protección Duradera: Crea una capa protectora contra la humedad que desplaza la corrosión en piezas expuestas. Fórmula Limpia: Remueve grasa, mugre y otras acumulaciones en superficies de metal. Ideal para: Herramientas de mano, instrumentos de precisión, tuercas y piezas móviles delicadas. Calidad Garantizada: Fabricado bajo estrictas especificaciones de Grupo Truper para un alto desempeño.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "3410cf29-b94e-5fee-aac0-e977fd25c46b",
+        "sku": "16711",
+        "barcode": "7501206689868",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "30ml"
+        },
+        "price": 18.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "9d894b31-a6a2-5c32-a13b-0e02b92d8bba",
+        "sku": "16712",
+        "barcode": "7501206689868",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "90 ml"
+        },
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "4f93ac1d-a8d6-5d1b-8cd3-26c7533d01f4",
+    "name": "Aceite rojo para muebles 240 ml",
+    "slug": "aceite-rojo-para-muebles-240-ml",
+    "brand": null,
+    "description": "Aceite Protector Rojo - Tratamiento Especializado para Madera Protege y conserva la integridad de tus muebles con nuestra fórmula de aceite rojo. A diferencia de los limpiadores comunes, este aceite penetra en el poro de la madera para hidratarla profundamente, evitando que se opaque con el paso del tiempo. Ideal para el mantenimiento regular de muebles finos, puertas y gabinetes. Acción Limpiadora: Remueve huellas dactilares, manchas de grasa y suciedad acumulada sin dañar el acabado. Acabado Profesional: Brillo uniforme sin dejar una sensación excesivamente grasosa. Versatilidad: Seguro para usar en maderas naturales, barnizadas o laqueadas. Presentación: Envase ergonómico para un vertido preciso.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "613aafe5-7ce4-5088-ade0-d4243ed91e6a",
+        "sku": "57070",
+        "barcode": "7506240655008",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 57.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9b5788cf-e87c-5325-83b8-ac8ddd466d19",
+    "name": "Aceite sintético para motor de 2 tiempos",
+    "slug": "aceite-sintetico-para-motor-de-2-tiempos",
+    "brand": null,
+    "description": "Aceite Sintético 2 Tiempos - Máxima Protección Térmica Protege tu inversión con el lubricante de alta tecnología. Este aceite sintético ofrece una estabilidad térmica excepcional, evitando el sobrecalentamiento del motor durante jornadas largas. Gracias a su baja viscosidad, se mezcla de forma homogénea con la gasolina, asegurando un arranque rápido y un funcionamiento suave. Estándar de Calidad: Cumple con las especificaciones para motores de alto desempeño. Antidesgaste: Crea una película protectora en el pistón y cilindro que reduce la fricción. Compatibilidad: Recomendado para todas las marcas líderes de herramientas de jardín.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "af4f919c-5ef5-5b02-97ff-4b00df8f56b3",
+        "sku": "10479",
+        "barcode": null,
+        "attributes": {
+          "Medida": "946ml",
+          "Marca": "BARDAHL"
+        },
+        "price": 120.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "1102c330-2ce1-59da-a61a-3b802ed38629",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Medida": "946ml",
+          "Marca": "TRUPER"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "bdd11121-7927-5dc7-8999-53437c17f467",
+        "sku": "10480",
+        "barcode": null,
+        "attributes": {
+          "Medida": "250ml",
+          "Marca": "BARDAHL"
+        },
+        "price": 56.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f3914dcd-1e5e-59ab-98b7-53cf55ce0fba",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Medida": "250ml",
+          "Marca": "TRUPER"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "0ea53020-47f7-58f3-a16a-17947386ee64",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Medida": "100 ml",
+          "Marca": "BARDAHL"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "a9c3b87f-f9db-57b2-a1bc-c5bee191488b",
+        "sku": "17624",
+        "barcode": null,
+        "attributes": {
+          "Medida": "100 ml",
+          "Marca": "TRUPER"
+        },
+        "price": 49.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "2be896f3-b614-5989-abbf-b859b58c8068",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Medida": "400 ml",
+          "Marca": "BARDAHL"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "38b7684a-1fef-539a-a842-651122cb2990",
+        "sku": "17625",
+        "barcode": null,
+        "attributes": {
+          "Medida": "400 ml",
+          "Marca": "TRUPER"
+        },
+        "price": 137.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "226458eb-6527-5a52-a16a-c75d8e7e5c8d",
+    "name": "Aceitera con aplicador flexible 6oz",
+    "slug": "aceitera-con-aplicador-flexible-6oz",
+    "brand": null,
+    "description": "Optimiza el mantenimiento de tu maquinaria con la aceitera de alta presión de Truper. Diseñada para profesionales que requieren aplicar lubricante en puntos críticos de fricción. El sistema de bombeo garantiza un flujo constante, mientras que el aplicador flexible elimina la necesidad de desarmar piezas para alcanzar el punto de engrase. Mecanismo: Bomba de acero de alto rendimiento. Material del cuerpo: Acero de calibre grueso. Boquilla: Punta metálica para una aplicación limpia sin goteos excesivos. Uso: Ideal para talleres automotrices, industriales y mantenimiento de herramientas de jardín.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "8fcaa370-93e1-5788-b755-6eb7be3fa93c",
+        "sku": "14870",
+        "barcode": "7501206684146",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 102.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "077f79ff-9d23-5974-8d49-44bc729e845a",
+    "name": "Acido Muriatico 1L",
+    "slug": "acido-muriatico-1l1",
+    "brand": null,
+    "description": "¿Pisos con cemento o sarro difícil? El Ácido Muriático de Ferremichac es la solución. Diseñado para devolverle la vida a tus superficies tras una obra o para dejar tus baños impecables. Es el aliado perfecto para eliminar las acumulaciones minerales más rebeldes y el salitre en paredes de ladrillo. ¡Potencia de limpieza industrial en tus manos!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "37134cd8-c192-5dec-bb18-70bb1a869389",
+        "sku": "10307",
+        "barcode": null,
+        "attributes": {},
+        "price": 37.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8477d0f5-090a-53f3-9f59-3eca5373a719",
+    "name": "Acriflex 280ml DEVCON",
+    "slug": "acriflex-280ml-devcon1",
+    "brand": null,
+    "description": "El Acriflex de Devcon es el aliado indispensable para acabados profesionales en construcción y remodelación. Este sellador acrílico de alta calidad está formulado especialmente para rellenar grietas, fisuras y sellar juntas en marcos de puertas y ventanas, garantizando una protección duradera y estética. ¿Por qué elegir Acriflex para tus proyectos? Acabado Pintable: A diferencia de los silicones convencionales, el Acriflex permite la aplicación de pintura una vez seco, logrando una integración perfecta con tus paredes. Protección Anti-Hongos: Su fórmula incluye fungicidas que evitan la formación de moho, siendo ideal para zonas con humedad moderada como baños y cocinas. Flexibilidad Superior: Diseñado para soportar ligeros movimientos estructurales sin agrietarse, manteniendo la hermeticidad en todo momento. Fácil Aplicación: Su consistencia cremosa facilita un sellado limpio y preciso, permitiendo incluso la limpieza de excesos con agua y jabón antes de que seque. Resistencia Total: Excelente adherencia en materiales porosos (ladrillo, concreto) y no porosos, además de una alta resistencia a los rayos UV. Aplicaciones recomendadas: Sella juntas de mampostería, resana fisuras en muros, emboquilla marcos de ventanas y puertas, y realiza reparaciones rápidas en interiores y exteriores",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "6a96950b-3df8-57df-8545-ce1771cd3e3d",
+        "sku": "10121",
+        "barcode": null,
+        "attributes": {},
+        "price": 52.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c2c4a4b5-f6cc-5064-9a93-0c4edae974af",
+    "name": "Adaptador a tierra naranja",
+    "slug": "adaptador-a-tierra-naranja",
+    "brand": null,
+    "description": "Adaptador de Corriente Volteck - Conexión Aterrizada No cortes la pata de tierra de tus equipos. El adaptador Volteck permite mantener la polaridad y seguridad de tus aparatos electrónicos. Su construcción robusta soporta el uso rudo y su pestaña de sujeción asegura que el adaptador no se mueva del contacto. Tensión/Corriente: 125 V~ / 15 A. Material: Cuerpo de polipropileno de alta resistencia. Polarizado: Asegura la correcta conexión de fase y neutro. Importante: Cuenta con terminal para cable de tierra (tierra física) para proteger tus equipos contra descargas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "67728ed1-02d6-5947-b396-3b4ef0eea814",
+        "sku": "46256",
+        "barcode": "7506240642862",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 13.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "eb22b277-8d48-5dd2-b598-3ee80b6d3792",
+    "name": "Adaptador de 1/4 a 3/8",
+    "slug": "adaptador-de-1-4-a-3-81",
+    "brand": null,
+    "description": "Permite usar accesorios de diferentes medidas de mando. Generalmente están fabricados en cromo vanadio para resistir altos niveles de torque. Adaptador de 1/4\" Hembra a 3/8\" Macho : Se usa para conectar una matraca pequeña (1/4\") a dados más grandes (3/8\").",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "19ea54c1-640d-523e-9711-a96adf60a81f",
+        "sku": "13417",
+        "barcode": null,
+        "attributes": {},
+        "price": 47.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a79d5aca-e931-5ee0-be63-c315e6cc86ea",
+    "name": "Adaptador de 3/8 a 1/4",
+    "slug": "adaptador-de-3-8-a-1-41",
+    "brand": null,
+    "description": "El adaptador de 3/8\" a 1/4\" para matraca es una herramienta de reducción que permite utilizar dados pequeños (mando de 1/4\") con una matraca de tamaño mediano (mando de 3/8\").Está diseñado con una entrada hembra de 3/8\" para recibir la matraca y una salida macho de 1/4\" para acoplar el dado.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "0609a3cf-2ef5-592d-972d-0af9b822c037",
+        "sku": "13423",
+        "barcode": null,
+        "attributes": {},
+        "price": 49.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b55cb328-d2a9-56c4-90a0-27612669dc34",
+    "name": "Adaptador Hembra CPVC",
+    "slug": "adaptador-hembra-cpvc",
+    "brand": null,
+    "description": "Conector Hembra CPVC - Sistema de Flujo Seguro Optimiza tus proyectos de edificación con conectores que cumplen con las normas oficiales de resistencia. Este adaptador hembra garantiza una transición hermética entre sistemas. Su diseño de pared lisa reduce la pérdida de presión por fricción y su rosca está fabricada con precisión para evitar fugas bajo presión constante. Compatibilidad: Diseñado para tubería de CPVC estándar (CTS). Instalación: Unión mediante cemento solvente para CPVC en el lado liso. Propiedades: Baja conductividad térmica que ahorra energía al mantener la temperatura del agua. Normas: Fabricado bajo estándares de calidad para larga vida útil en interiores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "3bee40cd-82ce-5c8d-acef-70f707e15bfe",
+        "sku": "45101",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "8aacf7ff-f46a-55d7-9e94-76455d1f35c9",
+        "sku": "45102",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 6.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "fad2502a-db55-59cb-8c7c-cf304064f479",
+    "name": "Adaptador hembra de PVC",
+    "slug": "adaptador-hembra-de-pvc",
+    "brand": null,
+    "description": "Conector Hembra de PVC - Máxima Hermeticidad Optimiza tus sistemas de bombeo y distribución de agua con este adaptador de alta calidad. Diseñado para soportar presiones constantes en sistemas hidráulicos, su rosca está reforzada para evitar barridos durante la instalación. Es la solución más eficiente para conectar sistemas de PVC a accesorios metálicos o de otros materiales roscados. Resistencia: Alta resistencia a la presión hidráulica y al impacto. Instalación: Requiere pegamento de PVC para la parte lisa y cinta teflón para la rosca. Compatibilidad: Se ajusta a los diámetros estándar de tubería sanitaria e hidráulica de PVC. Durabilidad: Larga vida útil en interiores y exteriores (se recomienda pintar si queda expuesto al sol directo).",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "c26b64d7-0f9c-54dc-a438-fb4591cdcc58",
+        "sku": "45432",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1/2\"",
+          "Presentación": "Pieza"
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "38f878de-1ec1-5184-adb5-5d0889023bee",
+        "sku": "45433",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3/4\"",
+          "Presentación": "Pieza"
+        },
+        "price": 8.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "0017fb7e-208c-514a-8eea-dd2819777a71",
+        "sku": "45434",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1\"",
+          "Presentación": "Pieza"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "da42b6cb-ebfc-551e-a109-8ddfe1ba2165",
+    "name": "Adaptador hembra movible Polipropileno 3/4\" - 1/2\"",
+    "slug": "adaptador-hembra-movible-polipropileno-3-4-1-21",
+    "brand": null,
+    "description": "El adaptador hembra movible de polipropileno 3/4\" x 1/2\" es un conector de transición diseñado para unir sistemas de riego o fontanería de distintos diámetros sin necesidad de girar toda la manguera o tubería. Este accesorio, comúnmente conocido como \"tuerca loca\", facilita enormemente la instalación en espacios reducidos y evita torceduras en mangueras flexibles.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "9e0f3909-6b1a-5143-94fe-3a287a13d641",
+        "sku": "48578",
+        "barcode": null,
+        "attributes": {},
+        "price": 12.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "51a0c066-4645-5331-a235-f0e8be334c4f",
+    "name": "Adaptador hembra movible Polipropileno 3/4\" - 3/8\"",
+    "slug": "adaptador-hembra-movible-polipropileno-3-4-3-81",
+    "brand": null,
+    "description": "El adaptador hembra movible de polipropileno 3/4\" x 3/8\" es un conector de transición diseñado para unir tomas de agua o salidas roscadas con mangueras de diámetro pequeño. Su diseño de tuerca giratoria permite enroscar la conexión sin necesidad de girar la manguera, lo que evita torceduras y facilita la instalación en espacios reducidos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "457d527a-9573-516a-afe8-8db9131e6d92",
+        "sku": "48577",
+        "barcode": null,
+        "attributes": {},
+        "price": 11.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5de19c44-93d9-5cc9-8541-28a92f0ad402",
+    "name": "Adaptador insercion rosca interna 1/2\" -1/2\"",
+    "slug": "adaptador-insercion-rosca-interna-1-2-1-21",
+    "brand": null,
+    "description": "Este adaptador de inserción con rosca interna de 1/2\" a 1/2\" es la pieza clave para conectar mangueras de polietileno con tuberías roscadas, ofreciendo un ajuste estriado de máxima sujeción y una unión hermética ideal para sistemas de riego o instalaciones hidráulicas de baja presión en Ferremichac.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "c5b09e17-fb56-546a-94c7-af648d363da1",
+        "sku": "48580",
+        "barcode": null,
+        "attributes": {},
+        "price": 5.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9d660c5c-fa4c-5898-b70a-bf6a53acd8fe",
+    "name": "Adaptador Macho CPVC",
+    "slug": "adaptador-macho-cpvc",
+    "brand": null,
+    "description": "Conector Macho CPVC - Transición Hermética de Alto Desempeño Optimiza tus instalaciones hidráulicas con este adaptador de precisión. Fabricado bajo estándares de cédula 40, garantiza una transición perfecta entre sistemas de CPVC y componentes roscados. Su baja conductividad térmica evita pérdidas de calor en la línea, mejorando la eficiencia energética de los sistemas de calentamiento. Instalación: Unión mediante cemento solvente para CPVC en la parte lisa y cinta teflón en la rosca. Durabilidad: Resistente a químicos domésticos y a la oxidación, ideal para interiores. Flujo: Paredes internas espejo que minimizan la caída de presión y el ruido por flujo de agua. Compatibilidad: Medidas estándar para tubería CTS (Copper Tube Size).",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "65ad72ae-f7a9-5bdf-973e-0042e4d2372e",
+        "sku": "45098",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 3.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f5f41c9c-cc40-5e9c-a864-e2212ccd383f",
+        "sku": "45099",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "282d6de2-62d9-50b9-9b82-b45ff0d6a45b",
+    "name": "Adaptador macho de PVC",
+    "slug": "adaptador-macho-de-pvc",
+    "brand": null,
+    "description": "Conector Macho de PVC Cédula 40 - Máximo Desempeño Asegura la integridad de tus líneas de flujo con este adaptador macho diseñado para soportar presión hidráulica constante. Su rosca está fabricada con precisión para garantizar un acople perfecto, reduciendo el riesgo de fugas. Su cuerpo robusto resiste impactos y agentes químicos comunes en el tratamiento de agua. Instalación: Unión mediante cemento solvente en la parte lisa y cinta teflón en la rosca. Eficiencia: Paredes internas lisas que reducen la fricción y optimizan el paso del agua. Compatibilidad: Medidas estándar para tubería hidráulica de PVC (Blanco). Resistencia: Fabricado para durar años sin necesidad de mantenimiento.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "592ab287-f10b-5468-8fe8-39746667eaba",
+        "sku": "45429",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1/2\"",
+          "Presentación": "Pieza"
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f0f3fac1-2521-5c2f-99e1-dc29f77a86c3",
+        "sku": "45430",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3/4\"",
+          "Presentación": "Pieza"
+        },
+        "price": 5.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "13dd3796-2afb-5ae3-bd5c-a2272b091238",
+        "sku": "45431",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1\"",
+          "Presentación": "Pieza"
+        },
+        "price": 8.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6c7239cf-3c4d-533b-b7e6-f8fab1ff1c17",
+    "name": "Adaptador PPR 1/2\" hembra con inserto metálico",
+    "slug": "adaptador-ppr-1-2-hembra-con-inserto-metalico1",
+    "brand": null,
+    "description": "Este adaptador hembra de PPR de 1/2\" cuenta con un inserto metálico de alta precisión que refuerza la rosca para conexiones más seguras y duraderas; es ideal para unir tuberías de termofusión con piezas roscadas de metal, garantizando una unión libre de fugas y resistente a la presión",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "4bb22244-acdb-5acd-9617-5ac0b301e9d6",
+        "sku": "10445",
+        "barcode": null,
+        "attributes": {},
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8e881712-6a15-5d3d-b5fb-d7acd089984e",
+    "name": "Adaptador PPR 1/2\" macho con inserto metálico",
+    "slug": "adaptador-ppr-1-2-macho-con-inserto-metalico1",
+    "brand": null,
+    "description": "Este adaptador macho de PPR de 1/2\" integra un inserto metálico robusto que asegura una conexión firme y resistente al desgaste en transiciones de termofusión a rosca; es la solución profesional para conectar válvulas o accesorios metálicos, garantizando una instalación hidráulica hermética y de larga vida útil en Ferremichac.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "203b6fa2-74d5-5bb9-ba4a-d65638c139a5",
+        "sku": "10444",
+        "barcode": null,
+        "attributes": {},
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "fbe14cd1-51dd-579e-832c-2c13997230c5",
+    "name": "Adhesivo de montaje Adios clavos",
+    "slug": "adhesivo-de-montaje-adios-clavos",
+    "brand": null,
+    "description": "Pegamento de Montaje de Agarre Instantáneo - Truper Optimiza tus tiempos de entrega con el adhesivo de montaje de base solvente/acrílica de Truper. Formulado para ofrecer una máxima fuerza de pegado en aplicaciones verticales y horizontales, eliminando en muchos casos la necesidad de clavos o tornillos de soporte. Su excelente capacidad de relleno lo hace perfecto para superficies irregulares. Resistencia: Soporta cargas pesadas una vez curado totalmente. Aplicación: Fácil de usar con pistola de calafateo estándar. Interior y Exterior: Resistente a la humedad y cambios de temperatura. Uso: Perfecto para paneles de madera, zoclos (molduras de piso) y decoraciones de poliestireno.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "adafc15f-f97a-5da2-a084-a4c90aa01b94",
+        "sku": "102280",
+        "barcode": "7506240697817",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "420 grs"
+        },
+        "price": 85.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "5dc60fea-61b6-564e-a960-98544f313c95",
+        "sku": "102281",
+        "barcode": "7506240697817",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "140 grs"
+        },
+        "price": 65.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ed6c2fdc-d90e-590c-9edc-64230d755c1d",
+    "name": "Adhesivo TOP 3grs",
+    "slug": "adhesivo-top-3grs1",
+    "brand": null,
+    "description": "Este adhesivo instantáneo TOP de 3 gramos es el aliado perfecto para reparaciones rápidas y precisas en Ferremichac; su fórmula de máxima fuerza pega en segundos materiales como plástico, metal, caucho y cerámica, ofreciendo una unión invisible y ultra resistente en cada gota",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "e6c0a493-2160-566b-b94f-ba5160062938",
+        "sku": "10266",
+        "barcode": null,
+        "attributes": {},
+        "price": 27.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2eb3d2df-acbe-5ed9-8000-9545ea48e151",
+    "name": "Alambre Recocido por Kilo",
+    "slug": "alambre-recocido-por-kilo",
+    "brand": null,
+    "description": "El aliado indispensable para cualquier proyecto de construcción y refuerzo. Este alambre destaca por su excelente flexibilidad y alta resistencia, gracias a su proceso de tratamiento térmico que facilita el manejo y los amarres manuales sin romperse. Uso ideal: Amarre de varillas en castillos, vigas y losas, así como para procesos de empaquetado o manualidades industriales. Maleabilidad superior: Permite doblarse con facilidad, ahorrando tiempo y esfuerzo en la obra. Calidad garantizada: Resistente a la tensión y con un acabado uniforme.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "def2820f-e78f-55e7-999e-ad1d2d4e15da"
+    ],
+    "variants": [
+      {
+        "id": "ed18087c-f110-54f3-a660-881b15fd60bd",
+        "sku": "44458",
+        "barcode": "7506240638438",
+        "attributes": {
+          "Presentación": "por kilo"
+        },
+        "price": 40.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7745c51c-fd7d-5068-ac1c-5ab21ae09192",
+    "name": "Alcayatas Roscadas 21 x 80",
+    "slug": "alcayatas-roscadas-21-x-801",
+    "brand": null,
+    "description": "Estas alcayatas roscadas de 21 x 80 mm son ideales para fijaciones fuertes y seguras en madera o muros (con taquete), ofreciendo un cuerpo de acero galvanizado resistente a la corrosión y una punta afilada que facilita el roscado manual en cualquier proyecto de colgado pesado en Ferremichac.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "dc62126c-f0e3-5fd1-802b-d8ea7b9a7daa",
+        "sku": "44989",
+        "barcode": null,
+        "attributes": {},
+        "price": 2.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "038602db-c198-5778-ab23-b95c04989901",
+    "name": "Aldaba redonda N°4 22x80",
+    "slug": "aldaba-redonda-n4-22x801",
+    "brand": null,
+    "description": "Esta aldaba redonda N°4 (22x80 mm) es el accesorio de seguridad clásico y robusto que necesitas para asegurar puertas, portones o cajas de madera; fabricada en acero con acabado resistente, ofrece un cierre firme y duradero, siendo compatible con el uso de candados para brindar mayor protección en Ferremichac",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "a2eb4774-66d4-51a4-9b43-2d36e1de441f",
+        "sku": "10425",
+        "barcode": null,
+        "attributes": {},
+        "price": 16.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "203e6ba3-fe57-5120-a08f-fd7143a454d8",
+    "name": "Aldaba redonda N°5 22x100",
+    "slug": "aldaba-redonda-n5-22x1001",
+    "brand": null,
+    "description": "Esta aldaba redonda N°5 (22x100 mm) es la solución de seguridad más robusta para puertas pesadas, portones o bodegas; fabricada en acero de alta resistencia, ofrece una mayor longitud y grosor para garantizar cierres firmes y una larga vida útil, permitiendo el uso de candados de gran tamaño para máxima protección en Ferremichac",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "5e833d06-9653-5858-a46e-a98234046e01",
+        "sku": "10424",
+        "barcode": null,
+        "attributes": {},
+        "price": 18.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8f8dde53-e139-55f8-80fa-ac2eb996dcdd",
+    "name": "Anillo 10 x 20 Estribo",
+    "slug": "anillo-10-x-201",
+    "brand": null,
+    "description": "Este anillo estribo de 10 x 20 cm, fabricado con alambrón de alta resistencia, es el refuerzo estructural indispensable para el armado de castillos y cerramientos; garantiza la alineación perfecta de las varillas y la solidez necesaria en columnas y trabes para tus proyectos de construcción en Ferremichac",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "def2820f-e78f-55e7-999e-ad1d2d4e15da"
+    ],
+    "variants": [
+      {
+        "id": "a7c54bbb-b28d-5b80-b201-264fb48906f3",
+        "sku": "10476",
+        "barcode": null,
+        "attributes": {},
+        "price": 38.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9852f854-5482-54df-83ab-898183132578",
+    "name": "Anillo 10 x 25 Estribo",
+    "slug": "anillo-10-x-25-estribo",
+    "brand": null,
+    "description": "Este anillo estribo de 10 x 20 cm, fabricado con alambrón de alta resistencia, es el refuerzo estructural indispensable para el armado de castillos y cerramientos; garantiza la alineación perfecta de las varillas y la solidez necesaria en columnas y trabes para tus proyectos de construcción en Ferremichac",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "def2820f-e78f-55e7-999e-ad1d2d4e15da"
+    ],
+    "variants": [
+      {
+        "id": "f31b480a-9877-5482-b6cd-5b61975b9b85",
+        "sku": "10477",
+        "barcode": null,
+        "attributes": {},
+        "price": 32.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "1acfa7cc-5dd6-51f4-ad7c-11c3067cc9ac",
+    "name": "Anillo 10x15 estribo",
+    "slug": "anillo-10x15-estribo1",
+    "brand": null,
+    "description": "Este anillo estribo de 10 x 15 cm , fabricado con alambrón de alta resistencia, es el refuerzo estructural indispensable para el armado de castillos y cerramientos; garantiza la alineación perfecta de las varillas y la solidez necesaria en columnas y trabes para tus proyectos de construcción en Ferremichac",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "def2820f-e78f-55e7-999e-ad1d2d4e15da"
+    ],
+    "variants": [
+      {
+        "id": "ef463a42-e54f-58d7-a71b-3761aee98ee6",
+        "sku": "10366",
+        "barcode": null,
+        "attributes": {},
+        "price": 32.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2e3fea16-b02e-5ad2-9856-7dd284490706",
+    "name": "Arco de solera para segueta 12', Pretul",
+    "slug": "arco-de-solera-para-segueta-12-pretul",
+    "brand": null,
+    "description": "La herramienta básica que no puede faltar en ningún taller o caja de herramientas de hogar. Este arco de solera está diseñado para ofrecer un equilibrio perfecto entre ligereza y fuerza de corte, permitiéndote realizar trabajos de plomería, carpintería o reparaciones generales con total control. Diseño Versátil: Cuenta con dos posiciones de segueta (90° y 180°), ideales para realizar cortes rectos o al ras según lo requiera tu proyecto. Mango Ergonómico: Fabricado en plástico ABS de alta resistencia, diseñado para un agarre cómodo y un manejo seguro durante el uso prolongado. Ajuste de Precisión: Incluye una tuerca de mariposa que facilita el cambio de la segueta y permite aplicar la tensión adecuada para cortes más rápidos y exactos. Estructura Robusta: Su marco de acero compacto es resistente a la deformación, garantizando una larga vida útil incluso en trabajos constantes. Especificaciones técnicas principales: Largo de segueta: 12\" (300 mm). Material del arco: Acero con mango de ABS. Uso recomendado: Corte de metales, tubería de PVC y materiales sólidos suaves.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "e4c0b28b-ccc0-5287-b04d-65ee5dd8e12e",
+        "sku": "20017",
+        "barcode": "7501206695685",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 125.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "169d45a0-2ecc-5575-a563-d4e995e88f03",
+    "name": "Arco profesional de solera para segueta 12'",
+    "slug": "arco-profesional-de-solera-para-segueta-12",
+    "brand": null,
+    "description": "Este arco profesional para segueta de 12\" está fabricado con solera de acero macizo de alta resistencia, diseñada para soportar altas tensiones sin deformarse. Su estructura robusta garantiza cortes perfectamente rectos, estables y precisos en metales, plásticos o maderas, siendo la herramienta ideal para talleres, herrería y trabajos pesados.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "57557193-2cf5-54a6-93d9-7702948e98ab",
+        "sku": "10230",
+        "barcode": "7501206640012",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 270.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3c43bf02-1576-5212-810f-7d27a2dd2355",
+    "name": "Armella Abierta",
+    "slug": "armella-abierta",
+    "brand": null,
+    "description": "La solución perfecta para organizar, colgar y asegurar objetos en cualquier superficie. Estas armellas están fabricadas en acero con acabado galvanizado, lo que les otorga una alta resistencia a la corrosión y al óxido, haciéndolas ideales tanto para interiores como para exteriores bajo techo. Gran Versatilidad: Perfectas para instalar tendederos, colgar herramientas, organizar cables o montar decoraciones en paredes y techos. Punta Afilada de Fácil Instalación: Su diseño de rosca profunda permite una entrada suave y firme en madera o con taquetes en concreto y ladrillo. Variedad de Tamaños: Disponibles en una amplia gama de medidas para adaptarse a diferentes capacidades de carga, desde las más pequeñas para manualidades hasta las más robustas para trabajos pesados. Resistencia y Durabilidad: La calidad de Fiero garantiza que no se deformen bajo el peso recomendado, manteniendo tus objetos seguros. Usos comunes: Hogar: Tendederos, macetas y cuadros. Taller: Organización de llaves o herramientas ligeras. Comercio: Exhibición de productos colgantes.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "a3b8904f-96b6-59e1-b8f3-78744701b3d8",
+        "sku": "40723",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "23 x 110"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "1e928c8a-9eab-5e18-bc52-c553f0f7b592",
+        "sku": "40724",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "22 x 100"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "d16234a5-e07d-5d8a-ae2d-1b4457abd5c1",
+        "sku": "40725",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "21 x 80"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "bea7c538-1397-592b-b521-7b376026bfe1",
+        "sku": "40726",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "20 x 70"
+        },
+        "price": 10.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "d7b2a41f-218a-5a4a-92bb-c17a960e08fc",
+        "sku": "40727",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "19 x 60"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "ac820193-d496-56a7-af7a-144751aec2f5",
+        "sku": "40728",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "18 x 50"
+        },
+        "price": 10.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "71224662-9aa4-5545-87ea-c3b472da5338",
+        "sku": "40729",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "17 x 40"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "dcde3b1c-d31c-5914-a51e-829bf93197a0",
+        "sku": "44377",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "17 x 40"
+        },
+        "price": 1.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "c20c78bf-3503-58dd-8133-4169a8a63b4c",
+        "sku": "44378",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "18 x 50"
+        },
+        "price": 1.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "c62e9496-a8a1-5fe1-a523-66f9f2fcc0a9",
+        "sku": "44379",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "19 x 60"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "7c47b482-8e6d-515b-b0b5-912932b37726",
+        "sku": "44380",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "20 x 70"
+        },
+        "price": 2.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "b2a6e019-fe5d-58d4-9d92-90decdbda26c",
+        "sku": "44381",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "21 x 80"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "0b1f1b89-40f4-55d1-8b84-ea9521a8acd6",
+        "sku": "44382",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "22 x 100"
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "eab020de-35b7-540d-84be-ba174ed30239",
+        "sku": "44383",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "23 x 110"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2f7999ed-ee9e-59d6-b135-b5daf5fd1659",
+    "name": "Armella Cerrada de Acero Galvanizado - Alta Resistencia",
+    "slug": "armella-cerrada-de-acero-galvanizado-alta-resistencia",
+    "brand": null,
+    "description": "Asegura tus cargas y estructuras con nuestra Armella Cerrada de Acero Galvanizado. Diseñada para ofrecer una conexión firme y segura, es ideal para fijaciones, soporte de cargas ligeras/medianas, y proyectos de construcción o carpintería. Su diseño cerrado proporciona mayor seguridad, evitando la desconexión accidental. Material: Acero de alta calidad con acabado galvanizado para máxima resistencia a la corrosión. Fácil Instalación: Punta roscada diseñada para madera o uso con taquete en mampostería. Versatilidad: Perfecta para colgar lámparas, macetas, persianas, unir cadenas o tensar alambres. ¡Selecciona la medida y presentación ideal para tu proyecto en el menú desplegable!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "a8a9e065-4480-5fcc-8ffe-f0a2ba958f87",
+        "sku": "40716",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "23 x 110"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "a8e3c0d0-a7ca-5a48-99cb-4661b5f6d9aa",
+        "sku": "40717",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "22 x 100"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "bcdf7cc5-f52e-5f7e-b018-07dd0cd58595",
+        "sku": "40718",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "21 x 80"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "c1662c46-538a-5464-9366-f122867aa24c",
+        "sku": "40719",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "20 x 70"
+        },
+        "price": 10.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "30f7d900-0c6d-5273-ab1a-a3ae331f43dc",
+        "sku": "40720",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "19 x 60"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "deaf01b4-c408-5654-b64d-459608271de5",
+        "sku": "40721",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "18 x 50"
+        },
+        "price": 10.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "d6b1d9d3-c8d2-5c9c-a0fa-de23b60e0dc2",
+        "sku": "40722",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Blister",
+          "Medida": "17 x 40"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "a810bf8f-6cf6-5493-8ed8-54e525d9f2d8",
+        "sku": "44370",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "17 x 40"
+        },
+        "price": 1.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "dc105789-5546-5cdd-b62d-6bee011ff705",
+        "sku": "44371",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "18 x 50"
+        },
+        "price": 1.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "83784d06-d368-5384-8e66-61c28f45fdf1",
+        "sku": "44372",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "19 x 60"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "497e995a-c0e3-5a61-9186-c0e7d9b75f21",
+        "sku": "44373",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "20 x 70"
+        },
+        "price": 2.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "9df11dec-1856-5cbd-a653-1cee543ba2ee",
+        "sku": "44374",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "21 x 80"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "3c4a902b-10e8-5afd-8620-bceb76d9022c",
+        "sku": "44375",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "22 x 100"
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "169cadcc-e4f3-5d39-a5c9-b9172c57a292",
+        "sku": "44376",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "1 Pieza",
+          "Medida": "23 x 110"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "1bba55a7-e448-5daa-ae9a-f346380a896b",
+    "name": "Aspersor giratorio de 3 brazos con base plástica",
+    "slug": "aspersor-giratorio-de-3-brazos-con-base-plastica",
+    "brand": null,
+    "description": "Logra un riego uniforme y profesional en todo tu jardín. Este aspersor está diseñado con un sistema giratorio de 3 brazos aerodinámicos que distribuyen el agua de manera constante en un círculo completo, evitando encharcamientos y asegurando que cada rincón reciba la hidratación necesaria. Riego de 360°: Su movimiento giratorio automático cubre áreas amplias de forma eficiente, ideal para césped, huertos y áreas recreativas. Base de Alta Resistencia: Fabricada en plástico ABS de alto impacto, su base está diseñada para ofrecer estabilidad sobre el pasto sin dañarlo, siendo fácil de trasladar de un punto a otro. Boquillas Ajustables: Permite controlar el ángulo de salida del agua para personalizar el alcance y la lluvia de riego según el tamaño de tu zona verde. Conexión Rápida: Compatible con mangueras de jardín estándar, lo que permite una instalación en segundos para comenzar a regar de inmediato. Beneficios clave: Ahorro de agua: Distribución optimizada que reduce el desperdicio. Ligero y duradero: Fácil de guardar y resistente a la exposición solar (rayos UV). Multiusos: Excelente tanto para el cuidado del jardín como para que los niños se refresquen en verano.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "e8829831-65d9-5b2c-b539-daa6d5e933dc",
+        "sku": "20065",
+        "barcode": "7501206655313",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 77.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "cdc13930-8cc6-5fde-8600-40120d9ebfd3",
+    "name": "Aspersor plástico 11\" una vía estaca metálica",
+    "slug": "aspersor-plastico-11-una-via-estaca-metalica",
+    "brand": null,
+    "description": "La solución perfecta para un riego focalizado y estable. Este aspersor combina la ligereza de una cabeza plástica de alta calidad con la robustez de una estaca metálica de 11\" (28 cm) , diseñada para clavarse profundamente en la tierra, garantizando que el equipo no se mueva ni se caiga debido a la presión del agua. Estabilidad Superior: La estaca de metal galvanizado permite una inserción firme incluso en suelos compactos o duros, manteniendo el riego siempre en la dirección deseada. Diseño de Una Vía: Flujo de agua directo y sencillo, optimizado para trabajar con presiones estándar de hogar y jardines medianos. Alcance Ajustable: Su cabezal permite regular el chorro de agua (desde una lluvia fina hasta un chorro directo), adaptándose a las necesidades de tus plantas o césped. Materiales Duraderos: Fabricado con plásticos resistentes a la intemperie y metal protegido contra la oxidación para una larga vida útil al aire libre. Ideal para: Riego de áreas específicas en el jardín. Uso en huertos donde se requiere que el aspersor permanezca fijo. Usuarios que buscan una herramienta fácil de instalar: ¡clava, conecta y riega!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "8545ef21-7dfd-5636-90c3-89f3f9cfb6e1",
+        "sku": "20071",
+        "barcode": "7501206695685",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 95.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "589c0464-f406-5cbe-82fa-6ac4f5529a8d",
+    "name": "Aspersor plástico 11\", dos vías, estaca metálica",
+    "slug": "aspersor-plastico-11-dos-vias-estaca-metalica",
+    "brand": null,
+    "description": "La herramienta definitiva para sistemas de riego en serie. Este aspersor cuenta con un diseño de doble vía (entrada y salida) , lo que te permite conectar varios aspersores a una misma línea de manguera para cubrir grandes superficies de jardín de manera simultánea y sin complicaciones. Conexión en Cadena: Gracias a su salida adicional, puedes expandir tu red de riego simplemente añadiendo más tramos de manguera, optimizando el tiempo y el uso de la toma de agua. Fijación de Máxima Firmeza: Equipado con una estaca metálica de 11\" (28 cm) de alta resistencia, que se clava profundamente en el terreno para soportar la presión de agua de múltiples conexiones sin moverse. Control de Riego: Su cabezal plástico de alta calidad permite ajustar el patrón de aspersión, desde una cobertura circular amplia hasta un riego más localizado. Construcción Híbrida: Combina un cuerpo plástico resistente a los rayos UV con una base metálica que garantiza durabilidad y estabilidad superior frente a los modelos de plástico total. Ideal para: Jardines grandes o patios traseros alargados. Huertos que requieren riego en varias secciones al mismo tiempo. Usuarios que buscan configurar un sistema de riego semi-permanente fácil de armar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "ca5c7fed-736f-54e8-8d95-f0591cce4504",
+        "sku": "10339",
+        "barcode": "7501206652190",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 117.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "fda49621-6408-5a41-b274-76baea3aff3c",
+    "name": "Atomizador de agua",
+    "slug": "atomizador-de-agua",
+    "brand": null,
+    "description": "La herramienta práctica y ligera que facilita las tareas de limpieza, desinfección y cuidado de plantas. Estos atomizadores están fabricados con plástico de alta densidad , resistente a químicos comunes y diseñado para un uso rudo y constante. Boquilla de Aspersión Regulable: Gira la punta para elegir entre una niebla fina (perfecta para refrescar plantas) o un chorro directo (ideal para remover suciedad en superficies). Gatillo Ergonómico: Diseñado para reducir la fatiga en la mano durante el uso prolongado, con un mecanismo de bombeo suave y eficiente. Diseño Transparente/Graduado: Permite visualizar fácilmente el nivel del líquido y realizar mezclas precisas de soluciones de limpieza o fertilizantes. Dos Tamaños Disponibles: 500 ml: Compacto y manejable, ideal para el hogar, peluquerías o limpieza de vidrios. 1 Litro: Mayor capacidad para trabajos más extensos en el jardín o desinfección de áreas amplias, reduciendo las recargas frecuentes. Usos comunes: Hogar: Limpieza de ventanas, espejos y cocinas. Jardinería: Aplicación de agua, abonos foliares o insecticidas orgánicos. Negocios: Desinfección de mesas, herramientas de belleza o uso automotriz.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "8a76d503-74e1-5d10-8fdf-7ac3dbb91664",
+        "sku": "55937",
+        "barcode": null,
+        "attributes": {
+          "Medida": "500 ml",
+          "Presentación": "Pieza"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f941b2c7-6025-5db2-a74d-966a1423a6c5",
+        "sku": "55938",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1 litro",
+          "Presentación": "Pieza"
+        },
+        "price": 44.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5db64211-3100-5752-bfe8-dfadfbfb16a4",
+    "name": "Azadon jardinero",
+    "slug": "azadon-jardinero",
+    "brand": null,
+    "description": "La herramienta perfecta para preparar la tierra con precisión y comodidad. Este azadón combina un diseño tradicional con refuerzos modernos, ideal para deshierbar, cavar surcos y aflojar el suelo en jardines y huertos domésticos sin requerir un esfuerzo excesivo. Cabeza de Acero de Alta Resistencia: Forjada para mantener el filo por más tiempo y resistir impactos contra raíces o piedras pequeñas sin deformarse. Refuerzo con Collar: Cuenta con un anillo de acero (collar) que asegura la unión entre la cabeza y el mango, brindando una mayor estabilidad y evitando que la herramienta se afloje con el uso rudo. Mango Extralargo de 54\" (137 cm): Fabricado en madera de fresno pulida y encerada, su longitud permite trabajar con una postura más erguida , reduciendo significativamente la fatiga y el dolor en la espalda baja. Acabado \"Classic\": Diseño estético y funcional que garantiza una larga vida útil y un excelente desempeño en tareas de mantenimiento de áreas verdes. Ideal para: Limpieza de maleza en camas de flores. Acondicionamiento de tierra para siembra. Mantenimiento general de huertos y jardines medianos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "207106c2-3b1a-5e10-912b-fd219691b256",
+        "sku": "10553",
+        "barcode": "7501206650011",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Marca": "TRUPER"
+        },
+        "price": 187.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "11f708be-4dae-5523-8d6e-aabcdd458f36",
+        "sku": "130054",
+        "barcode": "7501206650011",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Marca": "SURTEK"
+        },
+        "price": 175.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "18216c6f-9812-58aa-9dc4-4d9763d38067",
+    "name": "Azadón para jardín, mango de 12-1/4\" (36cm)",
+    "slug": "azadon-para-jardin-mango-de-12-1-4-36cm",
+    "brand": null,
+    "description": "La herramienta compacta indispensable para el cuidado detallado de tus plantas y flores. Este azadón de mano es perfecto para quienes buscan precisión y control al trabajar en macetas, jardineras o parterres estrechos donde una herramienta larga sería incómoda. Diseño Ergonómico de 12-1/4\" (36 cm): El tamaño ideal para trabajar sentado o de rodillas, permitiendo remover la tierra y eliminar maleza con un movimiento natural y sin esfuerzo. Cabeza de Acero Reforzado: Fabricada para penetrar suelos compactos y resistir la flexión, asegurando durabilidad incluso en tareas constantes de jardinería. Mango de Agarre Firme: Diseñado para ofrecer comodidad y evitar que la herramienta resbale, proporcionando un manejo seguro en cada golpe o arrastre. Doble Funcionalidad: Ideal tanto para aflojar la capa superficial del suelo (aireación) como para trazar pequeños surcos para semillas o trasplantes. Usos recomendados: Mantenimiento de huertos urbanos y macetas. Limpieza de maleza entre plantas delicadas. Nivelación de sustrato en áreas pequeñas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "d4146a74-e5df-5b80-935a-2b2f1e2a63be",
+        "sku": "15038",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 87.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  }
+]

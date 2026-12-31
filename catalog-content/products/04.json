@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "da1c34bb-9e5e-5a78-96c8-95922cf2d404",
+    "name": "Canaleta de 1 vía de 2 metrod con adhesivo",
+    "slug": "canaleta-de-1-via-de-2-metrod-con-adhesivo",
+    "brand": null,
+    "description": "Canaleta de 1 vía de 2 metrod con adhesivo La canaleta de 17 mm tiene una capacidad de Nº. de cables: 12 AWG 8 Cables / 10 AWG 6 Cables La canaleta de 10 mm tiene una capacidad de Nº. de cables: 12 AWG 4 Cables / 10 AWG 4 Cables",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "ccf777d5-c10b-56a1-94d6-5612c300c8cc",
+        "sku": "46282",
+        "barcode": null,
+        "attributes": {
+          "Medida": "17 mm",
+          "Presentación": "Pieza"
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "05e9e823-55f8-5a8b-84d4-7e2667da5b8a",
+        "sku": "46282",
+        "barcode": null,
+        "attributes": {
+          "Medida": "10 mm",
+          "Presentación": "Pieza"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "eb2fcd6d-4392-574b-81db-07a760ff3a95",
+    "name": "Canastilla inox para contracanasta 3-1/2\"",
+    "slug": "canastilla-inox-para-contracanasta-3-1-2",
+    "brand": null,
+    "description": "Repuesto universal fabricado en acero inoxidable de alta resistencia, diseñado para filtrar residuos sólidos y evitar obstrucciones en el drenaje de la tarja. Su diseño con rejilla perimetral permite un flujo de agua constante mientras retiene los desechos, y su poste central facilita la extracción para una limpieza rápida. Es resistente a la corrosión y al uso diario, garantizando higiene y durabilidad en la cocina.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "9c58ae8e-d139-59a8-86a9-aacaa983712d",
+        "sku": "48021",
+        "barcode": "7506240678625",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7d5792fb-6da5-585f-9256-059cee447bef",
+    "name": "Candado Basico de Hierro",
+    "slug": "candado-basico-de-hierro3",
+    "brand": null,
+    "description": "Este candado básico de hierro ofrece una solución económica, firme y confiable para el resguardo de maletas, casilleros, cajas de herramientas y accesos ligeros. Su cuerpo de hierro fundido proporciona una buena resistencia contra impactos y forcejeos, convirtiéndolo en una opción ideal para la seguridad del día a día.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "0bc03708-00f9-597f-8a59-1e9b6be5ff50",
+        "sku": "23520",
+        "barcode": null,
+        "attributes": {},
+        "price": 44.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9974b691-6995-566b-be34-d6a68a31d1d8",
+    "name": "Candado Basico de Hierro",
+    "slug": "candado-basico-de-hierro2",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "ec8bc747-0d51-53ca-b86c-f464689e1b2e",
+        "sku": "23521",
+        "barcode": null,
+        "attributes": {},
+        "price": 65.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "32d7cbc0-364f-57d0-924f-02302b833449",
+    "name": "Candado de hierro color latón 30 mm, corto, caja, BASIC",
+    "slug": "candado-de-hierro-color-laton-30-mm-corto-caja-basic",
+    "brand": null,
+    "description": "Candado de seguridad con cuerpo de hierro sólido y acabado en color latón, diseñado para ofrecer resistencia y protección básica. Su gancho corto de acero endurecido dificulta cortes con cizalla, mientras que su cilindro de latón garantiza una apertura suave y protección contra la corrosión. Es la opción ideal para asegurar casilleros, maletas, cajas de herramientas o puertas interiores con un diseño compacto y funcional.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "892db6be-eb92-5759-9aa9-d8fc938869fe",
+        "sku": "23522",
+        "barcode": "7501206663141",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2dda5b08-85a9-5bc3-8c37-b3ca8410776e",
+    "name": "Candado de Hierro Para Cortinas",
+    "slug": "candado-de-hierro-para-cortinas1",
+    "brand": null,
+    "description": "Este candado de hierro Phillips está diseñado específicamente para la seguridad de cortinas metálicas comerciales, cortinas enrollables y portones pesados. Su cuerpo robusto de hierro fundido ofrece una máxima resistencia contra cortes de segueta, palancas e impactos, garantizando una protección perimetral de nivel profesional para tu negocio o bodega.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "6079e790-841f-5e0f-b91d-600252d41c07",
+        "sku": "Mod.110",
+        "barcode": null,
+        "attributes": {},
+        "price": 140.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7d04968a-eb86-590d-b5a4-b516dd391e2f",
+    "name": "Candado Gancho corto 38mm",
+    "slug": "candado-gancho-corto-38mm1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "867df901-1698-5506-8250-b1b64f971fe1",
+        "sku": "102GC",
+        "barcode": null,
+        "attributes": {},
+        "price": 54.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3c4b9fad-60db-5b48-b722-0a14ed7819e4",
+    "name": "Candado Gancho Corto 45mm",
+    "slug": "candado-gancho-corto-45mm1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "6bf120c3-e947-5b94-b996-c4b24a9f3e9c",
+        "sku": "103GC",
+        "barcode": null,
+        "attributes": {},
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "547e9d15-ca66-5b81-a028-d80604d1573d",
+    "name": "Candado Gancho Corto 50mm",
+    "slug": "candado-gancho-corto-50mm1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "a3693067-2dd8-56a5-b91b-1ae044ad1f7b",
+        "sku": "104GC",
+        "barcode": null,
+        "attributes": {},
+        "price": 71.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a5070338-684c-52eb-9863-2f3636fbf33f",
+    "name": "Candado Gancho largo 114GL",
+    "slug": "candado-gancho-largo-50mm1",
+    "brand": null,
+    "description": "Este candado de gancho largo Modelo 114GL está diseñado para ofrecer una máxima versatilidad de cierre en lugares de difícil acceso, cadenas gruesas, rejas o portones con pasadores distantes. Su arco extralargo de acero templado brinda una excelente resistencia contra cortes de segueta y forcejeos, mientras que su cuerpo robusto asegura una protección confiable y duradera",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "a73fbf58-7a59-531b-a441-eb95060b0720",
+        "sku": "114GL",
+        "barcode": null,
+        "attributes": {},
+        "price": 165.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8dd01e64-855d-5783-b418-df56eef80083",
+    "name": "Candado Gancho largo 38mm",
+    "slug": "candado-gancho-largo-38mm1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "0f653f71-2d17-522e-bbc8-e8db358bfab9",
+        "sku": "112GL",
+        "barcode": null,
+        "attributes": {},
+        "price": 98.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e351d8a8-fe90-5f47-87c6-96c214dd3272",
+    "name": "Candado Gancho largo 44.5mm",
+    "slug": "candado-gancho-largo-44-5mm1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "f56e8bfe-d8f2-5cb1-9c1a-bd758b0297a1",
+        "sku": "113GL",
+        "barcode": null,
+        "attributes": {},
+        "price": 133.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f9da7d0a-bd24-54b6-b482-aa5ce8e97698",
+    "name": "Car Wash 1L Shampoo",
+    "slug": "car-wash-1l-shampoo1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a4163409-bd87-55b2-8bac-7a96a51e940b"
+    ],
+    "variants": [
+      {
+        "id": "5a20db98-ce0f-5ac3-8d02-43123b18c1fb",
+        "sku": "10109",
+        "barcode": null,
+        "attributes": {},
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2a121db8-b062-5e68-bdc4-5d3d3f53e91e",
+    "name": "Carda circular 3' para taladro",
+    "slug": "carda-circular-3-para-taladro",
+    "brand": null,
+    "description": "La Carda circular 3' para taladro es una herramienta esencial para trabajos de limpieza y desbaste en superficies metálicas y madera. Compatible con la mayoría de los taladros, esta carda ofrece un rendimiento eficiente y duradero. Ideal para eliminar óxido, pintura vieja y preparar superficies para un acabado profesional. Su diseño circular facilita un uso cómodo y seguro. Perfecta para profesionales y aficionados que buscan resultados óptimos en sus proyectos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "ba28e030-4dca-5377-bb70-377046b55f9c",
+        "sku": "11570",
+        "barcode": "7501206675687",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 55.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ea5d4304-7b31-575e-b8d4-75ed20549231",
+    "name": "CARDA CIRCULAR ALAMBRE 3\"X0.30 Z1/4\" FOY",
+    "slug": "carda-circular-alambre-3x0-30-z1-4-foy1",
+    "brand": null,
+    "description": "La herramienta ideal para la limpieza rápida de superficies planas y cantos metálicos de tamaño medio. Su diámetro de 3 pulgadas (75 mm) cubre una mayor área de trabajo por pasada, haciéndola perfecta para remover óxido, pintura vieja, escoria de soldadura, sarro y rebabas en piezas de metal con gran eficiencia. Alambre de Alta Torsión: Sus cerdas de acero de 0.30 mm ofrecen la rigidez justa para un desbaste efectivo sin llegar a deformar o dañar severamente la pieza base. Zanco de 1/4\" Universal: Se adapta de forma directa y segura a cualquier taladro eléctrico o inalámbrico, evitando que la pieza patine en el broquero durante el uso pesado. Rendimiento y Economía: Diseñada para soportar altas revoluciones por minuto (RPM), ofreciendo una excelente relación costo-beneficio para el inventario de tu tienda.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "fe2d8227-7038-5327-a10c-c9cc1f78f0a1",
+        "sku": "10493",
+        "barcode": null,
+        "attributes": {},
+        "price": 37.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6e640230-c814-51c5-95e0-1bcd1b9f0cc8",
+    "name": "CARDA CIRCULAR ALAMBRE ONDULADO 2\"X0.30MM 1/4\" Surtek",
+    "slug": "carda-circular-alambre-ondulado-2x0-30mm-1-4-surtek1",
+    "brand": null,
+    "description": "La solución ideal para remover óxido, pintura, sarro y rebabas ligeras en superficies metálicas de difícil acceso o piezas con formas irregulares. Su diseño circular de 2 pulgadas (50 mm) permite trabajar en esquinas, ranuras e interiores de tubos con total control, ofreciendo un acabado limpio y uniforme sin dañar la pieza base. Alambre Ondulado de Alta Resistencia: Sus alambres de acero de 0.30 mm brindan una flexibilidad óptima, lo que reduce la fatiga del metal y evita el desprendimiento prematuro de las cerdas bajo uso continuo. Zanco de 1/4\" Universal: Compatible de forma directa con cualquier taladro eléctrico, inalámbrico o mototool de banco, garantizando una sujeción firme que no se desliza en el broquero. Velocidad de Operación: Diseñada para soportar altas revoluciones por minuto (RPM), lo que acelera el proceso de limpieza y preparación de superficies antes de soldar o pintar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "5ea84f35-b912-5af3-974d-4725b656441b",
+        "sku": "10492",
+        "barcode": null,
+        "attributes": {},
+        "price": 32.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a4fcf8f3-32ad-5701-a1d6-8c53481b9cf3",
+    "name": "CARDA CIRCULAR ALAMBRE ONDULADO 3\"X0.17MM 1/4\" Surtek",
+    "slug": "carda-circular-alambre-ondulado-3x0-17mm-1-4-surtek1",
+    "brand": null,
+    "description": "La solución perfecta para limpiar y abrillantar superficies metálicas, remover óxido ligero, pintura, barniz y rebabas suaves. A diferencia de las cardas de alambre grueso, su filamento ultra delgado de 0.17 mm ofrece una flexibilidad superior que se adapta a contornos complejos, relieves y esquinas, garantizando un cepillado terso que no raya ni deforma el metal. Alambre Fino de Larga Duración: Sus cerdas de acero ondulado de alta resistencia absorben las vibraciones y reducen la fatiga del material, evitando el desprendimiento prematuro de los alambres. Zanco de 1/4\" Universal: Compatible de forma directa con cualquier taladro eléctrico, inalámbrico o mototool de banco, asegurando una sujeción firme que no se barre en el broquero. Mayor Cobertura: Su diámetro de 3 pulgadas (75 mm) permite avanzar rápidamente en superficies planas y cantos medianos, optimizando el tiempo de trabajo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "304ca702-4132-5f25-b4de-64498ba3c4aa",
+        "sku": "10495",
+        "barcode": null,
+        "attributes": {},
+        "price": 49.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "66542f20-26e1-5b16-b52c-38b9f9c95f94",
+    "name": "CARDA COPA ALAMBRE 1\"X0.30MM 1/4\" Surtek",
+    "slug": "carda-copa-alambre-1x0-30mm-1-4-surtek1",
+    "brand": null,
+    "description": "La solución ideal para remover de forma rápida óxido, pintura, sarro, carbón y escoria de soldadura en áreas planas o de difícil acceso. Su diseño en forma de copa de 1 pulgada (25 mm) permite ejercer una presión uniforme directamente sobre la superficie, lo que garantiza un desbaste eficiente, limpio y de gran precisión. Alambre Ondulado de Alta Resistencia: Sus cerdas de acero calibre 0.30 mm ofrecen la flexibilidad justa para limpiar a fondo sin llegar a rayar o excavar profundamente en la pieza metálica base. Zanco de 1/4\" Universal: Se acopla de manera directa, rápida y segura en el broquero de cualquier taladro eléctrico, inalámbrico o mototool, evitando deslizamientos durante el uso rudo. Rendimiento Profesional: Diseñada para trabajar a altas revoluciones por minuto (RPM), ofreciendo un desgaste homogéneo de los alambres que prolonga la vida útil del consumible.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "cca773e6-70d4-51ff-9cff-a0b83ef6f839",
+        "sku": "10494",
+        "barcode": null,
+        "attributes": {},
+        "price": 40.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "854234ce-5320-547e-8645-c770448bc45b",
+    "name": "CARDA COPA ALAMBRE ONDULADO 3\"X0.35MM 5/8\" Surtek",
+    "slug": "carda-copa-alambre-ondulado-3x0-35mm-5-8-surtek1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "156eb170-f343-5ead-9ec5-446da07a6797",
+        "sku": "10496",
+        "barcode": null,
+        "attributes": {},
+        "price": 93.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ba2787ef-28b6-5e1d-9740-a03ccb05eb90",
+    "name": "CARDA COPA ALAMBRE ONDULADO 4\"X0.35MM 5/8\" Surtek",
+    "slug": "carda-copa-alambre-ondulado-4x0-35mm-5-8-surtek1",
+    "brand": null,
+    "description": "Esta carda de copa Surtek de 4\" cuenta con alambre ondulado de 0.35 mm y entrada de 5/8\" para limpiar superficies metálicas de forma eficiente. Su diseño es ideal para remover óxido ligero, pintura, incrustaciones y rebabas en áreas planas o irregulares con esmeriladora angular.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "66fd985a-0d9d-560b-a7d9-31d2b9f223a7",
+        "sku": "10497",
+        "barcode": null,
+        "attributes": {},
+        "price": 149.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "80ea20d0-1298-56e9-a6b9-f27c31aaa117",
+    "name": "Carda de copa, alambre grueso, 2-3/4' para taladro",
+    "slug": "carda-de-copa-alambre-grueso-2-3-4-para-taladro",
+    "brand": "truper",
+    "description": "Carda de copa, alambre grueso, 2-3/4' para taladro La carda de copa de alambre grueso, con un diámetro de 2-3/4 pulgadas , es una herramienta esencial para cualquier proyecto de taller. Diseñada para su uso en taladros, esta carda es ideal para eliminar óxido, pintura y otras impurezas de diversas superficies. Su construcción robusta garantiza durabilidad y un rendimiento eficiente. Perfecta para trabajos tanto en metal como en madera, ¡es una inversión que no puedes dejar pasar!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "6cf57e93-da78-584f-a126-1ecefe8dd0cd",
+        "sku": "11572",
+        "barcode": "7501206675762",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 72.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "232e1431-958b-55e4-9433-9e3392e2d256",
+    "name": "Careta para soldar, ergonomica",
+    "slug": "careta-para-soldar-ergonomica",
+    "brand": null,
+    "description": "La careta para soldar ergonómica es esencial para proteger tu rostro y ojos durante la soldadura. Su diseño ergonómico garantiza comodidad durante largas jornadas, evitando fatiga. Fabricada con materiales resistentes, ofrece una excelente protección contra chispas y radiación. Ideal para profesionales y aficionados que buscan seguridad y confort en cada proyecto. ¡Invierte en tu seguridad con esta careta confiable y cómoda!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "047c22dc-aa02-5446-a092-04a5ee5a37a0",
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "761b19ab-5eb3-52e8-9139-7cc20e43ea5c",
+        "sku": "13729",
+        "barcode": "7501206696583",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 245.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e87a1b3a-2b41-5132-8da9-ca95efff46bd",
+    "name": "Carrete 100m de hilo azul para pesca 1mm",
+    "slug": "carrete-100m-de-hilo-azul-para-pesca-1mm1",
+    "brand": null,
+    "description": "La opción más resistente y confiable para tus jornadas de pesca y sujeciones generales. Fabricado en monofilamento de nylon de alta densidad con un grosor robusto de 1.0 mm, este hilo ofrece una resistencia extrema a la tensión y al desgaste, lo que te permite capturar piezas grandes o realizar amarres firmes sin riesgo de rupturas. Alta Visibilidad y Estética: Su color azul brillante facilita el rastreo visual del sedal tanto dentro como fuera del agua, siendo ideal para condiciones de luz media y aguas claras. Gran Resistencia al Roce: Diseñado con un recubrimiento especial que reduce la fricción con las rocas, muelles y ramas, evitando que el hilo se debilite o deshilache. Uso Multiusos: Además de la pesca deportiva y comercial, este hilo de nylon es sumamente útil en el hogar y taller para costuras de lona pesada, manualidades, colgado de objetos decorativos o amarres de jardín. Presentación Práctica: El carrete compacto de 100 metros permite un desenrollado suave y ordenado, evitando que el hilo se enrede o se formen nudos molestos al almacenarlo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "9a2b42c7-f889-587b-8965-14fc833df6be",
+        "sku": "10389",
+        "barcode": null,
+        "attributes": {},
+        "price": 43.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7c1067d2-ea14-55bc-a7b0-3fcc510fa6ec",
+    "name": "Carrete de hilo 65m para albañil",
+    "slug": "carrete-de-hilo-65m-para-albanil1",
+    "brand": null,
+    "description": "La herramienta indispensable para garantizar alineaciones perfectas, niveles exactos y trazos rectos en cualquier obra. Este carrete con 65 metros de hilo para albañil es el aliado perfecto para dar estructura y precisión a tus proyectos de construcción. Su diseño integrado permite un desenredado rápido y sin nudos, asegurando que el hilo se mantenga tenso, visible y protegido cuando no está en uso. Gran alcance: Cuenta con 65 metros de longitud continua, ideal para cubrir distancias largas en nivelación de terrenos, muros y colocación de pisos. Hilo de alta resistencia: Fabricado con materiales sintéticos (como nylon o polietileno) que soportan la tensión extrema sin romperse ni deshilacharse. Carrete práctico: Estructura ligera y resistente que facilita el bobinado rápido, evitando enredos molestos en la zona de trabajo. Uso rudo: Altamente resistente a la abrasión, la humedad, el polvo y el desgaste por el contacto constante con cemento, block o ladrillo",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "1ece6ebd-f98d-5261-a871-3b155f89d081",
+        "sku": "12988",
+        "barcode": null,
+        "attributes": {},
+        "price": 16.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "213f7164-bcb5-511c-983c-3f101e5fee22",
+    "name": "Carro de servicio, 3 charolas, Truper",
+    "slug": "carro-de-servicio-3-charolas-truper",
+    "brand": null,
+    "description": "Carro de Servicio Truper con 3 Charolas Descubre el Carro de Servicio Truper , diseñado para facilitar tus tareas diarias. Con 3 charolas amplias, este carro es ideal para transportar alimentos, utensilios o herramientas de manera eficiente. Su estructura robusta garantiza durabilidad y resistencia, mientras que su diseño práctico permite un fácil manejo. Perfecto para el hogar, la oficina o cualquier lugar que requiera organización. ¡Optimiza tu espacio y mejora tu productividad con el Carro de Servicio Truper !",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "a2616488-be62-54ff-8e28-353209dcdcee",
+        "sku": "11528",
+        "barcode": "7501206625521",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 2850.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9be294ce-f1ea-5a6c-8c69-27f8067ffead",
+    "name": "Cartucho de grasa 85grs",
+    "slug": "cartucho-de-grasa-85grs",
+    "brand": null,
+    "description": "Cartucho de Grasa 85grs - Truper Descubre el cartucho de repuesto para inyector de grasa GRAS-3 de Truper , una solución ideal para mantener tus herramientas y maquinarias en perfecto estado. Con un peso de 85 gramos , este cartucho es fácil de usar y garantiza una lubricación efectiva, prolongando la vida útil de tus equipos. Aprovecha la calidad y la confianza que solo Truper puede ofrecer. ¡No dejes pasar la oportunidad de optimizar tu mantenimiento!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "beb159dd-843f-56cc-90fb-7cb356206500",
+        "sku": "14912",
+        "barcode": "7501206626078",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 49.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c39dae47-00ce-51a6-83cf-81c1cb57a64f",
+    "name": "Cartucho de Sellador 100% de silicon secado rapido",
+    "slug": "cartucho-de-sellador-100-de-silicon-secado-rapido",
+    "brand": null,
+    "description": "Este sellador 100% de silicón de secado rápido es la solución profesional para quienes necesitan resultados inmediatos y duraderos; ofrece una máxima flexibilidad y una adhesión superior en superficies lisas, garantizando un sellado impermeable que estará listo para el contacto con el agua en mucho menos tiempo que los selladores convencionales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "cd2f7d83-c3b8-542d-84f8-a36f6a4a32a7",
+        "sku": "17559",
+        "barcode": "7501206683712",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Color": "Transparente"
+        },
+        "price": 99.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "7c2ecc82-0924-50f5-aefd-d588cab6041f",
+        "sku": "17560",
+        "barcode": "7501206683712",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Color": "Blanco"
+        },
+        "price": 99.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "92973150-5a75-5815-8f1b-a4c6cb565fe4",
+        "sku": "17561",
+        "barcode": "7501206683712",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Color": "Negro"
+        },
+        "price": 99.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5fccdb2a-8f43-5017-9042-c85d25e720aa",
+    "name": "Cartucho de Sellador Acrilico",
+    "slug": "cartucho-de-sellador-acrilico",
+    "brand": null,
+    "description": "Este sellador acrílico es la solución perfecta para sellar grietas y juntas en interiores y exteriores, ofreciendo una excelente adherencia, flexibilidad y un acabado impecable que es fácil de limpiar y pintable una vez seco; ideal para marcos de puertas, ventanas y molduras en Ferremichac.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "c6d87bbd-e441-5eb8-b9a4-a83c933336d8",
+        "sku": "18569",
+        "barcode": "7506240602088",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Color": "Transparente"
+        },
+        "price": 65.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "d51da2c6-3a53-560d-a59f-56924c44b96c",
+        "sku": "18570",
+        "barcode": "7506240602088",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Color": "Blanco"
+        },
+        "price": 65.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "7e25e878-94d7-5f89-bed6-05f15b3c973f",
+        "sku": "103076",
+        "barcode": "7506240602088",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Color": "Negro"
+        },
+        "price": 65.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9f2a009a-7197-5fe8-8e29-1e5089e2c188",
+    "name": "Cartucho de Sellador de poliuretano",
+    "slug": "cartucho-de-sellador-de-poliuretano",
+    "brand": null,
+    "description": "Este sellador de poliuretano en cartucho es un adhesivo y sellador de alto desempeño, ideal para juntas de expansión y grietas con movimiento estructural; ofrece una adherencia excepcional en concreto, metal y madera, además de ser altamente resistente a la intemperie y completamente pintable tras su curado.¿Deseas que especifiquemos algún color (como gris, blanco o negro) o prefieres pasar a la descripción de la pistola de calafateo reforzada?",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "1bae218e-c83d-5968-8e01-7ef00352c371",
+        "sku": "12905",
+        "barcode": "7502309739467",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Color": "Gris"
+        },
+        "price": 145.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "7151c9c0-6930-511c-ace4-1c56db82f397",
+        "sku": "12906",
+        "barcode": "7502309739467",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Color": "Blanco"
+        },
+        "price": 129.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "70f7aa8e-2372-5bc7-8524-8f2713400ed4",
+        "sku": "102867",
+        "barcode": "7502309739467",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Color": "Negro"
+        },
+        "price": 145.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "94134a23-d815-54ba-bcad-bdee244883ce",
+    "name": "Casco de seguridad color blanco",
+    "slug": "casco-de-seguridad-color-blanco",
+    "brand": null,
+    "description": "Casco de seguridad color blanco Truper Protege tu cabeza con este casco de seguridad Truper, diseñado para brindar máxima protección en tus trabajos. Cuenta con un ajuste de matraca que garantiza un calce cómodo y seguro durante largas jornadas. Su color blanco facilita la visibilidad y cumple con normas de seguridad industrial. Ideal para construcción, mantenimiento y más. ¡Confía en Truper para tu seguridad laboral!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "047c22dc-aa02-5446-a092-04a5ee5a37a0"
+    ],
+    "variants": [
+      {
+        "id": "ba2c908f-986c-590f-87c5-504fb2e6e40d",
+        "sku": "10370",
+        "barcode": "7501206605486",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 175.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "d7db233c-6e52-50c9-8f3d-8a1d2c8cf6bf",
+    "name": "Cautin profesional 40 Watts tipo pistola para electronica",
+    "slug": "cautin-profesional-40-watts-tipo-pistola-para-electronica",
+    "brand": null,
+    "description": "Cautín profesional 40 Watts tipo pistola para electrónica Este cautín de 40 W es ideal para trabajos electrónicos que requieren precisión y eficiencia. Su diseño tipo pistola brinda comodidad y control durante largas sesiones de soldadura. Perfecto para soldaduras delicadas en circuitos y componentes electrónicos, garantiza un calentamiento rápido y constante. Si buscas calidad y durabilidad, este cautín es la herramienta perfecta para tu taller o proyectos profesionales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "4f7d4d40-392d-5121-87c4-4836d1472057",
+        "sku": "101591",
+        "barcode": "7506240686699",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 215.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f302c1b2-3493-5edb-af5c-987b4d421555",
+    "name": "Cautin profesional para electronica de 25 Watts tipo lapiz",
+    "slug": "cautin-profesional-para-electronica-de-25-watts-tipo-lapiz",
+    "brand": null,
+    "description": "Cautín Profesional para Electrónica de 25 Watts Tipo Lápiz - Truper Este cautín profesional es ideal para trabajos de electrónica que requieren precisión y eficiencia. Con una potencia de 25 Watts , ofrece un calentamiento rápido y constante. Su diseño tipo lápiz facilita el manejo y permite acceder a espacios reducidos con facilidad. Perfecto para soldaduras finas y detalladas en circuitos electrónicos. ¡Confía en Truper para resultados profesionales y duraderos!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "3d34f0d4-ae50-546f-8ddd-18e1dec21881",
+        "sku": "101119",
+        "barcode": "7506240682820",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 105.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7d82d0ca-0b35-53ea-9fbc-be403ef49823",
+    "name": "Cautin tipo lapiz de 30 W",
+    "slug": "cautin-tipo-lapiz-de-30-w",
+    "brand": null,
+    "description": "El Cautín tipo lápiz de 30 W de Truper es ideal para trabajos ligeros de soldadura electrónica y reparaciones pequeñas. Su diseño ergonómico permite un manejo cómodo y preciso, perfecto para aficionados y profesionales que buscan eficiencia. Cuenta con un calentamiento rápido y una punta fina que facilita un soldado limpio y detallado. Un complemento esencial para tu taller o kit de herramientas. Calidad y rendimiento garantizados por Truper.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "75a7177b-d574-5a5e-8c7c-d3e24e901ecd",
+        "sku": "17545",
+        "barcode": "7501206665510",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 165.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8b3cd9dc-47e5-50eb-a9ab-418984e91a14",
+    "name": "Cautin tipo lapiz de 30 W con accesorios, Pretul",
+    "slug": "cautin-tipo-lapiz-de-30-w-con-accesorios-pretul",
+    "brand": null,
+    "description": "Cautín tipo lápiz de 30 W con accesorios, Pretul El cautín de 30 W tipo lápiz de Pretul es la herramienta perfecta para trabajos ligeros de soldadura y reparación. Su diseño ergonómico facilita su uso, permitiendo un manejo preciso y cómodo. Incluye accesorios esenciales que te ayudarán a realizar tus proyectos con mayor facilidad. Ideal para aficionados y profesionales, este cautín es una opción confiable y de calidad para tus necesidades de soldering. ¡No te quedes sin el tuyo!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "d2bb912a-054b-5d4a-8d9d-e81302b54b4d",
+        "sku": "22805",
+        "barcode": "7501206603543",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 110.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e1b72c17-cd0d-5b9d-90c5-17e70593d1fd",
+    "name": "Cavador mangos de madera 48\"",
+    "slug": "cavador-mangos-de-madera-481",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "c2c41a11-67bd-5260-8b05-a9ae910998eb",
+        "sku": "11979",
+        "barcode": null,
+        "attributes": {},
+        "price": 790.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a5a23d26-f8aa-5d05-9fa7-216f4623dd9e",
+    "name": "Cemento azul para PVC Foset, 90 ml",
+    "slug": "cemento-azul-para-pvc-hasta-12-bote-90-ml1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "c0f0f28d-24c3-5035-9e4a-f1a55eaf5b87",
+        "sku": "42024",
+        "barcode": null,
+        "attributes": {},
+        "price": 53.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f2775685-5869-5f2c-8904-535f0dab697d",
+    "name": "Cemento CONTACT para CPVC 120ml Amarillo",
+    "slug": "cemento-contact-para-cpvc-120ml-amarillo1",
+    "brand": null,
+    "description": "Este cemento para CPVC de 120 ml en color amarillo está formulado especialmente para la unión hermética y segura de tuberías y conexiones de CPVC en sistemas de agua fría y caliente. Su consistencia ideal garantiza una aplicación uniforme que suelda químicamente las piezas, previniendo fugas y resistiendo altas presiones y temperaturas en instalaciones hidráulicas residenciales o comerciales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "460758b9-05e4-52f0-a42d-794ab9eac325",
+        "sku": "10472",
+        "barcode": null,
+        "attributes": {},
+        "price": 73.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e3496b85-f924-5d71-8791-fe2fc90e944f",
+    "name": "Cemento CONTACT para PVC 60ml RAIN-R-SHINE OATEY",
+    "slug": "cemento-contact-para-pvc-60ml-rain-r-shine-oatey1",
+    "brand": null,
+    "description": "Este cemento para PVC Oatey Rain-R-Shine de 60 ml es un adhesivo de alta calidad y secado rápido diseñado para la unión hermética de tuberías y conexiones de PVC rígido. Su fórmula especial color azul altamente húmeda permite una soldadura química segura incluso en condiciones de humedad o bajo el agua, siendo ideal para reparaciones de emergencia o instalaciones en sistemas de plomería, riego y desagüe",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "f5c724c7-efcf-5090-af31-0fb742870afe",
+        "sku": "10474",
+        "barcode": null,
+        "attributes": {},
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3180f74a-2090-5999-b515-635d92a3e85e",
+    "name": "Cemento CPVC 60ml CONTACT",
+    "slug": "cemento-cpvc-60ml-contact1",
+    "brand": null,
+    "description": "Este cemento para CPVC de 60 ml de la marca Contact está formulado especialmente para la unión hermética y segura de tuberías y conexiones de CPVC en sistemas de agua fría y caliente. Su consistencia ideal garantiza una aplicación uniforme que suelda químicamente las piezas, previniendo fugas y resistiendo altas presiones y temperaturas en instalaciones hidráulicas residenciales o comerciales",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "01e790a2-f680-5223-abb0-699026828b44",
+        "sku": "10350",
+        "barcode": null,
+        "attributes": {},
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "32e8cc41-9fd2-5f02-bc46-a58414673316",
+    "name": "Cemento gris bulto de 25kg",
+    "slug": "cemento-gris-bulto-de-25kg",
+    "brand": null,
+    "description": "Cemento de alta calidad diseñado para ofrecer máxima resistencia estructural y durabilidad en todo tipo de obras de construcción. Su fórmula avanzada garantiza un fraguado óptimo y una excelente trabajabilidad en la elaboración de concretos, morteros, castillos, losas y banquetas. Gracias a su alto rendimiento y adherencia, es el material fundamental para asegurar la estabilidad y firmeza en proyectos residenciales e industriales",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "def2820f-e78f-55e7-999e-ad1d2d4e15da"
+    ],
+    "variants": [
+      {
+        "id": "357bd2c9-eabd-511d-b3e2-28e743c65561",
+        "sku": "CGMOC25",
+        "barcode": null,
+        "attributes": {
+          "Marca": "MOCTEZUMA"
+        },
+        "price": 132.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  }
+]

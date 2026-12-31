@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "a750608a-1c1f-562f-bedd-b8a51811baa1",
+    "name": "Cemento para PVC",
+    "slug": "cemento-para-pvc",
+    "brand": null,
+    "description": "Adhesivo solvente de alto rendimiento diseñado para la unión hermética de tuberías y conexiones de PVC. Disponible en fórmulas de alta y baja presión, garantiza un pegado rápido y una fusión química resistente a la humedad y vibraciones. Su aplicación segura previene fugas en sistemas hidráulicos residenciales, sanitarios e industriales, adaptándose perfectamente a reparaciones rápidas o instalaciones de gran escala.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "f5461b41-460d-5c50-9a44-161c66e12722",
+        "sku": "10470",
+        "barcode": null,
+        "attributes": {
+          "Medida": "120 ml",
+          "Marca": "CONTACT",
+          "Presentación": "Pieza"
+        },
+        "price": 60.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "4af3716a-6a8d-5df9-9526-313321e63ff8",
+        "sku": "10471",
+        "barcode": null,
+        "attributes": {
+          "Medida": "50 ml",
+          "Marca": "CONTACT",
+          "Presentación": "Pieza"
+        },
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "cfc66bb4-ca77-508d-b248-a118607608ad",
+        "sku": "10473",
+        "barcode": null,
+        "attributes": {
+          "Medida": "240 ml",
+          "Marca": "CONTACT",
+          "Presentación": "Pieza"
+        },
+        "price": 88.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8f338136-b37b-5a09-90e9-f43cdb6fee85",
+    "name": "Centro de carga empotrable, 1 polos",
+    "slug": "centro-de-carga-empotrable-1-polos",
+    "brand": null,
+    "description": "El Centro de carga empotrable de 1 polo es ideal para instalaciones eléctricas seguras y ordenadas en tu hogar o negocio. Su diseño compacto y robusto permite una fácil integración en muros, protegiendo tus circuitos eléctricos con eficiencia. Perfecto para controlar y distribuir la energía eléctrica de manera confiable. Garantiza la seguridad y el buen funcionamiento de tus instalaciones con Volteck.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "aa089afd-93f0-5b68-aa98-15ca51951ba2",
+        "sku": "4719488",
+        "barcode": null,
+        "attributes": {
+          "Marca": "IGESA"
+        },
+        "price": 115.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "68d71e56-058b-5eb2-af6d-e82ef71936d7",
+        "sku": "47193",
+        "barcode": null,
+        "attributes": {
+          "Marca": "VOLTECK"
+        },
+        "price": 109.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8ad2e1af-bc2b-5c68-9a2c-60b01021fb6e",
+    "name": "Centro de carga empotrable, 2 polos",
+    "slug": "centro-de-carga-empotrable-2-polos",
+    "brand": null,
+    "description": "El Centro de carga empotrable de 2 polos es ideal para instalaciones eléctricas seguras y ordenadas en tu hogar o negocio. Su diseño compacto y robusto permite una fácil integración en muros, protegiendo tus circuitos eléctricos con eficiencia. Perfecto para controlar y distribuir la energía eléctrica de manera confiable. Garantiza la seguridad y el buen funcionamiento de tus instalaciones con Volteck.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "c258b20f-5002-5563-bf1f-d4686ed7cfd7",
+        "sku": "47194",
+        "barcode": "7501206662366",
+        "attributes": {
+          "Marca": "IGESA"
+        },
+        "price": 115.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "7913409b-cf2e-58c4-a5fe-26e18deba7d2",
+        "sku": "47194",
+        "barcode": "7501206662366",
+        "attributes": {
+          "Marca": "VOLTECK"
+        },
+        "price": 115.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5b899850-9b27-5414-aae3-7408960ba9e2",
+    "name": "Centro de carga metálico 1 polo de sobreponer",
+    "slug": "centro-de-carga-metalico-1-polo-de-sobreponer",
+    "brand": null,
+    "description": "Gabinete metálico diseñado para la instalación superficial en muros, ideal para la distribución y protección de circuitos eléctricos cuando no es posible empotrar. Fabricado en acero con acabado de pintura horneada, cuenta con espacio para alojar dos interruptores termomagnéticos (pastillas) de forma segura. Su estructura robusta y fácil acceso frontal garantizan una protección confiable y una instalación rápida en proyectos residenciales o comerciales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "59535873-0618-58dd-a1c4-5d588b269e9b",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Marca": "IGESA"
+        },
+        "price": 132.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "75fb62bb-a8e1-51cf-b217-775a1d1ce3b2",
+        "sku": "47192",
+        "barcode": null,
+        "attributes": {
+          "Marca": "VOLTECK"
+        },
+        "price": 109.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f1ecac6b-1655-57f2-bbb3-4fc3fcb9535c",
+    "name": "Centro de carga metálico 2 polos de sobreponer",
+    "slug": "centro-de-carga-metalico-2-polos-de-sobreponer",
+    "brand": null,
+    "description": "Gabinete metálico diseñado para la instalación superficial en muros, ideal para la distribución y protección de circuitos eléctricos cuando no es posible empotrar. Fabricado en acero con acabado de pintura horneada, cuenta con espacio para alojar dos interruptores termomagnéticos (pastillas) de forma segura. Su estructura robusta y fácil acceso frontal garantizan una protección confiable y una instalación rápida en proyectos residenciales o comerciales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "376e897c-0b69-5be3-b016-fed0627ab837",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Marca": "IGESA"
+        },
+        "price": 132.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "7e6b53c0-8c6e-5089-bb3b-0688ad918f2d",
+        "sku": null,
+        "barcode": null,
+        "attributes": {
+          "Marca": "VOLTECK"
+        },
+        "price": 109.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3d3b741a-052f-5271-9e3c-80da1c965f64",
+    "name": "cepillo curvo alambre ondulado",
+    "slug": "cepillo-curvo-alambre-ondulado",
+    "brand": null,
+    "description": "El cepillo curvo anti-chispa de alambre ondulado Truper es ideal para trabajos de limpieza y acabado en superficies metálicas. Su diseño curvo permite un mejor acceso a áreas difíciles, mientras que el alambre ondulado garantiza una limpieza efectiva sin generar chispas, aumentando la seguridad en tu taller. Perfecto para uso profesional y doméstico.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "7f6a1c4d-909e-5ecf-a184-a0a09b0cb414",
+        "sku": "11540",
+        "barcode": "7501206608685",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2aeff45f-4ace-5381-a045-7ced86ac7c45",
+    "name": "Cepillo de alambre, cerdas acero carbono, 64 pinceles,Pretul",
+    "slug": "cepillo-de-alambre-cerdas-acero-carbono-64-pincelespretul",
+    "brand": null,
+    "description": "El cepillo de alambre de Pretul es una herramienta indispensable para tus proyectos de limpieza y desoxidación. Con sus 64 pinceles de cerdas de acero carbono , ofrece una abrasividad ideal para eliminar óxido, pintura y suciedad de diversas superficies. Su diseño ergonómico asegura un agarre cómodo, mientras que la durabilidad de sus cerdas garantiza rendimiento a largo plazo. ¡Potencia tus trabajos con la calidad de Pretul!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "0f3c3488-840c-5c4f-a2e4-5f489ac09d09",
+        "sku": "20653",
+        "barcode": "7506240642848",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 38.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "af11ba7a-35fc-5015-885c-56cad3368097",
+    "name": "Cepillo de ixtle para impermeabilizar, con mango",
+    "slug": "cepillo-de-ixtle-para-impermeabilizar-con-mango",
+    "brand": null,
+    "description": "Cepillo de ixtle para impermeabilizar, con mango de 48\" Este cepillo especializado cuenta con cerdas de ixtle naturales, ideales para aplicar productos impermeabilizantes de manera uniforme y eficiente. Su mango largo de 48 pulgadas proporciona un agarre cómodo y facilita el trabajo en superficies extensas o de difícil acceso. Perfecto para proyectos de mantenimiento y protección en exteriores. Calidad y durabilidad para un acabado profesional.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "371a6d49-ff5c-5b3d-97f3-aa1f4fc46919"
+    ],
+    "variants": [
+      {
+        "id": "5edd1ead-39ca-5fe3-9149-3ed2c05759a8",
+        "sku": "28002",
+        "barcode": "7506240666677",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 135.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "67f1d3fc-2cc6-5539-a511-4967e9035d8a",
+    "name": "Cepillo de plastico, chico",
+    "slug": "cepillo-de-plastico-chico",
+    "brand": null,
+    "description": "Cepillo de plástico chico KLINTEK : Ideal para tareas diarias de limpieza, este cepillo compacto es resistente y fácil de manejar. Su diseño pequeño permite alcanzar espacios estrechos, facilitando la limpieza en casa o en el trabajo. Fabricado con plástico duradero, garantiza una larga vida útil y comodidad en su uso. Perfecto para mantener superficies limpias y ordenadas de manera eficiente.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "027354d0-e330-5495-94d4-e930493b2955",
+        "sku": "57006",
+        "barcode": "7506240636380",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 14.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8eb96827-2796-5ff7-8e3b-dc81ef73cd93",
+    "name": "Cepillo de plastico, tipo escobeta",
+    "slug": "cepillo-de-plastico-tipo-escobeta",
+    "brand": null,
+    "description": "Cepillo de plástico, tipo escobeta KLINTEK Descubre el cepillo tipo escobeta de plástico KLINTEK , ideal para mantener tu hogar limpio y ordenado. Su diseño ergonómico y duradero lo hace perfecto para barrer cualquier superficie, desde pisos hasta alfombras. Gracias a sus cerdas resistentes, elimina el polvo y la suciedad de manera efectiva. ¡Haz de la limpieza una tarea sencilla con KLINTEK! No te quedes sin el tuyo y disfruta de un espacio impecable.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "2e20ee3f-37fe-5833-b3f7-d3a281b51b77",
+        "sku": "57010",
+        "barcode": "7506240636427",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 16.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "dab03532-5630-51db-bad2-666b80cd782c",
+    "name": "Cepillo de plastico, tipo plancha",
+    "slug": "cepillo-de-plastico-tipo-plancha",
+    "brand": null,
+    "description": "Cepillo de plástico, tipo plancha KLINTEK Descubre el cepillo tipo plancha de plástico KLINTEK , la herramienta ideal para un peinado rápido y eficiente. Su diseño ligero y ergonómico permite un manejo cómodo, mientras que sus cerdas de alta calidad garantizan desenredar y alisar el cabello sin esfuerzo. Perfecto para todo tipo de cabello, este cepillo es una excelente adición a tu rutina de belleza. ¡Transforma tu estilo con KLINTEK hoy mismo!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "77e9ead3-aea3-5e81-b4ec-143621978aa9",
+        "sku": "57008",
+        "barcode": "7506240636403",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 18.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "70ea01c2-a787-53c5-97ec-30b0bd7dc539",
+    "name": "Cepillo de plastico, tipo plancha, estilo italiano",
+    "slug": "cepillo-de-plastico-tipo-plancha-estilo-italiano",
+    "brand": null,
+    "description": "El Cepillo de plástico tipo plancha estilo italiano KLINTEK es la herramienta ideal para el cuidado diario. Fabricado con materiales resistentes, ofrece un agarre cómodo y duradero. Su diseño italiano garantiza un peinado uniforme y sin esfuerzo, perfecto para todo tipo de cabello. Este cepillo combina funcionalidad y estilo, siendo una excelente opción para mantener tu cabello siempre impecable. ¡Descubre la calidad KLINTEK hoy!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "f8914d97-0314-52b5-b857-079a5ccf2358",
+        "sku": "57009",
+        "barcode": "7506240636410",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 19.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5bd749f9-24c4-5eaf-babd-4484abb37241",
+    "name": "Cepillo flexible de plastico",
+    "slug": "cepillo-flexible-de-plastico1",
+    "brand": null,
+    "description": "El aliado perfecto para limpiar a fondo las zonas más difíciles, curvas y de difícil acceso. Este cepillo flexible de plástico destaca por su cuerpo moldeable que se adapta perfectamente al contorno de cualquier superficie, permitiéndote tallar con fuerza sin dañar los materiales. Su diseño ergonómico y cerdas de alta densidad garantizan una limpieza profunda en esquinas, bordes y espacios reducidos donde los cepillos rígidos tradicionales no llegan. Cuerpo ultra flexible: Fabricado con plástico de alta resistencia que se dobla y recupera su forma original sin romperse, ideal para limpiar tinas, lavabos, rines y azulejos. Cerdas de alta densidad: Filamentos plásticos firmes pero gentiles que remueven el sarro, la grasa y la suciedad incrustada sin rayar las superficies delicadas. Agarre cómodo y seguro: Diseño ergonómico antideslizante que previene que el cepillo se resbale de las manos, incluso cuando se trabaja con agua y jabón. Higiene y durabilidad: Material plástico que no absorbe humedad, evita la formación de hongos o malos olores y es completamente resistente a productos químicos de limpieza domésticos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "55dd2159-5de4-51b4-be9e-927a4cdc2a0c",
+        "sku": "57031",
+        "barcode": null,
+        "attributes": {},
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "81675702-4d9a-5f2e-87e7-45c83f850e4b",
+    "name": "Cepillo grande de plástico",
+    "slug": "cepillo-grande-de-plastico",
+    "brand": null,
+    "description": "Descubre el Cepillo grande de plástico KLINTEK , diseñado para ofrecerte una experiencia de limpieza eficiente y práctica. Con su diseño multicolor , no solo es funcional, sino que también añade un toque vibrante a tus tareas del hogar. Este cepillo es ideal para superficies amplias, garantizando una limpieza rápida y efectiva. Hecho de materiales resistentes, te asegura durabilidad y comodidad en cada uso. ¡Transforma tu rutina de limpieza con KLINTEK!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "94fd586d-9bf2-576e-9db2-fe21de1d43f2",
+        "sku": "57007",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "21b81845-adbd-5f0b-8288-98db0f4d095e",
+    "name": "Cepillo industrial rigido 30cm",
+    "slug": "cepillo-industrial-rigido-30cm1",
+    "brand": null,
+    "description": "La herramienta definitiva para barrer y tallar suciedad incrustada en superficies grandes y rugosas. Con una base sólida de 30 cm (12 pulgadas), este cepillo cubre una excelente área de trabajo, optimizando el tiempo de limpieza. Sus cerdas rígidas de alta densidad están diseñadas para remover capas gruesas de polvo, lodo, grasa y residuos pesados sin perder su forma original. Cerdas de Alta Resistencia: Fabricadas con materiales sintéticos (como polipropileno o PVC de grueso calibre) que resisten el desgaste por fricción y el contacto con químicos de limpieza, ácidos ligeros y detergentes industriales. Bloque de Gran Durabilidad: Su base de madera estufada o plástico estructural inyectado cuenta con una entrada roscada reforzada para garantizar una unión firme con el bastón, evitando que se mueva o se rompa bajo presión. Aplicaciones Principales: Ideal para talleres mecánicos, bodegas, patios de maniobras, banquetas, plantas procesadoras o para el lavado de pisos de concreto y asfalto.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "32200060-6fd1-5a5e-b85e-dc98caadaf0f",
+        "sku": "57034",
+        "barcode": null,
+        "attributes": {},
+        "price": 69.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a8586adb-596f-56b2-ac21-6a0e7bd801a2",
+    "name": "Cepillo para pintor, multiusos con cerdas sintéticas",
+    "slug": "cepillo-para-pintor-multiusos-con-cerdas-sinteticas",
+    "brand": null,
+    "description": "Herramienta diseñada para la aplicación de pintura en superficies rugosas o de gran extensión como muros, fachadas y techos. Sus cerdas sintéticas de alta densidad ofrecen una excelente retención de material y resistencia al desgaste, permitiendo un acabado uniforme en superficies de concreto, madera o ladrillo. Cuenta con un bloque ligero y un mango ergonómico que facilita el manejo, siendo la opción ideal para trabajos de impermeabilización, encalado o aplicación de pinturas vinílicas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "371a6d49-ff5c-5b3d-97f3-aa1f4fc46919"
+    ],
+    "variants": [
+      {
+        "id": "e7f627f8-b7f5-52e9-9bc7-b1f062d712e3",
+        "sku": "14496",
+        "barcode": "7506240606932",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e478b215-8bd1-531d-b4c4-678ab43ac21c",
+    "name": "Cepillo para tazas de baño c/base",
+    "slug": "cepillo-para-tazas-de-bano-c-base1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "0f28e2f4-1452-5ef5-aa34-2efaae4636ec",
+        "sku": "333",
+        "barcode": null,
+        "attributes": {},
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3147aebe-ff09-5a5d-8b8f-a809a064caa7",
+    "name": "Cepillo rugosas de 7x14 pinceles",
+    "slug": "cepillo-rugosas-de-7x14-pinceles1",
+    "brand": null,
+    "description": "Limpieza y texturizado pesado: Diseñado con un bloque robusto de 7 x 14 hileras de cerdas duras, ideal para lavar, tallar o aplicar acabados en muros exteriores, fachadas de piedra y superficies rústicas. Máxima retención y arrastre: La densidad de sus cerdas permite cargar una gran cantidad de líquidos (como selladores, pinturas o agua con limpiador), distribuyéndolos de forma eficiente en las grietas del concreto. Gran durabilidad: Fabricado con cerdas de alta resistencia que no se doblan fácilmente ni se desprenden ante la fricción constante con materiales abrasivos. Cuerpo ergonómico: Base sólida de madera o plástico reforzado que ofrece un agarre firme y cómodo para aplicar fuerza uniforme durante el trabajo rudo",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "371a6d49-ff5c-5b3d-97f3-aa1f4fc46919"
+    ],
+    "variants": [
+      {
+        "id": "00e33471-5f18-5c68-acc8-eb90b37b600e",
+        "sku": "14497",
+        "barcode": null,
+        "attributes": {},
+        "price": 86.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b351c9f3-725a-5549-a5c1-24563b807717",
+    "name": "cepillo sanitario",
+    "slug": "cepillo-sanitario",
+    "brand": null,
+    "description": "El cepillo sanitario de plástico con base KLINTEK es ideal para mantener tu baño limpio y ordenado. Su diseño práctico y resistente permite una limpieza eficiente, mientras que la base facilita su almacenamiento higiénico. Fabricado con materiales duraderos, es perfecto para uso diario en hogares y oficinas. ¡Mantén tu espacio impecable con KLINTEK, calidad y funcionalidad en un solo producto!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "0e0d28c7-7d85-5e62-9c3b-9fb6a3981b3f",
+        "sku": "57029",
+        "barcode": "7506240636458",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 47.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "903c5326-f2e1-5985-bbdc-da5dc8326a63",
+    "name": "Cera en pasta Margrey",
+    "slug": "cera-en-pasta-margrey1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a4163409-bd87-55b2-8bac-7a96a51e940b"
+    ],
+    "variants": [
+      {
+        "id": "a7432473-5da5-53fd-a245-a049b8e0fa18",
+        "sku": "10286",
+        "barcode": null,
+        "attributes": {},
+        "price": 98.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "77a2720d-64cc-57e7-b267-d4d01116ac24",
+    "name": "Cera liquida acrilica",
+    "slug": "cera-liquida-acrilica1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a4163409-bd87-55b2-8bac-7a96a51e940b"
+    ],
+    "variants": [
+      {
+        "id": "4011a29c-0eb9-59a9-9d55-875a1793a9e8",
+        "sku": "57090",
+        "barcode": null,
+        "attributes": {},
+        "price": 109.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "295cc17c-5945-517b-bf70-03d0856e5d43",
+    "name": "Cera liquida PTFE",
+    "slug": "cera-liquida-ptfe1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a4163409-bd87-55b2-8bac-7a96a51e940b"
+    ],
+    "variants": [
+      {
+        "id": "8b2ec1c3-47f3-5758-89e0-72970aa0fa5d",
+        "sku": "57089",
+        "barcode": null,
+        "attributes": {},
+        "price": 109.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "27d926ec-5489-5f3a-8ab4-9f451b96141d",
+    "name": "Cera liquida Silicon",
+    "slug": "cera-liquida-silicon1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a4163409-bd87-55b2-8bac-7a96a51e940b"
+    ],
+    "variants": [
+      {
+        "id": "dd08da25-3ead-5d0d-9dde-64c618e91ced",
+        "sku": "57088",
+        "barcode": null,
+        "attributes": {},
+        "price": 93.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "839675d9-a71c-54df-b1bf-5cdee67ec643",
+    "name": "Cerradura de barra fija con llave tetra",
+    "slug": "cerradura-de-barra-fija-con-llave-tetra",
+    "brand": null,
+    "description": "Cerradura de Barra Fija con Llave Tetra La Cerradura de Barra Fija con Llave Tetra es la solución perfecta para asegurar tus espacios. Su diseño robusto y duradero garantiza una protección efectiva contra intrusiones. Con un sistema de cierre que utiliza una llave tetra, esta cerradura ofrece mayor seguridad y comodidad . Ideal para puertas de casas, oficinas y negocios. No comprometas la seguridad de tu propiedad, elige la Cerradura de Barra Fija con Llave Tetra y disfruta de la tranquilidad que mereces.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "75ff9ea0-ddde-5a0a-ac3f-b3b23b9a611b",
+        "sku": "43509",
+        "barcode": "7501206676608",
+        "attributes": {
+          "Presentación": "Pieza",
+          "LADO": "DERECHA"
+        },
+        "price": 355.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "1dd134fb-3da3-563a-9371-e2b93900601d",
+        "sku": "43512",
+        "barcode": "7501206676608",
+        "attributes": {
+          "Presentación": "Pieza",
+          "LADO": "IZQUIERDA"
+        },
+        "price": 355.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2194a5a6-9d9c-594c-8ae1-2a91bcb481f2",
+    "name": "Cerradura de barra fija, derecha",
+    "slug": "cerradura-de-barra-fija-derecha1",
+    "brand": null,
+    "description": "Esta cerradura de barra fija derecha ofrece una solución de seguridad tradicional y de alta resistencia para puertas de entrada principal o exteriores. Su mecanismo cuenta con una barra de acero macizo que se desplaza firmemente hacia el lado derecho para un bloqueo seguro, brindando una excelente protección contra forcejeos e impactos en puertas de metal o madera",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "77414e05-a680-510d-b777-c19fe4d3f9ec",
+        "sku": "43505",
+        "barcode": null,
+        "attributes": {},
+        "price": 260.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8682f9ee-a4f3-5096-8e63-a13c0272447e",
+    "name": "Cerradura de barra fija, lizquierda",
+    "slug": "cerradura-de-barra-fija-lizquierda1",
+    "brand": null,
+    "description": "Esta cerradura de barra fija izquierda ofrece una solución de seguridad tradicional y de alta resistencia para puertas de entrada principal o exteriores. Su mecanismo cuenta con una barra de acero macizo que se desplaza firmemente hacia el lado izquierdo para un bloqueo seguro, brindando una excelente protección contra forcejeos e impactos en puertas de metal o madera.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "b63a3549-b74a-5f71-937b-88e62c3bc21f",
+        "sku": "43507",
+        "barcode": null,
+        "attributes": {},
+        "price": 260.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c8fcbd73-745a-5e09-b45b-2f3700e96741",
+    "name": "Cerradura de barra fija, llave larga Derecha",
+    "slug": "cerradura-de-barra-fija-llave-larga-derecha1",
+    "brand": null,
+    "description": "Esta cerradura de barra fija derecha con llave larga ofrece una solución de seguridad tradicional y de alta resistencia, ideal para puertas de entrada principal gruesas o de metal y madera. Su mecanismo cuenta con una barra de acero macizo que se desplaza firmemente hacia el lado derecho para un bloqueo seguro, mientras que su llave larga garantiza un alcance perfecto a través del espesor de la puerta, brindando una excelente protección contra forcejeos",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "3598c15c-533c-5675-8630-8c771ede060f",
+        "sku": "10220",
+        "barcode": null,
+        "attributes": {},
+        "price": 340.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "63982e46-7d63-5131-950c-1d1997823df3",
+    "name": "Cerradura de barra fija, llave larga izquierda",
+    "slug": "cerradura-de-barra-fija-llave-larga-izquierda1",
+    "brand": null,
+    "description": "Esta cerradura de barra fija izquierda con llave larga ofrece una solución de seguridad tradicional y de alta resistencia, ideal para puertas de entrada principal gruesas de metal o madera. Su mecanismo cuenta con una barra de acero macizo que se desplaza firmemente hacia el lado izquierdo para un bloqueo seguro, mientras que su llave larga garantiza un alcance perfecto a través del espesor de la puerta, brindando una excelente protección contra forcejeos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "c254b4f7-bf52-5c86-82b1-20f36fb1f775",
+        "sku": "10076",
+        "barcode": null,
+        "attributes": {},
+        "price": 340.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "06e3fc6a-5e71-56a4-b8e8-39bab29806eb",
+    "name": "Cerradura de barra libre",
+    "slug": "cerradura-de-barra-libre",
+    "brand": null,
+    "description": "Cerradura de barra libre HERMEX, ideal para puertas metálicas o de madera en accesos industriales, comerciales o residenciales. Ofrece mayor seguridad gracias a su mecanismo robusto de barra deslizante y fácil instalación. Compatible con candado para mayor protección. Fabricada con materiales resistentes a la corrosión y al desgaste.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "ac0f06a9-e059-5580-bec4-9fefad9b2f89",
+        "sku": "43516",
+        "barcode": "7501206676646",
+        "attributes": {
+          "Presentación": "Pieza",
+          "LADO": "DERECHA"
+        },
+        "price": 270.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "8459310f-793c-5ceb-b978-99d9a04bcd4d",
+        "sku": "43518",
+        "barcode": "7501206676646",
+        "attributes": {
+          "Presentación": "Pieza",
+          "LADO": "IZQUIERDA"
+        },
+        "price": 270.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7f212cb5-b1f6-513e-a965-129a287ade94",
+    "name": "CERRADURA DE ENTRADA PRINCIPAL",
+    "slug": "cerradura-de-entrada-principal1",
+    "brand": null,
+    "description": "Esta doble jaladera con cerradura modelo Lugo de Hermex cuenta con una función llave-mariposa (llave al exterior y perilla giratoria al interior) para un control de acceso cómodo y seguro. Su elegante acabado en cromo mate ofrece una estética moderna y limpia, ideal para puertas principales o residenciales de madera o metal, combinando funcionalidad y estilo en una sola pieza.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "2a022320-a0a1-54ce-8bb3-5ea664cb197d",
+        "sku": "43028",
+        "barcode": null,
+        "attributes": {},
+        "price": 1185.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b925b402-089c-5ac1-b95d-f2e0e5a316a3",
+    "name": "CERRADURA DE POMO-BAÑO",
+    "slug": "cerradura-de-pomo-bano",
+    "brand": null,
+    "description": "Cerradura de pomo con diseño cilíndrico fabricada en acero con acabado cromado de alta resistencia a la humedad. Su mecanismo de privacidad cuenta con botón de seguridad interior y ranura de emergencia exterior para apertura rápida desde afuera. Es de fácil instalación y compatible con puertas estándar, ofreciendo un funcionamiento suave y una estética moderna para el hogar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "a8c5b6a4-a789-5eb7-a4bb-cb0750c56d02",
+        "sku": "23568",
+        "barcode": "7501206609538",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 145.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "46e47703-29bd-5d80-8fb6-899d8bcb2b93",
+    "name": "CERRADURA DE POMO-ENTRADA",
+    "slug": "cerradura-de-pomo-entrada",
+    "brand": null,
+    "description": "Cerradura de pomo con diseño cilíndrico fabricada en acero con acabado cromado, diseñada para puertas principales o de acceso. Cuenta con un cilindro metálico de alta seguridad con mecanismo de llave al exterior y botón de seguro al interior. Su estructura robusta y acabado resistente a la corrosión garantizan una larga vida útil y una protección confiable para el hogar o la oficina.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "ad3de676-cf3b-53af-b56a-396854fc2d47",
+        "sku": "23562",
+        "barcode": "7501206609590",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 155.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "398ef17c-cd13-56c0-8056-93b92305836b",
+    "name": "CERRADURA DE POMO-RECAMARA",
+    "slug": "cerradura-de-pomo-recamara",
+    "brand": null,
+    "description": "Cerradura de pomo con diseño cilíndrico fabricada en acero con acabado cromado, ideal para habitaciones que requieren privacidad y seguridad. Cuenta con un sistema de seguridad que incluye llave al exterior y botón de seguro al interior, permitiendo un cierre firme y un acceso controlado. Su mecanismo de alta durabilidad asegura un funcionamiento suave y una instalación sencilla en puertas estándar de madera o metal.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "b6ef2524-06ab-5acf-91f9-0487e0d5138b",
+        "sku": "23565",
+        "barcode": "7501206609569",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 155.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6461f98f-3167-540e-8eb9-2784dd3a4082",
+    "name": "Cerradura de Sobreponer Derecha",
+    "slug": "cerradura-de-sobreponer-derecha1",
+    "brand": null,
+    "description": "Esta cerradura de sobreponer derecha ofrece una solución de seguridad clásica y de alta resistencia para instalar directamente en la superficie de puertas de madera o metal. Su mecanismo robusto garantiza un cierre firme y un funcionamiento suave, siendo ideal para proteger el acceso principal de hogares, oficinas o bodegas de manera confiable.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "b8f59437-3fc7-5a96-9b73-3be04079a519",
+        "sku": "715ifd",
+        "barcode": null,
+        "attributes": {},
+        "price": 220.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c171e063-1927-520f-86e5-4b07b34e8159",
+    "name": "cerradura de sobreponer izquierda",
+    "slug": "cerradura-de-sobreponer-izquierda1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "f840c95e-0945-5741-9732-59a9a2341d6b",
+        "sku": "715ifi",
+        "barcode": null,
+        "attributes": {},
+        "price": 220.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0b86dbac-90a8-5835-91f1-03207c98f213",
+    "name": "Cerradura de sobreponer, clasica, instala-facil, derecha",
+    "slug": "cerradura-de-sobreponer-clasica-instala-facil-derecha",
+    "brand": null,
+    "description": "Cerradura de sobreponer clásica HERMEX, modelo instala-fácil para puertas derechas. Fabricada en acero resistente con acabado durable, ideal para reforzar la seguridad en accesos residenciales o comerciales. Incluye cilindro con llaves y mecanismo de fácil instalación sin necesidad de herramientas especiales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "7efb7068-e4cf-5560-8d80-78d018cbfdda",
+        "sku": "43575",
+        "barcode": "7501206677155",
+        "attributes": {
+          "Presentación": "Pieza",
+          "LADO": "IZQUIERDA"
+        },
+        "price": 215.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "b4d170eb-bb58-5c11-86ea-bb591cbad60d",
+        "sku": "43576",
+        "barcode": "7501206677155",
+        "attributes": {
+          "Presentación": "Pieza",
+          "LADO": "DERECHA"
+        },
+        "price": 215.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9bb3b1eb-040f-5ed8-a0c2-cae81d30565f",
+    "name": "Cerradura para mueble color laton",
+    "slug": "cerradura-para-mueble-color-laton",
+    "brand": null,
+    "description": "Cerradura para mueble color latón, ideal para cajones, vitrinas o puertas pequeñas. Fabricada en materiales resistentes con acabado decorativo que combina con estilos clásicos. Proporciona seguridad discreta y funcional en muebles del hogar u oficina. Incluye llave y herrajes para fácil instalación.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "a31bbfc2-5662-5699-86b7-7bc6cec1af2f",
+        "sku": "43566",
+        "barcode": "7501206681091",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6e084577-24c4-5dd3-8709-0525f27db030",
+    "name": "Cerradura para mueble Mod. 21 Cromo",
+    "slug": "cerradura-para-mueble-mod-21-cromo1",
+    "brand": null,
+    "description": "Esta cerradura para mueble Modelo 21 en acabado cromo ofrece una solución estética y segura para restringir el acceso a cajones, gabinetes y escritorios de madera o metal. Su diseño compacto y cilindro cromado brindan una alta resistencia al desgaste diario, garantizando un mecanismo de apertura suave y un cierre firme que protege tus pertenencias.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "52032aaf-ccea-5d6f-b300-832a7322018c",
+        "sku": "23506",
+        "barcode": null,
+        "attributes": {},
+        "price": 44.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b5dd806d-ce9b-5f66-bbee-216bd64d1f3d",
+    "name": "Cerradura para mueble Mod. 21 Laton",
+    "slug": "cerradura-para-mueble-mod-21-laton1",
+    "brand": null,
+    "description": "Esta cerradura para mueble Modelo 21 en acabado latón ofrece una solución clásica y segura para restringir el acceso a cajones, gabinetes y escritorios. Su cilindro con acabado tipo oro brillante aporta un toque elegante a tus muebles, garantizando al mismo tiempo un mecanismo de apertura suave y un cierre firme para proteger tus documentos u objetos personales",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "e9d0ab50-ec10-5c2b-826c-80999af224d6",
+        "sku": "23505",
+        "barcode": null,
+        "attributes": {},
+        "price": 44.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "07651a66-3d27-532a-9caa-222b131be951",
+    "name": "Cerradura para mueble Mod. 25 Cromo",
+    "slug": "cerradura-para-mueble-mod-25-cromo1",
+    "brand": null,
+    "description": "Esta cerradura para mueble Modelo 25 en acabado cromo ofrece una solución elegante y segura para restringir el acceso a cajones, gabinetes, vitrinas y escritorios. Su diseño compacto y cilindro cromado brindan una excelente resistencia al desgaste y la corrosión, garantizando un mecanismo de apertura suave y un cierre firme para resguardar tus pertenencias u objetos de valor.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "5d412e8a-4c68-53fb-87f5-517d43b14986",
+        "sku": "43559",
+        "barcode": null,
+        "attributes": {},
+        "price": 155.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  }
+]

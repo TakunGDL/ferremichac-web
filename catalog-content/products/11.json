@@ -1,0 +1,1331 @@
+[
+  {
+    "id": "cc7ed251-210e-5ee1-aa90-5e19731507ae",
+    "name": "Disco desbaste metal,tipo27,diametro 4-1/2',alto rendimiento",
+    "slug": "disco-desbaste-metaltipo27diametro-4-1-2alto-rendimiento",
+    "brand": null,
+    "description": "Diseño Tipo 27: Su centro deprimido permite trabajar con un ángulo de inclinación cómodo, ideal para desbaste de superficies planas, limpieza de soldaduras y eliminación de rebabas pesadas. Fórmula de Alto Rendimiento: Fabricado con una mezcla optimizada de granos abrasivos que ofrecen una remoción de metal mucho más rápida que los discos estándar, reduciendo el tiempo de trabajo. Máxima Seguridad: Reforzado con mallas de fibra de vidrio de alta densidad que garantizan estabilidad y resistencia ante las altas revoluciones y presiones de operación. Larga Vida Útil: Diseñado para desgastarse de manera uniforme, lo que prolonga la utilidad del disco y genera un ahorro significativo en consumibles.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "3bf6d6fb-0f4d-53c5-9440-46afa7cad628",
+        "sku": "11548",
+        "barcode": "7501206674185",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 55.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b4068972-691d-5fa6-8c24-8b76dfffc2e9",
+    "name": "Disco laminado, 4-1/2', centro 7/8', Pretul",
+    "slug": "disco-laminado-4-1-2-centro-7-8-pretul",
+    "brand": null,
+    "description": "Doble Función: Diseñado para desbastar metal y dar un acabado suave de forma simultánea, eliminando la necesidad de cambiar entre un disco de desbaste y uno de lija. Desgaste Uniforme: Sus láminas de lija superpuestas se desgastan gradualmente, exponiendo siempre grano nuevo; esto garantiza un rendimiento constante durante toda la vida útil del disco. Corte Frío: Gracias a su diseño con láminas, genera menos calor que un disco rígido, protegiendo el material de quemaduras o deformaciones térmicas. Acabado Profesional: Ideal para limpiar soldaduras, remover óxido y pulir superficies de acero, dejando un acabado mucho más limpio que los discos convencionales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "a75aa70b-3d66-5761-ad9c-c2ea6af349ff",
+        "sku": "22350",
+        "barcode": "7506240640264",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 40"
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "eabf4ffd-5206-59c4-b0d8-b42d67b03381",
+        "sku": "22351",
+        "barcode": "7506240640264",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 60"
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "fe24cd5b-c332-5f57-b29e-98402ebdd026",
+        "sku": "22352",
+        "barcode": "7506240640264",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 80"
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c6401202-b88d-5c6a-b925-5f5d2fe3c6a1",
+    "name": "Disco laminado, 7', centro 7/8', Pretul",
+    "slug": "disco-laminado-7-centro-7-8-pretul",
+    "brand": null,
+    "description": "Mayor Cobertura: Su diámetro de 7 pulgadas permite cubrir más área en menos tiempo, siendo perfecto para proyectos industriales o estructuras metálicas grandes. Acabado y Desbaste: Combina la fuerza de un disco de desbaste con la delicadeza de una lija, permitiendo limpiar cordones de soldadura y pulir el metal sin necesidad de cambiar de herramienta. Láminas de Alta Resistencia: Fabricado con láminas abrasivas de óxido de aluminio que ofrecen un corte constante y se desgastan de forma uniforme para aprovechar el disco al máximo. Operación Suave: Su diseño reduce la vibración en la esmeriladora, proporcionando un manejo más cómodo y controlado para el operador durante jornadas largas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "123cabed-d288-58da-b67e-5612930324f5",
+        "sku": "22353",
+        "barcode": "7506240640295",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 40"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6bdfc7c3-fe37-5a60-b36c-6caa24d4f2e5",
+        "sku": "22354",
+        "barcode": "7506240640295",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 60"
+        },
+        "price": 102.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "891777b0-e1fc-59f6-b502-771b6de4a813",
+        "sku": "22355",
+        "barcode": "7506240640295",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 80"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9b21b920-f8c4-56e9-8759-82b8af1c3943",
+    "name": "Disco para corte acero inoxidable, tipo 41, diametro 4-1/2'",
+    "slug": "disco-para-corte-acero-inoxidable-tipo-41-diametro-4-1-2",
+    "brand": null,
+    "description": "Especializado para Inox: Formulado libre de hierro, azufre y cloro para evitar la contaminación y la aparición de óxido en el acero inoxidable después del corte. Corte Rápido y Frío: Su diseño extra delgado (Tipo 41, plano) reduce la fricción y la generación de calor, evitando que el material se azule o se deforme térmicamente. Precisión Milimétrica: Permite realizar cortes limpios con un desperdicio mínimo de material y una formación de rebaba casi nula, ahorrando tiempo en el acabado final. Máxima Seguridad: Reforzado con malla de fibra de vidrio para soportar las altas revoluciones de las esmeriladoras angulares de 4-1/2\" con total estabilidad",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "f8bb87fd-587b-53a5-85d9-acac45f9440f",
+        "sku": "11635",
+        "barcode": "7506240610045",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 22.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6b1f2569-bd0f-54ee-b412-e68a906bbe15",
+    "name": "DISCO PARA CORTE DE METAL 4.1/2\"X3/32\"X7/8\" LARGA DURACION",
+    "slug": "disco-para-corte-de-metal-4-1-2x3-32x7-8-larga-duracion1",
+    "brand": null,
+    "description": "Diseñada para remover grandes cantidades de material de forma rápida y agresiva. Su grano de carburo de silicio de alta dureza es perfecto para las primeras etapas de preparación de superficies, eliminando imperfecciones severas, óxido pesado o capas viejas de pintura y laca. Respaldo Impermeable: Fabricada con papel altamente flexible y resistente al agua que permite el lijado en húmedo. Esto reduce el polvo ambiental, evita que la lija se sature rápidamente y prolonga su tiempo de vida. Aplicaciones Principales: Ideal para talleres de hojalatería y pintura (desbaste de pastas automotrices), remoción de óxido en metales, nivelación de paredes con exceso de pasta y preparación de maderas duras. Alto Rendimiento: Su estructura de grano abierto garantiza un corte continuo y uniforme bajo condiciones de trabajo pesado.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "d9c21ff8-9343-5b58-8733-49812c4757a9",
+        "sku": "301",
+        "barcode": null,
+        "attributes": {},
+        "price": 21.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a303704f-f722-5745-8ae1-a06a5fc522e8",
+    "name": "Disco para desbaste de acero inoxidable, tipo 27, 4-1/2'",
+    "slug": "disco-para-desbaste-de-acero-inoxidable-tipo-27-4-1-2",
+    "brand": null,
+    "description": "Fórmula Libre de Contaminantes: Fabricado libre de hierro, azufre y cloro (Inox-ready), lo que evita la aparición de corrosión o manchas de óxido en el acero inoxidable tras el trabajo. Remoción Eficiente: Diseñado para eliminar rápidamente excesos de soldadura y rebabas pesadas, ofreciendo un desbaste agresivo pero controlado que no daña la pieza. Centro Deprimido (Tipo 27): Su forma permite un ángulo de ataque óptimo para desbastar superficies planas y esquinas con mayor comodidad y seguridad para el usuario. Alta Durabilidad y Seguridad: Reforzado con mallas de fibra de vidrio para soportar altas revoluciones, garantizando una vida útil prolongada y máxima estabilidad durante la operación.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "e1e66240-f43b-574c-b7ec-eaabd36c4488",
+        "sku": "10668",
+        "barcode": "7506240621409",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 70.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9e03441f-1810-5d1d-9bf1-5e45ab5246c7",
+    "name": "Disco para desbaste de metal,tipo 27,diametro 4-1/2', Pretul",
+    "slug": "disco-para-desbaste-de-metaltipo-27diametro-4-1-2-pretul",
+    "brand": null,
+    "description": "Excelente Relación Calidad-Precio: Ofrece un rendimiento confiable y seguro para el desbaste de metales ferrosos, acero y hierro, siendo la opción más rentable para el trabajo diario. Diseño Tipo 27 (Centro Deprimido): Su forma permite un ángulo de trabajo óptimo para eliminar rebabas y cordones de soldadura con mayor comodidad. Seguridad Garantizada: Fabricado con mallas de fibra de vidrio que refuerzan la estructura del disco, brindando estabilidad y resistencia ante las revoluciones de la esmeriladora. Acabado Uniforme: Su composición de granos de óxido de aluminio asegura un desgaste balanceado, permitiendo una remoción de material constante y fluida.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "5c882028-cc8d-5089-b930-797c99db80d8",
+        "sku": "29955",
+        "barcode": "7506240679387",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 27.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "af3223c2-aa99-5a1f-bfe3-83e4932dc4d5",
+    "name": "Disco Tipo 41 para corte fino de metal 4-1/2', 1.2 mm Pretul",
+    "slug": "disco-tipo-41-para-corte-fino-de-metal-4-1-2-1-2-mm-pretul",
+    "brand": null,
+    "description": "Corte Extra Fino: Con un espesor de solo 1.2 mm, permite realizar cortes rápidos, exactos y con una generación mínima de rebabas, ahorrando tiempo en el acabado final. Menor Esfuerzo: Su diseño ultra delgado reduce la fricción, lo que permite que el motor de la herramienta trabaje con mayor soltura y el material no se sobrecaliente. Diseño Plano (Tipo 41): Proporciona una mayor profundidad de corte y precisión en cortes rectos sobre láminas, perfiles y tubos de metal. Seguridad y Confianza: Reforzado con mallas de fibra de vidrio para garantizar una alta resistencia a la ruptura, cumpliendo con los estándares de seguridad para el uso diario",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "2aa9ee59-08fa-53aa-b8bf-a4fe532f32d4",
+        "sku": "22344",
+        "barcode": "7506240624585",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 13.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "1b6686ec-0146-5088-837e-bd1f04e2874e",
+    "name": "Discos de lija 6\"",
+    "slug": "discos-de-lija-6",
+    "brand": null,
+    "description": "Mayor Cobertura: Su diámetro de 6 pulgadas permite avanzar más rápido en superficies amplias, optimizando el tiempo de trabajo en carpintería o talleres automotrices. Acabado Uniforme: Fabricados con granos abrasivos de alta calidad que aseguran un lijado constante sin rayaduras profundas indeseadas. Respaldo Resistente: Su base está diseñada para soportar la fricción y el calor, evitando que la lija se rompa prematuramente durante el uso intensivo. Versatilidad de Uso: Ideales para procesos de desbaste, preparación de superficies o acabados finos, dependiendo del grano seleccionado",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "ccb696e0-9729-526c-bb1b-26f39fc162a1",
+        "sku": "16162",
+        "barcode": "7501206682715",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 40"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "1ff0f174-45a5-5128-bac3-9772f4e4539b",
+        "sku": "16163",
+        "barcode": "7501206682715",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 60"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "41560e9a-1c2f-5084-a04b-fc592c815f2b",
+        "sku": "16164",
+        "barcode": "7501206682715",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 80"
+        },
+        "price": 120.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "823cfd54-d49f-5a54-b414-6b94fbfaed2c",
+        "sku": "16165",
+        "barcode": "7501206682715",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 120"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "4399a8c6-0438-59d1-b1b2-e7365c229849",
+        "sku": "16168",
+        "barcode": "7501206682715",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 100"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f3c7074c-1e38-574c-9791-aaf6e39b4e24",
+    "name": "Discos de lija para lijadora roto-orbital",
+    "slug": "discos-de-lija-para-lijadora-roto-orbital",
+    "brand": null,
+    "description": "Sistema de Sujeción (Velcro): Equipados con respaldo de felpa para un cambio rápido y seguro, manteniéndose firmes incluso en altas revoluciones. Extracción de Polvo: Cuentan con perforaciones estratégicas (comúnmente 5 u 8 orificios) que coinciden con la base de la lijadora, manteniendo el área de trabajo limpia y prolongando la vida de la lija. Acabado sin Marcas: Gracias a su diseño circular, permiten un lijado uniforme que elimina rayaduras y marcas de remolino en madera, metal, plástico o superficies pintadas. Alta Durabilidad: Fabricados con granos de óxido de aluminio de primera calidad que ofrecen un corte rápido y resistente al taponamiento.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "322a589d-2758-5322-85ac-498ab7de3d51",
+        "sku": "17942",
+        "barcode": "7506240660316",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 80"
+        },
+        "price": 50.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f703e9ff-69e2-57ae-b0a5-14c2606b67d5",
+        "sku": "17950",
+        "barcode": "7506240660316",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 120"
+        },
+        "price": 50.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "3ef250c2-4ef7-552c-aafa-80639d8513d1",
+        "sku": "17952",
+        "barcode": "7506240660316",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 180"
+        },
+        "price": 50.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "28880439-bbc9-597d-95c3-e809e5f3584b",
+        "sku": "17959",
+        "barcode": "7506240660316",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 240"
+        },
+        "price": 50.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "397f48e3-9629-57c3-8eac-70d56f4daf63",
+        "sku": "103313",
+        "barcode": "7506240660316",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Grano 150"
+        },
+        "price": 50.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "11a9fef0-ab64-546e-bf57-e1a20ca1280f",
+    "name": "Dispensador con 5 cuchillas",
+    "slug": "dispensador-con-5-cuchillas1",
+    "brand": null,
+    "description": "La forma más práctica y segura de almacenar y dosificar navajas de repuesto para cúter o exacto estándar. Este dispensador plástico portátil protege las manos del usuario y mantiene las cuchillas perfectamente afiladas, limpias y libres de humedad hasta el momento de su uso, permitiendo extraerlas una a una con un simple movimiento deslizable. Cuchillas de Alta Calidad: Incluye 5 navajas multiusos fabricadas en acero al carbono de alta resistencia, diseñadas para realizar cortes limpios y precisos en una gran variedad de materiales. Corte Versátil: Ideales para cortar cartón, plástico, alfombra, vinil, cuero, empaques y cables ligeros en trabajos de almacén, taller o el hogar. Ranura de Desecho Seguro: Muchos modelos cuentan con un compartimento posterior para depositar las cuchillas usadas, evitando accidentes al tirarlas a la basura. Compatibilidad Universal: Diseñadas para encajar de forma exacta en la mayoría de los cúters profesionales y de uso rudo del mercado",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "0fc6adf4-980e-588b-8cd9-cbf3a2420f3d",
+        "sku": "16953",
+        "barcode": null,
+        "attributes": {},
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "22af551b-f4ca-5321-8123-c3762de99ac2",
+    "name": "Dispensador electrico de agua para garrafon",
+    "slug": "dispensador-electrico-de-agua-para-garrafon",
+    "brand": null,
+    "description": "Operación Un Solo Toque: Sirve agua de manera automática y continua con un simple botón; ideal para que niños y adultos mayores lo usen sin esfuerzo. Batería Recargable: Equipado con una batería de larga duración que se carga vía USB, permitiendo usarlo en la cocina, oficinas o incluso en días de campo sin depender de cables. Compatibilidad Universal: Su diseño se ajusta perfectamente a la mayoría de los garrafones estándar (5, 10 y 20 litros), asegurando un sellado estable. Materiales de Grado Alimenticio: Fabricado con manguera de silicona y boquilla de acero inoxidable, garantizando que el agua se mantenga libre de olores y sabores plásticos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "0ec5fba7-6c87-5e5c-849c-835888892895",
+        "sku": "47806",
+        "barcode": "7506240697176",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 149.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5b099fce-5d4f-56bc-b9cc-49570e3c1bcf",
+    "name": "Electrodos para soldadura",
+    "slug": "electrodos-para-soldadura",
+    "brand": null,
+    "description": "Electrodos para Soldadura de Arco (SMAW) E6013 (Uso General): El favorito de la herrería. Ofrece un arco suave, fácil encendido y un acabado estético impecable con poca salpicadura. Ideal para láminas delgadas y trabajos ornamentales. E7018 (Alta Resistencia): Diseñado para estructuras pesadas y juntas sometidas a gran esfuerzo. Es un electrodo de bajo hidrógeno que garantiza soldaduras de calidad radiográfica y alta ductilidad. E6011 (Alta Penetración): Perfecto para soldar sobre metales sucios, oxidados o pintados. Su arco potente logra una penetración profunda, siendo la opción ideal para reparaciones de maquinaria y tuberías. Calidad Certificada: Todos fabricados bajo estrictas normas que aseguran estabilidad de arco y depósitos de metal uniformes.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "def2820f-e78f-55e7-999e-ad1d2d4e15da"
+    ],
+    "variants": [
+      {
+        "id": "0262eadc-b790-5b85-8fce-55215f71c75b",
+        "sku": "14360",
+        "barcode": null,
+        "attributes": {
+          "Medida": "6013 x 3/32",
+          "Presentación": "1 Kilo"
+        },
+        "price": 110.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "319f5bf4-de8c-5d64-94e4-1e97da4f0718",
+        "sku": "14361",
+        "barcode": null,
+        "attributes": {
+          "Medida": "6013 x 1/8",
+          "Presentación": "1 Kilo"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "06f52c0c-1110-525f-8a91-9334121394e5",
+        "sku": "14363",
+        "barcode": null,
+        "attributes": {
+          "Medida": "7018 x 1/8",
+          "Presentación": "1 Kilo"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "b477268a-1e36-5f51-9ce9-86a836312094",
+        "sku": "15460",
+        "barcode": null,
+        "attributes": {
+          "Medida": "6011 x 1/8",
+          "Presentación": "1 Kilo"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "c7142f5d-0020-59b4-9b4e-97584a996ba1",
+        "sku": "101535",
+        "barcode": null,
+        "attributes": {
+          "Medida": "7018 x 3/32",
+          "Presentación": "1 Kilo"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "463850d2-44d3-5409-9d9c-03e43cb802dc",
+        "sku": "101536",
+        "barcode": null,
+        "attributes": {
+          "Medida": "6011 x 3/32",
+          "Presentación": "1 Kilo"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a93d561c-68fd-568c-a213-c40ffbb48bac",
+    "name": "Embudo plastico flexible con filtro 5'",
+    "slug": "embudo-plastico-flexible-con-filtro-5",
+    "brand": null,
+    "description": "Extensión Flexible: Incluye una manguera o cuello articulado que te permite dirigir el flujo de líquidos con precisión hacia aberturas angulares o escondidas. Filtro Integrado: Cuenta con una rejilla interna que retiene impurezas y partículas sólidas, protegiendo tus motores o recipientes de contaminantes. Diseño Antiderrames: Su boca ancha de 5 pulgadas (125 mm) facilita un vertido rápido y seguro, minimizando el riesgo de salpicaduras accidentales. Material de Alta Resistencia: Fabricado en polietileno duradero, resistente a químicos, aceites, combustibles y aditivos comunes",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "8a067121-255a-5997-9afd-9d658c2f3383",
+        "sku": "11207",
+        "barcode": "7506240658511",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "fa16c9fa-dde6-5a17-b52a-b409167b26de",
+    "name": "Embudo plástico 250 ml, cuello rígido",
+    "slug": "embudo-plastico-250-ml-cuello-rigido",
+    "brand": null,
+    "description": "Capacidad Ideal: Su tamaño de 250 ml es perfecto para llenar recipientes de boca estrecha de forma controlada y rápida. Cuello Rígido: Diseñado para mantenerse firme durante el uso, permitiendo un flujo constante y evitando salpicaduras accidentales por movimiento del embudo. Material Resistente: Fabricado en plástico de alta densidad (polipropileno), resistente a aceites, químicos domésticos, combustibles y solventes ligeros. Fácil Limpieza: Superficie lisa que evita la acumulación de residuos, facilitando su lavado y permitiendo reutilizarlo en diferentes tareas sin contaminación.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "44a07e4a-ae8f-5cbb-98b3-42a1f21dca24",
+        "sku": "11205",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 16.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "95e5a1ff-e583-56be-8c60-47915720ca6e",
+    "name": "Empaque union tanque-taza para WC",
+    "slug": "empaque-union-tanque-taza-para-wc",
+    "brand": null,
+    "description": "Sellado Hermético: Fabricado en hule esponjoso de alta densidad que se comprime perfectamente al instalar el tanque, evitando fugas de agua hacia el exterior. Alta Resistencia: Material resistente al contacto continuo con el agua y a los químicos de limpieza, lo que evita que se deforme o se pudra prematuramente. Compatibilidad Universal: Diseñado con medidas estándar para adaptarse a la mayoría de las válvulas de descarga de sanitarios de dos piezas. Fácil Instalación: Su flexibilidad permite un asentamiento nivelado del tanque sobre la taza, facilitando el apriete de los tornillos de sujeción sin riesgo de fracturas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "0a066da1-7d25-55c0-8fc9-73045760ca04",
+        "sku": "40087",
+        "barcode": "7506240673248",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": 14.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "a42c22f4-3575-5686-85fb-f889bc351dc1",
+        "sku": "40088",
+        "barcode": "7506240673248",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3\""
+        },
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "03cd0f62-01bf-5927-ad7c-a38bfba7880c",
+    "name": "Empaques de PVC antifuga para manguera",
+    "slug": "empaques-de-pvc-antifuga-para-manguera",
+    "brand": null,
+    "description": "Sellos de alta calidad fabricados en PVC flexible, diseñados para eliminar goteos y filtraciones en las conexiones de mangueras de jardín o riego. Su material resistente al desgaste y a la exposición solar asegura un sellado hermético y duradero entre la manguera y el grifo o los accesorios. Son fáciles de instalar y compatibles con conectores estándar, siendo la solución rápida para ahorrar agua y mejorar la presión de flujo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "d15195b4-f13c-5bb3-b564-aefb9c3360e0",
+        "sku": "10381",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 2.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "50da25b6-4c56-5ed1-8b31-6e08bb786ade",
+    "name": "Encendedor para cocina, 27 cm, Pretul",
+    "slug": "encendedor-para-cocina-27-cm-pretul",
+    "brand": null,
+    "description": "Alcance Seguro: Su cañón largo de 27 cm permite encender quemadores de difícil acceso o fogatas manteniendo una distancia segura de la llama. Mecanismo de Seguridad: Cuenta con un interruptor de bloqueo para evitar encendidos accidentales, ideal para hogares con niños. Llama Ajustable: Incluye una palanca para controlar la intensidad de la flama según la necesidad del momento. Recargable: Diseñado con una válvula en la base que permite recargarlo con gas butano convencional, prolongando su vida útil por mucho tiempo. Ventana de Nivel: Permite visualizar fácilmente cuánto gas queda en el depósito para que nunca te quedes sin fuego",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "7f2da970-ce97-511c-8396-2aba03754a45",
+        "sku": "25130",
+        "barcode": "7506240635994",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 42.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "46c6fda6-9172-5d97-a287-20cb88858f93",
+    "name": "Engrapadora tipo pistola para ¼\" y 5/16\", con 200 grapas",
+    "slug": "engrapadora-tipo-pistola-para-y-5-16-con-200-grapas1",
+    "brand": null,
+    "description": "Esta engrapadora tipo pistola incluye 200 grapas y es compatible con medidas de 1/4\" y 5/16\". Su diseño de acción directa y cuerpo metálico la hacen perfecta para trabajos rápidos de tapicería, fijación de carteles, manualidades y reparaciones ligeras en el hogar con un grapado firme y uniforme",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "acc6b5bf-0a2a-536c-b45f-6591192be258",
+        "sku": "17977",
+        "barcode": null,
+        "attributes": {},
+        "price": 269.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2a31f2a1-3f2d-5b74-9acc-3d6a2db4ce37",
+    "name": "Escalera de Aluminio 7 Peldaños 2.40m",
+    "slug": "escalera-de-aluminio-7-peldanos-2-40m1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "bc1001d2-53e5-58d1-b8a9-46904632e8b5",
+        "sku": "10337",
+        "barcode": null,
+        "attributes": {},
+        "price": 2900.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2323b35b-7625-5e4b-9355-a2fe8f1def22",
+    "name": "escalera tipo tijera de aluminio",
+    "slug": "escalera-tipo-tijera-de-aluminio1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "de35e663-fd98-54d7-9b4c-0f9d3ebcb822",
+        "sku": "10264",
+        "barcode": null,
+        "attributes": {},
+        "price": 1490.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "d93e38c7-2d6a-5cd4-8d9b-e92340993b22",
+    "name": "Escoba estándar suave",
+    "slug": "escoba-estandar-suave1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "304802d9-e4ac-5873-b0cc-b1f0565d5746",
+        "sku": "57030",
+        "barcode": null,
+        "attributes": {},
+        "price": 77.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e3e4841e-36f2-5db5-b0fb-dd8d29b3056d",
+    "name": "Escobas metalicas curvas",
+    "slug": "escobas-metalicas-curvas",
+    "brand": null,
+    "description": "Diseño de Abanico Curvo: Sus dientes de acero están curvados hacia adentro para \"morder\" mejor el terreno, permitiendo recolectar hojas secas, pasto recién cortado y basura de jardín de forma más eficiente. Gran Flexibilidad: Fabricada con varillas de acero templado que ofrecen la elasticidad necesaria para adaptarse a las irregularidades del terreno sin deformarse ni romperse. Resistencia y Durabilidad: Cuenta con un acabado de pintura en polvo o galvanizado que la protege contra la humedad y la corrosión, asegurando una larga vida útil a la intemperie. Limpieza Profunda: Los dientes están distribuidos de manera que permiten peinar el jardín a fondo, ayudando a airear ligeramente la superficie del suelo mientras barres.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "feb4f65b-4ec0-500c-bb02-e394507e7cd8",
+        "sku": "14322",
+        "barcode": "7501206650066",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 125.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "82fdd8e3-f2e1-57ee-a996-5af5e7274cb6",
+    "name": "Escuadra 8\"x12\" de acero para cantero",
+    "slug": "escuadra-8x12-de-acero-para-cantero",
+    "brand": null,
+    "description": "Construcción de Alto Impacto: Fabricada en acero al carbono de una sola pieza, lo que garantiza que no se deforme ni pierda su ángulo de 90° ante caídas o golpes en la obra. Graduación Grabada: Cuenta con escalas grabadas bajo relieve (no impresas) en ambas caras, asegurando que las medidas permanezcan legibles incluso después de años de uso entre polvo y fricción. Medida Especializada: Con un brazo corto de 8\" y uno largo de 12\", ofrece el balance ideal para el trazo de bloques de piedra, cortes de concreto y nivelación de muros. Acabado Resistente: Recubrimiento con barniz o pintura protectora que evita la corrosión y el óxido, prolongando su vida útil en ambientes exteriores",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "b6213007-5937-567c-a999-ea23925e8cf9",
+        "sku": "14386",
+        "barcode": "7501206631584",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 85.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6dc7c703-b94c-5717-af38-6e78d7f1ff21",
+    "name": "escuadra carpintero 8\"",
+    "slug": "escuadra-carpintero-81",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "f7f542e9-658d-5f35-b162-b1bc7987a3fd",
+        "sku": "26087",
+        "barcode": null,
+        "attributes": {},
+        "price": 73.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "db688d94-8ef8-54f0-8ba5-f9c7eb80bf63",
+    "name": "Escuadra magnetica para soldar, 11 kg",
+    "slug": "escuadra-magnetica-para-soldar-11-kg",
+    "brand": null,
+    "description": "Sujeción Manos Libres: Sus potentes imanes mantienen las piezas metálicas firmemente en su lugar, permitiéndote soldar, puntear o ensamblar sin necesidad de ayuda externa. Ángulos Múltiples: Diseño versátil que permite fijar materiales en ángulos exactos de 45°, 90° y 135°, ideal para marcos, estructuras y herrería en general. Fuerza de 11 kg (25 lb): Ofrece una capacidad de carga de hasta 11 kg de atracción magnética, suficiente para sostener perfiles, tubos y láminas de tamaño mediano con total estabilidad. Construcción Robusta: Fabricada con placas de acero remachadas de alta durabilidad, diseñada para resistir el calor y el uso rudo constante en el taller.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "f0353949-82ef-534a-8476-b526e5824e72",
+        "sku": "12119",
+        "barcode": "7506240668121",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 70.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "4b5365dc-5d81-55e3-bc07-353a8ee4d46a",
+    "name": "Escuadra magnetica para soldar, 23 kg",
+    "slug": "escuadra-magnetica-para-soldar-23-kg1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "a84e1520-cd03-5580-bbc3-b7603c7cd9da",
+        "sku": "15407",
+        "barcode": null,
+        "attributes": {},
+        "price": 117.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ac6b143a-48f2-5981-a9d9-b2c7c320780d",
+    "name": "Escuadra para carpintero 12\", Pretul",
+    "slug": "escuadra-para-carpintero-12-pretul",
+    "brand": null,
+    "description": "Regla de acero inoxidable : Ofrece durabilidad y resistencia a la corrosión. Mango de ABS : Fabricado en plástico de alta resistencia a impactos, lo que la hace ligera y fácil de manejar. Graduación grabada : Incluye medidas en sistema métrico (cm/mm) y estándar (pulgadas) por ambos lados, con tinta negra en bajo relieve para una mejor lectura. Lectura inversa : La graduación inicia desde el borde del mango, facilitando la toma de medidas directas sobre el material.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "065e8c96-4f44-5ec8-98a8-7078c426e533",
+        "sku": "26089",
+        "barcode": "7506240684510",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 102.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "35e5c65e-b9ab-5371-8232-af9cef471e7a",
+    "name": "Escuadras esquineras 3' x 3', Fiero",
+    "slug": "escuadras-esquineras-3-x-3-fiero",
+    "brand": null,
+    "description": "Refuerzos angulares fabricados en acero galvanizado de alta resistencia, ideales para estabilizar y unir esquinas en muebles, repisas o marcos de madera. Su diseño con orificios avellanados permite que los tornillos queden al ras de la superficie, brindando un acabado limpio y profesional. Gracias a su protección contra la corrosión y su estructura robusta, garantizan una fijación sólida y duradera en proyectos de carpintería y reparaciones del hogar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "7c21e63d-95fe-5454-abe5-eededbd5cdb0",
+        "sku": "41030",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\"x1\""
+        },
+        "price": 2.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "e8af441f-ffb3-5e8c-b870-98a863a2e84a",
+        "sku": "41032",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\"x2\""
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "aeb32ba7-d9e9-5442-8a6f-4294fc7421d5",
+        "sku": "41034",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3\"x3\""
+        },
+        "price": 7.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a07c628d-95f8-56fe-99de-bd027734ce90",
+    "name": "Escuadras planas cantoneras",
+    "slug": "escuadras-planas-cantoneras",
+    "brand": null,
+    "description": "Las opciones más comunes en el mercado mexicano son de la marca Fiero (línea de herrajes de Truper): Material : Acero galvanizado, lo que las hace resistentes a la corrosión y el óxido. Diseño : Cuentan con barrenos (agujeros) avellanados para que la cabeza del tornillo quede nivelada con la placa. Espesor : Generalmente de 1.4 mm a 1.5 mm .",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "193ab838-1c44-5b68-a9cd-cb065218964e",
+        "sku": "41037",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\"x1\""
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "b285a31c-61cc-5c4f-a464-d1164e0a8c4d",
+        "sku": "41039",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\"x2\""
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "ce06d134-f799-55bb-ba8a-ea5db26810cd",
+        "sku": "41041",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3\"x3\""
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c1d002fb-5074-5e31-899b-5f3190532cbe",
+    "name": "Esmeriladora angular 4-1/2', profesional, 800 W",
+    "slug": "esmeriladora-angular-4-1-2-profesional-800-w",
+    "brand": null,
+    "description": "Diseño ergonómico : Cuerpo delgado y ligero que facilita el control en espacios reducidos. Versatilidad : Incluye un mango auxiliar ajustable a 3 posiciones para mayor comodidad durante el uso. Seguridad y Confort : Cuenta con interruptor con función de bloqueo para uso continuo y guarda de ajuste rápido que permite cambios veloces sin herramientas adicionales",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "8adab0d5-05b4-55fc-8481-6188d7c15efd",
+        "sku": "16683",
+        "barcode": "7506240649847",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 760.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "47ee0376-6229-545d-8977-15cd60659845",
+    "name": "Esmeriladora SJSII 4 1/2\" 1900W Makita",
+    "slug": "esmeriladora-sjsii-4-1-2-1900w-makita",
+    "brand": null,
+    "description": "Lleva tus trabajos de corte y desbaste al siguiente nivel con la esmeriladora más robusta de su categoría. Diseñada para profesionales que no se detienen, esta herramienta combina un motor masivo de 1,900W con la tecnología de seguridad más avanzada de Makita. ¿Por qué elegirla para tu taller? Potencia Extrema: Su motor de 15 Amperes ofrece un rendimiento superior en aplicaciones de alta exigencia, manteniendo la velocidad bajo carga. Sistema SJS™ II: Olvídate de las vibraciones molestas; este sistema mecánico absorbe los impactos y protege los engranajes, alargando la vida útil de la herramienta. Seguridad Total (AFT): Tecnología de detección de retroalimentación activa que apaga el motor si el disco se bloquea repentinamente, protegiendo al operador. Durabilidad Blindada: Construcción en laberinto que sella el motor contra el polvo y rebabas metálicas. Ideal para: Corte de metal, desbaste de soldadura pesada y trabajos en concreto que requieren jornadas prolongadas. ¡Consíguela hoy mismo en FerreMichac y experimenta el poder de la ingeniería japonesa!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "8544f7c0-3363-5be9-9919-c3968f86381a",
+        "sku": "GA4592X02",
+        "barcode": "88381768573",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 2950.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "740cb536-9330-5384-b5d7-cd2c55482b6e",
+    "name": "Espatula Multiusos 6\"",
+    "slug": "espatula-multiusos-6",
+    "brand": null,
+    "description": "¿Por qué cargar con cinco herramientas cuando puedes tenerlo todo en una sola? Nuestra Espátula Multiusos de 6\" es la navaja suiza de la construcción y el mantenimiento. Diseñada con una hoja de acero al carbono de alta resistencia, es capaz de enfrentar desde el raspado más rudo hasta el detallado más fino. ¿Qué puedes hacer con ella? Raspar: Ideal para remover pintura vieja, barniz o masilla seca. Limpiar Rodillos: Su curva lateral está diseñada perfectamente para escurrir el exceso de pintura de los rodillos. Abrir Grietas: Punta reforzada para limpiar y ensanchar grietas antes de resanar. Botador de Clavos: Extremo metálico en el mango para hundir clavos que sobresalgan. Limpiar y Aplicar: Hoja ancha de 6\" para una aplicación uniforme de pastas en superficies grandes. Abrelatas: Su borde resistente te permite abrir botes de pintura con facilidad. Calidad Profesional: Cuenta con un mango ergonómico antideslizante para mayor comodidad y una hoja con acabado espejo que facilita la limpieza después de cada uso. ¡Simplifica tu trabajo y ahorra espacio con la multiusos líder de FerreMichac!",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "8d008776-423e-585a-a878-08b0cb5719a3",
+        "sku": "101374",
+        "barcode": "7506240685678",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 102.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "04688307-5baa-52a9-b59c-84d46d1a038b",
+    "name": "Esponja amarilla forma 8 gruesa",
+    "slug": "esponja-amarilla-forma-8-gruesa1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "9ca32339-0b57-54b6-9e3e-ff47abbb8f44",
+        "sku": "340",
+        "barcode": null,
+        "attributes": {},
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c691e814-b5ba-5409-a3e0-b9f027313a1b",
+    "name": "Espuma de Poliuterano 340ml de BYP",
+    "slug": "espuma-de-poliuterano-byp-19pf2",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "227a7e92-0db9-5a76-b1dd-3f4cd3687abf",
+        "sku": "EPO",
+        "barcode": null,
+        "attributes": {},
+        "price": 125.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "843d8fd5-4498-5864-9438-9f46e528c0a1",
+    "name": "Espuma expansiva, 300 ml, Pretul",
+    "slug": "espuma-expansiva-300-ml-pretul",
+    "brand": null,
+    "description": "Esta espuma expansiva Pretul de 300 ml es ideal para rellenar, sellar y aislar juntas, grietas o huecos grandes en muros, techos y marcos de puertas o ventanas. Su fórmula de alta expansión se adhiere con firmeza a materiales como concreto, madera y metal, aislando el paso del aire, la humedad, el ruido y los insectos con gran eficiencia",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "7d0933b1-e76e-58bf-9365-bb2491a08137",
+        "sku": "27007",
+        "barcode": "7506240668701",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 125.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2c783954-5ff9-5d05-989f-98bf38c725bb",
+    "name": "Espátula flexible",
+    "slug": "espatula-flexible",
+    "brand": null,
+    "description": "Consigue acabados impecables y uniformes con nuestra espátula flexible de alto rendimiento. Es la herramienta indispensable para pintores y carpinteros que buscan precisión en la aplicación de pastas, resanes y rellenos en superficies curvas o planas. Lo que la hace especial: Flexibilidad Superior: Hoja de acero de alta calidad que recupera su forma original, permitiendo un control total sobre la presión aplicada. Máxima Durabilidad: Resistente a la corrosión y fácil de limpiar, garantizando una larga vida útil incluso con uso intensivo. Ergonomía Real: Mango diseñado para un agarre cómodo y seguro, reduciendo la fatiga en jornadas largas de trabajo. Versatilidad Total: Ideal para aplicar yeso, masilla, resanar madera o incluso para retirar restos de pintura y papel tapiz. ¡Haz que cada detalle cuente! Encuentra la medida ideal para tu proyecto en FerreMichac.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "1805cacf-828a-5f8b-afd5-4f6d08ca074d",
+        "sku": "21515",
+        "barcode": "7501206634356",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": 29.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "3d6fb32e-4c87-5460-97cd-bd0f28aaa7bf",
+        "sku": "21516",
+        "barcode": "7501206634356",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3\""
+        },
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "445dd9e7-0e06-59c1-a4a3-31bfe2a9d10e",
+        "sku": "21517",
+        "barcode": "7501206634356",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "4\""
+        },
+        "price": 31.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f6cea94a-d8b0-5d33-a06b-02f60f736e92",
+    "name": "Estopa Blanca 500g",
+    "slug": "estopa-blanca-500g1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "b95e009d-b444-5d9f-85ba-8a71f8803e82",
+        "sku": "58006",
+        "barcode": null,
+        "attributes": {},
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ce5305cb-2d8b-5e45-ab67-63f8524d182e",
+    "name": "Estuche 26 taquetes c/pijas",
+    "slug": "estuche-26-taquetes-c-pijas",
+    "brand": null,
+    "description": "¡Ten siempre a la mano lo necesario para tus fijaciones! Este kit compacto de 26 piezas es el aliado perfecto para colgar cuadros, instalar repisas o montar accesorios en el hogar y la oficina de forma rápida, segura y organizada. ¿Por qué tener este kit en casa? Todo en uno: Incluye la combinación exacta de taquetes y pijas, eliminando la necesidad de buscar piezas por separado que no embonan. Fijación Segura: Taquetes de polietileno de alta densidad que garantizan una expansión firme en muros sólidos (concreto o ladrillo). Resistencia Total: Pijas de acero galvanizado resistentes a la corrosión para instalaciones duraderas en interiores y exteriores. Orden al Instante: Viene en un estuche plástico reutilizable que cabe perfectamente en cualquier cajón o caja de herramientas, evitando que las piezas se pierdan. Contenido del kit: 13 Taquetes plásticos. 13 Pijas de acero. ¡No dejes tus proyectos para después! Ordena tu kit en FerreMichac y asegura tus instalaciones hoy mismo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "9d670ff7-caee-596a-bdb9-8c157b9e7ce0",
+        "sku": "49770",
+        "barcode": "7506610206069",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "634644d5-2591-58e1-9543-31cc8fe2a011",
+    "name": "Estuche con 5 puntas de cruz y planas largo 2\"",
+    "slug": "estuche-con-5-puntas-de-cruz-y-planas-largo-2",
+    "brand": null,
+    "description": "Equipa tu taladro o atornillador con este set esencial de 5 puntas de 2 pulgadas , diseñado para cubrir las necesidades más comunes en el taller, el hogar o la obra. Gracias a su largo extendido de 50 mm, tendrás mejor visibilidad y acceso a tornillos en espacios profundos. Lo que incluye este estuche: Variedad estratégica: Selección de puntas de Cruz (Phillips) y Planas, las más utilizadas en carpintería, electricidad y armado de muebles. Acero S2 de Alta Calidad: Fabricadas para resistir un alto torque y reducir el desgaste, garantizando una vida útil mucho más larga que las puntas convencionales. Largo de 2\" (50 mm): La medida ideal para alcanzar tornillos donde las puntas estándar se quedan cortas. Zanco Hexagonal de 1/4\": Compatibilidad universal con cualquier taladro, atornillador de impacto o destornillador manual de cambio rápido. Ventaja FerreMichac: Vienen en un estuche compacto y resistente que mantiene tus puntas organizadas, protegidas de la humedad y siempre listas para la acción. ¡No detengas tu productividad! Consigue este kit básico en FerreMichac y olvídate de las puntas barridas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "aa78dd3b-53a3-58f2-8aed-eaf0af0b2b4b",
+        "sku": "17786",
+        "barcode": "7501206647950",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 50.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  }
+]

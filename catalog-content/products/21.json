@@ -1,0 +1,1447 @@
+[
+  {
+    "id": "0190d56b-aa16-5484-bf2c-2f638d250681",
+    "name": "palangana rectangular 13 lts",
+    "slug": "palangana-rectangular-13-lts1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "f602af3a-9f14-56fc-bd95-ba87efda626b",
+        "sku": "10152",
+        "barcode": null,
+        "attributes": {},
+        "price": 77.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8c2817f9-b4cf-5ca2-8c19-1fba849f5b65",
+    "name": "Parrilla electrica doble resistencia",
+    "slug": "parrilla-electrica-doble-resistencia",
+    "brand": null,
+    "description": "Duplica tu capacidad de cocinado con esta parrilla práctica y potente. Diseñada con dos quemadores de resistencia en espiral independientes, te permite preparar dos platillos al mismo tiempo con controles de temperatura individuales. Es ideal para espacios reducidos, oficinas o como respaldo en el hogar, ofreciendo un calentamiento rápido, uniforme y una estructura metálica fácil de limpiar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "f2195b1b-c909-5582-979a-bf52b6edd77a",
+        "sku": "23032",
+        "barcode": "7506240647270",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 385.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "902e772c-1912-5bf3-b758-3f42d2af9617",
+    "name": "Parrilla electrica sencilla",
+    "slug": "parrilla-electrica-sencilla1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "fbf4cd54-9b66-5984-bc62-e1a423285aef",
+        "sku": "23031",
+        "barcode": null,
+        "attributes": {},
+        "price": 195.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "cc7f761b-c191-52c9-8dcb-6037d8135ceb",
+    "name": "Pasador de cromo, 2'",
+    "slug": "pasador-de-cromo-2",
+    "brand": null,
+    "description": "Brinda seguridad adicional a tus puertas y ventanas con este pasador compacto de 2 pulgadas. Su acabado en cromo no solo le otorga una apariencia estética y moderna, sino que también ofrece una excelente resistencia a la corrosión y al desgaste. Es de fácil instalación y diseño robusto, ideal para asegurar espacios interiores o muebles con un deslizamiento suave y firme.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "3eac90c1-4637-5080-b58f-bb7de1651bd8",
+        "sku": "43713",
+        "barcode": "7501206676349",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "833fbfd5-d0ec-51ca-9f15-6ed33399ba54",
+    "name": "Pasador de cromo, 3'",
+    "slug": "pasador-de-cromo-31",
+    "brand": null,
+    "description": "Este pasador de cromo de 3\" ofrece un sistema de cierre seguro, práctico y resistente para puertas ligeras, ventanas, gabinetes o baúles. Su acabado cromado brillante no solo aporta una estética limpia y moderna, sino que también brinda una excelente protección contra la corrosión y el desgaste por el uso diario.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "3d67b8ee-5b87-59a5-a73e-8563997073fd",
+        "sku": "43714",
+        "barcode": null,
+        "attributes": {},
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f9440780-ae79-5379-b920-911bd7d73725",
+    "name": "Pasador Portacandado Chico",
+    "slug": "pasador-portacandado-chico1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "e02a7ca6-7f13-517a-9f0e-306881ed156d",
+        "sku": "10272",
+        "barcode": null,
+        "attributes": {},
+        "price": 26.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "4bcc4359-5ecc-5a90-869e-adc0d55f7dc3",
+    "name": "Pasador Portacandado Grande",
+    "slug": "pasador-portacandado-grande1",
+    "brand": null,
+    "description": "Este pasador portacandado grande ofrece una máxima seguridad y resistencia para resguardar puertas pesadas, portones, bodegas y accesos principales. Su estructura robusta está fabricada para soportar forcejeos y un uso rudo continuo, permitiendo colocar candados de gran tamaño para garantizar un cierre firme, hermético y altamente confiable.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "b2df8120-a501-51e0-be34-ef8637f4c9f6",
+        "sku": "10270",
+        "barcode": null,
+        "attributes": {},
+        "price": 40.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6a508575-fa2c-5ebe-9f93-8cd52252d2f0",
+    "name": "Pasador Portacandado Mediano",
+    "slug": "pasador-portacandado-mediano1",
+    "brand": null,
+    "description": "Este pasador portacandado mediano ofrece una solución clásica y robusta para asegurar puertas, portones, baúles y cobertizos con total confianza. Su estructura metálica de alta resistencia está diseñada para soportar forcejeos y condiciones a la intemperie, permitiendo colocar un candado firmemente para restringir el acceso y proteger tus pertenencias.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "6e7c3442-72cf-5faa-9e92-0339f5df6791",
+        "sku": "10271",
+        "barcode": null,
+        "attributes": {},
+        "price": 32.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "40885c5e-d008-5239-9983-f2edb7f02012",
+    "name": "Pasta para soldar 25g. STEREN",
+    "slug": "pasta-para-soldar-25g-steren1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "250a65e8-ccbb-597d-a4b2-092b200a759b",
+        "sku": "SOL-025",
+        "barcode": null,
+        "attributes": {},
+        "price": 25.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3aee4967-411f-5ac5-9fe5-e53cd6f31b41",
+    "name": "Pasta para soldar, 60 gramos",
+    "slug": "pasta-para-soldar-60-gramos",
+    "brand": null,
+    "description": "El aliado indispensable para lograr uniones metálicas perfectas. Esta pasta fundente de 60g facilita la adherencia de la soldadura de estaño, limpiando las superficies de óxido y permitiendo que el metal corra uniformemente. Su fórmula química garantiza soldaduras sólidas y sin poros en tuberías de cobre, terminales eléctricas y conexiones de latón.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "3a4f0f7c-657d-5ff8-bc5c-3c1e1b618baf",
+        "sku": "19337",
+        "barcode": "7506240625773",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2cc83806-c440-567a-884c-e846f1bf2c4b",
+    "name": "Pasta sellador de roscas, 200 g",
+    "slug": "pasta-sellador-de-roscas-200-g",
+    "brand": null,
+    "description": "Asegura conexiones libres de fugas en tus instalaciones hidráulicas, de gas o aire. Esta pasta selladora de 200 g está formulada para lubricar y sellar uniones roscadas, facilitando el apriete y garantizando una hermeticidad profesional. Es resistente a la vibración y a variaciones de temperatura, lo que la hace ideal para tuberías de metal en proyectos residenciales o industriales",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "7d4a09c0-a90c-5543-b757-1a164cc24a83",
+        "sku": "49029",
+        "barcode": "7506240680918",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 36.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0f9ac069-7be5-5632-bd32-c8c66cf9c64c",
+    "name": "pastilla de Cloro",
+    "slug": "pastilla-de-cloro1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "98f679b1-123f-5cef-a7c3-762028b4a01a",
+        "sku": "10255",
+        "barcode": null,
+        "attributes": {},
+        "price": 8.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "40e1a329-1c69-5f8f-9196-b42b096dadbe",
+    "name": "Pastilla desodorante para sanitario",
+    "slug": "pastilla-desodorante-para-sanitario",
+    "brand": null,
+    "description": "Mantén tu baño siempre fresco y con un aroma agradable. Esta pastilla está diseñada para disolverse gradualmente en cada descarga, liberando una fragancia duradera y agentes que ayudan a prevenir la acumulación de sarro y manchas. Es la solución más sencilla y económica para mantener la higiene y frescura constante en el inodoro de tu hogar u oficina.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "c7e4a25c-04a3-5676-9690-e2ecd3d00205",
+        "sku": "57020",
+        "barcode": "7506240667940",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 16.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "06a8e2ac-5a8d-5abb-90b7-da123709d88d",
+    "name": "Pastilla desodorante para sanitario, aroma lavanda",
+    "slug": "pastilla-desodorante-para-sanitario-aroma-lavanda1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "badbbe3a-dd44-5f76-8636-2ec4ced4fada",
+        "sku": "57019",
+        "barcode": null,
+        "attributes": {},
+        "price": 16.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "39668ee8-1a39-54fe-88f9-ac224cb26c43",
+    "name": "Pastillas desodorante para tanque, azul, 2 piezas",
+    "slug": "pastillas-desodorante-para-tanque-azul-2-piezas",
+    "brand": null,
+    "description": "Mantén tu sanitario impecable y con frescura continua en cada descarga. Este paquete de 2 piezas libera un potente agente limpiador que tiñe el agua de un azul brillante, ayudando a prevenir la formación de sarro y eliminando malos olores de forma automática. Su fórmula de larga duración asegura una higiene constante sin necesidad de tallar frecuentemente, dejando un aroma limpio en todo el cuarto de baño.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "43b9926a-4029-59f3-bdb8-e184d632f5fc",
+        "sku": "57021",
+        "barcode": "7506240667957",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 42.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "50a076bf-9821-51ff-b84d-732330aeb135",
+    "name": "Pegamento amarillo Supermil5 125ml",
+    "slug": "pegamento-amarillo-supermil5-125ml1",
+    "brand": null,
+    "description": "Este pegamento amarillo Supermil5 de 125 ml es un cemento de contacto de alta fuerza inicial diseñado para lograr uniones firmes, flexibles y duraderas en superficies medianas y grandes. Su fórmula de secado rápido y excelente resistencia a la humedad lo convierte en la solución ideal para trabajos de marroquinería, carpintería ligera y la unión de materiales como cuero, madera, caucho, corcho y plástico.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "2a9d1dec-0f12-54ac-803e-d7f18047740f",
+        "sku": "10249",
+        "barcode": null,
+        "attributes": {},
+        "price": 60.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ca10d258-fb92-5257-9327-64b23da60da3",
+    "name": "Pegamento amarillo Supermil5 250ml",
+    "slug": "pegamento-amarillo-supermil5-250ml1",
+    "brand": null,
+    "description": "Este pegamento amarillo Supermil5 de 250 ml es un cemento de contacto de alta fuerza inicial diseñado para lograr uniones firmes, flexibles y duraderas en superficies de gran tamaño. Su fórmula de secado rápido y excelente resistencia a la humedad lo convierte en la solución ideal para talleres, tapicería y carpintería, uniendo eficazmente materiales como cuero, madera, caucho, corcho y plástico.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "a8fe9665-7c72-53f2-a8d0-00acfa96b6ce",
+        "sku": "10374",
+        "barcode": null,
+        "attributes": {},
+        "price": 93.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0534bd9c-c144-5a7d-a849-73c1c0e69238",
+    "name": "Pegamento amarillo Supermil5 50g DEVCON",
+    "slug": "pegamento-amarillo-supermil5-50g-devcon1",
+    "brand": null,
+    "description": "Este pegamento amarillo Supermil5 de 50 g de Devcon es un cemento de contacto de alta fuerza inicial diseñado para uniones firmes y flexibles en una gran variedad de materiales como cuero, madera, caucho y corcho. Su fórmula de secado rápido y excelente resistencia a la humedad lo convierte en el aliado perfecto para reparaciones de calzado, marroquinería, carpintería ligera y manualidades.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "a87dbffe-abfe-5ef3-92b6-089648458a06",
+        "sku": "10119",
+        "barcode": null,
+        "attributes": {},
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "d0b52556-f0af-5492-9e48-f2d929fa183a",
+    "name": "Perilla para mueble",
+    "slug": "perilla-para-mueble",
+    "brand": null,
+    "description": "El toque final perfecto para renovar tus espacios. Esta perilla combina un diseño ergonómico y estético, ideal para cajones, alacenas o clósets. Fabricada con materiales resistentes y acabados de alta calidad, incluye el tornillo necesario para una instalación rápida, transformando la apariencia de tus muebles con un detalle moderno y duradero.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "52a4955e-9c74-5184-8b6d-ccc5007c077b",
+        "sku": "43809",
+        "barcode": "7506240609650",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9035f9c7-f348-5401-8130-5532d1ed0b96",
+    "name": "Pichancha 3/4\" Rejilla de inoxidable",
+    "slug": "pichancha-3-4-rejilla-de-inoxidable1",
+    "brand": null,
+    "description": "Mantiene el sistema cebado: Diseñada con una válvula de retención unidireccional que evita el retorno del agua, impidiendo que la tubería se vacíe y asegurando que tu bomba succione al instante y sin trabajar en seco. Filtro de alta durabilidad: Cuenta con una rejilla de acero inoxidable que no se oxida ni se deforma, encargada de retener basura, piedras y hojas para proteger los componentes internos de tu bomba contra obstrucciones. Flujo hidráulico óptimo: Su diámetro de 3/4 de pulgada permite un paso de agua fluido y eficiente, ideal para sistemas de cisternas, tinacos, pozos o equipos de bombeo domésticos. Cuerpo de uso rudo: Fabricada con materiales robustos de alta resistencia al desgaste por agua constante y corrosión ambiental, garantizando una larga vida útil bajo el agua.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "888974f9-b57a-5f07-8b22-3a58e4b5c92f",
+        "sku": "49055",
+        "barcode": null,
+        "attributes": {},
+        "price": 180.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b19f9c4c-8ca5-5859-b9d3-ef9b10036b27",
+    "name": "Pichancha con rejilla 3/4\"",
+    "slug": "pichancha-con-rejilla-3-41",
+    "brand": null,
+    "description": "Mantiene el sistema cebado: Diseñada con una válvula de retención unidireccional que evita el retorno del agua, impidiendo que la tubería se vacíe y asegurando que tu bomba succione al instante y sin trabajar en seco. Filtro de impurezas integrado: Cuenta con una rejilla de acero inoxidable o plástico de alta resistencia que retiene basura, piedras y hojas, protegiendo los componentes internos de tu bomba contra daños y obstrucciones. Flujo constante de agua: Su diámetro de 3/4 de pulgada permite un paso de agua fluido y eficiente, ideal para sistemas de cisternas, tinacos, pozos o equipos de bombeo domésticos. Materiales de alta durabilidad: Fabricada con un cuerpo robusto resistente al desgaste por agua constante, óxido y corrosión ambiental, garantizando una larga vida útil bajo el agua",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "f7d8ec77-df88-5e30-bfd9-f12d77b2b511",
+        "sku": "49045",
+        "barcode": null,
+        "attributes": {},
+        "price": 140.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "1f09ec9e-85bb-59c3-bb13-c53fd62bea26",
+    "name": "piedra para guadana - carburo de silicio",
+    "slug": "piedra-para-guadana-carburo-de-silicio",
+    "brand": null,
+    "description": "Mantén tus herramientas de corte siempre listas para el trabajo rudo. Esta piedra afiladora, fabricada con granos de carburo de silicio de alta calidad, ofrece un desgaste uniforme y un afilado rápido y agresivo. Su diseño ovalado facilita el agarre y permite asentar el filo de guadañas, machetes y hoces de forma eficiente, prolongando la vida útil de tus herramientas de campo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "9774870c-9425-5b69-bbd9-e88d95f7a13f",
+        "sku": "14726",
+        "barcode": "7506240668800",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 45.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3a436a3a-0e87-58c8-ae6f-20139eb8328e",
+    "name": "piedra para guadana 120 carburo de silicio",
+    "slug": "piedra-para-guadana-120-carburo-de-silicio1",
+    "brand": null,
+    "description": "La herramienta clásica y más efectiva para afilar guadañas, hoces, machetes y cuchillas de desbrozadoras directamente en el lugar de trabajo. Fabricada con granos de carburo de silicio de alta pureza, su grano 120 ofrece un desbaste rápido y agresivo, ideal para eliminar imperfecciones en el metal y devolver un filo limpio y cortante a las herramientas de corte agrícola. Forma Elíptica / Ovalada: Su diseño ergonómico en forma de canoa facilita un agarre seguro con la mano y permite deslizar la piedra de manera uniforme a lo largo de toda la hoja curva de la guadaña. Afilado en Húmedo: Se puede utilizar con agua o aceite para lubricar el corte, lo que evita el sobrecalentamiento del acero, limpia los residuos metálicos y prolonga la vida útil de la piedra. Alta Durabilidad: El carburo de silicio es un abrasivo extremadamente duro que resiste el desgaste severo, garantizando un rendimiento constante incluso en las jornadas de campo más exigentes.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "2b1dc552-d258-548b-be5f-c0b651fa428f",
+        "sku": "11669",
+        "barcode": null,
+        "attributes": {},
+        "price": 55.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "77cf690d-df24-5023-af92-7269712eb9c3",
+    "name": "Pigtail con tuerca izquierda, punta pool, 50 cm",
+    "slug": "pigtail-con-tuerca-izquierda-punta-pool-50-cm",
+    "brand": null,
+    "description": "La conexión flexible y segura que necesitas para tu instalación de gas LP. Con una longitud de 50 cm, este pigtail facilita la unión entre el cilindro y el regulador. Está equipado con una tuerca izquierda de ajuste preciso y una punta pol de latón resistente a la corrosión, garantizando un flujo constante y un sellado hermético para evitar fugas peligrosas en el hogar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "aee71d94-34e6-5f2d-a5c8-bc279faea6f3",
+        "sku": "49964",
+        "barcode": "7506240621584",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 85.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6b9b1176-57eb-55fc-9b92-e81e8d44fa57",
+    "name": "Pija # 10 multiuso",
+    "slug": "pija-10-multiuso",
+    "brand": null,
+    "description": "La solución versátil y esencial para tus proyectos de fijación. Esta pija del número 6 está diseñada con una rosca afilada que garantiza un agarre firme en madera, aglomerados y plásticos. Disponible en diversas longitudes para adaptarse a cualquier necesidad de ensamble o reparación, ofrece una instalación rápida y una sujeción duradera en trabajos de carpintería y mantenimiento general.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "481ef247-8f3d-5467-bd1b-c01172a38b46",
+        "sku": "44349",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/2\""
+        },
+        "price": 55.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "24442299-82b8-54bc-954e-d8e51ef5a3c4",
+        "sku": "44350",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": 67.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "0e77ae9a-e0db-5d50-9305-37a913babc90",
+        "sku": "44351",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2-1/2\""
+        },
+        "price": 87.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b5348f5e-c94e-55c8-bb88-f3c5dd5be46a",
+    "name": "Pija # 12 multiuso",
+    "slug": "pija-12-multiuso",
+    "brand": null,
+    "description": "La solución versátil y esencial para tus proyectos de fijación. Esta pija del número 6 está diseñada con una rosca afilada que garantiza un agarre firme en madera, aglomerados y plásticos. Disponible en diversas longitudes para adaptarse a cualquier necesidad de ensamble o reparación, ofrece una instalación rápida y una sujeción duradera en trabajos de carpintería y mantenimiento general.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "68a5b48e-69c6-5b33-81a5-790e2c11dae3",
+        "sku": "44351",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 87.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "350731c3-7e5e-5e51-9b77-55bb9169c269",
+    "name": "Pija # 14 multiuso",
+    "slug": "pija-14-multiuso",
+    "brand": null,
+    "description": "La solución versátil y esencial para tus proyectos de fijación. Esta pija del número 6 está diseñada con una rosca afilada que garantiza un agarre firme en madera, aglomerados y plásticos. Disponible en diversas longitudes para adaptarse a cualquier necesidad de ensamble o reparación, ofrece una instalación rápida y una sujeción duradera en trabajos de carpintería y mantenimiento general.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "8df2ed2c-0a3d-5e9f-a6d9-ed707f01979e",
+        "sku": "48735",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2-1/2\""
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "1c3746dc-0a95-566c-bef3-89006b1d1805",
+    "name": "Pija # 6 multiuso",
+    "slug": "pija-6-multiuso",
+    "brand": null,
+    "description": "La solución versátil y esencial para tus proyectos de fijación. Esta pija del número 6 está diseñada con una rosca afilada que garantiza un agarre firme en madera, aglomerados y plásticos. Disponible en diversas longitudes para adaptarse a cualquier necesidad de ensamble o reparación, ofrece una instalación rápida y una sujeción duradera en trabajos de carpintería y mantenimiento general.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "c3a1c007-f561-570a-907a-43bd24f9e417",
+        "sku": "44335",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 19.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "2b681d09-0630-50c9-8a56-94d4fe9ae2e8",
+        "sku": "44336",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 24.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "96b034f1-c004-5bbe-9f87-363d37c424e6",
+    "name": "Pija # 8 Combinada",
+    "slug": "pija-8-combinada",
+    "brand": null,
+    "description": "La pija más versátil para tu caja de herramientas. Gracias a su cabeza con ranura combinada (Phillips y plana), permite un atornillado firme con cualquier destornillador estándar. Su rosca afilada está diseñada para brindar un agarre superior en madera, plásticos y aglomerados, siendo la opción ideal para instalaciones generales, carpintería y reparaciones en el hogar que requieren una fijación segura y profesional.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "6f3ced1d-bab3-53d5-8597-238a862222bf",
+        "sku": "44891",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\""
+        },
+        "price": 63.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "966fc6c6-068c-53df-86e9-dbe0e30a59c0",
+        "sku": "44892",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/4\""
+        },
+        "price": 70.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "c5680236-d319-588b-ab68-d84e0bd58ce7",
+        "sku": "44893",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/2\""
+        },
+        "price": 83.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "987eb08d-4e10-5b8f-b92c-2c27ee81008f",
+        "sku": "44895",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": 109.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "078100b0-3bbc-5ca4-b803-9584241fdfa2",
+        "sku": "44896",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2-1/2\""
+        },
+        "price": 135.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "75d2e9b0-c7a5-547b-a26f-28aacfe29729",
+    "name": "Pija # 8 multiuso",
+    "slug": "pija-8-multiuso",
+    "brand": null,
+    "description": "La solución versátil y esencial para tus proyectos de fijación. Esta pija del número 6 está diseñada con una rosca afilada que garantiza un agarre firme en madera, aglomerados y plásticos. Disponible en diversas longitudes para adaptarse a cualquier necesidad de ensamble o reparación, ofrece una instalación rápida y una sujeción duradera en trabajos de carpintería y mantenimiento general.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "669b7d93-e6f7-5ce6-96dc-d2e3048873a2",
+        "sku": "44343",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\""
+        },
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "4a53160e-79f2-5b21-b1a6-aefc8e08d8f1",
+        "sku": "44345",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/2\""
+        },
+        "price": 41.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "b8af49cb-38a7-5418-bf08-08e4272ff6b9",
+        "sku": "44347",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": 55.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "1f6906e5-3b74-5970-8964-c46ab30b5f30",
+    "name": "Pija # 8 multiuso cuerda cerrada/ fina",
+    "slug": "pija-8-multiuso-cuerda-cerrada-fina",
+    "brand": null,
+    "description": "La solución versátil y esencial para tus proyectos de fijación. Esta pija del número 6 está diseñada con una rosca afilada que garantiza un agarre firme en madera, aglomerados y plásticos. Disponible en diversas longitudes para adaptarse a cualquier necesidad de ensamble o reparación, ofrece una instalación rápida y una sujeción duradera en trabajos de carpintería y mantenimiento general.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "61b9a797-d168-5c4f-9ed5-fb249dfb56b2",
+        "sku": "40067",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\""
+        },
+        "price": 31.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "b7986dcd-487f-5748-ba75-97442851d774",
+        "sku": "40069",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/2\""
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f24afed8-d881-5c7e-a2c7-d5b42ed92f98",
+        "sku": "40071",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "dc16fb4a-9e9b-5b78-9818-a11ffb11517c",
+    "name": "Pija Acero #14 punta de broca con arandela",
+    "slug": "pija-acero-14-punta-de-broca-con-arandela",
+    "brand": null,
+    "description": "Diseñada específicamente para perforar y sujetar láminas metálicas de forma rápida y segura. Su rosca autorroscante y punta afilada permiten una instalación eficiente sin necesidad de barreno previo en materiales delgados, garantizando una unión firme y resistente a la vibración. Fabricada en acero galvanizado para ofrecer una excelente protección contra la corrosión en exteriores o interiores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "e2ad373d-8fc1-5306-a1ab-371e4aa5e68c",
+        "sku": "44406",
+        "barcode": "7501206686409",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\""
+        },
+        "price": 139.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "552490ff-4449-5ce3-a4da-3c06cb118b27",
+        "sku": "44408",
+        "barcode": "7501206686409",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/2\""
+        },
+        "price": 92.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "d41d1dc7-08c6-5205-bbb4-4e9296bb0675",
+        "sku": "44409",
+        "barcode": "7501206686409",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": 109.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "011fdf01-5c4b-593b-a8b0-5b492a1304e4",
+    "name": "Pija broca #14 Hexagonal",
+    "slug": "pija-broca-14-hexagonal",
+    "brand": null,
+    "description": "Diseñada específicamente para perforar y sujetar láminas metálicas de forma rápida y segura. Su rosca autorroscante y punta afilada permiten una instalación eficiente sin necesidad de barreno previo en materiales delgados, garantizando una unión firme y resistente a la vibración. Fabricada en acero galvanizado para ofrecer una excelente protección contra la corrosión en exteriores o interiores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "f782100e-886a-5696-bf9a-1d2b5e5bbf4a",
+        "sku": "44401",
+        "barcode": "7501206686331",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\""
+        },
+        "price": 113.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "ce8173ac-3632-5db2-bdd9-07d80f1f685a",
+        "sku": "44403",
+        "barcode": "7501206686331",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/2\""
+        },
+        "price": 79.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "e5f5c65e-f3e4-5311-9177-20ce35e1fb4d",
+        "sku": "44404",
+        "barcode": "7501206686331",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": 93.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f86db578-42d7-5f21-a2a3-dd3659a0fdde",
+    "name": "Pija broca Cruz #8",
+    "slug": "pija-broca-cruz-8",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "cccf0274-7f50-52ff-828f-79f848f4c53e",
+        "sku": "44645",
+        "barcode": "7506240603894",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6d59215b-bd50-5356-8953-d988a519a9c0",
+        "sku": "44646",
+        "barcode": "7506240603894",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "b007a151-813a-5a29-a658-413205e4d57d",
+        "sku": "44647",
+        "barcode": "7506240603894",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\""
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "3ca75973-590e-532b-8e49-65ffd8a6cfb6",
+        "sku": "44649",
+        "barcode": "7506240603894",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/2\""
+        },
+        "price": 63.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "65a25c24-9d99-530f-8598-3cf6e226c705",
+    "name": "Pija para lamina #10",
+    "slug": "pija-para-lamina-10",
+    "brand": null,
+    "description": "Diseñada específicamente para perforar y sujetar láminas metálicas de forma rápida y segura. Su rosca autorroscante y punta afilada permiten una instalación eficiente sin necesidad de barreno previo en materiales delgados, garantizando una unión firme y resistente a la vibración. Fabricada en acero galvanizado para ofrecer una excelente protección contra la corrosión en exteriores o interiores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "717e1c10-62f8-581d-872d-2a3095756c86",
+        "sku": "44422",
+        "barcode": "7501206686829",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 70.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "8f1b3427-7671-5caf-b9ef-b278866b6e64",
+        "sku": "44423",
+        "barcode": "7501206686829",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\""
+        },
+        "price": 87.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "c0b25e14-b1ae-52be-999e-757c290a384a",
+        "sku": "44424",
+        "barcode": "7501206686829",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/4\""
+        },
+        "price": 97.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6ec22a21-5033-5aad-9d95-810db742210b",
+        "sku": "44425",
+        "barcode": "7501206686829",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/2\""
+        },
+        "price": 107.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "540afeb2-8330-5854-bc4c-9d029b68ef34",
+        "sku": "44426",
+        "barcode": "7501206686829",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": 139.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6507961b-e553-5c4e-b667-f3ffd0db95d1",
+        "sku": "48727",
+        "barcode": "7501206686829",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2-1/2\""
+        },
+        "price": 175.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "1ed2b9ae-51f8-59b6-a5dc-096b48882862",
+        "sku": "48728",
+        "barcode": "7501206686829",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3\""
+        },
+        "price": 195.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "bde1965c-b240-521c-8a40-02283e51bfdb",
+    "name": "Pija para lamina #12",
+    "slug": "pija-para-lamina-12",
+    "brand": null,
+    "description": "Diseñada específicamente para perforar y sujetar láminas metálicas de forma rápida y segura. Su rosca autorroscante y punta afilada permiten una instalación eficiente sin necesidad de barreno previo en materiales delgados, garantizando una unión firme y resistente a la vibración. Fabricada en acero galvanizado para ofrecer una excelente protección contra la corrosión en exteriores o interiores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "e1a01a57-842f-5a29-b968-841933f46e06",
+        "sku": "44431",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "12db08e2-fdb4-5427-9bca-b0e5008766f2",
+    "name": "Pija para lamina #14",
+    "slug": "pija-para-lamina-14",
+    "brand": null,
+    "description": "Diseñada específicamente para perforar y sujetar láminas metálicas de forma rápida y segura. Su rosca autorroscante y punta afilada permiten una instalación eficiente sin necesidad de barreno previo en materiales delgados, garantizando una unión firme y resistente a la vibración. Fabricada en acero galvanizado para ofrecer una excelente protección contra la corrosión en exteriores o interiores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "8bdd5493-222f-51ea-8110-9eb758d0aade",
+        "sku": "48735",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2-1/2\""
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a972ebba-eff9-551e-8b9d-17edefd71303",
+    "name": "Pija para lamina #4",
+    "slug": "pija-para-lamina-4",
+    "brand": null,
+    "description": "Diseñada específicamente para perforar y sujetar láminas metálicas de forma rápida y segura. Su rosca autorroscante y punta afilada permiten una instalación eficiente sin necesidad de barreno previo en materiales delgados, garantizando una unión firme y resistente a la vibración. Fabricada en acero galvanizado para ofrecer una excelente protección contra la corrosión en exteriores o interiores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "9331a9bb-c2ec-5dd6-89a6-4447bef89436",
+        "sku": "48710",
+        "barcode": "7506240663614",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/4\""
+        },
+        "price": 25.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "454d4071-015f-5046-a415-c83d76c37e08",
+        "sku": "48711",
+        "barcode": "7506240663614",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/8\""
+        },
+        "price": 27.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "1712c426-e8cd-51ce-8d23-a3a94fa1d829",
+        "sku": "48713",
+        "barcode": "7506240663614",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "5/8\""
+        },
+        "price": 41.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "0b567529-9e8d-5d18-a7e9-d8842111904b",
+        "sku": "48714",
+        "barcode": "7506240663614",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 42.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "480c5633-82a3-5988-b562-2f9d24c346de",
+        "sku": "48715",
+        "barcode": "7506240663614",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\""
+        },
+        "price": 47.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "84c92479-8143-5a75-9bb1-e95ba149bc12",
+    "name": "Pija para lamina #6",
+    "slug": "pija-para-lamina-6",
+    "brand": null,
+    "description": "Diseñada específicamente para perforar y sujetar láminas metálicas de forma rápida y segura. Su rosca autorroscante y punta afilada permiten una instalación eficiente sin necesidad de barreno previo en materiales delgados, garantizando una unión firme y resistente a la vibración. Fabricada en acero galvanizado para ofrecer una excelente protección contra la corrosión en exteriores o interiores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "e77af3a6-e649-5c63-b121-67a5c0dc595d",
+        "sku": "48722",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/4\""
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "78fa0fe3-7796-5738-b806-d99db0153251",
+    "name": "Pija para lamina #8",
+    "slug": "pija-para-lamina-8",
+    "brand": null,
+    "description": "Diseñada específicamente para perforar y sujetar láminas metálicas de forma rápida y segura. Su rosca autorroscante y punta afilada permiten una instalación eficiente sin necesidad de barreno previo en materiales delgados, garantizando una unión firme y resistente a la vibración. Fabricada en acero galvanizado para ofrecer una excelente protección contra la corrosión en exteriores o interiores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "4fda579b-f55a-545b-bbb8-5073612bda91",
+        "sku": "44412",
+        "barcode": "7501206686904",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 53.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "906929e2-52fb-56cb-b056-b45fcef3fee8",
+        "sku": "44413",
+        "barcode": "7501206686904",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "5/8\""
+        },
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "968d4f11-3486-5de1-b4b2-294e3b0cf207",
+        "sku": "44415",
+        "barcode": "7501206686904",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1\""
+        },
+        "price": 82.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "4ea9ffce-7be1-5888-b301-50f67148e785",
+        "sku": "44416",
+        "barcode": "7501206686904",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/4\""
+        },
+        "price": 97.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "21e2f080-8acf-5a13-b3bb-2180c0dc7a54",
+        "sku": "44417",
+        "barcode": "7501206686904",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1-1/2\""
+        },
+        "price": 115.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "cc41c99d-cc68-56de-871a-211c2e9f5cbe",
+        "sku": "44418",
+        "barcode": "7501206686904",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2\""
+        },
+        "price": 139.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6fd23652-153b-58dd-bffd-0e730382d197",
+        "sku": "44419",
+        "barcode": "7501206686904",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "2-1/2\""
+        },
+        "price": 175.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  }
+]

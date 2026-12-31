@@ -1,0 +1,62 @@
+[
+  {
+    "id": "2b928e36-ff6f-5984-b53b-f31707d785f4",
+    "name": "ADESHIVOS Y SELLADORES",
+    "slug": "adeshivos-y-selladores"
+  },
+  {
+    "id": "a4163409-bd87-55b2-8bac-7a96a51e940b",
+    "name": "CUIDADO AUTOMOTRIZ",
+    "slug": "cuidado-automotriz"
+  },
+  {
+    "id": "047c22dc-aa02-5446-a092-04a5ee5a37a0",
+    "name": "EQUIPO DE SEGURIDAD",
+    "slug": "equipo-de-seguridad"
+  },
+  {
+    "id": "c9c91555-f179-5be8-aa5d-7bea8e1a81dc",
+    "name": "HERRAMIENTAS",
+    "slug": "herramientas"
+  },
+  {
+    "id": "34965923-6891-5175-8c02-9454ecf31bd5",
+    "name": "ILUMINACION Y ELECTRICO",
+    "slug": "iluminacion-y-electrico"
+  },
+  {
+    "id": "def2820f-e78f-55e7-999e-ad1d2d4e15da",
+    "name": "MATERIALES DE CONSTRUCCION",
+    "slug": "materiales-de-construccion"
+  },
+  {
+    "id": "371a6d49-ff5c-5b3d-97f3-aa1f4fc46919",
+    "name": "PINTURAS",
+    "slug": "pinturas"
+  },
+  {
+    "id": "606991ae-10ac-5bf6-8d7f-cb520c2d53cc",
+    "name": "QUÍMICOS E INSECTICIDAS",
+    "slug": "quimicos-e-insecticidas"
+  },
+  {
+    "id": "b69c05c0-c82f-56be-afc3-8319e9412111",
+    "name": "SANITARIO",
+    "slug": "sanitario"
+  },
+  {
+    "id": "5e2c3b76-181d-588a-b117-7664ee7e58ac",
+    "name": "SEGURIDAD",
+    "slug": "seguridad"
+  },
+  {
+    "id": "a8a30a34-84c4-5537-8607-182ca2fde87a",
+    "name": "TORNILLERIA",
+    "slug": "tornilleria"
+  },
+  {
+    "id": "210f2987-5f54-5a23-a9a3-6a4e125f4f1c",
+    "name": "TUBOS Y CONEXIONES",
+    "slug": "tubos-y-conexiones"
+  }
+]

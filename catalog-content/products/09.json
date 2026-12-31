@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "071149e0-4855-584d-88c7-3ea8f8ec0725",
+    "name": "COPLE MACHO 1/4NPT",
+    "slug": "cople-macho-1-4npt",
+    "brand": null,
+    "description": "Acoplamiento lineal de precisión: Diseñado con roscas macho de 1/4\" NPT en ambos extremos, permitiendo unir de forma directa, rápida y compacta dos conexiones o accesorios hembra de la misma medida. Roscado cónico hermético: Cuenta con cuerdas NPT maquinadas con alta precisión que garantizan un sellado perfecto y de alta seguridad, eliminando el riesgo de fugas de presión, gases o líquidos. Cuerpo hexagonal de uso rudo: Integra una sección hexagonal en el centro que facilita un agarre firme con la llave mecánica, permitiendo aplicar el torque de apriete ideal sin dañar las cuerdas. Máxima versatilidad: La pieza indispensable para talleres e industrias, ideal para conectar accesorios en sistemas de aire comprimido (neumática), herramientas para compresor, líneas de gas y redes de plomería.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "5b5040b5-cd1f-505e-8f99-37c9deb505be",
+        "sku": "19085",
+        "barcode": "7501206619858",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 92.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "10583be1-3577-5e05-b2f8-5c8578f92f06",
+    "name": "Cople PVC 4\"",
+    "slug": "cople-pvc-41",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "80c7a8dc-d3c0-5e73-b44d-736cc0316ad2",
+        "sku": "10362",
+        "barcode": null,
+        "attributes": {},
+        "price": 13.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "740f2e23-884e-518b-8837-dd4ba58ddc6f",
+    "name": "Cople Reduccion 3/4\"-1/2\" CPVC",
+    "slug": "cople-reduccion-3-4-1-2-cpvc",
+    "brand": null,
+    "description": "Este Cople de Reducción de CPVC es la solución ideal para conectar tuberías de diferentes diámetros (3/4\" a 1/2\") en sistemas de agua caliente y fría. Función: Permite una transición segura y hermética entre tubos de CPVC de distintas medidas. Resistencia: Fabricado con material de alta calidad que soporta altas temperaturas y presiones constantes, ideal para instalaciones domésticas de agua potable. Instalación: Su diseño ligero facilita un pegado rápido y duradero, evitando fugas a largo plazo. Durabilidad: No se corroe, no se oxida y mantiene el flujo de agua libre de sedimentos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "219fd01c-d52e-5399-a4a0-31b87cfc5e1d",
+        "sku": "45129",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "59de887c-8d33-5f30-9b67-5a9f7c62bd07",
+    "name": "Cople reforzado, acero galvanizado",
+    "slug": "cople-reforzado-acero-galvanizado",
+    "brand": null,
+    "description": "Resistencia Superior: Fabricado en acero de grueso calibre con un recubrimiento galvanizado que lo protege contra la corrosión, el óxido y las condiciones climáticas extremas. Uso Rudo: Diseñado para soportar altas presiones mecánicas y de fluidos, siendo ideal para instalaciones hidráulicas, de gas o incluso estructuras industriales. Conexión Segura: Cuenta con roscas precisas que garantizan un sellado firme y evitan filtraciones bajo tensión. Larga Vida Útil: Su acabado reforzado asegura una mayor durabilidad en comparación con los coples estándar, reduciendo costos de mantenimiento.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "32ff58db-37c2-5eb9-b11c-0b1ae3e29f8f",
+        "sku": "47550",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 16.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "608e07ac-ad09-5c8f-95aa-ed00d693ae80",
+        "sku": "47551",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 25.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a4b0f454-b5ac-5542-8014-a5d00e473933",
+    "name": "Cople Tuboplus - PPR",
+    "slug": "cople-tuboplus-ppr",
+    "brand": null,
+    "description": "Unión por Termofusión: Se fusiona con el tubo formando una sola pieza continua, lo que elimina por completo el riesgo de fugas y desprendimientos. Cero Corrosión: Gracias a su material plástico de alta tecnología, es totalmente resistente a la oxidación, el sarro y las incrustaciones, manteniendo el flujo interno siempre limpio. Aislamiento Térmico: Conserva la temperatura del agua (fría o caliente) por más tiempo, mejorando la eficiencia energética de la instalación. Capa Antibacteriana: Cuenta con una protección interna que evita la reproducción de microorganismos, asegurando agua más higiénica.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "5fca4ebb-2e7d-59fd-8704-57db767a8862",
+        "sku": "49891",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 4.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "b5ec8c48-5b45-575e-8279-7f8b014d476c",
+        "sku": "49892",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 7.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2fb7ff39-bf07-5975-8366-70d466a9bafa",
+    "name": "Corta pernos",
+    "slug": "corta-pernos",
+    "brand": null,
+    "description": "Poder de Corte: Diseñada con cuchillas de acero endurecido que permiten cortar pernos, varillas, cadenas y alambres gruesos con el mínimo esfuerzo. Mecanismo de Palanca: Su diseño ergonómico de doble articulación multiplica la fuerza aplicada, facilitando cortes limpios y rápidos en materiales duros. Ajuste de Cuchillas: Incluye tornillos de alineación para mantener las mandíbulas perfectamente calibradas, prolongando la vida útil de la herramienta. Agarre Seguro: Mangos con recubrimiento antideslizante que brindan comodidad y control total, reduciendo la fatiga durante el uso intensivo",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "9c7c222b-a0a2-5462-94a4-a3b1ab507282",
+        "sku": "20946",
+        "barcode": "7501206689110",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 385.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "4a12649b-1f1e-5105-9920-c74152fd343c",
+    "name": "Cortador de tubo de cobre, hasta 1-1/4'(32 mm)",
+    "slug": "cortador-de-tubo-de-cobre-hasta-1-1-432-mm",
+    "brand": null,
+    "description": "Corte Preciso: Equipado con una cuchilla de acero de alta aleación que garantiza cortes perpendiculares y sin rebabas excesivas. Capacidad Versátil: Ajustable para trabajar con diámetros desde medidas pequeñas hasta 1-1/4\" (32 mm), ideal para instalaciones de gas y plomería. Diseño Ergonómico: Su perilla de ajuste suave permite aplicar la presión justa de forma constante, facilitando el avance de la cuchilla sin esfuerzo manual excesivo. Escariador Integrado: La mayoría de estos modelos incluyen una cuchilla retráctil para limpiar el interior del tubo tras el corte, preparándolo de inmediato para soldar o unir.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c",
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "cc4632b7-4d73-5804-ac21-9d30b65c7828",
+        "sku": "12856",
+        "barcode": "7501206640548",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 299.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c7d6b418-c7b7-53cb-a5ab-8d462c3657e1",
+    "name": "Cortador de tubo de cobre, hasta 1-1/8'(30 mm), Pretul",
+    "slug": "cortador-de-tubo-de-cobre-hasta-1-1-830-mm-pretul",
+    "brand": null,
+    "description": "Cortes Limpios: Diseñado con una cuchilla de acero que permite realizar cortes rápidos y exactos en cobre, latón y aluminio, evitando deformar el material. Capacidad de Trabajo: Versátil y compacto, ajustándose perfectamente a tuberías de hasta 1-1/8\" (28 mm) de diámetro exterior. Cuerpo de Aleación: Fabricado con un cuerpo resistente y ligero que facilita su manejo en espacios reducidos o trabajos de mantenimiento general. Uso Sencillo: Su perilla de ajuste moleteada ofrece un mejor agarre, permitiendo controlar la presión de corte con precisión y suavidad.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c",
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "52aa55e9-8e3a-5981-b4a7-514c2da3076c",
+        "sku": "20960",
+        "barcode": "7501206643297",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 149.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e0567a5f-7b93-5bdb-b149-9705a1ae89fd",
+    "name": "Cortador de vidrio",
+    "slug": "cortador-de-vidrio",
+    "brand": null,
+    "description": "Corte Eficiente: Cuenta con una rueda de carburo de tungsteno de alta dureza que raya la superficie del vidrio con facilidad, permitiendo un quiebre exacto y controlado. Diseño Ergonómico: Su mango ligero (disponible en metal o madera según el modelo) ofrece un agarre firme y cómodo para aplicar la presión necesaria sin cansar la mano. Muescas de Rompimiento: Incluye ranuras laterales de diferentes tamaños para sujetar y romper los bordes del vidrio después del rayado, facilitando el acabado final. Durabilidad: Construcción robusta y resistente al desgaste, ideal para trabajos constantes en vidrios de distintos grosores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "2eb8f046-4e6b-55bd-b4c9-cd79717e5d4e",
+        "sku": "12953",
+        "barcode": "7501206640920",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 65.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f3a5eb88-0381-5ef4-88a3-35f94e005a21",
+    "name": "Crayon industrial rojo, 11 cm",
+    "slug": "crayon-industrial-rojo-11-cm",
+    "brand": null,
+    "description": "Marcaje Multisuperficie: Formulado para escribir con claridad sobre materiales difíciles como metal, madera, concreto, caucho y piedra, incluso si están húmedos o rugosos. Alta Visibilidad: Su color rojo intenso garantiza que las marcas sean fáciles de leer en condiciones de poca luz o en áreas de trabajo saturadas. Resistente al Clima: La marca es resistente al agua y a la decoloración solar, asegurando que las guías de corte o medidas no se borren durante la jornada. Diseño Robusto: Con una longitud de 11 cm, ofrece un tamaño cómodo para un agarre firme con guantes, siendo resistente a la rotura por presión.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "5fa70476-43ef-5891-89e6-244ba25676c4",
+        "sku": "101687",
+        "barcode": "7506240691969",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "44863cbe-942f-5db7-b7ef-43423dd721a4",
+    "name": "Crema Quita Gotas 300ml",
+    "slug": "crema-quita-gotas-300ml1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a4163409-bd87-55b2-8bac-7a96a51e940b"
+    ],
+    "variants": [
+      {
+        "id": "65368b7d-2205-5bfb-a768-e1f3289b80a2",
+        "sku": "10104",
+        "barcode": null,
+        "attributes": {},
+        "price": 53.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ce16b656-3c70-5081-8161-25388ecd2299",
+    "name": "Cristal sombras para careta",
+    "slug": "cristal-sombras-para-careta",
+    "brand": null,
+    "description": "Protección Ocular Superior: Diseñado para filtrar las radiaciones peligrosas producidas por el arco eléctrico, evitando la fatiga visual y daños oculares (quemaduras por arco). Claridad Óptica: Fabricado con cristal de alta calidad que ofrece una visión nítida del baño de fusión, permitiendo un trabajo de soldadura más preciso y limpio. Medida Estándar: Dimensiones compatibles con la mayoría de las caretas y cascos de soldar convencionales en el mercado, facilitando su reemplazo rápido. Resistencia Térmica: Soporta las altas temperaturas propias del entorno de soldadura sin deformarse ni perder sus propiedades de filtrado.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "209048bc-4341-56ae-924b-71e5f8a39f8c",
+        "sku": "14275",
+        "barcode": "7501206688786",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "11"
+        },
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "51fd0edb-342f-513d-8998-dfb2cec85f45",
+        "sku": "14276",
+        "barcode": "7501206688786",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "12"
+        },
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "51e5fb09-4403-58cf-be90-bf5355308786",
+        "sku": "14278",
+        "barcode": "7501206688786",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "Transparente"
+        },
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3d628bcd-09b8-52e8-b903-81b27b087a45",
+    "name": "cubeta 8",
+    "slug": "cubeta-81",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "e0e674e5-f9d8-522f-be41-5718afbd2fa2",
+        "sku": "10030",
+        "barcode": null,
+        "attributes": {},
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "62712f5b-4296-5f52-8c8d-ff525262b420",
+    "name": "Cubeta de Cadena Galvanizada",
+    "slug": "cubeta-de-cadena-galvanizada",
+    "brand": null,
+    "description": "Acabado Galvanizado: Cada eslabón cuenta con un recubrimiento de zinc que brinda una excelente resistencia a la corrosión y al óxido, ideal para uso en exteriores o ambientes húmedos. Presentación en Cubeta: Facilita el transporte, almacenamiento y despacho del producto, manteniendo la cadena libre de enredos y protegida del polvo. Versatilidad de Medidas: Disponible en diversos diámetros de eslabón para adaptarse a cualquier necesidad, desde asegurar objetos ligeros hasta aplicaciones de carga y remolque. Calidad Garantizada: Fabricada bajo los estándares de Fiero, lo que asegura uniformidad en la resistencia y durabilidad de cada metro de cadena.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac",
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "a06f9223-5b40-56ab-9940-ddf2b65033d4",
+        "sku": "44269",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1/8\"",
+          "Presentación": "Por metro"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "15e01065-9f0e-51bb-b198-dcfd7cf600bb",
+        "sku": "44270",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3/16\"",
+          "Presentación": "Por metro"
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "526b1f17-3528-55d9-819a-46cba7a577ab",
+        "sku": "44271",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1/4\"",
+          "Presentación": "Por metro"
+        },
+        "price": 80.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "9bc62d5e-9181-5142-88f9-247529583ce6",
+        "sku": "44272",
+        "barcode": null,
+        "attributes": {
+          "Medida": "5/16\"",
+          "Presentación": "Por metro"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f1a027dd-d937-5b00-81be-2dbdfb4fc31d",
+        "sku": "44273",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3/8\"",
+          "Presentación": "Por metro"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0a3166a6-8a20-5cb0-b169-964f3146faa2",
+    "name": "Cubeta Plastica",
+    "slug": "cubeta-141",
+    "brand": null,
+    "description": "La herramienta de limpieza y carga esencial para el día a día. Fabricada en polietileno de alta densidad, esta cubeta combina ligereza y una gran flexibilidad que evita grietas o rupturas ante golpes y caídas accidentales, haciéndola perfecta para soportar el uso rudo tanto en interiores como en exteriores. Asa Metálica Reforzada: Equipada con un asa de acero galvanizado resistente al óxido y un mango plástico ergonómico que facilita el transporte cómodo de líquidos o materiales pesados. Diseño Funcional: Incluye un labio o borde redondeado antiderrames que facilita el vaciado controlado del agua, pintura o mezcla de construcción. Fácil Almacenamiento: Su cuerpo cónico permite apilar varias unidades para optimizar el espacio en el mostrador o el almacén de tus clientes.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "76cd1350-13b0-58ab-93e7-1fb5c92e2a6e",
+        "sku": "10258",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Cubeta #10",
+          "Presentación": "Pieza"
+        },
+        "price": 40.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "7d767f83-bd5c-567c-a013-877e83b51194",
+        "sku": "10258",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Cubeta #12",
+          "Presentación": "Pieza"
+        },
+        "price": 31.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "5bcabbd8-643f-56c0-9076-04ce1153fe22",
+        "sku": "10258",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Cubeta #12 Reforzada",
+          "Presentación": "Pieza"
+        },
+        "price": 48.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "5b28b4b5-1ad4-58e0-b7a3-b31dab9c5c89",
+        "sku": "10258",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Cubeta #14",
+          "Presentación": "Pieza"
+        },
+        "price": 54.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f6e5bbb7-2959-5e05-bf33-06e463a12857",
+        "sku": "10258",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Cubeta #16",
+          "Presentación": "Pieza"
+        },
+        "price": 50.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a962a215-e0d2-51c8-9901-859c4a89598f",
+    "name": "Cubretaladros 1 3/4\"",
+    "slug": "cubretaladros-1-3-4",
+    "brand": null,
+    "description": "Acabado Estético: Diseñado para cubrir huecos de perforación alrededor de tuberías o tornillería, proporcionando una apariencia pulcra y ocultando imperfecciones en la superficie. Medida Precisa: Con un diámetro de 1 3/4\", es ideal para instalaciones de tamaño mediano, asegurando una cobertura total del orificio. Material Resistente: Fabricado con materiales duraderos (acero inoxidable o plástico cromado, según modelo) que resisten la humedad y evitan la formación de óxido. Instalación Fácil: Su diseño de presión o deslizamiento permite colocarlo en segundos sin necesidad de herramientas especiales, ajustándose firmemente a la base.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "8bef9f80-373d-5979-87e7-0113331e424f",
+        "sku": "49595",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 22.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3aff1933-4d74-5ce8-972a-b80c579055e0",
+    "name": "Cuchara para albañil, 9', Pretul, tipo centroamericana",
+    "slug": "cuchara-para-albanil-9-pretul-tipo-centroamericana",
+    "brand": null,
+    "description": "Diseño Tradicional: Su forma tipo centroamericana ofrece una base más ancha que facilita la carga y aplicación de mezcla en muros y pisos. Hoja de Acero: Fabricada con acero de alta resistencia para mayor flexibilidad y durabilidad, evitando que la hoja se doble o se rompa bajo presión. Mango Ergonómico: Cuenta con un mango de madera (o bimaterial, según versión) diseñado para un agarre cómodo y firme, reduciendo la fatiga tras jornadas largas de trabajo. Unión Reforzada: El ensamble entre el mango y la hoja está diseñado para resistir impactos y el uso rudo constante en la obra.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "6d61b2fe-52c3-5828-a227-28b7dcd1f983",
+        "sku": "20544",
+        "barcode": "7506240614463",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 89.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "754c24dd-3d82-514b-ba58-be5c1caa9d3e",
+    "name": "Cuchara para albañil, 9', tipo Merida, Pretul",
+    "slug": "cuchara-para-albanil-9-tipo-merida-pretul",
+    "brand": null,
+    "description": "Diseño Especializado: Su forma tipo Mérida es más estrecha y alargada, ideal para trabajos detallados, aplicaciones en espacios reducidos y un mejor control del mortero. Máxima Resistencia: Hoja fabricada en acero de alta calidad que ofrece el equilibrio perfecto entre flexibilidad y dureza, resistiendo el desgaste diario. Balance Perfecto: El ángulo entre el mango y la hoja está diseñado para evitar la fatiga en la muñeca, permitiendo un movimiento más natural durante el \"cuchareo\". Acabado Profesional: Pulida para facilitar la limpieza de la mezcla y evitar que se pegue en exceso, prolongando la vida útil de la herramienta.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "b2ea183d-6638-5651-ad23-940a7e85d56e",
+        "sku": "21059",
+        "barcode": "7501206634905",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 84.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6803ab1e-b1a0-595a-a916-9fbc062d24b9",
+    "name": "Cuchara para albañil, tipo Filadelfia, 9' Pretul",
+    "slug": "cuchara-para-albanil-tipo-filadelfia-9-pretul",
+    "brand": null,
+    "description": "Diseño Versátil: Su forma tipo Filadelfia (base ancha y punta redondeada) permite cargar una mayor cantidad de mezcla, siendo la preferida para el levantamiento de muros y aplanados. Hoja de Acero Resistente: Fabricada en acero endurecido para una larga duración, manteniendo su forma original incluso tras el uso rudo y la limpieza constante. Mango Cómodo: Diseñado para un agarre firme que proporciona excelente control y reduce la tensión en la mano durante el trabajo intenso. Acabado Uniforme: La hoja está perfectamente nivelada para asegurar una aplicación de mortero lisa y profesional en cada pasada.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "dfaf5716-b5e9-57e6-ac90-82d1f85ee33d",
+        "sku": "21053",
+        "barcode": "7501206632529",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 82.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8f6a46cc-6b6f-5bdd-9846-b006fd1f4bf7",
+    "name": "Cuchara para jardín",
+    "slug": "cuchara-para-jardin",
+    "brand": null,
+    "description": "Diseño Funcional: Su forma cóncava permite excavar, remover tierra y realizar trasplantes de pequeñas plantas y flores de manera limpia y sin dañar las raíces. Material Duradero: Fabricada con materiales resistentes a la corrosión y al óxido, ideal para el contacto constante con tierra húmeda y fertilizantes. Mango Ergonómico: Diseñada para ofrecer un agarre cómodo que reduce la presión en la palma de la mano durante el uso prolongado en el jardín. Ligera y Práctica: Su tamaño compacto permite trabajar con precisión en espacios reducidos, como macetas o jardineras estrechas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "aaee05be-050a-5fd5-b97b-1b3383deb885",
+        "sku": "15020",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Mango de 6\"",
+          "Presentación": "Pieza"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "a1e198e2-a8ca-572a-89f9-927654b820f6",
+        "sku": "15032",
+        "barcode": null,
+        "attributes": {
+          "Medida": "mango de 15\"",
+          "Presentación": "Pieza"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e1a79188-a618-533e-a6c3-f9edfb68110a",
+    "name": "Cuchillas de repuesto para cutter de 18 mm",
+    "slug": "cuchillas-de-repuesto-para-cutter-de-18-mm",
+    "brand": null,
+    "description": "Filo Extremo: Fabricadas en acero de alta calidad (generalmente SK5 o acero al carbono) que garantiza cortes precisos y fluidos en cartón, plástico, vinil y más. Segmentos Pre-cortados: Diseño con secciones desprendibles que te permiten renovar la punta fácilmente; solo desprende el segmento usado para obtener un filo nuevo al instante. Compatibilidad Universal: Medida estándar de 18 mm, compatible con la gran mayoría de los cutters grandes del mercado, ya sean manuales o de bloqueo automático. Almacenamiento Seguro: Vienen presentadas en un estuche plástico rígido que protege las cuchillas de la humedad y evita accidentes al manipularlas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "d12a1ae7-2b46-5ee8-b291-171fdc487057",
+        "sku": "16965",
+        "barcode": "7501206645536",
+        "attributes": {
+          "Presentación": "Blister"
+        },
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "05aa0707-c424-5062-885b-5ed4a418c1d9",
+    "name": "cuchillo de chef",
+    "slug": "cuchillo-de-chef",
+    "brand": null,
+    "description": "Multifuncional: Su hoja ancha y curva permite realizar diversas tareas con una sola herramienta: picar, rebanar, picar finamente y trocear carnes o vegetales. Balance y Precisión: Diseñado con un equilibrio perfecto entre la hoja y el mango, lo que proporciona un control total y reduce la fatiga durante el uso prolongado. Hoja de Alta Calidad: Fabricado en acero inoxidable de alta resistencia que mantiene el filo por más tiempo y es resistente a las manchas y la corrosión. Mango Ergonómico: Cuenta con un diseño que se adapta a la forma de la mano, brindando un agarre seguro y cómodo, incluso cuando se trabaja con alimentos húmedos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "3568b07b-da7d-5637-9b8b-81a5e328cd12",
+        "sku": "23080",
+        "barcode": "7506240623946",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 32.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e0da401f-e005-5a0a-b77b-96e3b8419eed",
+    "name": "cuchillo para asado con sierra",
+    "slug": "cuchillo-para-asado-con-sierra",
+    "brand": null,
+    "description": "Filo Dentado de Alto Rendimiento: Su sierra está diseñada para cortar fibras de carne asada, cortes gruesos y costras crujientes de forma limpia, sin desgarrar el alimento. Acero Inoxidable: Fabricado con materiales que resisten la corrosión y el desgaste, asegurando una larga vida útil incluso con el uso constante en reuniones y eventos. Mango Ergonómico y Resistente: Diseñado para un agarre firme y seguro, fabricado en materiales (como madera tratada o polímero) que soportan el uso rudo y son fáciles de lavar. Estilo Clásico: Su diseño elegante lo hace ideal tanto para el uso diario en el hogar como para lucirlo en una mesa formal de carnes asadas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "733fb201-2759-56b7-aceb-5e405f328221",
+        "sku": "23083",
+        "barcode": "7506240623977",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 19.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7f892caf-e70a-535c-97a8-284c9e144b3a",
+    "name": "Cuello de Cera para WC",
+    "slug": "cuello-de-cera-para-wc",
+    "brand": null,
+    "description": "Sello Hermético: Crea una barrera física y flexible entre la base del sanitario y la tubería de drenaje, adaptándose a las irregularidades de la superficie para un sellado total. Previene Filtraciones: Su fórmula de cera de alta calidad no se endurece ni se agrieta con el tiempo, asegurando que no haya fugas de agua hacia el piso o niveles inferiores. Bloqueo de Olores: Evita de forma efectiva el retorno de gases y olores desagradables provenientes del drenaje hacia el cuarto de baño. Fácil Instalación: Diseñado para un montaje rápido y sencillo en cualquier sanitario estándar; su consistencia maleable permite un ajuste perfecto al asentar la taza.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "07851607-5abe-5c1d-b46c-6a1ba49bf297",
+        "sku": "49358",
+        "barcode": "7501206699164",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Talla": "Con Guia"
+        },
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "fe7b4c9d-b88d-5766-9c07-d8e9e8f8e4c0",
+        "sku": "49359",
+        "barcode": "7501206699164",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Talla": "Sin guia"
+        },
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "531e6b46-ca7d-5922-a9b4-8342c7763def",
+    "name": "Cuello de cera para WC con guia",
+    "slug": "cuello-de-cera-para-wc-con-guia1",
+    "brand": null,
+    "description": "Sello hermético total: Cera de alta adherencia que sella por completo la unión entre la base del sanitario y la tubería de drenaje, impidiendo filtraciones de agua y la salida de malos olores o gases. Guía de alineación integrada: Cuenta con una brida o guía plástica que dirige el flujo del agua directamente hacia el desagüe y facilita centrar la taza perfectamente durante la instalación. Material de larga duración: Formulación de cera premium que no se endurece ni se cuartea con el tiempo, manteniendo su consistencia flexible y su capacidad de sellado por años. Instalación limpia y segura: La solución estándar y más confiable para contratistas y plomeros al montar o reubicar cualquier sanitario de descarga al piso.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "f59a1edc-9cc0-5c0e-ad1f-a3f7e3e2a3aa",
+        "sku": "10438",
+        "barcode": null,
+        "attributes": {},
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "a730dc69-50ff-5ab5-8cc7-cc6e2857591d",
+    "name": "Cuello flexible de respuesto para mezcladora de fregadero",
+    "slug": "cuello-flexible-de-respuesto-para-mezcladora-de-fregadero1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "dbce50a2-a29b-5abf-9f63-1f8e2ea9e0b1",
+        "sku": "49821",
+        "barcode": null,
+        "attributes": {},
+        "price": 180.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c6ca81e4-7d82-55be-b4f4-841241fcd932",
+    "name": "Cuerda piola 15m",
+    "slug": "cuerda-piola-15m1",
+    "brand": null,
+    "description": "Esta cuerda tipo piola de 15 metros de largo ofrece una excelente resistencia, flexibilidad y ligereza para una gran variedad de aplicaciones domésticas y comerciales. Es la solución ideal para el amarrado de carga ligera, proyectos de manualidades, instalación de tendederos o tareas de campismo, garantizando nudos firmes que no se deshacen fácilmente.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "def2820f-e78f-55e7-999e-ad1d2d4e15da",
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "b040e8f8-36ec-5334-8191-f6315ed342c7",
+        "sku": "48392",
+        "barcode": null,
+        "attributes": {},
+        "price": 26.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "315ee197-c46e-5e57-a82e-fe0cab5d1712",
+    "name": "Cultivador para jardín",
+    "slug": "cultivador-para-jardin",
+    "brand": null,
+    "description": "Aireación del Suelo: Sus tres dientes de acero resistente están diseñados para aflojar la tierra compactada, facilitando que el agua, el aire y los nutrientes lleguen directamente a las raíces. Control de Maleza: Permite arrancar hierbas no deseadas de forma rápida y efectiva, manteniendo tus jardineras y huertos limpios y estéticos. Diseño Ergonómico: El mango está diseñado para ofrecer un agarre firme y cómodo, permitiendo aplicar fuerza con precisión sin lastimar la muñeca. Resistente y Ligero: Fabricado con materiales que soportan la humedad y el uso constante en exteriores, siendo lo suficientemente ligero para trabajar en macetas o espacios reducidos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [],
+    "variants": [
+      {
+        "id": "07d9dc7f-86aa-553b-ab8c-ea151c8a646b",
+        "sku": "15028",
+        "barcode": null,
+        "attributes": {
+          "Medida": "Mango de 6\"",
+          "Presentación": "Pieza"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "bd3f10a1-2056-5eea-91bf-8cc671afd095",
+        "sku": "15036",
+        "barcode": null,
+        "attributes": {
+          "Medida": "mango de 15\"",
+          "Presentación": "Pieza"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7a740b9e-84b1-5021-9f61-323b88ef7594",
+    "name": "Cut Gras 1L",
+    "slug": "cut-gras-1l1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a4163409-bd87-55b2-8bac-7a96a51e940b"
+    ],
+    "variants": [
+      {
+        "id": "277da8eb-c247-5633-a9ce-574517a91d4a",
+        "sku": "10063",
+        "barcode": null,
+        "attributes": {},
+        "price": 58.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c50a5aaa-5987-5816-86fb-9f0c5a1c1dfe",
+    "name": "Cutter 9 mm profesional con alma metálica y grip",
+    "slug": "cutter-9-mm-profesional-con-alma-metalica-y-grip",
+    "brand": null,
+    "description": "Cuerpo Reforzado: Cuenta con un alma metálica interna que recorre toda la herramienta, brindando una rigidez excepcional y evitando que el cutter se doble o rompa bajo presión. Grip Antideslizante: Su diseño incluye un revestimiento ergonómico de caucho (grip) que asegura un agarre firme y cómodo, ofreciendo mayor seguridad y precisión incluso con manos sudadas. Corte de Precisión: Ideal para trabajos finos en papel, cartulina, vinil y manualidades, utilizando cuchillas estándar de 9 mm que permiten cortes exactos en espacios reducidos. Bloqueo Seguro: Equipado con un sistema de bloqueo automático o por perilla que mantiene la cuchilla firme en su posición, evitando accidentes y retracciones inesperadas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "0e907f77-f7c4-5ed7-bcd6-a79a7f7af0a5",
+        "sku": "16971",
+        "barcode": "7501206645499",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "57682b25-4014-5134-9a8b-8078328d15a4",
+    "name": "Cuña con Mango 4.5\" X 2-3/4\"",
+    "slug": "cuna-con-mango-4-5-x-2-3-41",
+    "brand": null,
+    "description": "La herramienta perfecta para cortes limpios y precisos en concreto, ladrillo o mampostería. Esta cuña con mango combina la fuerza del acero con la comodidad de un agarre firme. Su diseño ergonómico protege tus manos de los impactos directos, permitiéndote romper, ranurar o retirar exceso de material de forma segura y eficiente. Material: Acero de alta resistencia al impacto que no se deforma. Medidas: Hoja de 4.5\" de largo por 2-3/4\" de ancho. Seguridad: Mango integrado que absorbe vibraciones y evita golpes accidentales. Uso: Indispensable para albañilería, demolición ligera y trabajos de remodelación.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "b8315d51-79e9-5f8d-b0bc-a34bfb1b04c3",
+        "sku": "10354",
+        "barcode": null,
+        "attributes": {},
+        "price": 9.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3e307c63-1f26-59c7-8cc6-266e9f4a1445",
+    "name": "Cuña con mango 4.5\" x 5\"",
+    "slug": "cuna-con-mango-4-5-x-51",
+    "brand": null,
+    "description": "La herramienta de alto rendimiento ideal para acabados exigentes y preparación de superficies medianas y grandes. Esta cuña de 4.5\" x 5\" combina una hoja de gran cobertura con un mango integrado que transforma el trabajo pesado en una tarea cómoda y segura. Su diseño ergonómico está pensado para proteger tus manos contra los impactos directos y la fricción constante, permitiéndote aplicar la fuerza necesaria con total control y precisión. Máxima eficiencia: Hoja ancha de 5\" que te permite cubrir más superficie en cada pasada, optimizando el tiempo en tus proyectos. Medidas precisas: Dimensiones de 4.5 pulgadas de largo por 5 pulgadas de ancho, el tamaño perfecto para un equilibrio entre control y rendimiento. Diseño ergonómico: El mango integrado absorbe las vibraciones del golpe o raspado, reduce la fatiga en las manos y evita accidentes por deslizamiento. Uso rudo: Excelente para la aplicación de pastas, yeso o resinas, así como para el raspado de pintura vieja, retiro de adhesivos y limpieza de residuos en muros.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "2ab52d5a-9d62-5f23-87dd-8c925f049b94",
+        "sku": "10353",
+        "barcode": null,
+        "attributes": {},
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "55fe608d-a36b-5eed-8b36-6be49d0eb072",
+    "name": "Cuña de 4 X 3\", sin mango, Pretul",
+    "slug": "cuna-de-4-x-3-sin-mango-pretul1",
+    "brand": null,
+    "description": "La herramienta indispensable para acabados limpios y preparación de superficies en albañilería, pintura y carpintería. Esta cuña de acero Pretul sin mango destaca por su ligereza y control directo al tacto, permitiéndote aplicar la presión exacta que requieres en cada tarea. Su diseño compacto es perfecto para nivelar, aplicar pastas o remover imperfecciones con total facilidad. Flexibilidad superior: Hoja de acero templado con alta flexibilidad y acabado azulado, ideal para adaptarse a las superficies sin quebrarse. Medidas precisas: Hoja de 4\" x 3\" (102 mm x 76 mm) con un espesor delgado de 0.25 mm para máxima precisión. Mayor seguridad: Esquinas superiores redondeadas que previenen cortes accidentales en las manos y evitan rayaduras profundas en el material de trabajo. Uso versátil: Diseñada especialmente para raspar pintura vieja, resanar grietas, limpiar muros y retirar excesos de mezclas o adhesivos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "7604df3d-1d76-5bca-92e7-005e565f0a62",
+        "sku": "21640",
+        "barcode": null,
+        "attributes": {},
+        "price": 9.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6d6c2344-5f94-50a4-bdcf-b54dca353a76",
+    "name": "Cuña de 4 X 5', sin mango, Pretul",
+    "slug": "cuna-de-4-x-5-sin-mango-pretul1",
+    "brand": null,
+    "description": "La herramienta manual perfecta para raspar, limpiar y resanar áreas grandes con total control y ligereza. Esta cuña de la línea Pretul (por Truper) destaca por su tamaño extendido y su diseño sin mango, lo que te brinda una sensibilidad directa al tacto para aplicar la fuerza exacta que cada trabajo requiere. Su hoja ancha optimiza el tiempo de trabajo en superficies planas y de difícil acceso. Flexibilidad y resistencia: Fabricada con una hoja de acero templado que ofrece la flexibilidad justa para adaptarse a las superficies sin doblarse permanentemente ni quebrarse. Medidas extendidas: Hoja de 4\" de largo por 5\" de ancho (102 mm x 127 mm), ideal para cubrir más área en menos pasadas. Seguridad en el uso: Sus esquinas superiores están redondeadas para proteger tus manos de cortes y evitar rayaduras accidentales en los materiales. Uso recomendado: Excelente para el raspado de pintura vieja, aplicación de pastas automotrices o yeso, retiro de pegazulejo seco y limpieza general de muros.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "02f499ef-7f87-57e8-9dc1-7ae5da64f59e",
+        "sku": "21641",
+        "barcode": null,
+        "attributes": {},
+        "price": 11.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "d499b8cb-561a-5264-bcdd-f6580a1a7c52",
+    "name": "Dado 12mm con cuadro de 1/4\"",
+    "slug": "dado-12mm-con-cuadro-de-1-4",
+    "brand": null,
+    "description": "Ajuste Preciso: Fabricado con medidas exactas de 12 mm, ideal para trabajar con tornillería métrica en motores, bicicletas o equipos electrónicos. Acero Cromo Vanadio: Forjado en acero de alta resistencia con acabado cromado que lo protege contra la corrosión y facilita la limpieza de grasa y aceite. Diseño de Alto Torque: Su geometría interna está diseñada para sujetar las caras planas de las tuercas, evitando que las esquinas se barran o dañen bajo presión. Mando Estándar: Compatible con cualquier matraca o accesorio de 1/4\", ofreciendo versatilidad en espacios reducidos donde el tamaño compacto es clave",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "f3987ae2-7b79-543b-873c-10358851eb0e",
+        "sku": "13174",
+        "barcode": "7501206614686",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 34.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "2ee9ca30-0067-5923-be19-d5519fe9d834",
+    "name": "Dado 9/32 para cuadro de 1/4",
+    "slug": "dado-9-32-para-cuadro-de-1-4",
+    "brand": null,
+    "description": "Medida Especializada: Ideal para tornillería de 9/32\", una medida común en componentes automotrices y ensambles electrónicos pequeños. Acero de Alta Calidad: Fabricado en acero al cromo vanadio, lo que garantiza una dureza superior y una larga vida útil incluso bajo uso constante. Acabado Profesional: Recubrimiento cromado pulido que resiste la corrosión y permite una limpieza rápida de residuos de grasa. Mando de 1/4\": Diseñado para ser utilizado con matracas, extensiones o destornilladores de mando de 1/4\", permitiendo trabajar en lugares de difícil acceso",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "28e7e10a-07c8-5fc3-9b57-a26b1cfbd11e",
+        "sku": "13157",
+        "barcode": "7501206614549",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "112ff7db-db7f-5510-9032-e29800e69c91",
+    "name": "Dado de 7/8\", 6 puntas cuadro de 3/8\"",
+    "slug": "dado-de-7-8-6-puntas-cuadro-de-3-8",
+    "brand": null,
+    "description": "Agarre de 6 Puntas: Su diseño de seis puntas ofrece un contacto máximo con las caras planas de las tuercas, reduciendo drásticamente el riesgo de barrer las esquinas, incluso en piezas oxidadas o muy apretadas. Material de Uso Rudo: Fabricado en acero al cromo vanadio de alta calidad, lo que le otorga una dureza excepcional y gran resistencia al desgaste mecánico. Mando de 3/8\": Compatible con matracas y accesorios de mando medio ( 3/8\" ), ofreciendo el equilibrio perfecto entre fuerza y maniobrabilidad. Resistente a la Corrosión: Acabado cromado pulido espejo que no solo luce profesional, sino que protege la herramienta contra el óxido y facilita la limpieza de aceites.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "9070ee4e-f278-5179-9f79-180d8771cffa",
+        "sku": "13615",
+        "barcode": "7501206615911",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 70.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0ede215a-b6eb-5c68-9cd4-5014af6e4294",
+    "name": "Dado de impacto Magnetico de 3/8\"",
+    "slug": "dado-de-impacto-3-81",
+    "brand": null,
+    "description": "Este dado de impacto magnético de 3/8\" combina la resistencia necesaria para herramientas de poder con un potente imán interno que sujeta firmemente los tornillos y tuercas. Su diseño robusto evita que las piezas se caigan o se pierdan, optimizando el tiempo de trabajo en tareas automotrices o de ensamble industrial.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "1ae0c527-f560-58ac-ae64-605352738410",
+        "sku": "100822",
+        "barcode": null,
+        "attributes": {},
+        "price": 35.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "188f46d9-7523-5183-bfe4-dbc96a71f38d",
+    "name": "Dado hexagonal 3/8\" cuadro de 3/8\"",
+    "slug": "dado-hexagonal-3-8-cuadro-de-3-8",
+    "brand": null,
+    "description": "Ajuste Preciso: Diseñado para tuercas y tornillos de 3/8\", garantizando una transmisión de fuerza eficiente sin dañar las piezas. Geometría Hexagonal (6 puntas): Proporciona un agarre superior en las caras planas de los sujetadores, permitiendo aplicar mayor torque con menor riesgo de barrido. Construcción Robusta: Fabricado en acero al cromo vanadio de alta resistencia con acabado cromado, ideal para proteger la herramienta contra el óxido y el desgaste. Compatibilidad: Funciona con cualquier matraca, extensión o torquímetro que tenga mando de 3/8\" o 1/4\" (según el cuadro que manejes en stock).",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "6297cac3-e0d4-586e-a580-1b3379c61fd6",
+        "sku": "13607",
+        "barcode": "7501206615836",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 36.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5ac3f17f-d2ca-5a17-b0d5-58d8dcf70e0a",
+    "name": "Dado magnetico 10mm",
+    "slug": "dado-magnetico-10mm1",
+    "brand": null,
+    "description": "La herramienta perfecta para agilizar la instalación de tornillos autorroscantes, pijas y tuercas de 10 mm con tu taladro o destornillador de impacto. Su longitud extendida de 2-1/2 pulgadas (6.3 cm) proporciona el alcance ideal para trabajar en espacios estrechos o profundos, manteniendo un control total sobre la pieza. Imán de Neodimio Integrado: Cuenta con un potente imán en el fondo de la cavidad que sujeta los tornillos con firmeza, evitando que se caigan o se pierdan durante el arranque, ideal para trabajos en alturas o techumbres. Zanco Hexagonal de 1/4\": Diseñado con una muesca de cambio rápido que se adapta de forma directa a atornilladores de impacto, taladros inalámbricos y destornilladores manuales, evitando que el dado patine. Acero al Cromo Vanadio: Fabricado con aleación de alta calidad y tratamiento térmico, lo que le otorga una resistencia superior a la torsión extrema y al desgaste por impacto continuo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "cdf67b77-2cad-5ad5-8d2b-c99362a5cf83",
+        "sku": "12949",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  }
+]

@@ -1,0 +1,432 @@
+[
+  {
+    "id": "866bba30-2828-583d-8d21-d035b26619d8",
+    "name": "Varilla de Acero para Flotador",
+    "slug": "varilla-de-acero-para-flotador",
+    "brand": null,
+    "description": "Asegura el correcto funcionamiento de tu sistema de llenado con nuestra Varilla para Flotador de Alta Resistencia. Esta pieza es el vínculo esencial entre la válvula de llenado y la bola del flotador, diseñada para soportar el trabajo constante dentro de tinacos, cisternas o tanques de agua. Características que marcan la diferencia: Material Reforzado: Fabricada en acero con acabado tropicalizado (galvanizado amarillo) o latón, lo que le otorga una excelente resistencia a la corrosión y al contacto continuo con el agua. Roscas Estandarizadas: Cuenta con roscas en ambos extremos (generalmente 5/16\" o 1/4\" según la medida) para asegurar una compatibilidad universal con la mayoría de las válvulas y esferas del mercado. Capacidad de Ajuste: Su diseño permite doblarla ligeramente (con precaución) para ajustar el nivel de corte de agua de acuerdo a la capacidad de tu tanque. Durabilidad: No se dobla fácilmente bajo la presión del agua, garantizando que el cierre de la válvula sea firme y evite desperdicios. Especificaciones Técnicas: Material: Acero tropicalizado / Latón. Tipo de Rosca: Estándar para plomería. Uso: Refacción para válvulas de llenado en tinacos, cisternas y tanques elevados.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "dae8c2e4-fe15-59a7-b511-a42a2f0d1789",
+        "sku": "49545",
+        "barcode": "7506240611844",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "15cm"
+        },
+        "price": 11.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6cacfec1-dd32-57a5-96a6-7bb5ee726359",
+        "sku": "49546",
+        "barcode": "7506240611844",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "22cm"
+        },
+        "price": 12.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "7c367dbc-4a12-57b0-bc93-a08f34b3dcfc",
+        "sku": "49547",
+        "barcode": "7506240611844",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "27cm"
+        },
+        "price": 14.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "80876c26-aaac-503f-b55a-25d766f4b4a5",
+    "name": "Varilla de cobre 1m 5/8 Sin conector",
+    "slug": "varilla-de-cobre-1m-5-8-sin-conector1",
+    "brand": null,
+    "description": "Descarga segura: Elemento fundamental para el sistema de tierra física, diseñado para desviar corrientes de falla y descargas atmosféricas directamente hacia el suelo. Alta conductividad: Fabricada con un núcleo de acero de alta resistencia y un recubrimiento exterior de cobre puro que asegura una excelente transferencia eléctrica. Resistencia a la corrosión: El revestimiento de cobre de alta calidad previene la oxidación acelerada causada por la humedad y los minerales del terreno. Instalación directa: Punta aguzada que facilita el clavado en la tierra; se presenta en longitud de 1 metro, ideal para proyectos residenciales o comerciales estándar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "1a31a805-0227-51a9-89ab-6377849ef246",
+        "sku": "10433",
+        "barcode": null,
+        "attributes": {},
+        "price": 158.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7e3da2a3-edda-5ce8-b0be-77ade9cf8df0",
+    "name": "visagra para puertas de cocina",
+    "slug": "visagra-para-puertas-de-cocina1",
+    "brand": null,
+    "description": "Esta bisagra para puertas de cocina está diseñada para ofrecer una apertura suave, estable y de alta durabilidad en muebles y gabinetes. Su estructura resistente permite un ajuste preciso de la puerta, asegurando una alineación perfecta y un funcionamiento silencioso en cada uso diario.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "d529e491-a0c8-5cfb-b4fc-817cf53e5c0d",
+        "sku": "10042",
+        "barcode": null,
+        "attributes": {},
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "06aa570a-9898-54ba-9cbf-ad048f746952",
+    "name": "Válvula de Aguja para Inflar Balones - Alta Resistencia",
+    "slug": "valvula-de-aguja-para-inflar-balones-alta-resistencia",
+    "brand": null,
+    "description": "¡Que no se detenga el juego! Nuestra válvula de aguja estándar es el accesorio indispensable para mantener tus balones con la presión perfecta. Diseñada con un cuerpo reforzado, garantiza un flujo de aire constante y seguro sin dañar la cámara interna de tus equipos deportivos. Características Principales: Compatibilidad Universal: Su entrada de rosca estándar se adapta a casi cualquier bomba de mano, bomba de pie o compresor de aire. Diseño Antifugas: Fabricada en acero inoxidable de alta calidad que no se dobla fácilmente y asegura un sellado hermético durante el inflado. Punta Redondeada: Diseñada para insertarse suavemente en la válvula del balón sin causar pinchaduras o daños internos. Versatilidad Deportiva: Ideal para balones de fútbol, básquetbol, voleibol, fútbol americano y balones de yoga. Especificaciones Técnicas: Material: Acero inoxidable / Latón niquelado. Longitud: Estándar (aprox. 38 mm). Tipo de Conexión: Rosca universal.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "0a57b1eb-8719-5e12-b1a9-b7f8f721ecc3",
+        "sku": "26065",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 5.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "d6732b7b-d112-5b61-8501-c99395e29b61",
+    "name": "Válvula de llenado de plástico con flotador para tanque bajo",
+    "slug": "valvula-de-llenado-de-plastico-con-flotador-para-tanque-bajo",
+    "brand": null,
+    "description": "Asegura un funcionamiento impecable en tu sanitario con esta válvula de llenado de alta resistencia , diseñada específicamente para tanques bajos. Fabricada en plástico duradero que evita la corrosión y el sarro, incluye un flotador de precisión que garantiza un cierre hermético, evitando fugas de agua y ruidos molestos. Es de fácil instalación y compatible con la mayoría de los modelos estándar.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "000126e2-3857-51fc-96e0-cf28d732a8b7",
+        "sku": "49344",
+        "barcode": "7501206698945",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 69.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "474393c9-0525-53ea-bc90-a1a7b946b0c8",
+    "name": "Válvula esfera de PVC",
+    "slug": "valvula-esfera-de-pvc",
+    "brand": null,
+    "description": "Simplifica el control de tus instalaciones con esta válvula de esfera de PVC , diseñada para ofrecer un cierre hermético y una operación ligera. Es la solución ideal para sistemas de agua fría, riego o albercas, gracias a su alta resistencia a la corrosión y a productos químicos. Su mecanismo de bola permite un flujo fluido sin obstrucciones, mientras que su unión cementada garantiza una conexión segura y libre de filtraciones por mucho más tiempo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "8c14edf2-d87b-58cc-bb08-4e7a0a0a5af3",
+        "sku": "49150",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1/2\""
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "f568f077-9f33-5797-a073-f33a2546cfb6",
+        "sku": "49151",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3/4\""
+        },
+        "price": 46.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "1584cb27-ca2b-5729-a39e-08243cb34b61",
+        "sku": "49152",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1\""
+        },
+        "price": 77.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e989dc41-889d-5076-998e-02b66d33bd84",
+    "name": "Válvula esfera roscable, de laton 200psi",
+    "slug": "valvula-esfera-roscable-de-laton-200psi",
+    "brand": null,
+    "description": "Refuerza tus instalaciones con esta válvula de esfera de latón de alta resistencia , diseñada para soportar una presión de trabajo de hasta 200 PSI . Su cuerpo robusto de latón forjado garantiza una durabilidad excepcional contra la oxidación, mientras que su sistema de cierre de cuarto de vuelta permite un control rápido y seguro del flujo. Gracias a sus extremos roscables NPT, ofrece una conexión firme y hermética, siendo la opción ideal para servicios de agua, aceite o aire en proyectos residenciales e industriales",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "a25489c9-32d5-5062-95ca-439916dd8312",
+        "sku": "49000",
+        "barcode": "7501206692479",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 92.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "eb50ecda-c7b4-52ca-b23f-52c2aa3c9b67",
+        "sku": "49001",
+        "barcode": "7501206692479",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 135.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8f158ec0-647d-5d5d-bed3-ae29b9b6f456",
+    "name": "Válvula Plástica para Flotador (Llenado de Tinaco y Cisterna)",
+    "slug": "valvula-plastica-para-flotador1",
+    "brand": null,
+    "description": "Mantén el nivel de agua bajo control con nuestra Válvula Plástica para Flotador. Es la solución más eficiente y económica para sistemas de llenado automático, diseñada específicamente para resistir las condiciones más difíciles de humedad y evitar fugas por oxidación. ¿Por qué elegir una válvula de plástico? Cero Corrosión: Al ser fabricada en polipropileno o plástico de ingeniería de alta densidad, es inmune al sarro y a la oxidación, lo que garantiza una vida útil más larga que las metálicas en zonas con agua \"dura\". Cierre Hermético: Su sistema de sello interno asegura un corte de agua preciso una vez que el flotador alcanza el nivel deseado, evitando desbordamientos y desperdicio de agua. Fácil Instalación: Diseño ligero con rosca estándar que se adapta a la mayoría de las entradas de agua de tinacos y cisternas. Bajo Mantenimiento: Su mecanismo simple permite una limpieza rápida y un funcionamiento suave y silencioso. Especificaciones Técnicas: Material: Plástico de alta resistencia (Polipropileno). Medida de Entrada: Disponible en 1/2\" y 3/4\" (Selecciona la tuya). Compatibilidad: Rosca para varilla de flotador estándar (normalmente 1/4\" o 5/16\"). Uso: Ideal para tinacos de azotea, cisternas subterráneas y depósitos de agua",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "7ac1bc00-7ae0-5517-bae5-41e3f2b3c34d",
+        "sku": "48082",
+        "barcode": "7506240674573",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/2\""
+        },
+        "price": 102.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "185c6271-2477-5ea2-8df7-d314a49a8b5b",
+        "sku": "48545",
+        "barcode": "7506240674573",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/4\""
+        },
+        "price": 135.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "546ee015-2c63-57f0-af4a-a3a5cd183e8f",
+    "name": "Y de Inserción 3/8\" de Polipropileno - Conector de Tres Vías",
+    "slug": "y-de-insercion-3-8-de-polipropileno-conector-de-tres-vias",
+    "brand": null,
+    "description": "Optimiza la distribución de fluidos en tus proyectos con nuestra Conexión en \"Y\" de inserción. Fabricada en polipropileno de alta densidad, esta pieza es la solución perfecta para dividir una línea de conducción en dos salidas laterales de forma eficiente, manteniendo un flujo constante. Características Principales: Diseño de Inserción (Barbed): Cuenta con extremos dentados o \"barbas\" que aseguran un agarre firme y hermético al interior de la manguera, evitando desconexiones por presión. Material de Alta Resistencia: El polipropileno ofrece una excelente resistencia a químicos, fertilizantes y a la corrosión, siendo ideal tanto para interiores como para exteriores. Ligera y Duradera: A diferencia de las conexiones metálicas, no se oxida ni se degrada con la humedad. Flujo Optimizado: Su ángulo en \"Y\" reduce la turbulencia y la caída de presión en comparación con las conexiones en \"T\" tradicionales. Especificaciones Técnicas: Medida: 3/8\" (9.5 mm) en las tres puntas. Material: Polipropileno (PP). Compatibilidad: Ideal para mangueras de hule, polietileno (tubín) o PVC flexible. Aplicaciones: Sistemas de riego por goteo, acuarios, laboratorios, sistemas de enfriamiento y conducción de aire o agua.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "cd30d7a4-082d-5e8d-a8f9-db4050f9ef96",
+        "sku": "48557",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 11.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7c8fd778-4178-52e4-9459-33fd7954014b",
+    "name": "Yee de PVC",
+    "slug": "yee-pvc-21",
+    "brand": null,
+    "description": "Flujo continuo y eficiente: Diseñada con una desviación a 45 grados que permite ramificar la tubería reduciendo el impacto del agua, lo que garantiza un desalojo de líquidos más rápido y sin turbulencias. Paredes internas lisas: Su acabado interior liso previene la formación de tapones, obstrucciones y evita que los residuos o sedimentos se adhieran a las paredes de la conexión. Alta resistencia química: Fabricada en PVC de alta ingeniería que no se oxida, es inmune a la corrosión del subsuelo y soporta perfectamente limpiadores químicos y aguas residuales. Unión hermética permanente: Se instala de forma rápida y segura mediante cementación con pegamento para PVC, creando una soldadura en frío 100% libre de fugas y de malos olores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "c59602af-ada2-5970-8688-d2f3e199bf53",
+        "sku": "10070",
+        "barcode": null,
+        "attributes": {
+          "Medida": "1-1/2\""
+        },
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "9c3bf733-dada-50d4-8d5e-c9cfd25ad561",
+        "sku": "10406",
+        "barcode": null,
+        "attributes": {
+          "Medida": "2\""
+        },
+        "price": 14.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "b9133954-5dc5-50e7-b90b-c4d3afe1920b",
+        "sku": "10405",
+        "barcode": null,
+        "attributes": {
+          "Medida": "3\""
+        },
+        "price": 25.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "e0eff397-966f-5571-ac66-697f043e3c89",
+        "sku": "10410",
+        "barcode": null,
+        "attributes": {
+          "Medida": "4\""
+        },
+        "price": 42.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "872c7338-0f67-5698-a999-b6558e01ebcd",
+        "sku": "10416",
+        "barcode": null,
+        "attributes": {
+          "Medida": "4\" a 2\""
+        },
+        "price": 32.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "ae801b37-aa75-5483-9fcc-a05d8204feb8",
+        "sku": "10411",
+        "barcode": null,
+        "attributes": {
+          "Medida": "6\""
+        },
+        "price": 175.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "94dfefb2-924c-5ee0-a623-73de445b6726",
+        "sku": "10415",
+        "barcode": null,
+        "attributes": {
+          "Medida": "6\" a 4\""
+        },
+        "price": 182.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0dd5cdee-c0f7-52f4-9725-e2dc7fa1fcd9",
+    "name": "Yeso 40kg",
+    "slug": "yeso-40kg1",
+    "brand": null,
+    "description": "Este bulto de yeso de 40 kg ofrece una excelente blancura y un fraguado uniforme para trabajos de construcción, decoración y remodelación en interiores. Es la solución ideal para el aplanado de muros, resane de grietas, plafones y la creación de molduras artísticas, garantizando una consistencia suave y fácil de aplicar para lograr acabados lisos y profesionales de alta calidad.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "def2820f-e78f-55e7-999e-ad1d2d4e15da"
+    ],
+    "variants": [
+      {
+        "id": "8dbf4f20-272b-50fe-9be7-1151cc2d481b",
+        "sku": "10329",
+        "barcode": null,
+        "attributes": {},
+        "price": 160.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  }
+]

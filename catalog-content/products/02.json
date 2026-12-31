@@ -1,0 +1,1263 @@
+[
+  {
+    "id": "e30bb5e8-572a-5e34-85ba-d89810fda154",
+    "name": "Banco esmeril 6\" Makita",
+    "slug": "banco-esmeril-6-makita",
+    "brand": null,
+    "description": "Este banco esmeril Makita de 6\" es una herramienta potente y estable diseñada para tareas de afilado, desbaste y pulido de piezas metálicas en talleres y talleres de mantenimiento. Su motor de alto rendimiento funciona de manera silenciosa y con bajas vibraciones, mientras que sus protectores oculares ajustables y soportes de trabajo estables garantizan una operación cómoda y segura.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "682da968-0964-529d-9fbc-45db49292986",
+        "sku": "GB602",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 3500.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "9663094d-dbf9-5519-b480-3dd14bcff677",
+    "name": "Bandola de acero con seguro",
+    "slug": "bandola-de-acero-con-seguro",
+    "brand": null,
+    "description": "La solución de sujeción más confiable para carga y asegurar objetos. Esta bandola está fabricada en acero galvanizado de alta resistencia , diseñada para ofrecer una conexión rápida y extremadamente segura gracias a su sistema de bloqueo por rosca (seguro) que evita aperturas accidentales bajo tensión o movimiento. Seguridad Reforzada: El cierre de tuerca roscada garantiza que el gatillo permanezca bloqueado, proporcionando una tranquilidad total en instalaciones fijas o de movimiento constante. Acabado Galvanizado: Altamente resistente a la corrosión, el óxido y las inclemencias del tiempo, lo que la hace perfecta para uso en interiores y exteriores. Acción Rápida y Firme: El resorte interno permite un enganche veloz, mientras que el seguro manual fija la posición de manera definitiva. Alta Capacidad de Carga: Su estructura sólida de acero está pensada para soportar esfuerzos mecánicos sin deformarse. Aplicaciones comunes: Hogar y Gimnasio: Sujeción de poleas, sacos de boxeo o equipos de entrenamiento. Exterior: Instalación de mallas sombra, tensores para lonas y remolques ligeros. Industria: Aseguramiento de herramientas, cadenas y cables de acero.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "8987686f-827e-5b29-a16b-0bc936674e28",
+        "sku": "44021",
+        "barcode": "7501206694404",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/16\""
+        },
+        "price": 18.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "ae31a94e-628e-52b9-9220-4650cb0c9e43",
+        "sku": "44022",
+        "barcode": "7501206694404",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/4\""
+        },
+        "price": 19.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "84e2efde-c943-55f8-aad2-e862ed39a9e7",
+        "sku": "44023",
+        "barcode": "7501206694404",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "5/16\""
+        },
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "230f167f-b7b2-54e9-9451-26818f52a8b1",
+        "sku": "44021",
+        "barcode": "7501206694404",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/8\""
+        },
+        "price": 42.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5703f26f-8308-57cb-a278-c5bcd190fd7a",
+    "name": "Bandola mosquetón de acero",
+    "slug": "bandola-mosqueton-de-acero",
+    "brand": null,
+    "description": "Asegura tus cargas con total confianza. Fabricada en acero de alta resistencia, esta bandola es perfecta para conectar cuerdas, cables o cadenas de forma rápida y segura. Su diseño robusto garantiza durabilidad incluso en trabajos pesados o actividades al aire libre.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "d5455241-1277-5ff1-a6fd-dab5881e249a",
+        "sku": "44037",
+        "barcode": "7501206694503",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "3/16\""
+        },
+        "price": 14.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "013dcf01-6315-5396-a8bc-afa5c4f314d1",
+        "sku": "44038",
+        "barcode": "7501206694503",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "1/4\""
+        },
+        "price": 16.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "9f80526e-2709-5aa1-a820-2dbe419f6aa4",
+        "sku": "44039",
+        "barcode": "7501206694503",
+        "attributes": {
+          "Presentación": "Pieza",
+          "Medida": "5/16\""
+        },
+        "price": 20.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "97d471b2-9d43-5fe6-b990-bd0c79e861b5",
+    "name": "Barra de uña 3/4\" 75cm",
+    "slug": "barra-de-una-3-4-75cm",
+    "brand": null,
+    "description": "Herramienta de alta resistencia fabricada en acero con doble tratamiento térmico para maximizar su durabilidad. Su diseño de cuerpo hexagonal de 19 mm permite un agarre firme y mayor control durante el uso. Cuenta con uña y escoplo pulidos, ideales para realizar palanca, desarmar cimbras, extraer clavos o abrir cajas de madera con facilidad en trabajos de construcción y demolición.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "0dd775f8-7536-5bf5-a89e-3ff16f07b48c",
+        "sku": "10859",
+        "barcode": "7501206631676",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 225.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "64458d32-e4c0-5d34-a8e0-206f472dad8d",
+    "name": "Barra Redonda 7/8\" 60cm",
+    "slug": "barra-redonda-7-8-60cm",
+    "brand": null,
+    "description": "Barreta fabricada en acero sólido con sección redonda de 22 mm, diseñada para ofrecer máxima resistencia a la flexión en trabajos pesados. Cuenta con uña saca clavos y punta de escoplo afilada para facilitar labores de demolición, palanqueo y desarmado de estructuras de madera. Su acabado robusto garantiza una larga vida útil incluso en condiciones exigentes de construcción.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "dc9147cf-14bf-5adc-9aa8-cb1b5024428f",
+        "sku": "102649",
+        "barcode": "7502309735612",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 199.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "f3efd72e-b1d4-5841-a88e-38709642789d",
+    "name": "Barras de silicon de 5/16\"",
+    "slug": "barras-de-silicon-de-5-16",
+    "brand": null,
+    "description": "Adhesivo termofusible de alta calidad, diseñado para pistolas de silicón estándar o delgadas. Su fórmula transparente garantiza un pegado rápido y limpio en diversos materiales como madera, cartón, plástico, tela y manualidades. Ofrece una excelente adherencia y flexibilidad, siendo la solución ideal para reparaciones rápidas en el hogar, proyectos escolares o decoración.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "2ec7bbbd-ba09-5dd1-86a9-106324ff49f7",
+        "sku": "100081",
+        "barcode": "7506240674597",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 3.5,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "e15a796e-4855-5b3e-b416-14f8dacdbb91",
+        "sku": "100081",
+        "barcode": "7506240674597",
+        "attributes": {
+          "Presentación": "Bolsa con 12pz"
+        },
+        "price": 27.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b5b119bb-c112-5f3c-9498-ed52e8f74ad6",
+    "name": "Bascula digital para cocina, plato de poliprop, 5 kg",
+    "slug": "bascula-digital-para-cocina-plato-de-poliprop-5-kg",
+    "brand": null,
+    "description": "Diseño compacto y eficiente con superficie de polipropileno de alta resistencia, fácil de limpiar y apta para contacto con alimentos. Equipada con sensores de alta precisión y pantalla LCD, permite pesar ingredientes líquidos y sólidos con exactitud. Incluye función de tara para mediciones sucesivas y apagado automático para ahorro de energía, convirtiéndola en el accesorio ideal para cualquier cocina moderna.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "893016ff-c094-5cda-9174-84e49adf6cd5",
+        "sku": "28309",
+        "barcode": "7506610203884",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 109.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b449d6c7-0a4b-55f3-b951-e0f178c359ec",
+    "name": "Bascula mecanica para cocina, 5 kg, Pretul",
+    "slug": "bascula-mecanica-para-cocina-5-kg-pretul1",
+    "brand": null,
+    "description": "Esta báscula mecánica para cocina Pretul con capacidad de 5 kg es la herramienta esencial para tus recetas y porciones, ofreciendo una medición precisa con un tazón incluido y una carátula de fácil lectura que no requiere baterías, ideal para el uso diario y duradero en Ferremichac.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "3c9bd267-915b-57bd-9fdb-d6fa653aeecc",
+        "sku": "29973",
+        "barcode": null,
+        "attributes": {},
+        "price": 139.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7ce708ad-45ee-504e-ae22-f5ee5373d7fa",
+    "name": "Base para cinchos con pegamento, 3 x 3 cm, Bolsa de 10pz",
+    "slug": "base-para-cinchos-con-pegamento-3-x-3-cm-bolsa-de-10pz1",
+    "brand": null,
+    "description": "Esta base para cinchos de 3 x 3 cm es la solución ideal para organizar cables en superficies lisas sin necesidad de perforar; cuenta con un adhesivo de alta adherencia y viene en una práctica bolsa de 10 piezas, permitiendo una sujeción firme, ordenada y profesional en cualquier instalación eléctrica o de datos en Ferremichac",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "2b928e36-ff6f-5984-b53b-f31707d785f4"
+    ],
+    "variants": [
+      {
+        "id": "7f790051-594d-5168-b2d5-6207e236f3a9",
+        "sku": "49971",
+        "barcode": null,
+        "attributes": {},
+        "price": 15.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "49cac71a-268e-5cfb-9f46-5e5764d6d74c",
+    "name": "Base para Medidor Max 125A",
+    "slug": "base-para-medidor-max-125a",
+    "brand": null,
+    "description": "Base de medición tipo enchufe diseñada para instalaciones eléctricas residenciales y comerciales de hasta 125 Amperios. Fabricada en acero con acabado de pintura electrostática resistente a la corrosión, cuenta con terminales de cobre para una conducción eficiente y mayor seguridad. Su estructura robusta cumple con las normas de seguridad vigentes, facilitando la instalación del medidor de energía y garantizando una conexión estable a la red eléctrica.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "7c1c1b4e-6d3b-52a2-970a-25e275e4871e",
+        "sku": "46025",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 225.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "cd96d1ac-7864-56e4-9919-6c82959ae377",
+    "name": "Bateria tipo botton CR2025",
+    "slug": "bateria-tipo-botton-cr20251",
+    "brand": null,
+    "description": "Energía confiable y de larga duración para tus dispositivos electrónicos pequeños. Ideal para controles remotos, llaves de auto, calculadoras y equipo médico, garantizando un rendimiento estable en un diseño compacto de tipo botón.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "102962da-fcea-5cfb-9875-5c554a89de4a",
+        "sku": "CR2025",
+        "barcode": null,
+        "attributes": {},
+        "price": 60.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "b48c0951-5d9e-5525-9148-47b19989d76b",
+    "name": "Bateria tipo botton CR2032",
+    "slug": "bateria-tipo-botton-cr20321",
+    "brand": null,
+    "description": "La batería tipo botón más utilizada por su alta capacidad y durabilidad. Con un grosor de 3.2 mm, ofrece una reserva de energía superior para dispositivos que requieren un funcionamiento constante, como tarjetas madre (BIOS) de computadoras, básculas digitales, glucómetros, llaves inteligentes y juguetes electrónicos. Es la opción ideal para quienes buscan máxima vida útil en sus equipos de precisión.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "b4f17f10-f62a-500c-b114-cfde933d0def",
+        "sku": "CR2032",
+        "barcode": null,
+        "attributes": {},
+        "price": 60.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "6185f80f-c8a9-5357-8265-456680fe5af2",
+    "name": "Bieldo agricola 5 dientes Mango largo",
+    "slug": "bieldo-agricola-5-dientes-mango-largo1",
+    "brand": null,
+    "description": "Herramienta de uso rudo diseñada para maximizar la eficiencia en tareas agrícolas y de jardinería pesada. Cuenta con una cabeza de acero forjada en una sola pieza que garantiza una resistencia superior al doblado y desgaste. Su mango largo de aproximadamente 48 pulgadas (122 cm), disponible en madera de fresno o acero según el modelo, ofrece un alcance extendido que reduce el esfuerzo físico al trabajar de pie.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "816e36b7-865e-597d-a5a3-dca3d6ae3071",
+        "sku": "10463",
+        "barcode": null,
+        "attributes": {},
+        "price": 445.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0921d22e-6ef7-595f-bf62-796ad2003cc7",
+    "name": "Bieldo para jardín de 6\"",
+    "slug": "bieldo-para-jardin-de-6",
+    "brand": null,
+    "description": "Herramienta manual compacta fabricada en acero al carbono con recubrimiento de pintura en polvo para mayor resistencia a la oxidación. Cuenta con cuatro dientes afilados que facilitan el aireado de la tierra, la eliminación de maleza y el trasplante en macetas o camas de cultivo estrechas. Su mango ergonómico proporciona un agarre cómodo y firme, ideal para trabajos de jardinería detallados y mantenimiento de plantas de ornato.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "a890982b-05a9-576f-9f94-926d97fd22ef",
+        "sku": "15026",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 62.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3881f420-6871-570b-bcef-e6b3a1e473d8",
+    "name": "Bieldo para jardín, 4 dientes, mgo 29\", puño \"Y\", TRUPER",
+    "slug": "bieldo-para-jardin-4-dientes-mgo-29-puno-y-truper1",
+    "brand": null,
+    "description": "Diseñado específicamente para el cuidado del jardín, este bieldo combina ligereza y resistencia extrema. Su cabeza de acero está forjada en una sola pieza, lo que evita roturas bajo presión, mientras que sus dientes triangulares con punta facilitan la penetración en suelos compactos o con raíces. Cuenta con un mango de madera de fresno de 29\" (73 cm) y un puño tipo \"Y\" Comfort Grip que reduce la fatiga en las manos durante sesiones largas de trabajo.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "84d2b372-bf12-5e37-a620-7f72bd54534d",
+        "sku": "11018",
+        "barcode": null,
+        "attributes": {},
+        "price": 450.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e99882f7-27d6-52c3-b20e-3b0668a3c54f",
+    "name": "Birlo para lamina 3/16\" x 6\"",
+    "slug": "birlo-para-lamina-3-16-x-61",
+    "brand": null,
+    "description": "Esencial para la sujeción firme y segura de láminas galvanizadas, de asbesto, policarbonato o tejas sobre estructuras tubulares y montenes. Su longitud de 6 pulgadas (aprox. 15 cm) permite atravesar fácilmente el tejado y el perfil estructural para un anclaje sólido que evita desprendimientos por vientos fuertes o vibraciones.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "adf28c75-23e6-5788-ba53-fcad65a32260",
+        "sku": "10436",
+        "barcode": null,
+        "attributes": {},
+        "price": 3.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "03cd75a5-2437-51a2-b2bd-05d60e9f5bae",
+    "name": "Bisagra 1\"x1-1/16\" acero pulido c/tornillos",
+    "slug": "bisagra-1x1-1-16-acero-pulido-c-tornillos1",
+    "brand": null,
+    "description": "Ideal para proyectos de carpintería fina, instalación de gabinetes, cajas de madera o puertas de muebles pequeños. Su acabado en acero pulido brinda una estética limpia y brillante que se adapta a cualquier estilo decorativo, ofreciendo un movimiento de apertura suave y constante.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "9ab107ae-c48c-5051-925d-87a0b585b136",
+        "sku": "10384",
+        "barcode": null,
+        "attributes": {},
+        "price": 6.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "af2c61c1-09b3-5a76-a157-9a6cc34df32e",
+    "name": "Bisagra 1-1/2\"x1-7/16\" acero pulido c/tornillos",
+    "slug": "bisagra-1-1-2x1-7-16-acero-pulido-c-tornillos1",
+    "brand": null,
+    "description": "Ajuste y dimensiones precisas: Medidas estándar de 1-1/2\" por 1-7/16\", ideales para la instalación y reparación de puertas ligeras, muebles, gabinetes, alacenas o cajas de madera. Estética limpia: Acabado en acero pulido brillante que aporta una presentación pulcra y tradicional a tus proyectos de carpintería y el hogar. Giro suave y continuo: Eje central alineado con precisión que garantiza una apertura y cierre fluidos, evitando ruidos molestos o atoramientos. Paquete listo para instalar: Incluye sus propios tornillos de montaje con la cuerda e inclinación exactas, asegurando una fijación firme y ahorrándote tiempo de búsqueda.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "00ce2991-802a-57de-bdf2-fd1d005e7282",
+        "sku": "10385",
+        "barcode": null,
+        "attributes": {},
+        "price": 9.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "324bc51a-4614-5edc-a596-da012be9e058",
+    "name": "Bisagra 2\"x1-5/8\" acero pulido c/tornillos",
+    "slug": "bisagra-2x1-5-8-acero-pulido-c-tornillos1",
+    "brand": null,
+    "description": "Mayor soporte y dimensiones: Medida robusta de 2 pulgadas por 1-5/8 pulgadas, ideal para la instalación y refuerzo de puertas residenciales ligeras, portones pequeños, baúles o muebles medianos de madera. Estética tradicional: Acabado en acero pulido de superficie lisa y brillante que aporta una presentación limpia y profesional a tus proyectos de carpintería. Movimiento fluido: Eje central maquinado con precisión que garantiza una apertura y cierre suaves, eliminando la fricción y los ruidos molestos. Instalación inmediata: Incluye la tornillería exacta para sus perforaciones avellanadas, asegurando que las cabezas de los tornillos queden al ras para un cierre perfecto.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "c89e82cd-74d3-5b4e-b364-69b31871f175",
+        "sku": "10386",
+        "barcode": null,
+        "attributes": {},
+        "price": 11.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "38a17315-be19-5de2-b232-c4f54cf4b9ab",
+    "name": "Bisagra 2-1/2\"x1-3/4\" laton antiguo c/tornillos",
+    "slug": "bisagra-2-1-2x1-3-4-laton-antiguo-c-tornillos1",
+    "brand": null,
+    "description": "Bisagra de Libro 2-1/2\" x 1-3/4\" Latón Antiguo (con Tornillos) Diseñada para puertas de muebles, alacenas o portones ligeros que requieren un estilo elegante y tradicional. Su acabado en latón antiguo (bronce envejecido) no solo aporta una estética decorativa superior, sino que también ofrece una capa de protección contra la oxidación, ideal para ambientes interiores y semi-exteriores.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "30aafcd6-7be1-54eb-998b-30a4148a05c5",
+        "sku": "10388",
+        "barcode": null,
+        "attributes": {},
+        "price": 11.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "50986c3a-eb4c-5280-aaaf-2f79f8b68aa7",
+    "name": "Bisagra 3\"x2/16\" acero pulido c/tornillos",
+    "slug": "bisagra-3x2-16-acero-pulido-c-tornillos1",
+    "brand": null,
+    "description": "Ideal para la instalación de puertas residenciales ligeras, clósets o baúles pesados que requieren un soporte firme y duradero. Su acabado en acero pulido ofrece una superficie brillante y profesional, mientras que su calibre de 2 mm (aprox. 1/16\") proporciona la rigidez necesaria para soportar el uso constante sin deformarse",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "dd8af62c-62dc-5ea0-8f47-8344d785bf60",
+        "sku": "10387",
+        "barcode": null,
+        "attributes": {},
+        "price": 18.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "252ae91c-9ec2-55c9-a023-ace2ded88a6b",
+    "name": "Bisagra Tubular 1/2\" Soldable",
+    "slug": "bisagra-tubular-1-2-soldable2",
+    "brand": null,
+    "description": "Fabricada en acero de alta resistencia, esta bisagra es la solución ideal para la fabricación y reparación de puertas metálicas, portones ligeros, rejillas y cajas de herramientas. Su diseño tubular permite una soldadura limpia y profunda sobre perfiles cuadrados o redondos, garantizando una unión permanente y extremadamente sólida",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "82f1f7db-c029-5ded-9587-f78d6569baf9",
+        "sku": "10281",
+        "barcode": null,
+        "attributes": {},
+        "price": 7.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "04b94380-204a-5921-93b6-25bc7cc50e53",
+    "name": "Blíster con 100 taquetes de madera ranurado 5/16\"",
+    "slug": "blister-con-100-taquetes-de-madera-ranurado-5-16",
+    "brand": null,
+    "description": "Paquete de 100 unidades fabricadas en madera de pino de alta calidad, diseñadas para ensambles de carpintería y muebles. Su cuerpo ranurado permite una distribución uniforme del pegamento y un ajuste a presión firme, garantizando uniones sólidas y duraderas. Con un diámetro de 5/16\", son ideales para fijar repisas, armar gabinetes y realizar reparaciones en madera con un acabado profesional.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "62aead39-7ceb-5f8e-9263-609a043851f0",
+        "sku": "49222",
+        "barcode": "7506610200487",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 69.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0403dc43-0753-5049-87b7-67ead930b22a",
+    "name": "Blíster con 5 cuchillas de repuesto",
+    "slug": "blister-con-5-cuchillas-de-repuesto",
+    "brand": null,
+    "description": "Juego de 5 cuchillas de repuesto fabricadas en acero de alta resistencia para un corte preciso y duradero. Diseñadas específicamente para ser compatibles con los modelos RASP-1, RASP-2, RASP-3 y NC-10, aseguran un ajuste perfecto y una sustitución rápida. Su filo optimizado permite realizar trabajos de corte exigentes con el mínimo esfuerzo, siendo la solución ideal para mantener tus herramientas siempre operativas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "76f84294-07df-5ee0-b3a3-f7b066a33771",
+        "sku": "16952",
+        "barcode": "7501206683569",
+        "attributes": {
+          "Presentación": "Blister"
+        },
+        "price": 28.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "e2ef2f1e-4815-5f8f-8cd1-494c2d60118f",
+    "name": "bola de hilaza #6",
+    "slug": "bola-de-hilaza-61",
+    "brand": null,
+    "description": "Es la opción más versátil y resistente para trabajos de amarre, empaque y manualidades. Fabricada con fibras de algodón de alta calidad, esta hilaza del número 6 ofrece el equilibrio perfecto entre flexibilidad y fuerza tensil, siendo suave al tacto pero extremadamente difícil de romper manualmente. Usos comunes: Ideal para el atado de paquetes, paquetería, etiquetas, usos escolares y aplicaciones ligeras en el jardín o la construcción. Natural y biodegradable: Al ser 100% algodón, es amigable con el medio ambiente y segura para manipular alimentos o plantas. Presentación práctica: Su bobinado en bola permite un desenrollado fluido sin que se enrede, facilitando su uso en el mostrador o el taller.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "80893934-0d77-5a38-9ff7-899688bfedf5",
+        "sku": "10150",
+        "barcode": null,
+        "attributes": {},
+        "price": 12.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c582fb5d-2749-529e-aacb-8c4cd8404db3",
+    "name": "Bolsa con 10 capuchones para cable electrico",
+    "slug": "bolsa-con-10-capuchones-para-cable-electrico",
+    "brand": null,
+    "description": "Conectores de rosca diseñados para el aislamiento y empalme seguro de conductores eléctricos. Fabricados con una carcasa de termoplástico retardante de flama y un resorte interno de acero que asegura un contacto firme y permanente. Su diseño estriado facilita la instalación manual sin herramientas, proporcionando una conexión protegida contra cortocircuitos y vibraciones en instalaciones residenciales e industriales.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "34965923-6891-5175-8c02-9454ecf31bd5"
+    ],
+    "variants": [
+      {
+        "id": "de5ed2a1-3bef-5fa4-b37e-a3036abd7d4e",
+        "sku": "47328",
+        "barcode": null,
+        "attributes": {
+          "Medida": "10 a 12 AWG"
+        },
+        "price": 24.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "c6af5652-d77a-5d45-8bdd-9d44201b23c1",
+        "sku": "47329",
+        "barcode": null,
+        "attributes": {
+          "Medida": "12 a 14 AWG"
+        },
+        "price": 19.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ac97d98d-741c-5f4b-8015-e3073ff8e394",
+    "name": "Bolsa con 2 tensores elásticos",
+    "slug": "bolsa-con-2-tensores-elasticos",
+    "brand": null,
+    "description": "Par de cuerdas elásticas de alta resistencia con ganchos de acero plastificados para evitar rayaduras en las superficies. Diseñados para sujetar y asegurar equipaje, herramientas o carga ligera en portaequipajes, camionetas y motocicletas de forma rápida. Su núcleo de látex de alta calidad garantiza una excelente elasticidad y tensión constante, ofreciendo seguridad y versatilidad en el transporte y organización de objetos.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "173fa3a1-6a19-56e7-874c-002fff7352ce",
+        "sku": "25091",
+        "barcode": null,
+        "attributes": {
+          "Medida": "45 cm",
+          "Presentación": "Pieza"
+        },
+        "price": 33.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "8ffcf9d9-120d-5b23-aa26-82d872c46f3e",
+        "sku": "25092",
+        "barcode": null,
+        "attributes": {
+          "Medida": "60 cm",
+          "Presentación": "Pieza"
+        },
+        "price": 36.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "0686bb40-008c-583c-95a4-66343b38c40b",
+        "sku": "25093",
+        "barcode": null,
+        "attributes": {
+          "Medida": "90 cm",
+          "Presentación": "Pieza"
+        },
+        "price": 42.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "3a6ace6b-fca7-5660-b7f0-922f2189872a",
+    "name": "Bolsa con 20 grapas blancas para cable redondo",
+    "slug": "bolsa-con-20-grapas-blancas-para-cable-redondo",
+    "brand": null,
+    "description": "Sujetadores fabricados en polipropileno de alta resistencia con clavo de acero integrado, diseñados para fijar y organizar cableado redondo en muros o techos. Su acabado en color blanco permite una integración estética en interiores, manteniendo los cables tensos y ordenados. Son ideales para instalaciones de cable coaxial, redes o telefonía, garantizando una sujeción firme sin dañar el recubrimiento del cable.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "a8a30a34-84c4-5537-8607-182ca2fde87a"
+    ],
+    "variants": [
+      {
+        "id": "787a97b0-3e97-5060-b5a0-9a68e4a5535b",
+        "sku": "48274",
+        "barcode": null,
+        "attributes": {
+          "Medida": "10mn",
+          "Presentación": "Bolsa"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "0c3eb955-c7cb-570a-b205-8b9e644e46fe",
+        "sku": "48275",
+        "barcode": null,
+        "attributes": {
+          "Medida": "12mm",
+          "Presentación": "Bolsa"
+        },
+        "price": 16.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "01ee5f53-c87d-5be9-91e2-786f9125a008",
+        "sku": "48276",
+        "barcode": null,
+        "attributes": {
+          "Medida": "16mm",
+          "Presentación": "Bolsa"
+        },
+        "price": null,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0ce6f6d1-2be4-5d37-945b-8b5e44fa38af",
+    "name": "Bolsa de 1m de Cadena 1/4 Galvanizada",
+    "slug": "bolsa-de-1m-de-cadena-1-4-galvanizada1",
+    "brand": null,
+    "description": "Ideal para quienes buscan seguridad y resistencia en una presentación precortada. Esta cadena de acero de 1/4 de pulgada (6.3 mm) cuenta con un recubrimiento galvanizado de alta calidad que la protege contra la oxidación y la corrosión, lo que la hace perfecta tanto para interiores como para exteriores bajo condiciones climáticas moderadas. Resistencia y Seguridad: Sus eslabones soldados ofrecen una excelente capacidad de carga para asegurar portones, bicicletas, motocicletas o para aplicaciones de carga ligera en el hogar y taller. Presentación en Bolsa: El tramo de 1 metro es la medida estándar más solicitada, facilitando el manejo y la exhibición en mostrador sin necesidad de cortes adicionales. Versatilidad: Útil para colgar macetas pesadas, delimitar áreas, asegurar mobiliario urbano o como refuerzo en estructuras de madera y metal.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "29fbd9e0-de82-5a7b-8e1b-cd4122d5e180",
+        "sku": "40972",
+        "barcode": null,
+        "attributes": {},
+        "price": 79.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "cec0190f-7279-5119-baf0-4acf74f9d6d6",
+    "name": "Bolsa de 1m de Cadena 1/8 Galvanizada",
+    "slug": "bolsa-de-1m-de-cadena-1-8-galvanizada1",
+    "brand": null,
+    "description": "Una cadena ligera y versátil fabricada en acero con un acabado galvanizado que previene la corrosión y el óxido. Su diseño de eslabones delgados (aprox. 3.2 mm) la hace ideal para aplicaciones donde se requiere flexibilidad y una estética limpia sin sacrificar la resistencia necesaria para tareas domésticas. Usos recomendados: Excelente para colgar lámparas, macetas colgantes, señalización ligera, asegurar objetos pequeños o como elemento decorativo en proyectos de interiorismo. Práctica presentación: Al venir en tramos precortados de 1 metro, es fácil de exhibir y lista para que el cliente la use de inmediato sin esperas por cortes. Durabilidad: Resistente a la intemperie, lo que garantiza una larga vida útil incluso en patios, jardines o zonas húmedas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "5e2c3b76-181d-588a-b117-7664ee7e58ac"
+    ],
+    "variants": [
+      {
+        "id": "919babbf-50e2-554d-a62c-c1374a7010a5",
+        "sku": "40966",
+        "barcode": null,
+        "attributes": {},
+        "price": 36.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0619ec76-b4e5-57b4-88e9-aaa511a2ade8",
+    "name": "Bolsa de estopa, KLINTEK",
+    "slug": "bolsa-de-estopa-klintek",
+    "brand": null,
+    "description": "Estopa de algodón de alta calidad diseñada para la limpieza profunda de superficies, maquinaria y herramientas. Su composición de fibras suaves y absorbentes permite aplicar solventes, pulir acabados o remover grasa, aceite y pintura sin dejar rayaduras. Es la solución ideal para talleres mecánicos, trabajos de carpintería y mantenimiento general donde se requiere un material de limpieza desechable, eficiente y de gran rendimiento.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "371a6d49-ff5c-5b3d-97f3-aa1f4fc46919"
+    ],
+    "variants": [
+      {
+        "id": "653994a3-9119-504b-95c7-052d69f74102",
+        "sku": "57000",
+        "barcode": "7506240635352",
+        "attributes": {
+          "Medida": "1 Kilo",
+          "Color": "Blanco"
+        },
+        "price": 76.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "751c3732-c2d1-5d4c-a3b4-ffba5964a6ce",
+        "sku": "57001",
+        "barcode": "7506240635352",
+        "attributes": {
+          "Medida": "1 Kilo",
+          "Color": "Beige"
+        },
+        "price": 70.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "7742b323-7121-5434-932a-cdeb0fe45948",
+        "sku": "58006",
+        "barcode": "7506240635352",
+        "attributes": {
+          "Medida": "500 grs",
+          "Color": "Blanco"
+        },
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "dd9fa479-ba87-5096-bf39-25b6bb5f7aa0",
+        "sku": "58007",
+        "barcode": "7506240635352",
+        "attributes": {
+          "Medida": "500 grs",
+          "Color": "Beige"
+        },
+        "price": 39.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "235b3962-e60c-51ec-a735-f1a10ab6b3b4",
+        "sku": "EST300B",
+        "barcode": "7506240635352",
+        "attributes": {
+          "Medida": "300 grs",
+          "Color": "Blanco"
+        },
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6f3c30cd-1909-54af-abc2-25070f9945e8",
+        "sku": "EST300BE",
+        "barcode": "7506240635352",
+        "attributes": {
+          "Medida": "300 grs",
+          "Color": "Beige"
+        },
+        "price": 30.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "07db424f-3084-5e29-b42f-4143a798722a",
+        "sku": "EST100B",
+        "barcode": "7506240635352",
+        "attributes": {
+          "Medida": "100 grs",
+          "Color": "Blanco"
+        },
+        "price": 8.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      },
+      {
+        "id": "6394addc-2b39-5ee6-ba17-110564e21992",
+        "sku": "EST100BE",
+        "barcode": "7506240635352",
+        "attributes": {
+          "Medida": "100 grs",
+          "Color": "Beige"
+        },
+        "price": 8.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8afc4132-ccea-5eb4-9f77-dab53555d684",
+    "name": "Bomba destapacaños, 6'",
+    "slug": "bomba-destapacanos-6",
+    "brand": null,
+    "description": "Herramienta de succión de alta potencia diseñada para liberar obstrucciones en tuberías, drenajes y sanitarios. Fabricada con una ventosa de caucho flexible de 6 pulgadas que garantiza un sellado hermético y un mango de madera estufada para un agarre firme y resistente. Su diseño clásico y funcional permite generar la presión necesaria para desalojar obstrucciones de forma rápida y sin dañar la cerámica o el acabado del desagüe",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "b2666a5e-85cd-56db-b248-72a564cd0f30",
+        "sku": "55850",
+        "barcode": "7506240624547",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 67.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "ade8e822-3c6d-50c7-8609-9db54bd92d88",
+    "name": "Bomba elctrica periferica para agua 1/2 HP, Foset",
+    "slug": "bomba-elctrica-periferica-para-agua-1-2-hp-foset2",
+    "brand": null,
+    "description": "Diseñada para ofrecer un alto flujo de agua con una presión constante, esta bomba es ideal para aplicaciones donde se requiere elevar agua a grandes alturas o transportarla a distancias considerables. Su motor de 1/2 HP cuenta con bobinas de cobre (que ofrecen mayor durabilidad que el aluminio) y un impulsor de latón resistente a la corrosión y la formación de sarro. [ 1 , 2 , 3 , 4 , 5 ] Rendimiento: Alcanza una altura máxima de 30 metros , lo que la hace perfecta para llenar tinacos en casas de varios pisos o para pequeños sistemas de riego agrícola y huertos. Capacidad de succión: Puede extraer agua desde una profundidad de hasta 8 metros, siendo ideal para cisternas o pozos poco profundos. Diseño Robusto: Incluye un protector térmico integrado que apaga el motor automáticamente en caso de sobrecalentamiento, prolongando la vida útil del equipo. Especificaciones Técnicas: Conexiones de entrada y salida de 1\" NPT, silenciosa en su operación y de bajo consumo eléctrico. [ 1 , 2 , 3 , 4 , 5 ]",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "0c6ba3ec-0943-541d-aeb1-7f6b956cb20f",
+        "sku": "46237",
+        "barcode": null,
+        "attributes": {},
+        "price": 515.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "0201bf9f-bd6f-5eef-bd9a-c324a3819972",
+    "name": "Bomba elctrica periferica para agua 1/2 HP, Foset",
+    "slug": "bomba-elctrica-periferica-para-agua-1-2-hp-foset",
+    "brand": null,
+    "description": "Equipo de alta eficiencia diseñado para bombear agua limpia en instalaciones residenciales donde se requiere presión y bajo flujo. Cuenta con un motor de inducción con bobinas de cobre para mayor durabilidad y un impulsor de latón resistente a la corrosión y cavitación. Su diseño compacto y funcionamiento silencioso la hacen ideal para elevar agua a tinacos o alimentar sistemas de riego, ofreciendo un excelente rendimiento con un consumo energético optimizado",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "17c867a7-ae17-506f-9fbc-c15cd4c96a20",
+        "sku": "49877",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 485.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "8cab278b-cea9-5b73-8985-6145efc117cd",
+    "name": "Bomba electrica periferica para agua 1/2 HP",
+    "slug": "bomba-electrica-periferica-para-agua-1-2-hp",
+    "brand": null,
+    "description": "Motor de alta potencia diseñado para el bombeo de agua limpia en sistemas domésticos y pequeños riegos. Su impulsor de latón y bobinas de cobre garantizan una operación eficiente, mayor resistencia al desgaste y una larga vida útil. Es ideal para aplicaciones que requieren presiones elevadas y flujos moderados, permitiendo subir agua a tinacos o alimentar sistemas de presión con un consumo de energía optimizado",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "1313f8a1-f96c-5912-a589-d86578f58234",
+        "sku": "12111",
+        "barcode": "7506240669906",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 655.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "1b4bbd98-4211-5b01-a57e-c25cb289aa6b",
+    "name": "Bomba manual para inflar, 80 PSI, Pretul",
+    "slug": "bomba-manual-para-inflar-80-psi-pretul",
+    "brand": null,
+    "description": "Bomba de aire compacta con cilindro de acero de alta resistencia, diseñada para inflar neumáticos de bicicletas, balones y artículos inflables de manera rápida. Alcanza una presión máxima de 80 PSI y cuenta con una manguera de alta presión y válvula compatible con entradas estándar. Su base de apoyo y mango ergonómico permiten un bombeo estable y cómodo, siendo una herramienta ligera y fácil de transportar para emergencias o mantenimiento básico.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "6ece4722-05f1-5260-afa0-a326281aedeb",
+        "sku": "21690",
+        "barcode": null,
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 172.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "c6f981ca-bdfe-5046-8dc7-5944059983ba",
+    "name": "Boquilla para corte #3, Pretul",
+    "slug": "boquilla-para-corte-3-pretul1",
+    "brand": null,
+    "description": null,
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "c9c91555-f179-5be8-aa5d-7bea8e1a81dc"
+    ],
+    "variants": [
+      {
+        "id": "f039cf66-cf91-59e0-982b-71141ad22223",
+        "sku": "21518",
+        "barcode": null,
+        "attributes": {},
+        "price": 135.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "5ffe7a3c-7fff-5c28-96f7-011acee2a893",
+    "name": "Botón de plástico para WC",
+    "slug": "boton-de-plastico-para-wc",
+    "brand": null,
+    "description": "Repuesto universal diseñado para tanques de sanitario con descarga lateral. Fabricado en plástico de alta resistencia con un acabado cromado de alto brillo que resiste la corrosión y la humedad constante. Su mecanismo de pulsación suave asegura un funcionamiento eficiente del sistema de descarga, siendo muy fácil de instalar sin necesidad de herramientas especializadas.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "b59ba149-6839-571a-b82d-6465921012d6",
+        "sku": "49505",
+        "barcode": "7506240620044",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 77.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "7c678f7f-54d8-5a79-b5ff-9fcac5ecde05",
+    "name": "Brazo para valvula de flotador",
+    "slug": "brazo-para-valvula-de-flotador1",
+    "brand": null,
+    "description": "Refacción original diseñada específicamente para la válvula de flotador de latón reforzada modelo VAFLO-1/2-R de la marca Foset. Fabricado en latón de alta resistencia, este componente garantiza una larga vida útil y un funcionamiento preciso del mecanismo de cierre en tinacos y cisternas, evitando el desperdicio de agua por goteos o fallas en el nivel. Calidad de Material: Cuerpo robusto de latón que ofrece máxima resistencia a la corrosión y al desgaste por el contacto constante con el agua. Compatibilidad: Conexión roscada de 1/4\" UNC , diseñada para un ajuste perfecto con la varilla del flotador estándar. Instalación Completa: El paquete incluye el tornillo necesario para su montaje inmediato, facilitando la reparación sin requerir piezas adicionales. Mantenimiento Preventivo: Es la solución más económica para restaurar el sistema de llenado sin tener que reemplazar la válvula completa.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "210f2987-5f54-5a23-a9a3-6a4e125f4f1c"
+    ],
+    "variants": [
+      {
+        "id": "121ec0cf-78fa-5077-9d13-625d106c8c08",
+        "sku": "48534",
+        "barcode": null,
+        "attributes": {},
+        "price": 44.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "664c4eb2-0b17-50af-98ee-7394a71c773d",
+    "name": "Brazo y chapeton de repuesto para regadera, Aqua, blister",
+    "slug": "brazo-y-chapeton-de-repuesto-para-regadera-aqua-blister",
+    "brand": null,
+    "description": "Kit de instalación para regadera fabricado en materiales resistentes a la corrosión, diseñado para renovar la estética y funcionalidad de tu baño. Incluye un brazo de extensión con rosca estándar y un chapetón decorativo que oculta las conexiones en la pared, brindando un acabado limpio y profesional. Su presentación en blíster garantiza la protección de las piezas y facilita su identificación para una instalación rápida y sin filtraciones.",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "4db4e704-6bdb-5b9d-aede-a9406e7ae26e",
+        "sku": "44510",
+        "barcode": "7506240637011",
+        "attributes": {
+          "Presentación": "Pieza"
+        },
+        "price": 215.0,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": []
+  }
+]
