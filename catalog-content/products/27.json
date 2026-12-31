@@ -17,12 +17,20 @@
         "sku": "10506",
         "barcode": null,
         "attributes": {},
-        "price": 98.0,
+        "price": 98,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "50a1bb89-3bea-5a58-babc-0b8731d72ea5-tiendanube-8c71e926f7a2f007228052094f2983a8ce4c70f7e229fab26201b62f835e03e9",
+        "variantId": null,
+        "altText": "SIERRA CIRCULAR 4.1/2\"X7/8\" 40 DIENTES CARBURO DE TUNGSTENO",
+        "sortOrder": 0,
+        "url": "/catalog/images/8c71e926f7a2f007228052094f2983a8ce4c70f7e229fab26201b62f835e03e9.webp"
+      }
+    ]
   },
   {
     "id": "b7155978-8cc5-5b9e-9755-8e5065ae76b1",
@@ -40,7 +48,7 @@
         "sku": "10287",
         "barcode": null,
         "attributes": {},
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -65,12 +73,20 @@
         "sku": "SOL60-100",
         "barcode": null,
         "attributes": {},
-        "price": 220.0,
+        "price": 220,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a982fcdd-f5c8-5ae9-898a-a3ecd8da46a0-tiendanube-397bfc78149bc913dd94b11d342df847dcc558f19059334baf6fbf89444080e1",
+        "variantId": null,
+        "altText": "Soldadura estaño carrete 100g",
+        "sortOrder": 0,
+        "url": "/catalog/images/397bfc78149bc913dd94b11d342df847dcc558f19059334baf6fbf89444080e1.webp"
+      }
+    ]
   },
   {
     "id": "ca047169-5788-5366-9377-e1a27050240b",
@@ -93,7 +109,7 @@
           "Color": "Naranja",
           "Presentación": "Pieza"
         },
-        "price": 165.0,
+        "price": 165,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -105,12 +121,20 @@
           "Color": "Verde",
           "Presentación": "Pieza"
         },
-        "price": 165.0,
+        "price": 165,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ca047169-5788-5366-9377-e1a27050240b-tiendanube-8ac8c0fab1f9713ce6b3669f687bf15c724eb4dd0bd66b265959e94d7c0b43f5",
+        "variantId": null,
+        "altText": "Sombrero alta visibilidad con reflejante",
+        "sortOrder": 0,
+        "url": "/catalog/images/8ac8c0fab1f9713ce6b3669f687bf15c724eb4dd0bd66b265959e94d7c0b43f5.webp"
+      }
+    ]
   },
   {
     "id": "7b516ae5-5026-56d9-9e28-9b9f4c5db0a3",
@@ -132,12 +156,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7b516ae5-5026-56d9-9e28-9b9f4c5db0a3-tiendanube-daf9b0f25328707a7f54b8dde28341016b7853b2c8534559fb4638953690cc2f",
+        "variantId": null,
+        "altText": "Soporte central para tubo redondo de closet",
+        "sortOrder": 0,
+        "url": "/catalog/images/daf9b0f25328707a7f54b8dde28341016b7853b2c8534559fb4638953690cc2f.webp"
+      }
+    ]
   },
   {
     "id": "ad37b5d5-7e25-50df-acf6-e20b74d929b0",
@@ -159,12 +191,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 285.0,
+        "price": 285,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ad37b5d5-7e25-50df-acf6-e20b74d929b0-tiendanube-8e5c0cea4481a7dac8122e8e041159661bf6a38fc7ebd57b63544f79cd0e8d1b",
+        "variantId": null,
+        "altText": "Soporte con brazo articulado para pantallas de 13'- 42",
+        "sortOrder": 0,
+        "url": "/catalog/images/8e5c0cea4481a7dac8122e8e041159661bf6a38fc7ebd57b63544f79cd0e8d1b.webp"
+      }
+    ]
   },
   {
     "id": "53e1a077-91bc-58d9-a47d-82048d1792cd",
@@ -184,12 +224,20 @@
         "sku": "10126",
         "barcode": null,
         "attributes": {},
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "53e1a077-91bc-58d9-a47d-82048d1792cd-tiendanube-63cc2f8b14be4420c800d5eac03f2576c680548b0b54bf9040015c9369171e33",
+        "variantId": null,
+        "altText": "Soporte de lamina para lavabo",
+        "sortOrder": 0,
+        "url": "/catalog/images/63cc2f8b14be4420c800d5eac03f2576c680548b0b54bf9040015c9369171e33.webp"
+      }
+    ]
   },
   {
     "id": "8ff00f1b-cfd8-5f2e-bb37-b4aff17c205d",
@@ -211,12 +259,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 400.0,
+        "price": 400,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8ff00f1b-cfd8-5f2e-bb37-b4aff17c205d-tiendanube-4a8a1065f497145b1b73c7cf146930cab45a3083069a960b2d80dab7ea042f31",
+        "variantId": null,
+        "altText": "Soporte de TV 32\" a 70\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/4a8a1065f497145b1b73c7cf146930cab45a3083069a960b2d80dab7ea042f31.webp"
+      }
+    ]
   },
   {
     "id": "88171fc9-bb32-5127-9266-aa7bc6388e7f",
@@ -238,12 +294,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "88171fc9-bb32-5127-9266-aa7bc6388e7f-tiendanube-4dc9c0c2b532d229d5abcc2a355b865d6d6ba65c7612969f916664409cf478fd",
+        "variantId": null,
+        "altText": "Soporte para tubo ovalado",
+        "sortOrder": 0,
+        "url": "/catalog/images/4dc9c0c2b532d229d5abcc2a355b865d6d6ba65c7612969f916664409cf478fd.webp"
+      }
+    ]
   },
   {
     "id": "5a2cef16-6a01-560f-824e-c31d7bfd9484",
@@ -263,12 +327,20 @@
         "sku": "10315",
         "barcode": null,
         "attributes": {},
-        "price": 450.0,
+        "price": 450,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5a2cef16-6a01-560f-824e-c31d7bfd9484-tiendanube-1ea7050580a5cbd0887d05fd59e26bfadb39b4e26cb6c7f730dfb33242880a57",
+        "variantId": null,
+        "altText": "soporte para tv 23\" - 65\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/1ea7050580a5cbd0887d05fd59e26bfadb39b4e26cb6c7f730dfb33242880a57.webp"
+      }
+    ]
   },
   {
     "id": "21e55463-be70-54fc-abd7-13c1d2655eb2",
@@ -288,12 +360,20 @@
         "sku": "10124",
         "barcode": null,
         "attributes": {},
-        "price": 80.0,
+        "price": 80,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "21e55463-be70-54fc-abd7-13c1d2655eb2-tiendanube-f219bec25891c197d9550e7bfdca76d7177be42e63481aa163295af8241a9a98",
+        "variantId": null,
+        "altText": "Soporte universal para lavadero",
+        "sortOrder": 0,
+        "url": "/catalog/images/f219bec25891c197d9550e7bfdca76d7177be42e63481aa163295af8241a9a98.webp"
+      }
+    ]
   },
   {
     "id": "9cf2b5f7-41fc-57f8-b327-58365af8ae3b",
@@ -313,12 +393,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 225.0,
+        "price": 225,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9cf2b5f7-41fc-57f8-b327-58365af8ae3b-tiendanube-f6f4455908a22dacf484093867dbb7d26d391979694bbcb7a570de4b82395d32",
+        "variantId": null,
+        "altText": "sujetador con matraca con 2 pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/f6f4455908a22dacf484093867dbb7d26d391979694bbcb7a570de4b82395d32.webp"
+      }
+    ]
   },
   {
     "id": "83080c52-1cfd-54fc-a477-0941509be02f",
@@ -338,12 +426,20 @@
         "sku": "47360",
         "barcode": null,
         "attributes": {},
-        "price": 37.0,
+        "price": 37,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "83080c52-1cfd-54fc-a477-0941509be02f-tiendanube-cea8f97eea881992e3a802421dab08eef080e45698dac3011dfff9782e576285",
+        "variantId": null,
+        "altText": "Sujetador tipo mariposa 1/4 X 3', bolsa 4 piezas",
+        "sortOrder": 0,
+        "url": "/catalog/images/cea8f97eea881992e3a802421dab08eef080e45698dac3011dfff9782e576285.webp"
+      }
+    ]
   },
   {
     "id": "ff7f6413-9137-5651-b669-0f209b815827",
@@ -363,12 +459,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ff7f6413-9137-5651-b669-0f209b815827-tiendanube-d130b8032890f821efeb971c97ec8d439819fc5090304c4d723f65fba3fb13d4",
+        "variantId": null,
+        "altText": "Talacho y pico 14\" largo",
+        "sortOrder": 0,
+        "url": "/catalog/images/d130b8032890f821efeb971c97ec8d439819fc5090304c4d723f65fba3fb13d4.webp"
+      }
+    ]
   },
   {
     "id": "e4b01959-6b50-515a-b90f-2736bcb8c05a",
@@ -388,12 +492,20 @@
         "sku": "10461",
         "barcode": null,
         "attributes": {},
-        "price": 425.0,
+        "price": 425,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e4b01959-6b50-515a-b90f-2736bcb8c05a-tiendanube-df4d42633a3415e7bea57ef350ae03b6694dcd0e9bb944855e34041edc17e1a8",
+        "variantId": null,
+        "altText": "Talacho-hacha 5lb Surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/df4d42633a3415e7bea57ef350ae03b6694dcd0e9bb944855e34041edc17e1a8.webp"
+      }
+    ]
   },
   {
     "id": "b59367e5-d7d0-5675-9cba-d17a0f523389",
@@ -413,12 +525,20 @@
         "sku": "10460",
         "barcode": null,
         "attributes": {},
-        "price": 425.0,
+        "price": 425,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b59367e5-d7d0-5675-9cba-d17a0f523389-tiendanube-38cdbb8ff843f00f4a478f8f8dd4736e540a137a4c5c9042334eb9e33d5bb67a",
+        "variantId": null,
+        "altText": "Talacho-pico 5lb Surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/38cdbb8ff843f00f4a478f8f8dd4736e540a137a4c5c9042334eb9e33d5bb67a.webp"
+      }
+    ]
   },
   {
     "id": "17e502d1-8ec2-5328-97e4-9ff9a1d6e08d",
@@ -440,12 +560,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 900.0,
+        "price": 900,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "17e502d1-8ec2-5328-97e4-9ff9a1d6e08d-tiendanube-774421f5b5e8dfb1cbd181481d112f01155dea0451a2e28eb0e03c1a518c3f5b",
+        "variantId": null,
+        "altText": "Taladro percutor 1/2 600w STANLEY",
+        "sortOrder": 0,
+        "url": "/catalog/images/774421f5b5e8dfb1cbd181481d112f01155dea0451a2e28eb0e03c1a518c3f5b.webp"
+      }
+    ]
   },
   {
     "id": "d1b55dc6-ea0c-59cf-946b-935488608581",
@@ -480,7 +608,7 @@
           "Presentación": "Pieza",
           "Medida": "Cuadrada 4\"x4\""
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -492,7 +620,7 @@
           "Presentación": "Pieza",
           "Medida": "Cuadrada 3\"x3\""
         },
-        "price": 6.0,
+        "price": 6,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -504,12 +632,20 @@
           "Presentación": "Pieza",
           "Medida": "Octagonal 4\"x4\""
         },
-        "price": 13.0,
+        "price": 13,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d1b55dc6-ea0c-59cf-946b-935488608581-tiendanube-a5583bbda8b835bb1e3b976346f3a138bdb7bedd9741b734f4aa90d0552a928b",
+        "variantId": null,
+        "altText": "Tapa de acero para caja - chalupas",
+        "sortOrder": 0,
+        "url": "/catalog/images/a5583bbda8b835bb1e3b976346f3a138bdb7bedd9741b734f4aa90d0552a928b.webp"
+      }
+    ]
   },
   {
     "id": "70d4d4a0-3914-5467-8743-03e6b157ab24",
@@ -531,12 +667,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 485.0,
+        "price": 485,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "70d4d4a0-3914-5467-8743-03e6b157ab24-tiendanube-28a3ac23150edf5d1a93691d24fb318ffb2e8f8ac33da3192c84e43d37297967",
+        "variantId": null,
+        "altText": "Tapa de Aluminio DC-300 3\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/28a3ac23150edf5d1a93691d24fb318ffb2e8f8ac33da3192c84e43d37297967.webp"
+      }
+    ]
   },
   {
     "id": "634ff14a-08ca-59d0-8783-c18cd6c66ff4",
@@ -558,12 +702,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 1350.0,
+        "price": 1350,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "634ff14a-08ca-59d0-8783-c18cd6c66ff4-tiendanube-28a3ac23150edf5d1a93691d24fb318ffb2e8f8ac33da3192c84e43d37297967",
+        "variantId": null,
+        "altText": "Tapa de Aluminio DC-500 5\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/28a3ac23150edf5d1a93691d24fb318ffb2e8f8ac33da3192c84e43d37297967.webp"
+      }
+    ]
   },
   {
     "id": "a9074886-bb22-5a21-8bd7-4f51fd20cbd7",
@@ -583,12 +735,20 @@
         "sku": "40131",
         "barcode": null,
         "attributes": {},
-        "price": 299.0,
+        "price": 299,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a9074886-bb22-5a21-8bd7-4f51fd20cbd7-tiendanube-8583a7d98ebb1526e1eb4564f86500b63fa4723dbaaf0855d007e915b6aeb44a",
+        "variantId": null,
+        "altText": "Tapa para Tinaco con anillo 18\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/8583a7d98ebb1526e1eb4564f86500b63fa4723dbaaf0855d007e915b6aeb44a.webp"
+      }
+    ]
   },
   {
     "id": "63ac575c-4a59-5c36-af10-fc5f8b63051f",
@@ -611,7 +771,7 @@
           "Presentación": "Pieza",
           "Color": "Beige"
         },
-        "price": 172.0,
+        "price": 172,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -623,12 +783,20 @@
           "Presentación": "Pieza",
           "Color": "Blanco"
         },
-        "price": 172.0,
+        "price": 172,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "63ac575c-4a59-5c36-af10-fc5f8b63051f-tiendanube-976bc647f953bfb5ca138cd0fcdabd9281ac1090c1e89fc466c1c70c7b3458fe",
+        "variantId": null,
+        "altText": "Tapa y asiento de WC redonda",
+        "sortOrder": 0,
+        "url": "/catalog/images/976bc647f953bfb5ca138cd0fcdabd9281ac1090c1e89fc466c1c70c7b3458fe.webp"
+      }
+    ]
   },
   {
     "id": "bd5db970-1f6d-520c-bc44-e4d43a5a2310",
@@ -650,12 +818,20 @@
         "attributes": {
           "Presentación": "1 Pieza"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bd5db970-1f6d-520c-bc44-e4d43a5a2310-tiendanube-4d9c80f5e044106d07cd674957852fd1f21929c6c198809cef081ead4277db92",
+        "variantId": null,
+        "altText": "Tapas para coladera 5\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/4d9c80f5e044106d07cd674957852fd1f21929c6c198809cef081ead4277db92.webp"
+      }
+    ]
   },
   {
     "id": "e1d731ec-6ac1-5360-9207-e912f4e02476",
@@ -675,12 +851,20 @@
         "sku": "14223",
         "barcode": null,
         "attributes": {},
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e1d731ec-6ac1-5360-9207-e912f4e02476-tiendanube-fc692720b60b91ab1ec80b45a03f348ad9576fbb0ef91838b9227a6584c4ad57",
+        "variantId": null,
+        "altText": "Tapon auditivo, desechable, de espuma con cordon",
+        "sortOrder": 0,
+        "url": "/catalog/images/fc692720b60b91ab1ec80b45a03f348ad9576fbb0ef91838b9227a6584c4ad57.webp"
+      }
+    ]
   },
   {
     "id": "67d93bcd-c3fa-5d40-9a59-bf6367ca7cff",
@@ -703,7 +887,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -715,12 +899,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "67d93bcd-c3fa-5d40-9a59-bf6367ca7cff-tiendanube-820970396f89819c23d75384503828bdc877aa05950cb02bd1b00483deab4a76",
+        "variantId": null,
+        "altText": "Tapon capa, acero galvanizado",
+        "sortOrder": 0,
+        "url": "/catalog/images/820970396f89819c23d75384503828bdc877aa05950cb02bd1b00483deab4a76.webp"
+      }
+    ]
   },
   {
     "id": "bf7568b3-4270-598e-903e-f2514d60342f",
@@ -743,7 +935,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 2.0,
+        "price": 2,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -755,12 +947,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bf7568b3-4270-598e-903e-f2514d60342f-tiendanube-c2f144e020c9112132f036f50b064db245f1c0c83ea10434e66903ace01d5f8b",
+        "variantId": null,
+        "altText": "Tapon CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/c2f144e020c9112132f036f50b064db245f1c0c83ea10434e66903ace01d5f8b.webp"
+      }
+    ]
   },
   {
     "id": "0aec7fc9-2bb8-5850-8ecb-630d8f67b4cc",
@@ -782,7 +982,7 @@
         "attributes": {
           "Medida": "1/2\""
         },
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -793,7 +993,7 @@
         "attributes": {
           "Medida": "3/4\""
         },
-        "price": 5.0,
+        "price": 5,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -804,7 +1004,7 @@
         "attributes": {
           "Medida": "1\""
         },
-        "price": 7.0,
+        "price": 7,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -815,7 +1015,7 @@
         "attributes": {
           "Medida": "2\""
         },
-        "price": 4.0,
+        "price": 4,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -826,7 +1026,7 @@
         "attributes": {
           "Medida": "3\""
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -837,7 +1037,7 @@
         "attributes": {
           "Medida": "4\""
         },
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -848,12 +1048,20 @@
         "attributes": {
           "Medida": "6\""
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0aec7fc9-2bb8-5850-8ecb-630d8f67b4cc-tiendanube-f9b57cfe65515ceab585397e32b63f3afe8cd79c432945e3f76b7afecdd7b339",
+        "variantId": null,
+        "altText": "Tapon de PVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/f9b57cfe65515ceab585397e32b63f3afe8cd79c432945e3f76b7afecdd7b339.webp"
+      }
+    ]
   },
   {
     "id": "94c36b94-547a-53ed-92ee-912a14e1d23b",
@@ -875,12 +1083,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "94c36b94-547a-53ed-92ee-912a14e1d23b-tiendanube-4dd663f6408c67109aff93dfd319b2165c91cb3c1c65c4604e98a9cfc1fa99a4",
+        "variantId": null,
+        "altText": "Tapon Hembra 3/8\" Gas",
+        "sortOrder": 0,
+        "url": "/catalog/images/4dd663f6408c67109aff93dfd319b2165c91cb3c1c65c4604e98a9cfc1fa99a4.webp"
+      }
+    ]
   },
   {
     "id": "d89cb41b-9001-5f24-90c1-f2c065cec5cd",
@@ -903,7 +1119,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -915,12 +1131,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d89cb41b-9001-5f24-90c1-f2c065cec5cd-tiendanube-1f4baaeb49c31732f6ab75d491b1ca95194fbdfeeba3d8bbba13b8589e64cd24",
+        "variantId": null,
+        "altText": "Tapon macho, acero galvanizado",
+        "sortOrder": 0,
+        "url": "/catalog/images/1f4baaeb49c31732f6ab75d491b1ca95194fbdfeeba3d8bbba13b8589e64cd24.webp"
+      }
+    ]
   },
   {
     "id": "afc69082-71a9-5706-a36a-6cccb7822732",
@@ -943,7 +1167,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 4.0,
+        "price": 4,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -955,12 +1179,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 7.0,
+        "price": 7,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "afc69082-71a9-5706-a36a-6cccb7822732-tiendanube-59053ee9912189f15c622cea4016d53a1cf0fa4b2e74f2e477906de8ce7ee64e",
+        "variantId": null,
+        "altText": "Tapon PPR-Tuboplus",
+        "sortOrder": 0,
+        "url": "/catalog/images/59053ee9912189f15c622cea4016d53a1cf0fa4b2e74f2e477906de8ce7ee64e.webp"
+      }
+    ]
   },
   {
     "id": "3fa6f15a-d2cc-574b-95fe-c3a8b3855bd6",
@@ -980,12 +1212,20 @@
         "sku": "49815",
         "barcode": null,
         "attributes": {},
-        "price": 5.0,
+        "price": 5,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3fa6f15a-d2cc-574b-95fe-c3a8b3855bd6-tiendanube-2a2922e4ec7261f9eec083d0f14df5675b1c87efb4677ecb5d63d7cede548977",
+        "variantId": null,
+        "altText": "Tapon PVC para Lavabo",
+        "sortOrder": 0,
+        "url": "/catalog/images/2a2922e4ec7261f9eec083d0f14df5675b1c87efb4677ecb5d63d7cede548977.webp"
+      }
+    ]
   },
   {
     "id": "ea490298-55c3-5161-94d5-72fc75322a24",
@@ -1005,12 +1245,20 @@
         "sku": "42008",
         "barcode": null,
         "attributes": {},
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ea490298-55c3-5161-94d5-72fc75322a24-tiendanube-bee78969e1a9ee7265bf6dd5d315d8ae19ce7b5fd4d58fb7264bcc6741e59e85",
+        "variantId": null,
+        "altText": "Taquete 1/2\" tablaroca 100 pzas",
+        "sortOrder": 0,
+        "url": "/catalog/images/bee78969e1a9ee7265bf6dd5d315d8ae19ce7b5fd4d58fb7264bcc6741e59e85.webp"
+      }
+    ]
   },
   {
     "id": "6e541cf2-adb0-592f-9f0b-e89d66486ad7",
@@ -1030,12 +1278,20 @@
         "sku": "47339",
         "barcode": null,
         "attributes": {},
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6e541cf2-adb0-592f-9f0b-e89d66486ad7-tiendanube-c5e3d9f5d839d09905b81594a711ddd8d213dd789145fd8fd73a1996d0a739b2",
+        "variantId": null,
+        "altText": "Taquete de expansion, 3/8' con tornillo, caja 50 piezas",
+        "sortOrder": 0,
+        "url": "/catalog/images/c5e3d9f5d839d09905b81594a711ddd8d213dd789145fd8fd73a1996d0a739b2.webp"
+      }
+    ]
   },
   {
     "id": "114818a7-6e89-5517-b812-127d8d7cf678",
@@ -1058,7 +1314,7 @@
           "Presentación": "Bolsa 50pz",
           "Medida": "3/16\""
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1070,7 +1326,7 @@
           "Presentación": "Bolsa 50pz",
           "Medida": "1/2\""
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1082,7 +1338,7 @@
           "Presentación": "Bolsa 50pz",
           "Medida": "7/32\""
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1094,7 +1350,7 @@
           "Presentación": "Bolsa 50pz",
           "Medida": "1/4\""
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1106,7 +1362,7 @@
           "Presentación": "Bolsa 50pz",
           "Medida": "5/16\""
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1118,12 +1374,20 @@
           "Presentación": "Bolsa 50pz",
           "Medida": "3/8\""
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "114818a7-6e89-5517-b812-127d8d7cf678-tiendanube-6cf7a8ca26bedd900a746c4e2b3153a4b9d1ef7d060be5e77616eba7138ca0f8",
+        "variantId": null,
+        "altText": "Taquete plastico",
+        "sortOrder": 0,
+        "url": "/catalog/images/6cf7a8ca26bedd900a746c4e2b3153a4b9d1ef7d060be5e77616eba7138ca0f8.webp"
+      }
+    ]
   },
   {
     "id": "097f58e9-19b2-59b7-9658-c2a6166a03bf",
@@ -1146,7 +1410,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 4.0,
+        "price": 4,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1158,12 +1422,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 7.0,
+        "price": 7,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "097f58e9-19b2-59b7-9658-c2a6166a03bf-tiendanube-a589f75edebd66eb44e79293c9fa3e7e67a99c37242691ae422b1fb2cf48e4e2",
+        "variantId": null,
+        "altText": "TEE CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/a589f75edebd66eb44e79293c9fa3e7e67a99c37242691ae422b1fb2cf48e4e2.webp"
+      }
+    ]
   },
   {
     "id": "8ee80cf0-b786-50c9-b7f5-a3f22d72387d",
@@ -1186,7 +1458,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1198,12 +1470,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 44.0,
+        "price": 44,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8ee80cf0-b786-50c9-b7f5-a3f22d72387d-tiendanube-eb76e06a612bbf3751f6b566f531301abc4a501cecec7a88b2038ec4e9be3cd3",
+        "variantId": null,
+        "altText": "Tee de acero galvanizado",
+        "sortOrder": 0,
+        "url": "/catalog/images/eb76e06a612bbf3751f6b566f531301abc4a501cecec7a88b2038ec4e9be3cd3.webp"
+      }
+    ]
   },
   {
     "id": "04b24697-7003-5ffb-9b72-9eeb135b82d2",
@@ -1225,7 +1505,7 @@
         "attributes": {
           "Medida": "1/2\""
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1236,7 +1516,7 @@
         "attributes": {
           "Medida": "3/4\""
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1247,7 +1527,7 @@
         "attributes": {
           "Medida": "1\""
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1258,7 +1538,7 @@
         "attributes": {
           "Medida": "1-1/2\""
         },
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1269,7 +1549,7 @@
         "attributes": {
           "Medida": "2\""
         },
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1280,7 +1560,7 @@
         "attributes": {
           "Medida": "3\""
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1291,7 +1571,7 @@
         "attributes": {
           "Medida": "4\""
         },
-        "price": 54.0,
+        "price": 54,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1302,7 +1582,7 @@
         "attributes": {
           "Medida": "6"
         },
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1313,7 +1593,7 @@
         "attributes": {
           "Medida": "4\" a 2\""
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1324,12 +1604,20 @@
         "attributes": {
           "Medida": "6\" a 4\""
         },
-        "price": 97.0,
+        "price": 97,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "04b24697-7003-5ffb-9b72-9eeb135b82d2-tiendanube-ba18dd8ad3a7138b158aabc8a7f36b93f87633d85d876d996ba14d8652fe539a",
+        "variantId": null,
+        "altText": "Tee de PVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/ba18dd8ad3a7138b158aabc8a7f36b93f87633d85d876d996ba14d8652fe539a.webp"
+      }
+    ]
   },
   {
     "id": "a49d4d30-9718-5c3a-a1bf-7aa78723fbf4",
@@ -1352,7 +1640,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 7.0,
+        "price": 7,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1364,12 +1652,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a49d4d30-9718-5c3a-a1bf-7aa78723fbf4-tiendanube-94b2f2a2a37f39c3669235bb051812cf2c89580aeca4d18a2d8616f21e8548ac",
+        "variantId": null,
+        "altText": "TEE de Tuboplus - PPR",
+        "sortOrder": 0,
+        "url": "/catalog/images/94b2f2a2a37f39c3669235bb051812cf2c89580aeca4d18a2d8616f21e8548ac.webp"
+      }
+    ]
   },
   {
     "id": "c6d6bf05-4a5f-565a-a133-cb02dd12c5f7",
@@ -1389,12 +1685,20 @@
         "sku": "10449",
         "barcode": null,
         "attributes": {},
-        "price": 34.0,
+        "price": 34,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c6d6bf05-4a5f-565a-a133-cb02dd12c5f7-tiendanube-470b5fe8eb1b288932da28e8e84b9f94c79dd3f967750232a654f8218525d182",
+        "variantId": null,
+        "altText": "Tee hembra de PPR 1/2\" con inserto metálico",
+        "sortOrder": 0,
+        "url": "/catalog/images/470b5fe8eb1b288932da28e8e84b9f94c79dd3f967750232a654f8218525d182.webp"
+      }
+    ]
   },
   {
     "id": "41840542-fd4b-5cdb-8757-de9561dd8adb",
@@ -1414,11 +1718,19 @@
         "sku": "10448",
         "barcode": null,
         "attributes": {},
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "41840542-fd4b-5cdb-8757-de9561dd8adb-tiendanube-5a7cfe9ff53033f12e275cf49cb7567ecc28c33fe85c0ca02703a25699666e70",
+        "variantId": null,
+        "altText": "Tee macho de PPR 1/2\" con inserto metálico",
+        "sortOrder": 0,
+        "url": "/catalog/images/5a7cfe9ff53033f12e275cf49cb7567ecc28c33fe85c0ca02703a25699666e70.webp"
+      }
+    ]
   }
 ]

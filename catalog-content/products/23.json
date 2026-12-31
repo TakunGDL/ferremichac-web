@@ -17,12 +17,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4ed694be-7532-5bba-86cd-169ef2152e44-tiendanube-e51a507457a76b119a0aadd3091ce9f414d227d8cc491ffaeb2a8b10b4912f31",
+        "variantId": null,
+        "altText": "Pistola para riego de 2 funciones metálica con recubrimiento",
+        "sortOrder": 0,
+        "url": "/catalog/images/e51a507457a76b119a0aadd3091ce9f414d227d8cc491ffaeb2a8b10b4912f31.webp"
+      }
+    ]
   },
   {
     "id": "0dff118a-60bf-57fb-80a3-ac690bdf0add",
@@ -42,12 +50,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 29.0,
+        "price": 29,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0dff118a-60bf-57fb-80a3-ac690bdf0add-tiendanube-e863defbf0e4f1a7c2742d4c4731e3c67534cd90e27853cc1fc4b777bc3378ff",
+        "variantId": null,
+        "altText": "Pistola para riego de 4\" de 2 funciones plástica",
+        "sortOrder": 0,
+        "url": "/catalog/images/e863defbf0e4f1a7c2742d4c4731e3c67534cd90e27853cc1fc4b777bc3378ff.webp"
+      }
+    ]
   },
   {
     "id": "de5d1f1f-c18e-5d26-b39f-64ae934550e2",
@@ -72,7 +88,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "de5d1f1f-c18e-5d26-b39f-64ae934550e2-tiendanube-2298de3765a8eade7d2133ff28691cbc52fb661378339e3c808ce3b72e03a920",
+        "variantId": null,
+        "altText": "Pistola para riego de 8 funciones metálica con recubrimiento",
+        "sortOrder": 0,
+        "url": "/catalog/images/2298de3765a8eade7d2133ff28691cbc52fb661378339e3c808ce3b72e03a920.webp"
+      }
+    ]
   },
   {
     "id": "1017e830-6494-504d-afbb-a50cd9ad69d4",
@@ -92,12 +116,20 @@
         "sku": "27014",
         "barcode": null,
         "attributes": {},
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1017e830-6494-504d-afbb-a50cd9ad69d4-tiendanube-0ae2a6111741e751c002b664304146ff1e5d5019a7f5d4f1bf1d360cf2322917",
+        "variantId": null,
+        "altText": "Pistola plastica para riego, 5 funciones, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/0ae2a6111741e751c002b664304146ff1e5d5019a7f5d4f1bf1d360cf2322917.webp"
+      }
+    ]
   },
   {
     "id": "cbef248e-7d26-5411-bf5c-e532abeb1f26",
@@ -120,7 +152,7 @@
           "Presentación": "Pieza",
           "Talla": "Blanco"
         },
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -132,7 +164,7 @@
           "Presentación": "Pieza",
           "Talla": "Marfil"
         },
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -144,7 +176,7 @@
           "Presentación": "Pieza",
           "Talla": "Aluminio"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -156,7 +188,7 @@
           "Presentación": "Pieza",
           "Talla": "Naranja"
         },
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -168,12 +200,20 @@
           "Presentación": "Pieza",
           "Talla": "Duplex exterior"
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cbef248e-7d26-5411-bf5c-e532abeb1f26-tiendanube-6f816707cecbec8981c4ea48134be8bc9702c43cb965eb0a9a2bcfa5444f51eb",
+        "variantId": null,
+        "altText": "Placa ABS, duplex linea standard Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/6f816707cecbec8981c4ea48134be8bc9702c43cb965eb0a9a2bcfa5444f51eb.webp"
+      }
+    ]
   },
   {
     "id": "21d70ed5-bd63-5d23-a9ba-5e1e8bea0e45",
@@ -191,7 +231,7 @@
         "sku": "46390",
         "barcode": null,
         "attributes": {},
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -219,7 +259,7 @@
           "Presentación": "Pieza",
           "Talla": "2 Contacto con tierra"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -231,7 +271,7 @@
           "Presentación": "Pieza",
           "Talla": "1 Interruptor sencillo + Contacto con tierra"
         },
-        "price": 52.0,
+        "price": 52,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -243,7 +283,7 @@
           "Presentación": "Pieza",
           "Talla": "1 Interruptor sencillo + 2 Contacto con tierra"
         },
-        "price": 69.0,
+        "price": 69,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -255,7 +295,7 @@
           "Presentación": "Pieza",
           "Talla": "2 Interruptor sencillo + Contacto con tierra"
         },
-        "price": 67.0,
+        "price": 67,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -267,12 +307,20 @@
           "Presentación": "Pieza",
           "Talla": "3 Contacto con tierra"
         },
-        "price": 73.0,
+        "price": 73,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3f2b6c4d-6893-57c9-a47d-85c85b0fc5f2-tiendanube-80931c7715b27bddebcfbff061b23f4ca4e84bed3d6976e46dafcbddd972a094",
+        "variantId": null,
+        "altText": "Placa armada con contacto e interruptor, Basic Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/80931c7715b27bddebcfbff061b23f4ca4e84bed3d6976e46dafcbddd972a094.webp"
+      }
+    ]
   },
   {
     "id": "69e12d2a-70c8-5699-b676-c943e9b9dbdd",
@@ -292,12 +340,20 @@
         "sku": "46387",
         "barcode": null,
         "attributes": {},
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "69e12d2a-70c8-5699-b676-c943e9b9dbdd-tiendanube-158c4b0f86e8733784f4285aff53d6ea66e3c052649e644aabe22c894273300f",
+        "variantId": null,
+        "altText": "Placa armada con contacto polarizado, linea Economica",
+        "sortOrder": 0,
+        "url": "/catalog/images/158c4b0f86e8733784f4285aff53d6ea66e3c052649e644aabe22c894273300f.webp"
+      }
+    ]
   },
   {
     "id": "a090ecc5-8c24-59da-8b4a-f336d8917e25",
@@ -317,12 +373,20 @@
         "sku": "46386",
         "barcode": null,
         "attributes": {},
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a090ecc5-8c24-59da-8b4a-f336d8917e25-tiendanube-8060962dd5685d23f9f790c661e8c704be7913eb7735b7a6c02b52a44bf114b5",
+        "variantId": null,
+        "altText": "Placa armada con interruptor sencillo, linea Economica",
+        "sortOrder": 0,
+        "url": "/catalog/images/8060962dd5685d23f9f790c661e8c704be7913eb7735b7a6c02b52a44bf114b5.webp"
+      }
+    ]
   },
   {
     "id": "84ff39c2-97d9-5345-8cce-e33b4711f838",
@@ -345,7 +409,7 @@
           "Talla": "Interruptor sencillo",
           "Presentación": "Pieza"
         },
-        "price": 33.0,
+        "price": 33,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -357,7 +421,7 @@
           "Talla": "2 Interruptores sencillos",
           "Presentación": "Pieza"
         },
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -369,7 +433,7 @@
           "Talla": "3 Interruptores sencillos",
           "Presentación": "Pieza"
         },
-        "price": 66.0,
+        "price": 66,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -381,7 +445,7 @@
           "Talla": "Interruptor 3 vias",
           "Presentación": "Pieza"
         },
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -393,12 +457,20 @@
           "Talla": "Interruptor sencillo +  interruptor 3 vias",
           "Presentación": "Pieza"
         },
-        "price": 53.0,
+        "price": 53,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "84ff39c2-97d9-5345-8cce-e33b4711f838-tiendanube-09d089b4fa7ef8e1deae09a1c2154b2a9f3a034510507ef22352ae8ce1d76c1b",
+        "variantId": null,
+        "altText": "Placa armada con interruptores, Volteck Basic",
+        "sortOrder": 0,
+        "url": "/catalog/images/09d089b4fa7ef8e1deae09a1c2154b2a9f3a034510507ef22352ae8ce1d76c1b.webp"
+      }
+    ]
   },
   {
     "id": "c48ed5c6-a706-5091-8d89-5e5cb6a49289",
@@ -418,12 +490,20 @@
         "sku": "46388",
         "barcode": null,
         "attributes": {},
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c48ed5c6-a706-5091-8d89-5e5cb6a49289-tiendanube-1cd5bb02e83496742363448c6a502990b134615ca45a9818187391f2319bd043",
+        "variantId": null,
+        "altText": "Placa armada contacto e interruptor, linea Economica",
+        "sortOrder": 0,
+        "url": "/catalog/images/1cd5bb02e83496742363448c6a502990b134615ca45a9818187391f2319bd043.webp"
+      }
+    ]
   },
   {
     "id": "a768b58c-fa11-5e0c-bdeb-f06c21a9e62d",
@@ -443,12 +523,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a768b58c-fa11-5e0c-bdeb-f06c21a9e62d-tiendanube-81828f06af17a1c96a7fb6bd2efaa126d2337365dd3ff47846e5dd6527712914",
+        "variantId": null,
+        "altText": "Placa armada contacto tierra aislada",
+        "sortOrder": 0,
+        "url": "/catalog/images/81828f06af17a1c96a7fb6bd2efaa126d2337365dd3ff47846e5dd6527712914.webp"
+      }
+    ]
   },
   {
     "id": "a180552f-1efb-52dd-a4b3-96926bb03bf5",
@@ -471,7 +559,7 @@
           "Presentación": "Pieza",
           "Talla": "Marfil"
         },
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -483,7 +571,7 @@
           "Presentación": "Pieza",
           "Talla": "Aluminio"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -495,12 +583,20 @@
           "Presentación": "Pieza",
           "Talla": "Blanco"
         },
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a180552f-1efb-52dd-a4b3-96926bb03bf5-tiendanube-d0689fc1ca2a1f5e41fa3a3bf3458063a860e13d8d3965211207cc1a28f2fff0",
+        "variantId": null,
+        "altText": "Placa ciega, linea Standard",
+        "sortOrder": 0,
+        "url": "/catalog/images/d0689fc1ca2a1f5e41fa3a3bf3458063a860e13d8d3965211207cc1a28f2fff0.webp"
+      }
+    ]
   },
   {
     "id": "b3bf89d8-56c5-5fe7-82f0-34ea8bb8190e",
@@ -520,12 +616,20 @@
         "sku": "46411",
         "barcode": null,
         "attributes": {},
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b3bf89d8-56c5-5fe7-82f0-34ea8bb8190e-tiendanube-9cc53ac188a686888f211037d190c8b008cc549943b681f1afee9c9150aae0a3",
+        "variantId": null,
+        "altText": "Placa contacto redondo, policarbonato,p/intemperie, Standard",
+        "sortOrder": 0,
+        "url": "/catalog/images/9cc53ac188a686888f211037d190c8b008cc549943b681f1afee9c9150aae0a3.webp"
+      }
+    ]
   },
   {
     "id": "e0ba67b1-c20e-571a-8d95-8ea436a2aec0",
@@ -547,7 +651,7 @@
         "attributes": {
           "Talla": "1 modulo"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -558,7 +662,7 @@
         "attributes": {
           "Talla": "2 modulos"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -569,12 +673,20 @@
         "attributes": {
           "Talla": "3 modulos"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e0ba67b1-c20e-571a-8d95-8ea436a2aec0-tiendanube-5bb734c2d6cac5ceb47486fe103e84b98642aedb4aa64f403e9275bacc1c0311",
+        "variantId": null,
+        "altText": "Placa de ABS, linea Basic, blanca volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/5bb734c2d6cac5ceb47486fe103e84b98642aedb4aa64f403e9275bacc1c0311.webp"
+      }
+    ]
   },
   {
     "id": "407723d5-7a3d-5943-94f2-e29bb88bf79b",
@@ -597,7 +709,7 @@
           "Presentación": "Pieza",
           "Talla": "1 modulo"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -609,7 +721,7 @@
           "Presentación": "Pieza",
           "Talla": "2 modulos"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -621,12 +733,20 @@
           "Presentación": "Pieza",
           "Talla": "3 modulos"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "407723d5-7a3d-5943-94f2-e29bb88bf79b-tiendanube-95daadb90febe5512d103b3440187a07f2a30ae45d74980c9407f4ae458e2015",
+        "variantId": null,
+        "altText": "Placa de ABS, linea Basic, Marfil, volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/95daadb90febe5512d103b3440187a07f2a30ae45d74980c9407f4ae458e2015.webp"
+      }
+    ]
   },
   {
     "id": "940f77e1-62c4-53c2-afd0-db43d2f91c45",
@@ -646,12 +766,20 @@
         "sku": "46433",
         "barcode": null,
         "attributes": {},
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "940f77e1-62c4-53c2-afd0-db43d2f91c45-tiendanube-67e7afd716f9b2fc47943da160f193c589c7ea7199a11c7878abfcfa8d14e7df",
+        "variantId": null,
+        "altText": "Placa tipo FS, con cubierta, doble, sobreponer, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/67e7afd716f9b2fc47943da160f193c589c7ea7199a11c7878abfcfa8d14e7df.webp"
+      }
+    ]
   },
   {
     "id": "d4bcb9a1-222e-53d6-8bc2-73392c088cc1",
@@ -669,7 +797,7 @@
         "sku": "47349",
         "barcode": null,
         "attributes": {},
-        "price": 270.0,
+        "price": 270,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -694,12 +822,20 @@
         "sku": "3-40",
         "barcode": null,
         "attributes": {},
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "185a901c-1198-5124-b129-00cd59b0331c-tiendanube-aa1711df4375f54a4bed1f0325e7cce0b05283bc524f263d5eaa6df66a45c2c1",
+        "variantId": null,
+        "altText": "Plastiacero 40g DEVCON",
+        "sortOrder": 0,
+        "url": "/catalog/images/aa1711df4375f54a4bed1f0325e7cce0b05283bc524f263d5eaa6df66a45c2c1.webp"
+      }
+    ]
   },
   {
     "id": "7ae698d8-6768-5013-88a6-a0fafff26dcf",
@@ -719,12 +855,20 @@
         "sku": "10375",
         "barcode": null,
         "attributes": {},
-        "price": 73.0,
+        "price": 73,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7ae698d8-6768-5013-88a6-a0fafff26dcf-tiendanube-674901cd538fa74ee401c38307bf467f91c696291980f377fe7ebc59febd4020",
+        "variantId": null,
+        "altText": "Plastiacero pasta tubo 60grs gris 5min.",
+        "sortOrder": 0,
+        "url": "/catalog/images/674901cd538fa74ee401c38307bf467f91c696291980f377fe7ebc59febd4020.webp"
+      }
+    ]
   },
   {
     "id": "8315c839-b75f-59ab-b6e4-2c042a3d2b5d",
@@ -744,12 +888,20 @@
         "sku": "10247",
         "barcode": null,
         "attributes": {},
-        "price": 92.0,
+        "price": 92,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8315c839-b75f-59ab-b6e4-2c042a3d2b5d-tiendanube-716e12d7753b3355ba2181fbb2a32d01fc03b3c9df849580aab41f997fe7f75d",
+        "variantId": null,
+        "altText": "Plastiacero Secado Normal 70g",
+        "sortOrder": 0,
+        "url": "/catalog/images/716e12d7753b3355ba2181fbb2a32d01fc03b3c9df849580aab41f997fe7f75d.webp"
+      }
+    ]
   },
   {
     "id": "b560f23c-1dc1-5fba-bd70-a26ad7959c8c",
@@ -767,7 +919,7 @@
         "sku": "10011",
         "barcode": null,
         "attributes": {},
-        "price": 29.0,
+        "price": 29,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -792,12 +944,20 @@
         "sku": "347",
         "barcode": null,
         "attributes": {},
-        "price": 29.0,
+        "price": 29,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "281a6643-8c46-5305-b888-1de2225ac605-tiendanube-ca7e4ad32150c2fc2638b11e60a4c2fb93cb095ffe79805571251ec8a1596cb7",
+        "variantId": null,
+        "altText": "Plastiloka plastilina verde",
+        "sortOrder": 0,
+        "url": "/catalog/images/ca7e4ad32150c2fc2638b11e60a4c2fb93cb095ffe79805571251ec8a1596cb7.webp"
+      }
+    ]
   },
   {
     "id": "e88290fb-d8e4-5bec-bed3-4198e694007a",
@@ -820,7 +980,7 @@
           "Presentación": "Pieza",
           "Talla": "Rudo"
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -832,12 +992,20 @@
           "Presentación": "Pieza",
           "Talla": "Ligero"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e88290fb-d8e4-5bec-bed3-4198e694007a-tiendanube-a6d17c415bdf6c66606ee3bc8382b06122b97faad6a492634155f3e09aaffb75",
+        "variantId": null,
+        "altText": "Plastiprotector para pintar",
+        "sortOrder": 0,
+        "url": "/catalog/images/a6d17c415bdf6c66606ee3bc8382b06122b97faad6a492634155f3e09aaffb75.webp"
+      }
+    ]
   },
   {
     "id": "f1d2f4fc-b8f3-55ca-bd30-815acec422ce",
@@ -857,12 +1025,20 @@
         "sku": "10216",
         "barcode": null,
         "attributes": {},
-        "price": 108.0,
+        "price": 108,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f1d2f4fc-b8f3-55ca-bd30-815acec422ce-tiendanube-fbef42b3f268afe18f3b1648e166212123e5b1de7b05fabb2ddf2d7dc2055fbb",
+        "variantId": null,
+        "altText": "Poli Wax",
+        "sortOrder": 0,
+        "url": "/catalog/images/fbef42b3f268afe18f3b1648e166212123e5b1de7b05fabb2ddf2d7dc2055fbb.webp"
+      }
+    ]
   },
   {
     "id": "d41897c4-de3a-5573-9268-4b53736bee18",
@@ -882,12 +1058,20 @@
         "sku": "10232",
         "barcode": null,
         "attributes": {},
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d41897c4-de3a-5573-9268-4b53736bee18-tiendanube-49672e550e91c4250a63a630cdaa4bbbca24feb667b078ea512f273fc2c9f5ca",
+        "variantId": null,
+        "altText": "Polish Blanco 300 G",
+        "sortOrder": 0,
+        "url": "/catalog/images/49672e550e91c4250a63a630cdaa4bbbca24feb667b078ea512f273fc2c9f5ca.webp"
+      }
+    ]
   },
   {
     "id": "9f2d4b89-8180-59e0-af83-6051eb153a9c",
@@ -905,7 +1089,7 @@
         "sku": "57085",
         "barcode": null,
         "attributes": {},
-        "price": 40.0,
+        "price": 40,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -928,7 +1112,7 @@
         "sku": "57086",
         "barcode": null,
         "attributes": {},
-        "price": 40.0,
+        "price": 40,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -953,12 +1137,20 @@
         "sku": "10233",
         "barcode": null,
         "attributes": {},
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ff184de3-dea5-542b-a167-0fb34b36f807-tiendanube-d37b7935eceb1a22f9066fa94a2f53657cd8871ee50caf2699314e3616e30a53",
+        "variantId": null,
+        "altText": "Polish Rojo 300 G.",
+        "sortOrder": 0,
+        "url": "/catalog/images/d37b7935eceb1a22f9066fa94a2f53657cd8871ee50caf2699314e3616e30a53.webp"
+      }
+    ]
   },
   {
     "id": "59b8adb7-f26d-5541-85ff-ebd993c86d5e",
@@ -978,12 +1170,20 @@
         "sku": "10007",
         "barcode": null,
         "attributes": {},
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "59b8adb7-f26d-5541-85ff-ebd993c86d5e-tiendanube-88510ac819c5d4e89289e7dd8d855d3fafec1cbc5b2c5f79c14ae14011f2cfbc",
+        "variantId": null,
+        "altText": "Polish rosa 300 G",
+        "sortOrder": 0,
+        "url": "/catalog/images/88510ac819c5d4e89289e7dd8d855d3fafec1cbc5b2c5f79c14ae14011f2cfbc.webp"
+      }
+    ]
   },
   {
     "id": "481273ee-339d-5c1c-80d0-083b0ea3feca",
@@ -1005,12 +1205,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "481273ee-339d-5c1c-80d0-083b0ea3feca-tiendanube-f63032c93f7af6110fe62b69c773107d64913e28e9a65cde7bc764f06fe83b27",
+        "variantId": null,
+        "altText": "Poncho desechable unitalla",
+        "sortOrder": 0,
+        "url": "/catalog/images/f63032c93f7af6110fe62b69c773107d64913e28e9a65cde7bc764f06fe83b27.webp"
+      }
+    ]
   },
   {
     "id": "0a642d5e-c868-542e-b1c1-58d00804bf71",
@@ -1032,12 +1240,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 289.0,
+        "price": 289,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0a642d5e-c868-542e-b1c1-58d00804bf71-tiendanube-9b7b4a10e920ecb856ed7d434098a7dce6215adcbd64e88fb1033de2b5c9fb56",
+        "variantId": null,
+        "altText": "Poncho unitalla, PVC/poliester, espesor 0.35mm,Truper Expert",
+        "sortOrder": 0,
+        "url": "/catalog/images/9b7b4a10e920ecb856ed7d434098a7dce6215adcbd64e88fb1033de2b5c9fb56.webp"
+      }
+    ]
   },
   {
     "id": "c986eb44-87ff-5993-931c-92252fe71d96",
@@ -1057,12 +1273,20 @@
         "sku": "10379",
         "barcode": null,
         "attributes": {},
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c986eb44-87ff-5993-931c-92252fe71d96-tiendanube-57efe5dffe8fbae849d6c0abacaa90af3b796a017912c5741d87d9512b8cc99d",
+        "variantId": null,
+        "altText": "Porta Crayon c/crayon",
+        "sortOrder": 0,
+        "url": "/catalog/images/57efe5dffe8fbae849d6c0abacaa90af3b796a017912c5741d87d9512b8cc99d.webp"
+      }
+    ]
   },
   {
     "id": "c30c5890-a9e1-5f6c-ba60-8dc6a1a5a2ab",
@@ -1082,12 +1306,20 @@
         "sku": "10157",
         "barcode": null,
         "attributes": {},
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c30c5890-a9e1-5f6c-ba60-8dc6a1a5a2ab-tiendanube-ccaa8cf0b487832cfe9d181e14a42e95bdb47f1cd1bbad1358870abb9733e726",
+        "variantId": null,
+        "altText": "Porta Lampara con extension de 5m",
+        "sortOrder": 0,
+        "url": "/catalog/images/ccaa8cf0b487832cfe9d181e14a42e95bdb47f1cd1bbad1358870abb9733e726.webp"
+      }
+    ]
   },
   {
     "id": "bef843c5-b88b-5f04-80a0-a9f7f59bc7d2",
@@ -1109,12 +1341,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bef843c5-b88b-5f04-80a0-a9f7f59bc7d2-tiendanube-a9e3e73901c5177997bec98ad00b3473c85ca8360491ab434f5442c0ade5a18f",
+        "variantId": null,
+        "altText": "Porta manguera de plastico",
+        "sortOrder": 0,
+        "url": "/catalog/images/a9e3e73901c5177997bec98ad00b3473c85ca8360491ab434f5442c0ade5a18f.webp"
+      }
+    ]
   },
   {
     "id": "956c1d7f-86e6-5da5-b289-5d6cb3225069",
@@ -1136,12 +1376,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "956c1d7f-86e6-5da5-b289-5d6cb3225069-tiendanube-293b2bf518968b6eefd14360427a917d97bd6d68ada60c8e1b3645a490ba551c",
+        "variantId": null,
+        "altText": "Porta-lampara de plastico, base G13 bipin, 2 pzas, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/293b2bf518968b6eefd14360427a917d97bd6d68ada60c8e1b3645a490ba551c.webp"
+      }
+    ]
   },
   {
     "id": "13ee2531-e07f-55f4-9e24-d4d79cd321d9",
@@ -1163,12 +1411,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "13ee2531-e07f-55f4-9e24-d4d79cd321d9-tiendanube-446173730efc9d7faa92afe7eab4e0dbec284e1cf9ad3602912c33cefc3ae964",
+        "variantId": null,
+        "altText": "Porta-lampara de plastico, slim line, bolsa 2 pzas, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/446173730efc9d7faa92afe7eab4e0dbec284e1cf9ad3602912c33cefc3ae964.webp"
+      }
+    ]
   },
   {
     "id": "f223981c-1183-543f-9285-a5c71afde0bf",
@@ -1190,12 +1446,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f223981c-1183-543f-9285-a5c71afde0bf-tiendanube-56f11dff7bf408d91237311aed74a445ae71ab4b59c5ff35cfba12ce6a810cfd",
+        "variantId": null,
+        "altText": "Porta-lampara de porcelana para base G9",
+        "sortOrder": 0,
+        "url": "/catalog/images/56f11dff7bf408d91237311aed74a445ae71ab4b59c5ff35cfba12ce6a810cfd.webp"
+      }
+    ]
   },
   {
     "id": "76976400-b326-55b0-a2b9-afefeec35e1f",
@@ -1217,12 +1481,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "76976400-b326-55b0-a2b9-afefeec35e1f-tiendanube-33b6a3a683ecb169d5a4a487a75cf57dc1d14b085fbd5d9c83746a3a0a8ec141",
+        "variantId": null,
+        "altText": "Porta-lampara de porcelana para base GU10, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/33b6a3a683ecb169d5a4a487a75cf57dc1d14b085fbd5d9c83746a3a0a8ec141.webp"
+      }
+    ]
   },
   {
     "id": "c82bbbfb-1d7d-511f-ada7-5522cb74a08a",
@@ -1244,11 +1516,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c82bbbfb-1d7d-511f-ada7-5522cb74a08a-tiendanube-70ac78b43cf12691c61f1b2ad352a627a023f853e6f5572b4e0e3264d8845249",
+        "variantId": null,
+        "altText": "Porta-lampara de porcelana para candil, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/70ac78b43cf12691c61f1b2ad352a627a023f853e6f5572b4e0e3264d8845249.webp"
+      }
+    ]
   }
 ]

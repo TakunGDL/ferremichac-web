@@ -19,12 +19,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "33f66530-354b-575e-9f7e-8526b52a47cd-tiendanube-23b9934a843efc7f91a17c8c4e02f866f08b4d133030b176593425b788296a76",
+        "variantId": null,
+        "altText": "Letrero de señalizacion 'NO ESTACIONARSE', 25cm x 34 cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/23b9934a843efc7f91a17c8c4e02f866f08b4d133030b176593425b788296a76.webp"
+      }
+    ]
   },
   {
     "id": "04f46a33-d125-5ab4-bfe5-946b0b78c7d9",
@@ -46,12 +54,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "04f46a33-d125-5ab4-bfe5-946b0b78c7d9-tiendanube-80343dec8c019c017f98b5c74d7c564f4eee7af4fbe20d5a1c45ece0b548c590",
+        "variantId": null,
+        "altText": "Letrero de señalizacion 'RUTA EVACUACIoN DERECHA',21 x 28 cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/80343dec8c019c017f98b5c74d7c564f4eee7af4fbe20d5a1c45ece0b548c590.webp"
+      }
+    ]
   },
   {
     "id": "e8ac6fb9-d42a-55d0-8781-28e8c428527f",
@@ -73,12 +89,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e8ac6fb9-d42a-55d0-8781-28e8c428527f-tiendanube-28110f247b5d9dc9fc9d3ca49570b8c523ae7fb967958dc244e1b90909f46ca9",
+        "variantId": null,
+        "altText": "Letrero de señalizacion 'SALIDA DE EMERGENCIA', 21 x 28 cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/28110f247b5d9dc9fc9d3ca49570b8c523ae7fb967958dc244e1b90909f46ca9.webp"
+      }
+    ]
   },
   {
     "id": "fb00b8dd-a876-520f-8aa7-5cb509d937e7",
@@ -98,12 +122,20 @@
         "sku": "11619",
         "barcode": null,
         "attributes": {},
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fb00b8dd-a876-520f-8aa7-5cb509d937e7-tiendanube-d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671",
+        "variantId": null,
+        "altText": "Lija de agua 100",
+        "sortOrder": 0,
+        "url": "/catalog/images/d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671.webp"
+      }
+    ]
   },
   {
     "id": "1adb2274-cc22-5671-8cfe-0797d91dfce9",
@@ -123,12 +155,20 @@
         "sku": "11620",
         "barcode": null,
         "attributes": {},
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1adb2274-cc22-5671-8cfe-0797d91dfce9-tiendanube-d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671",
+        "variantId": null,
+        "altText": "Lija de agua 120",
+        "sortOrder": 0,
+        "url": "/catalog/images/d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671.webp"
+      }
+    ]
   },
   {
     "id": "d3d24702-6083-5f9a-8ca6-749d8a1c56a9",
@@ -148,12 +188,20 @@
         "sku": "11634",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d3d24702-6083-5f9a-8ca6-749d8a1c56a9-tiendanube-d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671",
+        "variantId": null,
+        "altText": "Lija de agua 1200",
+        "sortOrder": 0,
+        "url": "/catalog/images/d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671.webp"
+      }
+    ]
   },
   {
     "id": "df53eff4-f6db-5747-998f-c0dcddc6947e",
@@ -173,12 +221,20 @@
         "sku": "11621",
         "barcode": null,
         "attributes": {},
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "df53eff4-f6db-5747-998f-c0dcddc6947e-tiendanube-d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671",
+        "variantId": null,
+        "altText": "Lija de agua 150",
+        "sortOrder": 0,
+        "url": "/catalog/images/d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671.webp"
+      }
+    ]
   },
   {
     "id": "e064d108-fad4-502f-85a9-3f386cd8fb78",
@@ -198,12 +254,20 @@
         "sku": "11622",
         "barcode": null,
         "attributes": {},
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e064d108-fad4-502f-85a9-3f386cd8fb78-tiendanube-d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671",
+        "variantId": null,
+        "altText": "Lija de agua 180",
+        "sortOrder": 0,
+        "url": "/catalog/images/d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671.webp"
+      }
+    ]
   },
   {
     "id": "0d7e3122-431c-587a-ac63-9ec3f94139ee",
@@ -223,12 +287,20 @@
         "sku": "11623",
         "barcode": null,
         "attributes": {},
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0d7e3122-431c-587a-ac63-9ec3f94139ee-tiendanube-d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671",
+        "variantId": null,
+        "altText": "lija de agua 220",
+        "sortOrder": 0,
+        "url": "/catalog/images/d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671.webp"
+      }
+    ]
   },
   {
     "id": "5c158fb9-b02d-54b7-a295-bf7a4d088792",
@@ -248,12 +320,20 @@
         "sku": "11626",
         "barcode": null,
         "attributes": {},
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5c158fb9-b02d-54b7-a295-bf7a4d088792-tiendanube-d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671",
+        "variantId": null,
+        "altText": "Lija de agua 320",
+        "sortOrder": 0,
+        "url": "/catalog/images/d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671.webp"
+      }
+    ]
   },
   {
     "id": "755226d8-577c-5449-801b-df8dea66c71c",
@@ -273,12 +353,20 @@
         "sku": "11628",
         "barcode": null,
         "attributes": {},
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "755226d8-577c-5449-801b-df8dea66c71c-tiendanube-d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671",
+        "variantId": null,
+        "altText": "Lija de agua 400",
+        "sortOrder": 0,
+        "url": "/catalog/images/d63074b1d318df009b9dda2edbc85b72465d362a67e8ad6bdfa55a83d6fcf671.webp"
+      }
+    ]
   },
   {
     "id": "0f13f67d-a3fd-5cf7-891e-30fe3d34ac72",
@@ -298,12 +386,20 @@
         "sku": "11646",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0f13f67d-a3fd-5cf7-891e-30fe3d34ac72-tiendanube-d214fb328454afd7f114b62899a9775e3cccb078392f8f68c4f8cc313235ec49",
+        "variantId": null,
+        "altText": "Lija de Agua 60",
+        "sortOrder": 0,
+        "url": "/catalog/images/d214fb328454afd7f114b62899a9775e3cccb078392f8f68c4f8cc313235ec49.webp"
+      }
+    ]
   },
   {
     "id": "700f5d24-ccb3-53fc-ab03-c1cdb10dd548",
@@ -323,12 +419,20 @@
         "sku": "11618",
         "barcode": null,
         "attributes": {},
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "700f5d24-ccb3-53fc-ab03-c1cdb10dd548-tiendanube-70c6aedd61e3f6825d7b37ec273ada0685513aee613198f3c4f450020eb234ef",
+        "variantId": null,
+        "altText": "Lija de Agua 80",
+        "sortOrder": 0,
+        "url": "/catalog/images/70c6aedd61e3f6825d7b37ec273ada0685513aee613198f3c4f450020eb234ef.webp"
+      }
+    ]
   },
   {
     "id": "583b1b1f-d0a7-555d-bd94-a858062367fa",
@@ -346,7 +450,7 @@
         "sku": "11624",
         "barcode": null,
         "attributes": {},
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -374,7 +478,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 50"
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -386,7 +490,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 80"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -398,12 +502,20 @@
           "Presentación": "Pieza",
           "Medida": "Grano 120"
         },
-        "price": 17.0,
+        "price": 17,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6d66717e-e435-5743-853a-99dd89d69856-tiendanube-fa14f3916de0187abe34d6101e8090d78690c4ce2f6ead06627a0ab6137751ea",
+        "variantId": null,
+        "altText": "Lija de esmeril negro",
+        "sortOrder": 0,
+        "url": "/catalog/images/fa14f3916de0187abe34d6101e8090d78690c4ce2f6ead06627a0ab6137751ea.webp"
+      }
+    ]
   },
   {
     "id": "39378aa0-0f85-591f-aa59-9f3ca7b37ef1",
@@ -426,7 +538,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 36"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -438,7 +550,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 80"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -450,7 +562,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 120"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -462,12 +574,20 @@
           "Presentación": "Pieza",
           "Medida": "Grano 100"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "39378aa0-0f85-591f-aa59-9f3ca7b37ef1-tiendanube-646b6b3f657b00aa4652ba2d4cd46f687b0851cb5569ac0afe6227fa7f1647da",
+        "variantId": null,
+        "altText": "Lija de esmeril rojo",
+        "sortOrder": 0,
+        "url": "/catalog/images/646b6b3f657b00aa4652ba2d4cd46f687b0851cb5569ac0afe6227fa7f1647da.webp"
+      }
+    ]
   },
   {
     "id": "aeec1e76-470a-52a1-b295-9a1f8e5099e5",
@@ -490,7 +610,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 80"
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -502,7 +622,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 120"
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -514,7 +634,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 150"
         },
-        "price": 7.0,
+        "price": 7,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -526,12 +646,20 @@
           "Presentación": "Pieza",
           "Medida": "Grano 180"
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "aeec1e76-470a-52a1-b295-9a1f8e5099e5-tiendanube-a082a4da05bea0fa86f3e5b994e284e730c5964e60ded88ff547769b8bb3f0a2",
+        "variantId": null,
+        "altText": "Lija para madera",
+        "sortOrder": 0,
+        "url": "/catalog/images/a082a4da05bea0fa86f3e5b994e284e730c5964e60ded88ff547769b8bb3f0a2.webp"
+      }
+    ]
   },
   {
     "id": "2989605b-a8b4-52dc-b69c-1fba1ca53e91",
@@ -553,12 +681,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 950.0,
+        "price": 950,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2989605b-a8b4-52dc-b69c-1fba1ca53e91-tiendanube-c50a5defbf22b103763d9b3cbc64088fb0e8c0bfaa85cb4c07fe0dc393bb34e8",
+        "variantId": null,
+        "altText": "Lijadora Orbital 1/4\" 240w",
+        "sortOrder": 0,
+        "url": "/catalog/images/c50a5defbf22b103763d9b3cbc64088fb0e8c0bfaa85cb4c07fe0dc393bb34e8.webp"
+      }
+    ]
   },
   {
     "id": "5c3b6c4d-bba5-51c4-9a98-c13649a89952",
@@ -578,12 +714,20 @@
         "sku": "11361",
         "barcode": null,
         "attributes": {},
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5c3b6c4d-bba5-51c4-9a98-c13649a89952-tiendanube-31befeff45fea528add5636b8e060e0903622829dc7834eed7998948c68b012f",
+        "variantId": null,
+        "altText": "lima negra triangular 32-dpp sin mango",
+        "sortOrder": 0,
+        "url": "/catalog/images/31befeff45fea528add5636b8e060e0903622829dc7834eed7998948c68b012f.webp"
+      }
+    ]
   },
   {
     "id": "39585d21-656a-5d9b-b226-36b1b0abaa78",
@@ -603,12 +747,20 @@
         "sku": "10432",
         "barcode": null,
         "attributes": {},
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "39585d21-656a-5d9b-b226-36b1b0abaa78-tiendanube-1cc6e9eef7d36c8ba6dd72db01b833b6e2cf363a47703d3b350f2581b177aa09",
+        "variantId": null,
+        "altText": "Lima para Motosierra 3/16 x 8\" redonda",
+        "sortOrder": 0,
+        "url": "/catalog/images/1cc6e9eef7d36c8ba6dd72db01b833b6e2cf363a47703d3b350f2581b177aa09.webp"
+      }
+    ]
   },
   {
     "id": "67225c5c-85a3-5274-b6e2-ff10f707202d",
@@ -628,12 +780,20 @@
         "sku": "10431",
         "barcode": null,
         "attributes": {},
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "67225c5c-85a3-5274-b6e2-ff10f707202d-tiendanube-1cc6e9eef7d36c8ba6dd72db01b833b6e2cf363a47703d3b350f2581b177aa09",
+        "variantId": null,
+        "altText": "Lima para Motosierra 5/32 x 8\" redonda",
+        "sortOrder": 0,
+        "url": "/catalog/images/1cc6e9eef7d36c8ba6dd72db01b833b6e2cf363a47703d3b350f2581b177aa09.webp"
+      }
+    ]
   },
   {
     "id": "3501ce15-241b-5923-bb92-d206a33bdb21",
@@ -653,12 +813,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3501ce15-241b-5923-bb92-d206a33bdb21-tiendanube-8958d6c27dd732d07c094f6a58fe6fc63e89e1ea70687d68e54b47c5d324c108",
+        "variantId": null,
+        "altText": "Lima plana, bastarda, 8'",
+        "sortOrder": 0,
+        "url": "/catalog/images/8958d6c27dd732d07c094f6a58fe6fc63e89e1ea70687d68e54b47c5d324c108.webp"
+      }
+    ]
   },
   {
     "id": "1a314116-a330-53fc-8bbd-0642af23655e",
@@ -678,12 +846,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 66.0,
+        "price": 66,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1a314116-a330-53fc-8bbd-0642af23655e-tiendanube-842b5009ef9cbc2a954366ca8821691bfeb7a48bc32703345722051f63d8bb79",
+        "variantId": null,
+        "altText": "Lima plana, muza, 8'",
+        "sortOrder": 0,
+        "url": "/catalog/images/842b5009ef9cbc2a954366ca8821691bfeb7a48bc32703345722051f63d8bb79.webp"
+      }
+    ]
   },
   {
     "id": "5c337346-9394-5bf3-8815-a311022c629b",
@@ -703,12 +879,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5c337346-9394-5bf3-8815-a311022c629b-tiendanube-1f725c7283889f10e3c67b24ec19a01ca3aa3b4787b74a0c8afe4a24afffbb71",
+        "variantId": null,
+        "altText": "lima redonda bastarda 8\" sin mango",
+        "sortOrder": 0,
+        "url": "/catalog/images/1f725c7283889f10e3c67b24ec19a01ca3aa3b4787b74a0c8afe4a24afffbb71.webp"
+      }
+    ]
   },
   {
     "id": "227368b2-c9c3-5360-9dc0-89a8c46bbe5f",
@@ -728,12 +912,20 @@
         "sku": "10488",
         "barcode": null,
         "attributes": {},
-        "price": 41.0,
+        "price": 41,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "227368b2-c9c3-5360-9dc0-89a8c46bbe5f-tiendanube-ca729810a382f982ac60f75712f3514e2b1f6bf4b612b9deb180aa2ca43a4960",
+        "variantId": null,
+        "altText": "Lima redonda bastarda 8\" Surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/ca729810a382f982ac60f75712f3514e2b1f6bf4b612b9deb180aa2ca43a4960.webp"
+      }
+    ]
   },
   {
     "id": "e42c21de-5baf-56f1-834e-af2f1be03423",
@@ -753,12 +945,20 @@
         "sku": "10487",
         "barcode": null,
         "attributes": {},
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e42c21de-5baf-56f1-834e-af2f1be03423-tiendanube-ca729810a382f982ac60f75712f3514e2b1f6bf4b612b9deb180aa2ca43a4960",
+        "variantId": null,
+        "altText": "lima redonda musa 6\" sin mango surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/ca729810a382f982ac60f75712f3514e2b1f6bf4b612b9deb180aa2ca43a4960.webp"
+      }
+    ]
   },
   {
     "id": "18eefebc-58e1-5fd3-9079-3dbf9aee8912",
@@ -778,12 +978,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "18eefebc-58e1-5fd3-9079-3dbf9aee8912-tiendanube-00016b03bfa6cab756641f074518762cff1ec9d63e0a7454e287329e25b31a49",
+        "variantId": null,
+        "altText": "lima redonda muza 8\" sin mango",
+        "sortOrder": 0,
+        "url": "/catalog/images/00016b03bfa6cab756641f074518762cff1ec9d63e0a7454e287329e25b31a49.webp"
+      }
+    ]
   },
   {
     "id": "b7ddfa55-c08b-543b-98dc-ac82f3ca430e",
@@ -803,12 +1011,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b7ddfa55-c08b-543b-98dc-ac82f3ca430e-tiendanube-91a15a768046593702dcbb3906c1de85aa9d1309214236786cc81eec80200ef7",
+        "variantId": null,
+        "altText": "lima triangular 32 dpp sin mango",
+        "sortOrder": 0,
+        "url": "/catalog/images/91a15a768046593702dcbb3906c1de85aa9d1309214236786cc81eec80200ef7.webp"
+      }
+    ]
   },
   {
     "id": "59169d00-b70e-53a6-aef5-1f9fa0cc3b49",
@@ -830,12 +1046,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "59169d00-b70e-53a6-aef5-1f9fa0cc3b49-tiendanube-dc4a5e79c9cfb7ec32adeb82ae94b235e639b477be9dccada88f331c0cdf7eee",
+        "variantId": null,
+        "altText": "lima triangular 36pp",
+        "sortOrder": 0,
+        "url": "/catalog/images/dc4a5e79c9cfb7ec32adeb82ae94b235e639b477be9dccada88f331c0cdf7eee.webp"
+      }
+    ]
   },
   {
     "id": "1db03207-7b9f-5465-a184-d2223648786b",
@@ -853,7 +1077,7 @@
         "sku": "10234",
         "barcode": null,
         "attributes": {},
-        "price": 86.0,
+        "price": 86,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -880,12 +1104,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3b5c27de-68e3-54f3-850d-5d2b96931506-tiendanube-447980947d4c5628bb01587b5f800dac221adaacb9e5300a6979c612d78a49a2",
+        "variantId": null,
+        "altText": "Limpiador de Carburador",
+        "sortOrder": 0,
+        "url": "/catalog/images/447980947d4c5628bb01587b5f800dac221adaacb9e5300a6979c612d78a49a2.webp"
+      }
+    ]
   },
   {
     "id": "7e228a88-fd28-5674-9bfc-e3312bbcbeb9",
@@ -905,12 +1137,20 @@
         "sku": "10173",
         "barcode": null,
         "attributes": {},
-        "price": 145.0,
+        "price": 145,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7e228a88-fd28-5674-9bfc-e3312bbcbeb9-tiendanube-c564f5785b75d596dc64f79b02f912f965c41c8269de747107d0b29333bb5a6c",
+        "variantId": null,
+        "altText": "limpiador de contactos electricos en aerosol",
+        "sortOrder": 0,
+        "url": "/catalog/images/c564f5785b75d596dc64f79b02f912f965c41c8269de747107d0b29333bb5a6c.webp"
+      }
+    ]
   },
   {
     "id": "3c14eff0-9c93-52a0-8d98-4a431c726402",
@@ -933,12 +1173,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 75.0,
+        "price": 75,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3c14eff0-9c93-52a0-8d98-4a431c726402-tiendanube-21e42dee432d3c72ccfe0dc3a16c6b02d5ed18e6cd2a08d5ee6e26d19ade8ec5",
+        "variantId": null,
+        "altText": "Linterna recargable de LED, 40 lumenes, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/21e42dee432d3c72ccfe0dc3a16c6b02d5ed18e6cd2a08d5ee6e26d19ade8ec5.webp"
+      }
+    ]
   },
   {
     "id": "47deca41-9aa7-53d7-bfc1-14db7d15ff56",
@@ -961,12 +1209,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "47deca41-9aa7-53d7-bfc1-14db7d15ff56-tiendanube-fdff2f712686aaa910ba08139a65e5ba2fc3b9b736767e3661e656319b5be47a",
+        "variantId": null,
+        "altText": "Linterna recargable de Led, 40 lumenes, Ultra",
+        "sortOrder": 0,
+        "url": "/catalog/images/fdff2f712686aaa910ba08139a65e5ba2fc3b9b736767e3661e656319b5be47a.webp"
+      }
+    ]
   },
   {
     "id": "5ad9eb0c-4863-5bec-abe5-e473b829427e",
@@ -988,12 +1244,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 80.0,
+        "price": 80,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5ad9eb0c-4863-5bec-abe5-e473b829427e-tiendanube-7ed225cdf91bfe820751dab89c585db50a66812a02097818aed428cac20abd89",
+        "variantId": null,
+        "altText": "Linterna trasera para bicicleta 9 LEDs con 2 pilas AAA",
+        "sortOrder": 0,
+        "url": "/catalog/images/7ed225cdf91bfe820751dab89c585db50a66812a02097818aed428cac20abd89.webp"
+      }
+    ]
   },
   {
     "id": "572a0693-11cc-5fa5-b109-7d111ffa5f9a",
@@ -1013,12 +1277,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 78.0,
+        "price": 78,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "572a0693-11cc-5fa5-b109-7d111ffa5f9a-tiendanube-3f010dda5fb703f357f803b6fda0e7c6b92f1329b1b17494d0894f224efa9d3d",
+        "variantId": null,
+        "altText": "Liquido para Pulir klintek",
+        "sortOrder": 0,
+        "url": "/catalog/images/3f010dda5fb703f357f803b6fda0e7c6b92f1329b1b17494d0894f224efa9d3d.webp"
+      }
+    ]
   },
   {
     "id": "ee8b007a-33c1-5ac4-892b-b27e2881f463",
@@ -1038,12 +1310,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ee8b007a-33c1-5ac4-892b-b27e2881f463-tiendanube-d6dc1b2ef375317555b58238a35ce8e1aabfc79d7f9e8ecba82905e88e3104d9",
+        "variantId": null,
+        "altText": "Liquido protector de Vinil, 240 ml",
+        "sortOrder": 0,
+        "url": "/catalog/images/d6dc1b2ef375317555b58238a35ce8e1aabfc79d7f9e8ecba82905e88e3104d9.webp"
+      }
+    ]
   },
   {
     "id": "bf0aeb9e-b5d2-57aa-b994-61dd42a62be8",
@@ -1063,12 +1343,20 @@
         "sku": "15413",
         "barcode": null,
         "attributes": {},
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bf0aeb9e-b5d2-57aa-b994-61dd42a62be8-tiendanube-a79f239888892f72492d2cdefd0ad459068cb7e980d5f28b448b810756d5d7df",
+        "variantId": null,
+        "altText": "Llana 11 dentada 1/4\" remaches",
+        "sortOrder": 0,
+        "url": "/catalog/images/a79f239888892f72492d2cdefd0ad459068cb7e980d5f28b448b810756d5d7df.webp"
+      }
+    ]
   },
   {
     "id": "a893cb43-2694-5a95-9249-a08cc536b3c8",
@@ -1088,12 +1376,20 @@
         "sku": "15410",
         "barcode": null,
         "attributes": {},
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a893cb43-2694-5a95-9249-a08cc536b3c8-tiendanube-a6bff7eb64695ee3db8f32fce2a6bd3014d79a08026a6c4dcdd6acf04d28a3ea",
+        "variantId": null,
+        "altText": "Llana 11 dentada cuadro 1/4\" remachada",
+        "sortOrder": 0,
+        "url": "/catalog/images/a6bff7eb64695ee3db8f32fce2a6bd3014d79a08026a6c4dcdd6acf04d28a3ea.webp"
+      }
+    ]
   },
   {
     "id": "328242f7-72c2-5cbf-b933-0416df5882c5",
@@ -1115,11 +1411,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "328242f7-72c2-5cbf-b933-0416df5882c5-tiendanube-8b9a3a777e9f95f49ca98d5b6ecb70c85f13cc224f02b07ef47b592843dd637b",
+        "variantId": null,
+        "altText": "llana con mango plastico",
+        "sortOrder": 0,
+        "url": "/catalog/images/8b9a3a777e9f95f49ca98d5b6ecb70c85f13cc224f02b07ef47b592843dd637b.webp"
+      }
+    ]
   }
 ]

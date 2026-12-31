@@ -19,12 +19,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4f8be763-2be7-55a8-b8bb-569911964a70-tiendanube-96b9c8441e4668bd783fb7ed3103e270885b5a46ef042636fd3404f81b5c902e",
+        "variantId": null,
+        "altText": "pijas para wc",
+        "sortOrder": 0,
+        "url": "/catalog/images/96b9c8441e4668bd783fb7ed3103e270885b5a46ef042636fd3404f81b5c902e.webp"
+      }
+    ]
   },
   {
     "id": "e4c9f1d0-4b64-5b6a-9371-50c14237e23c",
@@ -46,12 +54,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 57.0,
+        "price": 57,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e4c9f1d0-4b64-5b6a-9371-50c14237e23c-tiendanube-fae3b3ed84144660017632d838f76e86a7622fec5548b04fedb762d14b4796b9",
+        "variantId": null,
+        "altText": "Pila alcalina 9v, blister, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/fae3b3ed84144660017632d838f76e86a7622fec5548b04fedb762d14b4796b9.webp"
+      }
+    ]
   },
   {
     "id": "11929bbc-a88f-5519-9660-222b1604b5b1",
@@ -71,12 +87,20 @@
         "sku": "10501",
         "barcode": null,
         "attributes": {},
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "11929bbc-a88f-5519-9660-222b1604b5b1-tiendanube-daf744cd6090500262b380c8facce5f0a130883da20b4792ec40c65f38ea979c",
+        "variantId": null,
+        "altText": "PILA ALCALINA AA DURACELL",
+        "sortOrder": 0,
+        "url": "/catalog/images/daf744cd6090500262b380c8facce5f0a130883da20b4792ec40c65f38ea979c.webp"
+      }
+    ]
   },
   {
     "id": "e6fcf322-8004-5e24-8d79-183467c58bb4",
@@ -96,12 +120,20 @@
         "sku": "10504",
         "barcode": null,
         "attributes": {},
-        "price": 150.0,
+        "price": 150,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e6fcf322-8004-5e24-8d79-183467c58bb4-tiendanube-92a690af8ad36f241c35c0bda372dc06847001b99d495e0b5d25b9f3a6105ba4",
+        "variantId": null,
+        "altText": "PILA ALCALINA AA DURACELL PROMOPACK C/5 PZAS",
+        "sortOrder": 0,
+        "url": "/catalog/images/92a690af8ad36f241c35c0bda372dc06847001b99d495e0b5d25b9f3a6105ba4.webp"
+      }
+    ]
   },
   {
     "id": "396ba91b-b35a-569f-83d2-1239fc4bd7bf",
@@ -121,12 +153,20 @@
         "sku": "10502",
         "barcode": null,
         "attributes": {},
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "396ba91b-b35a-569f-83d2-1239fc4bd7bf-tiendanube-bd8bab2c1f3a8401579379c05f96497778bb2e5439d7fc02efc19a59968d2374",
+        "variantId": null,
+        "altText": "PILA ALCALINA AAA DURACELL",
+        "sortOrder": 0,
+        "url": "/catalog/images/bd8bab2c1f3a8401579379c05f96497778bb2e5439d7fc02efc19a59968d2374.webp"
+      }
+    ]
   },
   {
     "id": "dee2e4fc-f71c-525f-9077-48c6b1349d27",
@@ -146,12 +186,20 @@
         "sku": "10503",
         "barcode": null,
         "attributes": {},
-        "price": 150.0,
+        "price": 150,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "dee2e4fc-f71c-525f-9077-48c6b1349d27-tiendanube-0c76ca1ad8a6b4d5f3a6911c93e67cba1fee6cbe5db386cee0f74f9c224128b6",
+        "variantId": null,
+        "altText": "PILA ALCALINA AAA DURACELL PROMOPACK C/5 PZAS",
+        "sortOrder": 0,
+        "url": "/catalog/images/0c76ca1ad8a6b4d5f3a6911c93e67cba1fee6cbe5db386cee0f74f9c224128b6.webp"
+      }
+    ]
   },
   {
     "id": "cf524418-a7b8-5fb6-91e2-6975c1a679fd",
@@ -171,12 +219,20 @@
         "sku": "10499",
         "barcode": null,
         "attributes": {},
-        "price": 180.0,
+        "price": 180,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cf524418-a7b8-5fb6-91e2-6975c1a679fd-tiendanube-302d1f71efc7fd5d8ba6d38514872d99ba2836aa70f59b4c721ece28f2f4978b",
+        "variantId": null,
+        "altText": "PILA ALCALINA C DURACELL BLISTER C/2 PZAS",
+        "sortOrder": 0,
+        "url": "/catalog/images/302d1f71efc7fd5d8ba6d38514872d99ba2836aa70f59b4c721ece28f2f4978b.webp"
+      }
+    ]
   },
   {
     "id": "58c0d20c-c11a-5172-a51a-80c245f3d079",
@@ -196,12 +252,20 @@
         "sku": "10500",
         "barcode": null,
         "attributes": {},
-        "price": 169.0,
+        "price": 169,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "58c0d20c-c11a-5172-a51a-80c245f3d079-tiendanube-5a96cc06fc1afcd3ff15a5709c7571646799099529a361488adce782dc25e1b0",
+        "variantId": null,
+        "altText": "PILA ALCALINA D DURACELL BLISTER C/2 PZAS",
+        "sortOrder": 0,
+        "url": "/catalog/images/5a96cc06fc1afcd3ff15a5709c7571646799099529a361488adce782dc25e1b0.webp"
+      }
+    ]
   },
   {
     "id": "976d8000-8c9d-55de-bfb3-df7dfa2c6eac",
@@ -219,7 +283,7 @@
         "sku": "46318",
         "barcode": null,
         "attributes": {},
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -244,12 +308,20 @@
         "sku": "46316",
         "barcode": null,
         "attributes": {},
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "04f35add-def8-5d79-b99e-b0d245eda8cf-tiendanube-4c2c2447c3ce20f1e563e93d67863b540db2d35af66339780d7c0cd6c9a33a51",
+        "variantId": null,
+        "altText": "Pila alcalina tamaño AAA, blister con 4 pzas, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/4c2c2447c3ce20f1e563e93d67863b540db2d35af66339780d7c0cd6c9a33a51.webp"
+      }
+    ]
   },
   {
     "id": "5e8c11ac-155a-5c86-8e59-6db518474c54",
@@ -269,12 +341,20 @@
         "sku": "46312",
         "barcode": null,
         "attributes": {},
-        "price": 23.0,
+        "price": 23,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5e8c11ac-155a-5c86-8e59-6db518474c54-tiendanube-0adc39b89739a34650f187e587225f82a942527523bc2df5cd75ebf5466298b5",
+        "variantId": null,
+        "altText": "Pila zinc-carbon 9v, blister, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/0adc39b89739a34650f187e587225f82a942527523bc2df5cd75ebf5466298b5.webp"
+      }
+    ]
   },
   {
     "id": "5ebe32a1-89c6-5a5e-9c54-5e58bc15ba00",
@@ -296,7 +376,7 @@
         "attributes": {
           "Color": "Rosa neon"
         },
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -307,7 +387,7 @@
         "attributes": {
           "Color": "Gris"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -318,7 +398,7 @@
         "attributes": {
           "Color": "Amarillo"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -329,7 +409,7 @@
         "attributes": {
           "Color": "Negro Brillante"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -340,7 +420,7 @@
         "attributes": {
           "Color": "Blanco Brillante"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -351,7 +431,7 @@
         "attributes": {
           "Color": "Negro Mate"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -362,7 +442,7 @@
         "attributes": {
           "Color": "Rojo"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -373,7 +453,7 @@
         "attributes": {
           "Color": "Plata"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -384,7 +464,7 @@
         "attributes": {
           "Color": "Blanco Mate"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -395,7 +475,7 @@
         "attributes": {
           "Color": "Transparente"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -406,7 +486,7 @@
         "attributes": {
           "Color": "Cromo"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -417,7 +497,7 @@
         "attributes": {
           "Color": "Azul Holandes"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -428,7 +508,7 @@
         "attributes": {
           "Color": "Tabaco"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -439,7 +519,7 @@
         "attributes": {
           "Color": "Oro"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -450,7 +530,7 @@
         "attributes": {
           "Color": "Naranja"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -461,7 +541,7 @@
         "attributes": {
           "Color": "Azul Ultramar"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -472,7 +552,7 @@
         "attributes": {
           "Color": "Negro Satinado"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -483,12 +563,20 @@
         "attributes": {
           "Color": "Verde"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5ebe32a1-89c6-5a5e-9c54-5e58bc15ba00-tiendanube-33ec227d9c7d896c9e5f0c2a6b4531b494350e6e943aa59d4409135f28f4340f",
+        "variantId": null,
+        "altText": "Pintura en aerosol, 400ml, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/33ec227d9c7d896c9e5f0c2a6b4531b494350e6e943aa59d4409135f28f4340f.webp"
+      }
+    ]
   },
   {
     "id": "9b7a00c7-5c1d-52bb-a79d-d9cba41d6c5b",
@@ -510,12 +598,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 259.0,
+        "price": 259,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9b7a00c7-5c1d-52bb-a79d-d9cba41d6c5b-tiendanube-a864c6ef1edf6815105aea4e6fcbd18631ad35be61cb67ceaf129f73b04e3a8f",
+        "variantId": null,
+        "altText": "Pinza cortador de cable multiusos",
+        "sortOrder": 0,
+        "url": "/catalog/images/a864c6ef1edf6815105aea4e6fcbd18631ad35be61cb67ceaf129f73b04e3a8f.webp"
+      }
+    ]
   },
   {
     "id": "d35eafa3-ccbb-5536-abe1-64571f89aae9",
@@ -535,12 +631,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 150.0,
+        "price": 150,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d35eafa3-ccbb-5536-abe1-64571f89aae9-tiendanube-2279a3c447e5cb1182b8ffe8713d1fece4d88ae2823d74443fee2752b257b3ef",
+        "variantId": null,
+        "altText": "Pinza corte diagonal 7', mango de vinil",
+        "sortOrder": 0,
+        "url": "/catalog/images/2279a3c447e5cb1182b8ffe8713d1fece4d88ae2823d74443fee2752b257b3ef.webp"
+      }
+    ]
   },
   {
     "id": "605202a2-b9f7-5805-b1f4-164f5391dc74",
@@ -560,12 +664,20 @@
         "sku": "10440",
         "barcode": null,
         "attributes": {},
-        "price": 105.0,
+        "price": 105,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "605202a2-b9f7-5805-b1f4-164f5391dc74-tiendanube-73700f876d1c4fa32433cb2060de3d1c78716a6239923dc5e7691de57c459559",
+        "variantId": null,
+        "altText": "Pinza corte diagonal Bellota 6\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/73700f876d1c4fa32433cb2060de3d1c78716a6239923dc5e7691de57c459559.webp"
+      }
+    ]
   },
   {
     "id": "35bc2dda-0640-5aee-942f-3be65f3dde1a",
@@ -585,12 +697,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "35bc2dda-0640-5aee-942f-3be65f3dde1a-tiendanube-c5c4d45101715f1875b4f6bd6c719b2f2190cc2e81e9068d7a215c53a51418f1",
+        "variantId": null,
+        "altText": "Pinza de chofer 8', mango de vinil",
+        "sortOrder": 0,
+        "url": "/catalog/images/c5c4d45101715f1875b4f6bd6c719b2f2190cc2e81e9068d7a215c53a51418f1.webp"
+      }
+    ]
   },
   {
     "id": "2411c326-d85e-5431-9ece-8a8f33b0c5a1",
@@ -612,12 +732,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2411c326-d85e-5431-9ece-8a8f33b0c5a1-tiendanube-09d16f9a9f1b2affd0be34d884b8b0fb66ee47c2d668647ff92619c1752e50c0",
+        "variantId": null,
+        "altText": "Pinza de chofer 8', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/09d16f9a9f1b2affd0be34d884b8b0fb66ee47c2d668647ff92619c1752e50c0.webp"
+      }
+    ]
   },
   {
     "id": "ca62af5e-cc83-5634-8b76-6bbf2a8b101a",
@@ -637,12 +765,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 72.0,
+        "price": 72,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ca62af5e-cc83-5634-8b76-6bbf2a8b101a-tiendanube-1b77b9ba8b93c3713da02b1ac05b1eeb564f6dcb04bf6db1c3759133d9293c41",
+        "variantId": null,
+        "altText": "Pinza de corte diagonal 6', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/1b77b9ba8b93c3713da02b1ac05b1eeb564f6dcb04bf6db1c3759133d9293c41.webp"
+      }
+    ]
   },
   {
     "id": "90f12d1f-71e0-5725-bc58-9f9dcdefa731",
@@ -662,12 +798,20 @@
         "sku": "100662",
         "barcode": null,
         "attributes": {},
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "90f12d1f-71e0-5725-bc58-9f9dcdefa731-tiendanube-867952734a01d0aa95a1dd08e3d3e3da6cf2e00cfb412d92ad0bd1da53a376b8",
+        "variantId": null,
+        "altText": "Pinza de corte para electronica, 5', Truper Expert",
+        "sortOrder": 0,
+        "url": "/catalog/images/867952734a01d0aa95a1dd08e3d3e3da6cf2e00cfb412d92ad0bd1da53a376b8.webp"
+      }
+    ]
   },
   {
     "id": "383049e6-b615-529e-b6ea-f0ca9d99a8a8",
@@ -692,7 +836,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "383049e6-b615-529e-b6ea-f0ca9d99a8a8-tiendanube-88cbb292d641e131abec9f827db9188b2826b1355b7441ab301bd03c479c7a7c",
+        "variantId": null,
+        "altText": "Pinza de corte profesional para electrónica",
+        "sortOrder": 0,
+        "url": "/catalog/images/88cbb292d641e131abec9f827db9188b2826b1355b7441ab301bd03c479c7a7c.webp"
+      }
+    ]
   },
   {
     "id": "316662b4-1779-54b4-a8b7-65f33827c2bc",
@@ -712,12 +864,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "316662b4-1779-54b4-a8b7-65f33827c2bc-tiendanube-adea605ee81e29fff0537dd433dd2886cae17a87eae1543401981560037cce69",
+        "variantId": null,
+        "altText": "Pinza de electricista 8', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/adea605ee81e29fff0537dd433dd2886cae17a87eae1543401981560037cce69.webp"
+      }
+    ]
   },
   {
     "id": "806a440c-0470-55f6-9c83-1afca1519810",
@@ -737,12 +897,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 196.0,
+        "price": 196,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "806a440c-0470-55f6-9c83-1afca1519810-tiendanube-f9a65d1d28ee404db0c4329cb57492bc651e13e24bbc4995db4cd1e1cfb5cb08",
+        "variantId": null,
+        "altText": "Pinza de extension 10', mango de vinil",
+        "sortOrder": 0,
+        "url": "/catalog/images/f9a65d1d28ee404db0c4329cb57492bc651e13e24bbc4995db4cd1e1cfb5cb08.webp"
+      }
+    ]
   },
   {
     "id": "1103b8d1-3ca1-54db-b32f-76ebf3859e76",
@@ -764,12 +932,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 130.0,
+        "price": 130,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1103b8d1-3ca1-54db-b32f-76ebf3859e76-tiendanube-5c34a7eb6d976daff66249974236ce5b824ad64faea7d7274fc56ac721913277",
+        "variantId": null,
+        "altText": "Pinza de presion 10', mordaza curva, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/5c34a7eb6d976daff66249974236ce5b824ad64faea7d7274fc56ac721913277.webp"
+      }
+    ]
   },
   {
     "id": "db3a4350-1206-5078-844f-0438612823ed",
@@ -789,12 +965,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 130.0,
+        "price": 130,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "db3a4350-1206-5078-844f-0438612823ed-tiendanube-b920c7732288a65f09f2cf7ac7d3c3cb77bbb3386684ddd0aeb95eba971e9ded",
+        "variantId": null,
+        "altText": "Pinza de presion 10', mordaza recta",
+        "sortOrder": 0,
+        "url": "/catalog/images/b920c7732288a65f09f2cf7ac7d3c3cb77bbb3386684ddd0aeb95eba971e9ded.webp"
+      }
+    ]
   },
   {
     "id": "addb705f-24be-5d8a-8ccc-d594cfa45b66",
@@ -814,12 +998,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 72.0,
+        "price": 72,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "addb705f-24be-5d8a-8ccc-d594cfa45b66-tiendanube-250fc39446fef32667aabf724fd25219555f2f26d0b69eb2457c3821aaece0fd",
+        "variantId": null,
+        "altText": "Pinza de punta y corte 6', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/250fc39446fef32667aabf724fd25219555f2f26d0b69eb2457c3821aaece0fd.webp"
+      }
+    ]
   },
   {
     "id": "c6bb9623-078c-53a0-bd2e-a82bc0b5f329",
@@ -841,12 +1033,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 95.0,
+        "price": 95,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c6bb9623-078c-53a0-bd2e-a82bc0b5f329-tiendanube-250fc39446fef32667aabf724fd25219555f2f26d0b69eb2457c3821aaece0fd",
+        "variantId": null,
+        "altText": "Pinza de punta y corte 8', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/250fc39446fef32667aabf724fd25219555f2f26d0b69eb2457c3821aaece0fd.webp"
+      }
+    ]
   },
   {
     "id": "1a0d3652-a64f-561f-aca3-97e9540b903a",
@@ -866,12 +1066,20 @@
         "sku": "10441",
         "barcode": null,
         "attributes": {},
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1a0d3652-a64f-561f-aca3-97e9540b903a-tiendanube-ea24471a3d9711e49b504bbcd642a6ee1c430ca83129ddb16978c106e47d7382",
+        "variantId": null,
+        "altText": "Pinza electricista 8\" Bellota",
+        "sortOrder": 0,
+        "url": "/catalog/images/ea24471a3d9711e49b504bbcd642a6ee1c430ca83129ddb16978c106e47d7382.webp"
+      }
+    ]
   },
   {
     "id": "34fc6728-08c7-5ecb-997d-cf1444f9b941",
@@ -891,12 +1099,20 @@
         "sku": "17355",
         "barcode": null,
         "attributes": {},
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "34fc6728-08c7-5ecb-997d-cf1444f9b941-tiendanube-516cb3cc4f09653605c48cb55da9c8591e7967397b99b39b0651b411d4be6831",
+        "variantId": null,
+        "altText": "Pinza para anillos de retención 6\" 4 cabezas intercambiables",
+        "sortOrder": 0,
+        "url": "/catalog/images/516cb3cc4f09653605c48cb55da9c8591e7967397b99b39b0651b411d4be6831.webp"
+      }
+    ]
   },
   {
     "id": "d4a67158-32d6-522b-afa5-a0bc7d9dc66b",
@@ -921,7 +1137,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d4a67158-32d6-522b-afa5-a0bc7d9dc66b-tiendanube-d9748d1faae41057fd86292414432d626216881c5fc3db35b0d935b09c0bf025",
+        "variantId": null,
+        "altText": "Pinza para electricista 8\" uso rudo, mango PVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/d9748d1faae41057fd86292414432d626216881c5fc3db35b0d935b09c0bf025.webp"
+      }
+    ]
   },
   {
     "id": "096add95-4523-5f48-bcc3-def5d2ce503d",
@@ -941,12 +1165,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 196.0,
+        "price": 196,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "096add95-4523-5f48-bcc3-def5d2ce503d-tiendanube-5f1cf16e8de3beb4e409c76f1de2ab987a8bd9876d1591b286d7ddd30a0caab0",
+        "variantId": null,
+        "altText": "Pinza para electricista 8', mango de vinil",
+        "sortOrder": 0,
+        "url": "/catalog/images/5f1cf16e8de3beb4e409c76f1de2ab987a8bd9876d1591b286d7ddd30a0caab0.webp"
+      }
+    ]
   },
   {
     "id": "55400b89-2c6a-5ab3-ac35-2116566eb2be",
@@ -968,12 +1200,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 230.0,
+        "price": 230,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "55400b89-2c6a-5ab3-ac35-2116566eb2be-tiendanube-872b52805503aa6a5bec2edd858ebdfe0474e1ea20a69307edd45e8fe5abd5ae",
+        "variantId": null,
+        "altText": "Pinza pelacables 10'",
+        "sortOrder": 0,
+        "url": "/catalog/images/872b52805503aa6a5bec2edd858ebdfe0474e1ea20a69307edd45e8fe5abd5ae.webp"
+      }
+    ]
   },
   {
     "id": "fde67cc2-47c3-59ff-99fe-7d0ac4dc9817",
@@ -993,12 +1233,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fde67cc2-47c3-59ff-99fe-7d0ac4dc9817-tiendanube-c85bab60747a9319a72f24aed04bc7c1e233e6cf4e898b89cd48715f29f83bec",
+        "variantId": null,
+        "altText": "Pinza pesada de electricista 8', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/c85bab60747a9319a72f24aed04bc7c1e233e6cf4e898b89cd48715f29f83bec.webp"
+      }
+    ]
   },
   {
     "id": "ea273761-be5d-5c69-be6e-2f70b815709d",
@@ -1020,12 +1268,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 260.0,
+        "price": 260,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ea273761-be5d-5c69-be6e-2f70b815709d-tiendanube-5f1cf16e8de3beb4e409c76f1de2ab987a8bd9876d1591b286d7ddd30a0caab0",
+        "variantId": null,
+        "altText": "Pinza profesional para electricista 9', mango de vinil",
+        "sortOrder": 0,
+        "url": "/catalog/images/5f1cf16e8de3beb4e409c76f1de2ab987a8bd9876d1591b286d7ddd30a0caab0.webp"
+      }
+    ]
   },
   {
     "id": "133e88fe-b0fa-5293-8bac-60f136423f69",
@@ -1047,12 +1303,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "133e88fe-b0fa-5293-8bac-60f136423f69-tiendanube-5cd6b6ce0e65ae515389914a91f42aeec9392389d1af2954266d9800c68537de",
+        "variantId": null,
+        "altText": "Pinza punta y corte 6', mango de vinil",
+        "sortOrder": 0,
+        "url": "/catalog/images/5cd6b6ce0e65ae515389914a91f42aeec9392389d1af2954266d9800c68537de.webp"
+      }
+    ]
   },
   {
     "id": "822b15a6-dde4-542b-8e7d-e272450464e1",
@@ -1074,12 +1338,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "822b15a6-dde4-542b-8e7d-e272450464e1-tiendanube-5cd6b6ce0e65ae515389914a91f42aeec9392389d1af2954266d9800c68537de",
+        "variantId": null,
+        "altText": "Pinza punta y corte 8', mango de vinil",
+        "sortOrder": 0,
+        "url": "/catalog/images/5cd6b6ce0e65ae515389914a91f42aeec9392389d1af2954266d9800c68537de.webp"
+      }
+    ]
   },
   {
     "id": "9b182ddf-46b6-5a91-bfa5-76536bdbe5eb",
@@ -1101,12 +1373,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 93.0,
+        "price": 93,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9b182ddf-46b6-5a91-bfa5-76536bdbe5eb-tiendanube-e6eb85d85fa96874b18200985ad414e489d606940109c368edb8509841fbf09f",
+        "variantId": null,
+        "altText": "Pinzas caiman para cable pasa corriente, 2 piezas",
+        "sortOrder": 0,
+        "url": "/catalog/images/e6eb85d85fa96874b18200985ad414e489d606940109c368edb8509841fbf09f.webp"
+      }
+    ]
   },
   {
     "id": "ccfbb46e-f4a1-530b-be36-2e7947974f7e",
@@ -1128,12 +1408,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 47.0,
+        "price": 47,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ccfbb46e-f4a1-530b-be36-2e7947974f7e-tiendanube-31b9fdc289ff059ea4ed8cc46d5ac5d64f4f8d8682c3d8d25b43d14304b16e78",
+        "variantId": null,
+        "altText": "Pinzas caiman para cable pasa corriente, 2 piezas, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/31b9fdc289ff059ea4ed8cc46d5ac5d64f4f8d8682c3d8d25b43d14304b16e78.webp"
+      }
+    ]
   },
   {
     "id": "709424f8-18ba-5715-b1e4-01406a02d9bf",
@@ -1156,12 +1444,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "709424f8-18ba-5715-b1e4-01406a02d9bf-tiendanube-51f70b6cc4d50a6260eb51126c82edf6d5b1390aae03ccd2326a8559f92d1da2",
+        "variantId": null,
+        "altText": "Pistola calafateadora de cremallera, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/51f70b6cc4d50a6260eb51126c82edf6d5b1390aae03ccd2326a8559f92d1da2.webp"
+      }
+    ]
   },
   {
     "id": "3916bf4e-b4eb-5304-8fc1-a95987c4571b",
@@ -1183,12 +1479,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3916bf4e-b4eb-5304-8fc1-a95987c4571b-tiendanube-ecde714bbdd51015867255782bd9d6582e721f8e26c0b8d16e36c28cea761713",
+        "variantId": null,
+        "altText": "Pistola electrica para silicon de 5/16'",
+        "sortOrder": 0,
+        "url": "/catalog/images/ecde714bbdd51015867255782bd9d6582e721f8e26c0b8d16e36c28cea761713.webp"
+      }
+    ]
   },
   {
     "id": "017d4fcc-3f76-5f81-9ee6-744a0afd109c",
@@ -1210,11 +1514,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 140.0,
+        "price": 140,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "017d4fcc-3f76-5f81-9ee6-744a0afd109c-tiendanube-47038187e1ad304d2b1b15f8e31c5db7266eaaf627614d1488125c9feb945a48",
+        "variantId": null,
+        "altText": "Pistola para riego 2 funciones plástica, boquilla regulable",
+        "sortOrder": 0,
+        "url": "/catalog/images/47038187e1ad304d2b1b15f8e31c5db7266eaaf627614d1488125c9feb945a48.webp"
+      }
+    ]
   }
 ]

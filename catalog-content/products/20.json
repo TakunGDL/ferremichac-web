@@ -17,12 +17,20 @@
         "sku": "MP-2660",
         "barcode": null,
         "attributes": {},
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1d960851-26e6-565f-b804-10560708cf5c-tiendanube-9f9402267e98867f9d7ef13cfe3b1178ace6d07e4abe23683c57e77a27d595d4",
+        "variantId": null,
+        "altText": "Multímetro de gancho",
+        "sortOrder": 0,
+        "url": "/catalog/images/9f9402267e98867f9d7ef13cfe3b1178ace6d07e4abe23683c57e77a27d595d4.webp"
+      }
+    ]
   },
   {
     "id": "a305d8e3-f908-5414-8043-a0076088c775",
@@ -44,12 +52,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 400.0,
+        "price": 400,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a305d8e3-f908-5414-8043-a0076088c775-tiendanube-dcec11942c0c4fe51e58415e36f1f9a622514951a0df4a7e87ce58d759fb541f",
+        "variantId": null,
+        "altText": "Multímetro digital básico",
+        "sortOrder": 0,
+        "url": "/catalog/images/dcec11942c0c4fe51e58415e36f1f9a622514951a0df4a7e87ce58d759fb541f.webp"
+      }
+    ]
   },
   {
     "id": "451f92b7-42da-5be3-a64a-24b638201389",
@@ -69,12 +85,20 @@
         "sku": "47714",
         "barcode": null,
         "attributes": {},
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "451f92b7-42da-5be3-a64a-24b638201389-tiendanube-7d80508b3629fbcabd7d29a048a0a1fbaeb779e1e33c14e4b77ba2fbb599320b",
+        "variantId": null,
+        "altText": "Ménsula 27.5 cm. para Cremallera",
+        "sortOrder": 0,
+        "url": "/catalog/images/7d80508b3629fbcabd7d29a048a0a1fbaeb779e1e33c14e4b77ba2fbb599320b.webp"
+      }
+    ]
   },
   {
     "id": "f8f67a80-0cfb-5808-a27a-fd414fb48ca7",
@@ -96,12 +120,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f8f67a80-0cfb-5808-a27a-fd414fb48ca7-tiendanube-3d0b24b8d04200a9e933a60f86441837a0afd4c56a81e6b69664f2698d2d42b3",
+        "variantId": null,
+        "altText": "Navaja multiusos, cuchilla rectractil, 6', con 3 cuchillas",
+        "sortOrder": 0,
+        "url": "/catalog/images/3d0b24b8d04200a9e933a60f86441837a0afd4c56a81e6b69664f2698d2d42b3.webp"
+      }
+    ]
   },
   {
     "id": "f63013a1-dadc-552b-b6ad-8ed2f63864d7",
@@ -124,7 +156,7 @@
           "Medida": "9mm",
           "Presentación": "Pieza"
         },
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -136,12 +168,20 @@
           "Medida": "18mm",
           "Presentación": "Pieza"
         },
-        "price": 21.0,
+        "price": 21,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f63013a1-dadc-552b-b6ad-8ed2f63864d7-tiendanube-ce3c00c021d2e4c0d9fe05bb9105224c04f2202fdf029523a5cdfe208147deb8",
+        "variantId": null,
+        "altText": "NAVAJA RETRACTIL ECONOMICA",
+        "sortOrder": 0,
+        "url": "/catalog/images/ce3c00c021d2e4c0d9fe05bb9105224c04f2202fdf029523a5cdfe208147deb8.webp"
+      }
+    ]
   },
   {
     "id": "3d26fa47-ac4f-5bb3-857c-affe02a2a908",
@@ -163,12 +203,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3d26fa47-ac4f-5bb3-857c-affe02a2a908-tiendanube-a7d3f07d9ce0beb8e83b0865848f5e1a2a0d39d0f415f5e45ef461624b4f4783",
+        "variantId": null,
+        "altText": "Niple Campana 3/8\" x 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/a7d3f07d9ce0beb8e83b0865848f5e1a2a0d39d0f415f5e45ef461624b4f4783.webp"
+      }
+    ]
   },
   {
     "id": "43b5c6f5-3962-5544-bdfe-e5b72887d434",
@@ -190,12 +238,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "43b5c6f5-3962-5544-bdfe-e5b72887d434-tiendanube-3319c956fda1da85cc7b73558de80396f82e3b04ebbeccedede06ca10e8c055c",
+        "variantId": null,
+        "altText": "Niple Campana 3/8\" x 1/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/3319c956fda1da85cc7b73558de80396f82e3b04ebbeccedede06ca10e8c055c.webp"
+      }
+    ]
   },
   {
     "id": "94ff9602-557b-50f1-b13c-4a0945978009",
@@ -217,12 +273,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "94ff9602-557b-50f1-b13c-4a0945978009-tiendanube-eb11b2e4fffff1f00b2ce08f30a91c7bafc194f6b28f6f6b7fd8275054ceaffe",
+        "variantId": null,
+        "altText": "Niple campana de laton 3/8\" x 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/eb11b2e4fffff1f00b2ce08f30a91c7bafc194f6b28f6f6b7fd8275054ceaffe.webp"
+      }
+    ]
   },
   {
     "id": "b9d9f59d-bd91-5d0c-afde-f6d0b6ed8264",
@@ -245,7 +309,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -257,12 +321,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 4.0,
+        "price": 4,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b9d9f59d-bd91-5d0c-afde-f6d0b6ed8264-tiendanube-9fc0d0c5a15b2a4b72ff15572f3f03de740a30cc9cd5d604e9a21630d1ccbe9c",
+        "variantId": null,
+        "altText": "Niple cuerda corrida de Polipropileno",
+        "sortOrder": 0,
+        "url": "/catalog/images/9fc0d0c5a15b2a4b72ff15572f3f03de740a30cc9cd5d604e9a21630d1ccbe9c.webp"
+      }
+    ]
   },
   {
     "id": "82190d77-5da9-5517-816f-cf7f0a6afaed",
@@ -284,12 +356,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "82190d77-5da9-5517-816f-cf7f0a6afaed-tiendanube-5fd0913df43bfa54fca6cf85b06c18da8f71baa072f892a1f90a372fc5dc4f43",
+        "variantId": null,
+        "altText": "niple de cuerda corrida 1\" 1/4",
+        "sortOrder": 0,
+        "url": "/catalog/images/5fd0913df43bfa54fca6cf85b06c18da8f71baa072f892a1f90a372fc5dc4f43.webp"
+      }
+    ]
   },
   {
     "id": "98e65c19-9eff-50d7-925b-77936a94f563",
@@ -312,7 +392,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -324,7 +404,7 @@
           "Presentación": "Pieza",
           "Medida": "4\""
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -341,7 +421,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "98e65c19-9eff-50d7-925b-77936a94f563-tiendanube-7de73c4517ebcc0bdc9af8fefba0ca8bb050121c14ad8c3ca0282fc7349cfb32",
+        "variantId": null,
+        "altText": "niple galvanizado largo de 3/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/7de73c4517ebcc0bdc9af8fefba0ca8bb050121c14ad8c3ca0282fc7349cfb32.webp"
+      }
+    ]
   },
   {
     "id": "23d145ea-96f8-51f9-865b-5460d475c11d",
@@ -364,7 +452,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -376,7 +464,7 @@
           "Presentación": "Pieza",
           "Medida": "3\""
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -388,7 +476,7 @@
           "Presentación": "Pieza",
           "Medida": "4\""
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -400,7 +488,7 @@
           "Presentación": "Pieza",
           "Medida": "6\""
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -412,12 +500,20 @@
           "Presentación": "Pieza",
           "Medida": "8\""
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "23d145ea-96f8-51f9-865b-5460d475c11d-tiendanube-370a1855c1827d0163faf3c4c25c34ed4140604dfc1a2ff8c7e3b3684cbcb897",
+        "variantId": null,
+        "altText": "niple largo Galvanizado de 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/370a1855c1827d0163faf3c4c25c34ed4140604dfc1a2ff8c7e3b3684cbcb897.webp"
+      }
+    ]
   },
   {
     "id": "4d0841a8-a4cc-5ffe-a89b-46f6aa7ac57d",
@@ -439,12 +535,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4d0841a8-a4cc-5ffe-a89b-46f6aa7ac57d-tiendanube-cfc7d8270fa68b06f33bf8e1026aa0c889e9b2dcc37c6a16dc715e5e26b9a45e",
+        "variantId": null,
+        "altText": "Niple Terminal 3/8\" x 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/cfc7d8270fa68b06f33bf8e1026aa0c889e9b2dcc37c6a16dc715e5e26b9a45e.webp"
+      }
+    ]
   },
   {
     "id": "460048cf-613c-5e8e-8cd2-58ad52c2a832",
@@ -464,12 +568,20 @@
         "sku": "47435",
         "barcode": null,
         "attributes": {},
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "460048cf-613c-5e8e-8cd2-58ad52c2a832-tiendanube-b12f5b0bf401b59b8c03d30d6a494dc5aec234bd9dfe423fb8377edab776eeeb",
+        "variantId": null,
+        "altText": "Niple terminal 3/8\" x 1/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/b12f5b0bf401b59b8c03d30d6a494dc5aec234bd9dfe423fb8377edab776eeeb.webp"
+      }
+    ]
   },
   {
     "id": "33859a68-e1c1-5f99-b761-89769cac808d",
@@ -491,12 +603,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "33859a68-e1c1-5f99-b761-89769cac808d-tiendanube-a01f07ca818688dbb8a8c71331b152f223231d65d2193c96d84586a8eadc680e",
+        "variantId": null,
+        "altText": "Niple Terminal con Espiga 3/8\" x 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/a01f07ca818688dbb8a8c71331b152f223231d65d2193c96d84586a8eadc680e.webp"
+      }
+    ]
   },
   {
     "id": "2bd682f9-52a6-5c00-a4be-a505439c4a64",
@@ -516,12 +636,20 @@
         "sku": "48825",
         "barcode": null,
         "attributes": {},
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2bd682f9-52a6-5c00-a4be-a505439c4a64-tiendanube-210f9c7e78a708cac8c7b98e205d04f3c19d392c2e348b02572c86ca9d3bec4d",
+        "variantId": null,
+        "altText": "Niple, acero galvanizado, 3/4 x 12'",
+        "sortOrder": 0,
+        "url": "/catalog/images/210f9c7e78a708cac8c7b98e205d04f3c19d392c2e348b02572c86ca9d3bec4d.webp"
+      }
+    ]
   },
   {
     "id": "b985a3dc-edd1-56c0-9ab7-dfcced3b1add",
@@ -541,12 +669,20 @@
         "sku": "47538",
         "barcode": null,
         "attributes": {},
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b985a3dc-edd1-56c0-9ab7-dfcced3b1add-tiendanube-52f030826e0a070d98960f147d0e6d4db40a72e06baeb22163cda7e1c0fc2a90",
+        "variantId": null,
+        "altText": "Niple, acero galvanizado, cuerda corrida, 1\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/52f030826e0a070d98960f147d0e6d4db40a72e06baeb22163cda7e1c0fc2a90.webp"
+      }
+    ]
   },
   {
     "id": "02481c3b-d610-54cc-82af-a1235ecaffae",
@@ -566,12 +702,20 @@
         "sku": "47536",
         "barcode": null,
         "attributes": {},
-        "price": 6.0,
+        "price": 6,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "02481c3b-d610-54cc-82af-a1235ecaffae-tiendanube-0d0b7c9e42588ee5a0bd46ec18f3829b725df2d92ce238176ec12ae997220769",
+        "variantId": null,
+        "altText": "Niple, acero galvanizado, cuerda corrida, 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/0d0b7c9e42588ee5a0bd46ec18f3829b725df2d92ce238176ec12ae997220769.webp"
+      }
+    ]
   },
   {
     "id": "2af4dd43-bd74-5489-b932-922c12e8e2cf",
@@ -591,12 +735,20 @@
         "sku": "47537",
         "barcode": null,
         "attributes": {},
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2af4dd43-bd74-5489-b932-922c12e8e2cf-tiendanube-91e6cef28823795354777ca4ab1a211beb289532cbe693b6591b1f6b013719af",
+        "variantId": null,
+        "altText": "Niple, acero galvanizado, cuerda corrida, 3/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/91e6cef28823795354777ca4ab1a211beb289532cbe693b6591b1f6b013719af.webp"
+      }
+    ]
   },
   {
     "id": "1386a4f2-9eee-55ac-8308-d0c1ef7d184b",
@@ -618,12 +770,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1386a4f2-9eee-55ac-8308-d0c1ef7d184b-tiendanube-885d080b33a989d463b59067165b06e221c866b5eb74545ba7a9b8d3cad18655",
+        "variantId": null,
+        "altText": "Niples Terminal 3/8\" x 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/885d080b33a989d463b59067165b06e221c866b5eb74545ba7a9b8d3cad18655.webp"
+      }
+    ]
   },
   {
     "id": "e93d3881-78ba-5373-8349-fb2ad18b20b7",
@@ -645,12 +805,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e93d3881-78ba-5373-8349-fb2ad18b20b7-tiendanube-5651da7ff44a2e4457f225c0989866137ef00cee32520a5785d4a3128f207270",
+        "variantId": null,
+        "altText": "Niples Union Flare 3/8\" x 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/5651da7ff44a2e4457f225c0989866137ef00cee32520a5785d4a3128f207270.webp"
+      }
+    ]
   },
   {
     "id": "6ce0266c-8f4f-5b48-b8d7-50179e01a073",
@@ -672,12 +840,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 93.0,
+        "price": 93,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6ce0266c-8f4f-5b48-b8d7-50179e01a073-tiendanube-cbffedc3f77ac5fb8c4a3736ba95d0da054bcfab701dce043e4492173383bba3",
+        "variantId": null,
+        "altText": "Nivel de 12\" con cuerpo de aluminio",
+        "sortOrder": 0,
+        "url": "/catalog/images/cbffedc3f77ac5fb8c4a3736ba95d0da054bcfab701dce043e4492173383bba3.webp"
+      }
+    ]
   },
   {
     "id": "fc4ee6ad-b45a-5aa6-a1ee-b61f372bdc5e",
@@ -699,12 +875,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fc4ee6ad-b45a-5aa6-a1ee-b61f372bdc5e-tiendanube-eb08bae242adb9bdbf36dfa845ee3a443cd470afecaf9583d6193257f7a02960",
+        "variantId": null,
+        "altText": "Nivel torpedo 9', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/eb08bae242adb9bdbf36dfa845ee3a443cd470afecaf9583d6193257f7a02960.webp"
+      }
+    ]
   },
   {
     "id": "7edfb0bc-0843-5d21-86a4-200c438fae18",
@@ -724,12 +908,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 92.0,
+        "price": 92,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7edfb0bc-0843-5d21-86a4-200c438fae18-tiendanube-05009dad530dccdc91f7138912c9b2b6dbc3afcd5ebef12931f884374cdf3ec2",
+        "variantId": null,
+        "altText": "Nivel torpedo magnetico 9' cuerpo plastico ABS",
+        "sortOrder": 0,
+        "url": "/catalog/images/05009dad530dccdc91f7138912c9b2b6dbc3afcd5ebef12931f884374cdf3ec2.webp"
+      }
+    ]
   },
   {
     "id": "2e99f016-255b-5976-981e-43d632416d05",
@@ -749,12 +941,20 @@
         "sku": "13669",
         "barcode": null,
         "attributes": {},
-        "price": 100.0,
+        "price": 100,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2e99f016-255b-5976-981e-43d632416d05-tiendanube-8117a056f596535029bab34d705314a15bf73425e3ec0b68e7f65862dbd77d3f",
+        "variantId": null,
+        "altText": "Nudo de 3/8 universal, largo 2-1/4",
+        "sortOrder": 0,
+        "url": "/catalog/images/8117a056f596535029bab34d705314a15bf73425e3ec0b68e7f65862dbd77d3f.webp"
+      }
+    ]
   },
   {
     "id": "a161c5f3-0754-553c-8e84-88a9221d3181",
@@ -776,12 +976,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a161c5f3-0754-553c-8e84-88a9221d3181-tiendanube-b5757229b70289dde117e35700a7acfbc3bf3dadbfdcbca55a4951d7d57ae670",
+        "variantId": null,
+        "altText": "Nudos para cable 1/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/b5757229b70289dde117e35700a7acfbc3bf3dadbfdcbca55a4951d7d57ae670.webp"
+      }
+    ]
   },
   {
     "id": "33830c52-289f-5a6c-a9ad-32014e2cc39d",
@@ -801,12 +1009,20 @@
         "sku": "17196",
         "barcode": null,
         "attributes": {},
-        "price": 145.0,
+        "price": 145,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "33830c52-289f-5a6c-a9ad-32014e2cc39d-tiendanube-22be19f25205ae4fd576d1869532b88f1abd46557937fc2785bac018cce3f184",
+        "variantId": null,
+        "altText": "Pala cajuelera cuadrada, puño \"D\" con mango fibra de vidrio",
+        "sortOrder": 0,
+        "url": "/catalog/images/22be19f25205ae4fd576d1869532b88f1abd46557937fc2785bac018cce3f184.webp"
+      }
+    ]
   },
   {
     "id": "2c1f338f-f27b-5f19-b29c-d092ed5d4595",
@@ -826,12 +1042,20 @@
         "sku": "17194",
         "barcode": null,
         "attributes": {},
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2c1f338f-f27b-5f19-b29c-d092ed5d4595-tiendanube-7667361528b8fecf4cb26bd9d639b54eebe0015c7cdd95b21939aafbcae374c5",
+        "variantId": null,
+        "altText": "Pala cajuelera cuadrada, puño \"D\" mango de madera, TRUPER",
+        "sortOrder": 0,
+        "url": "/catalog/images/7667361528b8fecf4cb26bd9d639b54eebe0015c7cdd95b21939aafbcae374c5.webp"
+      }
+    ]
   },
   {
     "id": "602ff755-c4d9-5caf-9624-90b4c41e8216",
@@ -851,12 +1075,20 @@
         "sku": "10469",
         "barcode": null,
         "attributes": {},
-        "price": 167.0,
+        "price": 167,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "602ff755-c4d9-5caf-9624-90b4c41e8216-tiendanube-558dee97a85a0ae85e3af83037d3e9e12685e881e7c7f4d2a3844917ed2dc820",
+        "variantId": null,
+        "altText": "Pala Cuadrada Mango corto FOY",
+        "sortOrder": 0,
+        "url": "/catalog/images/558dee97a85a0ae85e3af83037d3e9e12685e881e7c7f4d2a3844917ed2dc820.webp"
+      }
+    ]
   },
   {
     "id": "ddbf72a8-59c5-521d-8c21-89e0007ac6d9",
@@ -876,12 +1108,20 @@
         "sku": "10465",
         "barcode": null,
         "attributes": {},
-        "price": 265.0,
+        "price": 265,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ddbf72a8-59c5-521d-8c21-89e0007ac6d9-tiendanube-2977b48f1ae947e791c920c79a8503ec2b286dc20575d05a14af3277756d97d2",
+        "variantId": null,
+        "altText": "Pala cuadrada Mango corto y plastico surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/2977b48f1ae947e791c920c79a8503ec2b286dc20575d05a14af3277756d97d2.webp"
+      }
+    ]
   },
   {
     "id": "8a8fc63b-5713-5eb7-8f64-642ee8c563a4",
@@ -901,12 +1141,20 @@
         "sku": "10467",
         "barcode": null,
         "attributes": {},
-        "price": 299.0,
+        "price": 299,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8a8fc63b-5713-5eb7-8f64-642ee8c563a4-tiendanube-1572b6fba1479657652d2d6c6dcfd0c2828886326e7f1ac278a009654ac113cb",
+        "variantId": null,
+        "altText": "Pala Cuadrada Mango largo surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/1572b6fba1479657652d2d6c6dcfd0c2828886326e7f1ac278a009654ac113cb.webp"
+      }
+    ]
   },
   {
     "id": "6d8a2a2a-22f7-548c-997e-b46d5db3de24",
@@ -924,7 +1172,7 @@
         "sku": "17161",
         "barcode": null,
         "attributes": {},
-        "price": 289.0,
+        "price": 289,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -949,12 +1197,20 @@
         "sku": "10468",
         "barcode": null,
         "attributes": {},
-        "price": 167.0,
+        "price": 167,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9410e6b8-aaf7-5899-b8a4-b406a566748c-tiendanube-28a6add30acba53ff88d1f4a2b6543996d06c20f157f1a89a659c7cbade20b21",
+        "variantId": null,
+        "altText": "Pala Redonda Mango corto FOY",
+        "sortOrder": 0,
+        "url": "/catalog/images/28a6add30acba53ff88d1f4a2b6543996d06c20f157f1a89a659c7cbade20b21.webp"
+      }
+    ]
   },
   {
     "id": "5a397c85-bd7f-5a4d-8eb5-2f30b05cf702",
@@ -974,12 +1230,20 @@
         "sku": "10464",
         "barcode": null,
         "attributes": {},
-        "price": 265.0,
+        "price": 265,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5a397c85-bd7f-5a4d-8eb5-2f30b05cf702-tiendanube-562b0279e07b8941f4266011126c8d62269a0196b640fec4653cd1d4c4a14492",
+        "variantId": null,
+        "altText": "Pala Redonda Mango corto y plastico surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/562b0279e07b8941f4266011126c8d62269a0196b640fec4653cd1d4c4a14492.webp"
+      }
+    ]
   },
   {
     "id": "2d8e2833-e19d-5f09-8263-e0906669b895",
@@ -999,12 +1263,20 @@
         "sku": "10466",
         "barcode": null,
         "attributes": {},
-        "price": 299.0,
+        "price": 299,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2d8e2833-e19d-5f09-8263-e0906669b895-tiendanube-48132ad9ea1ae8464cc2baee26f0d8776a1e2e6e1a3c9ad7ff6f3efd0c983700",
+        "variantId": null,
+        "altText": "Pala Redonda Mango largo surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/48132ad9ea1ae8464cc2baee26f0d8776a1e2e6e1a3c9ad7ff6f3efd0c983700.webp"
+      }
+    ]
   },
   {
     "id": "6c955d43-0a48-563d-9f46-c84388e845da",
@@ -1024,12 +1296,20 @@
         "sku": "17160",
         "barcode": null,
         "attributes": {},
-        "price": 289.0,
+        "price": 289,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6c955d43-0a48-563d-9f46-c84388e845da-tiendanube-71a5ba693243106124f95271033ee0aa2d1b1d6556d9eb99eb2cf8b4bd4ca965",
+        "variantId": null,
+        "altText": "Pala redonda T-2000, puño \"Y\", TRUPER",
+        "sortOrder": 0,
+        "url": "/catalog/images/71a5ba693243106124f95271033ee0aa2d1b1d6556d9eb99eb2cf8b4bd4ca965.webp"
+      }
+    ]
   },
   {
     "id": "b423ce47-12f7-56c2-8903-4ca435c15293",
@@ -1051,12 +1331,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 83.0,
+        "price": 83,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b423ce47-12f7-56c2-8903-4ca435c15293-tiendanube-e6673200fc620b528927926b3cd97ff9fef9a9ba43a8ea5b699385be7a8f7106",
+        "variantId": null,
+        "altText": "Palanca Boton para sanitario",
+        "sortOrder": 0,
+        "url": "/catalog/images/e6673200fc620b528927926b3cd97ff9fef9a9ba43a8ea5b699385be7a8f7106.webp"
+      }
+    ]
   },
   {
     "id": "a3c0bdf1-8afd-590b-a595-1d5171c52b29",
@@ -1078,12 +1366,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 33.0,
+        "price": 33,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a3c0bdf1-8afd-590b-a595-1d5171c52b29-tiendanube-1f4acb2d07aead34b829649e2f8e7de9d7e4672c485855b2fcbf7878ed896a50",
+        "variantId": null,
+        "altText": "Palanca cromada para wc",
+        "sortOrder": 0,
+        "url": "/catalog/images/1f4acb2d07aead34b829649e2f8e7de9d7e4672c485855b2fcbf7878ed896a50.webp"
+      }
+    ]
   },
   {
     "id": "8b0fad2c-0f2b-509b-84c1-9ddaa4afdba0",
@@ -1105,12 +1401,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8b0fad2c-0f2b-509b-84c1-9ddaa4afdba0-tiendanube-00673745e4faec3468787a883336c34aee77b293360d3f229859278ed2404d94",
+        "variantId": null,
+        "altText": "Palanca de plastico para WC",
+        "sortOrder": 0,
+        "url": "/catalog/images/00673745e4faec3468787a883336c34aee77b293360d3f229859278ed2404d94.webp"
+      }
+    ]
   },
   {
     "id": "2874cd3d-d82c-51dc-a348-03235f7b9465",
@@ -1128,7 +1432,7 @@
         "sku": "10018",
         "barcode": null,
         "attributes": {},
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }

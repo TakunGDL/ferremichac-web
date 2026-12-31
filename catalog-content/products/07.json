@@ -20,12 +20,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "aea47c6d-9c44-5947-a417-5536b88403d4-tiendanube-ca47e595bdf001373ef9945d27a779b951825f32435861bf01b1c3725ef91792",
+        "variantId": null,
+        "altText": "Cinta delimitadora 'Peligro', 304.8 m",
+        "sortOrder": 0,
+        "url": "/catalog/images/ca47e595bdf001373ef9945d27a779b951825f32435861bf01b1c3725ef91792.webp"
+      }
+    ]
   },
   {
     "id": "aa919195-5815-551d-b32d-6ed2c8378fc4",
@@ -47,12 +55,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 179.0,
+        "price": 179,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "aa919195-5815-551d-b32d-6ed2c8378fc4-tiendanube-1aeef75f88a0176814cca21e18a75139dede2a91a0207e1b3d257222ae281b92",
+        "variantId": null,
+        "altText": "Cinta delimitadora 'Prohibido', 304.8 m",
+        "sortOrder": 0,
+        "url": "/catalog/images/1aeef75f88a0176814cca21e18a75139dede2a91a0207e1b3d257222ae281b92.webp"
+      }
+    ]
   },
   {
     "id": "a5624845-a6e9-5ea6-951a-fee3060bb243",
@@ -74,12 +90,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 89.0,
+        "price": 89,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a5624845-a6e9-5ea6-951a-fee3060bb243-tiendanube-65f9014fbf485ca4200a4da8b4eff61f19b8f9c24d803f4191994f484cd32f05",
+        "variantId": null,
+        "altText": "Cinta delimitadora, amarilla / negro,33m",
+        "sortOrder": 0,
+        "url": "/catalog/images/65f9014fbf485ca4200a4da8b4eff61f19b8f9c24d803f4191994f484cd32f05.webp"
+      }
+    ]
   },
   {
     "id": "3b305f3a-6f4d-508c-9b51-0bde676bb351",
@@ -102,7 +126,7 @@
           "Presentación": "Pieza",
           "Medida": "1.5m"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -114,12 +138,20 @@
           "Presentación": "Pieza",
           "Medida": "5m"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3b305f3a-6f4d-508c-9b51-0bde676bb351-tiendanube-ba6b9591720173e07f17605c41b799276b275bbae57e76ab1b3946bd9562fcae",
+        "variantId": null,
+        "altText": "Cinta doble cara de 19 mm",
+        "sortOrder": 0,
+        "url": "/catalog/images/ba6b9591720173e07f17605c41b799276b275bbae57e76ab1b3946bd9562fcae.webp"
+      }
+    ]
   },
   {
     "id": "b5951584-4751-5f84-8a10-6496d884bf83",
@@ -139,12 +171,20 @@
         "sku": "11724",
         "barcode": null,
         "attributes": {},
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b5951584-4751-5f84-8a10-6496d884bf83-tiendanube-401efd79fe71d7bcf36cd35700dcf8c6241d117b8830b29d0ca895eb6734e776",
+        "variantId": null,
+        "altText": "Cinta doble cara de 19 mm x 1.5 m",
+        "sortOrder": 0,
+        "url": "/catalog/images/401efd79fe71d7bcf36cd35700dcf8c6241d117b8830b29d0ca895eb6734e776.webp"
+      }
+    ]
   },
   {
     "id": "524ca104-d629-56c7-9f0b-86addfbc2e39",
@@ -167,7 +207,7 @@
           "Medida": "3/4\"",
           "Marca": "TRUPER"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -179,7 +219,7 @@
           "Medida": "3/4\"",
           "Marca": "BYP"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -191,7 +231,7 @@
           "Medida": "1\"",
           "Marca": "TRUPER"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -203,12 +243,20 @@
           "Medida": "1\"",
           "Marca": "BYP"
         },
-        "price": 73.0,
+        "price": 73,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "524ca104-d629-56c7-9f0b-86addfbc2e39-tiendanube-e6cf5ace3a6885d3c9f4467c835d59737fa85111c4c78555e703008f625d04b8",
+        "variantId": null,
+        "altText": "Cinta masking azul 1\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/e6cf5ace3a6885d3c9f4467c835d59737fa85111c4c78555e703008f625d04b8.webp"
+      }
+    ]
   },
   {
     "id": "e20bc11d-f702-501e-a763-5d50c3ee6470",
@@ -231,7 +279,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -243,7 +291,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -255,7 +303,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -267,7 +315,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -279,12 +327,20 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 83.0,
+        "price": 83,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e20bc11d-f702-501e-a763-5d50c3ee6470-tiendanube-ac1fbf8c887b3a7e3b22b9a6214392f9ee65b73ccc08a968f96cb1c31dbfaccc",
+        "variantId": null,
+        "altText": "Cinta masking TRUPER",
+        "sortOrder": 0,
+        "url": "/catalog/images/ac1fbf8c887b3a7e3b22b9a6214392f9ee65b73ccc08a968f96cb1c31dbfaccc.webp"
+      }
+    ]
   },
   {
     "id": "309c708b-d5d0-5407-8df5-f869f2eba58a",
@@ -307,7 +363,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 67.0,
+        "price": 67,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -319,7 +375,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -331,7 +387,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -343,7 +399,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 36.0,
+        "price": 36,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -355,12 +411,20 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "309c708b-d5d0-5407-8df5-f869f2eba58a-tiendanube-ae52a7f8490ef190d5fc8c9a6dc7e9ec3eca5a8764d55994724afda6a3f82d7e",
+        "variantId": null,
+        "altText": "Cinta masking TUK",
+        "sortOrder": 0,
+        "url": "/catalog/images/ae52a7f8490ef190d5fc8c9a6dc7e9ec3eca5a8764d55994724afda6a3f82d7e.webp"
+      }
+    ]
   },
   {
     "id": "15cf82e5-a67f-5e59-b785-21a1430620b5",
@@ -383,7 +447,7 @@
           "Presentación": "Pieza",
           "Medida": "10m"
         },
-        "price": 33.0,
+        "price": 33,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -395,7 +459,7 @@
           "Presentación": "Pieza",
           "Medida": "30m"
         },
-        "price": 87.0,
+        "price": 87,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -407,12 +471,20 @@
           "Presentación": "Pieza",
           "Medida": "50m"
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "15cf82e5-a67f-5e59-b785-21a1430620b5-tiendanube-c81b56c95a63a2509647e6d3e9b803a183ca5f7e28cade243d2371f116f77b10",
+        "variantId": null,
+        "altText": "Cinta para ducto",
+        "sortOrder": 0,
+        "url": "/catalog/images/c81b56c95a63a2509647e6d3e9b803a183ca5f7e28cade243d2371f116f77b10.webp"
+      }
+    ]
   },
   {
     "id": "876cfdad-5b36-5749-97bc-9b64320b9690",
@@ -434,12 +506,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "876cfdad-5b36-5749-97bc-9b64320b9690-tiendanube-44b7e034ca52112906591665404957f768d3eb6814406ee360edf7be43c4b3bc",
+        "variantId": null,
+        "altText": "Cinta sella roscas 1/2\" X 7 m de largo, industrial",
+        "sortOrder": 0,
+        "url": "/catalog/images/44b7e034ca52112906591665404957f768d3eb6814406ee360edf7be43c4b3bc.webp"
+      }
+    ]
   },
   {
     "id": "8ff4a251-afc1-5f0a-b5bb-7ab10a33bd26",
@@ -463,12 +543,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8ff4a251-afc1-5f0a-b5bb-7ab10a33bd26-tiendanube-d52fa62b12e465b28d72f404e0c08f5c0338a94e4a3c17b7c09766669208684a",
+        "variantId": null,
+        "altText": "Cinta sella roscas de 1/2\" (13mm)",
+        "sortOrder": 0,
+        "url": "/catalog/images/d52fa62b12e465b28d72f404e0c08f5c0338a94e4a3c17b7c09766669208684a.webp"
+      }
+    ]
   },
   {
     "id": "cab9aa7c-8423-5641-9088-850f920cdfa1",
@@ -488,12 +576,20 @@
         "sku": "10243",
         "barcode": null,
         "attributes": {},
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cab9aa7c-8423-5641-9088-850f920cdfa1-tiendanube-5fda0727a5dc760f7a54ff5523f8a401a92a0779c2b2d4e781888fda642ce543",
+        "variantId": null,
+        "altText": "Clavija de hule individual",
+        "sortOrder": 0,
+        "url": "/catalog/images/5fda0727a5dc760f7a54ff5523f8a401a92a0779c2b2d4e781888fda642ce543.webp"
+      }
+    ]
   },
   {
     "id": "b380311a-41d9-5190-a627-e5ebc444f1ff",
@@ -513,12 +609,20 @@
         "sku": "46122",
         "barcode": null,
         "attributes": {},
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b380311a-41d9-5190-a627-e5ebc444f1ff-tiendanube-4e9a9c80119cdedd53f9374229b2aec15042717e47a4f98281ca809e72379f8f",
+        "variantId": null,
+        "altText": "Clavija de hule, bolsa con 2 pzas, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/4e9a9c80119cdedd53f9374229b2aec15042717e47a4f98281ca809e72379f8f.webp"
+      }
+    ]
   },
   {
     "id": "55337e77-1cef-5a6f-99b2-89d19d9b8ac6",
@@ -541,7 +645,7 @@
           "Presentación": "Plastica",
           "Medida": "Sin tierra"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -553,7 +657,7 @@
           "Presentación": "Plastica",
           "Medida": "Dos polos + tierra"
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -565,7 +669,7 @@
           "Presentación": "Reforzada",
           "Medida": "Sin tierra"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -577,7 +681,7 @@
           "Presentación": "Reforzada",
           "Medida": "Dos polos + tierra"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -589,7 +693,7 @@
           "Presentación": "industrial",
           "Medida": "Sin tierra"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -601,12 +705,20 @@
           "Presentación": "industrial",
           "Medida": "Dos polos + tierra"
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "55337e77-1cef-5a6f-99b2-89d19d9b8ac6-tiendanube-bc968a101d5728ef4e9d0db313bbc9f0559c1c4263867fe0d4576d9a97eba8ec",
+        "variantId": null,
+        "altText": "Clavija electrica",
+        "sortOrder": 0,
+        "url": "/catalog/images/bc968a101d5728ef4e9d0db313bbc9f0559c1c4263867fe0d4576d9a97eba8ec.webp"
+      }
+    ]
   },
   {
     "id": "b5090b6e-5ec4-54b6-9e22-fc5defd2f63b",
@@ -624,7 +736,7 @@
         "sku": "46200",
         "barcode": null,
         "attributes": {},
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -649,12 +761,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6b00b050-98c7-5050-8dea-d87fb3291c14-tiendanube-6445137f8d3563eebed1b7389c6657d98610d6b42f7f7a36dc2403a4c7f605d8",
+        "variantId": null,
+        "altText": "Clavija y contacto de hule, bolsa con 2 pzas, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/6445137f8d3563eebed1b7389c6657d98610d6b42f7f7a36dc2403a4c7f605d8.webp"
+      }
+    ]
   },
   {
     "id": "f8345b89-c65d-5461-afe0-652ffa0c0c8e",
@@ -674,12 +794,20 @@
         "sku": "44504",
         "barcode": null,
         "attributes": {},
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f8345b89-c65d-5461-afe0-652ffa0c0c8e-tiendanube-c567f6d3d394e4e9ca68d3b40ad04bbcc867f1cd84840ba056d519465c82c724",
+        "variantId": null,
+        "altText": "Clavo alfiler sin cabeza 3/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/c567f6d3d394e4e9ca68d3b40ad04bbcc867f1cd84840ba056d519465c82c724.webp"
+      }
+    ]
   },
   {
     "id": "5946b7a2-22a6-549f-80db-c4140d261747",
@@ -702,7 +830,7 @@
           "Medida": "1\"",
           "Presentación": "Kilo"
         },
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -714,7 +842,7 @@
           "Medida": "2\"",
           "Presentación": "Kilo"
         },
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -726,7 +854,7 @@
           "Medida": "2-1/2\"",
           "Presentación": "Kilo"
         },
-        "price": 68.0,
+        "price": 68,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -738,12 +866,20 @@
           "Medida": "3\"",
           "Presentación": "Kilo"
         },
-        "price": 72.0,
+        "price": 72,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5946b7a2-22a6-549f-80db-c4140d261747-tiendanube-c0bdb32f216d391c1b1f1b96a6ade9763fdf2dab95b41d058d09bbd1f44ed4b3",
+        "variantId": null,
+        "altText": "Clavo de concreto",
+        "sortOrder": 0,
+        "url": "/catalog/images/c0bdb32f216d391c1b1f1b96a6ade9763fdf2dab95b41d058d09bbd1f44ed4b3.webp"
+      }
+    ]
   },
   {
     "id": "2b1e4814-7c23-5b11-84f2-8b286287132d",
@@ -763,12 +899,20 @@
         "sku": "10507",
         "barcode": null,
         "attributes": {},
-        "price": 115.0,
+        "price": 115,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2b1e4814-7c23-5b11-84f2-8b286287132d-tiendanube-d020dc3729f7df725c57189120923c65d6fad8bcbcc9a8e1fb22e1ce69af43f5",
+        "variantId": null,
+        "altText": "Clavo paraguas/ Lamina",
+        "sortOrder": 0,
+        "url": "/catalog/images/d020dc3729f7df725c57189120923c65d6fad8bcbcc9a8e1fb22e1ce69af43f5.webp"
+      }
+    ]
   },
   {
     "id": "2fa1d651-a92b-58e5-8d8f-635868587f5d",
@@ -791,7 +935,7 @@
           "Medida": "1\"",
           "Presentación": "Kilo"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -803,7 +947,7 @@
           "Medida": "1-1/2\"",
           "Presentación": "Kilo"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -815,7 +959,7 @@
           "Medida": "2\"",
           "Presentación": "Kilo"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -827,7 +971,7 @@
           "Medida": "2-1/2\"",
           "Presentación": "Kilo"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -839,7 +983,7 @@
           "Medida": "3\"",
           "Presentación": "Kilo"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -851,7 +995,7 @@
           "Medida": "3-1/2\"",
           "Presentación": "Kilo"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -863,12 +1007,20 @@
           "Medida": "4\"",
           "Presentación": "Kilo"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2fa1d651-a92b-58e5-8d8f-635868587f5d-tiendanube-37aa42adefd7ba6c1d742671185b44a40b1b075a3b5040b9cca0d65c45eb1d09",
+        "variantId": null,
+        "altText": "Clavos standart por kilo",
+        "sortOrder": 0,
+        "url": "/catalog/images/37aa42adefd7ba6c1d742671185b44a40b1b075a3b5040b9cca0d65c45eb1d09.webp"
+      }
+    ]
   },
   {
     "id": "a1f9e442-dab6-5e1b-a42b-6cbc5678dfc8",
@@ -891,7 +1043,7 @@
           "Medida": "1/2\"",
           "Presentación": "Pieza"
         },
-        "price": 5.0,
+        "price": 5,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -903,7 +1055,7 @@
           "Medida": "3/4\"",
           "Presentación": "Pieza"
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -915,7 +1067,7 @@
           "Medida": "1\"",
           "Presentación": "Pieza"
         },
-        "price": 23.0,
+        "price": 23,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -927,7 +1079,7 @@
           "Medida": "1-1/2\"",
           "Presentación": "Pieza"
         },
-        "price": 6.0,
+        "price": 6,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -939,7 +1091,7 @@
           "Medida": "2\"",
           "Presentación": "Pieza"
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -951,7 +1103,7 @@
           "Medida": "3\"",
           "Presentación": "Pieza"
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -963,7 +1115,7 @@
           "Medida": "4\"",
           "Presentación": "Pieza"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -975,12 +1127,20 @@
           "Medida": "6\"",
           "Presentación": "Pieza"
         },
-        "price": 37.0,
+        "price": 37,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a1f9e442-dab6-5e1b-a42b-6cbc5678dfc8-tiendanube-39310757600ec55324befad452964c944df39bc4730074634339ba91e53ed5a1",
+        "variantId": null,
+        "altText": "Codo 45° de PVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/39310757600ec55324befad452964c944df39bc4730074634339ba91e53ed5a1.webp"
+      }
+    ]
   },
   {
     "id": "f4afafff-7a2c-5f68-ada3-55c8541f9546",
@@ -1003,7 +1163,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1015,12 +1175,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 5.0,
+        "price": 5,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f4afafff-7a2c-5f68-ada3-55c8541f9546-tiendanube-83dbadd82143394eced368bb8241d2cbc4f2c7a15a68866edb264c5a709c47fd",
+        "variantId": null,
+        "altText": "Codo 90° CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/83dbadd82143394eced368bb8241d2cbc4f2c7a15a68866edb264c5a709c47fd.webp"
+      }
+    ]
   },
   {
     "id": "0b77a2cc-f1c7-5210-82ed-f039179d16f2",
@@ -1042,7 +1210,7 @@
         "attributes": {
           "Medida": "1/2\""
         },
-        "price": 4.0,
+        "price": 4,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1053,7 +1221,7 @@
         "attributes": {
           "Medida": "3/4\""
         },
-        "price": 6.0,
+        "price": 6,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1064,7 +1232,7 @@
         "attributes": {
           "Medida": "1\""
         },
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1075,7 +1243,7 @@
         "attributes": {
           "Medida": "1-1/2\""
         },
-        "price": 7.0,
+        "price": 7,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1086,7 +1254,7 @@
         "attributes": {
           "Medida": "2\""
         },
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1097,7 +1265,7 @@
         "attributes": {
           "Medida": "3\""
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1108,7 +1276,7 @@
         "attributes": {
           "Medida": "4\""
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1119,12 +1287,20 @@
         "attributes": {
           "Medida": "6\""
         },
-        "price": 90.0,
+        "price": 90,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0b77a2cc-f1c7-5210-82ed-f039179d16f2-tiendanube-f7478c969c9cf72d0ce8cb3bdeac17778f588afaede8c441491995ba9e7d3e0d",
+        "variantId": null,
+        "altText": "Codo 90° de PVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/f7478c969c9cf72d0ce8cb3bdeac17778f588afaede8c441491995ba9e7d3e0d.webp"
+      }
+    ]
   },
   {
     "id": "2ef37b29-8748-50c3-9ee0-bd510b12bd30",
@@ -1144,12 +1320,20 @@
         "sku": "10447",
         "barcode": null,
         "attributes": {},
-        "price": 29.0,
+        "price": 29,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2ef37b29-8748-50c3-9ee0-bd510b12bd30-tiendanube-7577ca48b1f60de506a607f113a1e0636297636a8cc068a5c937004bdbe369bd",
+        "variantId": null,
+        "altText": "Codo 90° PPR, 1/2\", rosca hembra con inserto metálico",
+        "sortOrder": 0,
+        "url": "/catalog/images/7577ca48b1f60de506a607f113a1e0636297636a8cc068a5c937004bdbe369bd.webp"
+      }
+    ]
   },
   {
     "id": "e675be7f-f94f-501e-93fa-e486aaf1cc61",
@@ -1169,12 +1353,20 @@
         "sku": "10446",
         "barcode": null,
         "attributes": {},
-        "price": 36.0,
+        "price": 36,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e675be7f-f94f-501e-93fa-e486aaf1cc61-tiendanube-63d3fce37ea0d71a060822cfeaaafbf50c86037bfb9105b359a66e99c18ec83c",
+        "variantId": null,
+        "altText": "Codo 90° PPR, 1/2\", rosca macho con inserto metálico",
+        "sortOrder": 0,
+        "url": "/catalog/images/63d3fce37ea0d71a060822cfeaaafbf50c86037bfb9105b359a66e99c18ec83c.webp"
+      }
+    ]
   },
   {
     "id": "18bc67af-cca9-54f7-9e80-6d36496afa01",
@@ -1197,7 +1389,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 5.0,
+        "price": 5,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1209,12 +1401,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 7.0,
+        "price": 7,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "18bc67af-cca9-54f7-9e80-6d36496afa01-tiendanube-48004eeadec47e6cd9311b10339d7892129346d1484327cd27385e3de09638e1",
+        "variantId": null,
+        "altText": "Codo 90° Tuboplus - PPR",
+        "sortOrder": 0,
+        "url": "/catalog/images/48004eeadec47e6cd9311b10339d7892129346d1484327cd27385e3de09638e1.webp"
+      }
+    ]
   },
   {
     "id": "65838d26-05fc-5b54-a16e-f6e4559c6047",
@@ -1237,7 +1437,7 @@
           "Presentación": "Pieza",
           "Medida": "3/8\""
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1249,12 +1449,20 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "65838d26-05fc-5b54-a16e-f6e4559c6047-tiendanube-9c504392331bc4a44657c13f45be35f90ec9b11b857429635436e322500cc8af",
+        "variantId": null,
+        "altText": "Codo 90º de polipropileno",
+        "sortOrder": 0,
+        "url": "/catalog/images/9c504392331bc4a44657c13f45be35f90ec9b11b857429635436e322500cc8af.webp"
+      }
+    ]
   },
   {
     "id": "ba8f35d8-35e2-5747-bd47-14d60968f801",
@@ -1277,7 +1485,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 5.0,
+        "price": 5,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1289,12 +1497,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ba8f35d8-35e2-5747-bd47-14d60968f801-tiendanube-bc48bdac3cdef66272fee18351255c88d6f2d9eb2442f178f1f33ce405c10e09",
+        "variantId": null,
+        "altText": "Codo 90º Macho-Hembra Tuboplus - PPR",
+        "sortOrder": 0,
+        "url": "/catalog/images/bc48bdac3cdef66272fee18351255c88d6f2d9eb2442f178f1f33ce405c10e09.webp"
+      }
+    ]
   },
   {
     "id": "81b24afc-9dc0-5b89-8f6e-3f8831c1b775",
@@ -1316,12 +1532,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 5.0,
+        "price": 5,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "81b24afc-9dc0-5b89-8f6e-3f8831c1b775-tiendanube-d849a763b8ac46fde68d9ad81372b4ac8d7dae91b9ca02f0297a54084bec1d24",
+        "variantId": null,
+        "altText": "Codo 90º Reduccion 3/4\"-1/2\" CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/d849a763b8ac46fde68d9ad81372b4ac8d7dae91b9ca02f0297a54084bec1d24.webp"
+      }
+    ]
   },
   {
     "id": "ddde4143-14d4-5685-9e0c-2fa012eeee9d",
@@ -1344,7 +1568,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1356,12 +1580,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ddde4143-14d4-5685-9e0c-2fa012eeee9d-tiendanube-b8755aacedd3f6f00c3076d9842fd3d5169e7337072fa1f367cdd65849e5c30b",
+        "variantId": null,
+        "altText": "Codo 90º, acero galvanizado",
+        "sortOrder": 0,
+        "url": "/catalog/images/b8755aacedd3f6f00c3076d9842fd3d5169e7337072fa1f367cdd65849e5c30b.webp"
+      }
+    ]
   },
   {
     "id": "6b3d3196-9a75-5bfb-9ac1-ecad4570e97f",
@@ -1383,12 +1615,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6b3d3196-9a75-5bfb-9ac1-ecad4570e97f-tiendanube-29238e93eab8b0979cc212e1e3120e0d779497060a254f6bba1f22ed35a62c3a",
+        "variantId": null,
+        "altText": "Codo para Estufa 90º 3/8\" x 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/29238e93eab8b0979cc212e1e3120e0d779497060a254f6bba1f22ed35a62c3a.webp"
+      }
+    ]
   },
   {
     "id": "6dba562a-4db9-5e66-8bf1-28859e1d3c82",
@@ -1406,7 +1646,7 @@
         "sku": "47403",
         "barcode": null,
         "attributes": {},
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -1431,12 +1671,20 @@
         "sku": "10478",
         "barcode": null,
         "attributes": {},
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "91c9fe5f-f6c8-5195-a7d1-dd5623b889a4-tiendanube-e9ebc7e94ba85abd3ab8317eabc2f9b7e1a4bf1eb8c2cc8123bf45f5b989e9c1",
+        "variantId": null,
+        "altText": "Codo terminal 13x10",
+        "sortOrder": 0,
+        "url": "/catalog/images/e9ebc7e94ba85abd3ab8317eabc2f9b7e1a4bf1eb8c2cc8123bf45f5b989e9c1.webp"
+      }
+    ]
   },
   {
     "id": "a464c3b7-af20-5dc3-9907-c224c50b81b4",
@@ -1458,12 +1706,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a464c3b7-af20-5dc3-9907-c224c50b81b4-tiendanube-92b2c10ba2f47bf90352233440ea0c316f09653b0d3d5af5b9686fd9416ce22f",
+        "variantId": null,
+        "altText": "Coladera de ABS con rejilla cromada 5\", con tornillos",
+        "sortOrder": 0,
+        "url": "/catalog/images/92b2c10ba2f47bf90352233440ea0c316f09653b0d3d5af5b9686fd9416ce22f.webp"
+      }
+    ]
   },
   {
     "id": "bd3060ff-39d8-55bc-bb17-8ae2fd4538d5",
@@ -1485,12 +1741,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bd3060ff-39d8-55bc-bb17-8ae2fd4538d5-tiendanube-039c944f10bc32131f08297d11026a1d2d1a43ffdba1a8e6baa2a3be4c4ff461",
+        "variantId": null,
+        "altText": "Coladera de ABS salida lateral y rejilla 5\", con tornillos",
+        "sortOrder": 0,
+        "url": "/catalog/images/039c944f10bc32131f08297d11026a1d2d1a43ffdba1a8e6baa2a3be4c4ff461.webp"
+      }
+    ]
   },
   {
     "id": "7a51e094-355f-59bb-9b07-cf8b2d7b4277",
@@ -1510,12 +1774,20 @@
         "sku": "351",
         "barcode": null,
         "attributes": {},
-        "price": 5.0,
+        "price": 5,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7a51e094-355f-59bb-9b07-cf8b2d7b4277-tiendanube-1b5db21aaba83fe6cf555dadaa1da659fce21e4ddd015718059301726cc9c978",
+        "variantId": null,
+        "altText": "Coladera para fregadero plastico chico",
+        "sortOrder": 0,
+        "url": "/catalog/images/1b5db21aaba83fe6cf555dadaa1da659fce21e4ddd015718059301726cc9c978.webp"
+      }
+    ]
   },
   {
     "id": "4aa77197-61c7-5b9c-8e57-91a418e76078",
@@ -1535,12 +1807,20 @@
         "sku": "352",
         "barcode": null,
         "attributes": {},
-        "price": 5.0,
+        "price": 5,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4aa77197-61c7-5b9c-8e57-91a418e76078-tiendanube-fe1a9d1b4526a0b6d3b17af0dd5520cfe8dee57d760ceeb2a250d46b0716523f",
+        "variantId": null,
+        "altText": "Coladera para fregadero plastico grande",
+        "sortOrder": 0,
+        "url": "/catalog/images/fe1a9d1b4526a0b6d3b17af0dd5520cfe8dee57d760ceeb2a250d46b0716523f.webp"
+      }
+    ]
   },
   {
     "id": "ed7b7ba3-568f-5c78-9ba0-53dd02bc6350",
@@ -1562,12 +1842,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 2900.0,
+        "price": 2900,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ed7b7ba3-568f-5c78-9ba0-53dd02bc6350-tiendanube-860c3597d1b25362dc7e5eecd158f73da397d0cb29c20725690926171164c07c",
+        "variantId": null,
+        "altText": "Combo Makita",
+        "sortOrder": 0,
+        "url": "/catalog/images/860c3597d1b25362dc7e5eecd158f73da397d0cb29c20725690926171164c07c.webp"
+      }
+    ]
   },
   {
     "id": "f5d45084-39c6-5ac0-a476-342ab235d4f0",
@@ -1589,12 +1877,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 1300.0,
+        "price": 1300,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f5d45084-39c6-5ac0-a476-342ab235d4f0-tiendanube-970e2b9a9834b306dbc62d77aa257b1374c64d2ed00e591b3e589a336d3987e9",
+        "variantId": null,
+        "altText": "Combo Rotomartillo 650W con brocas y lentes de seguridad",
+        "sortOrder": 0,
+        "url": "/catalog/images/970e2b9a9834b306dbc62d77aa257b1374c64d2ed00e591b3e589a336d3987e9.webp"
+      }
+    ]
   },
   {
     "id": "d3662301-3b18-590b-bc44-3ed3bdc93f8e",
@@ -1616,11 +1912,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 40.0,
+        "price": 40,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d3662301-3b18-590b-bc44-3ed3bdc93f8e-tiendanube-65cb2a6bc83005764c04e650253389fdb39680e58ba577887b0088377485a966",
+        "variantId": null,
+        "altText": "Conector 'Y' plastico, entrada 3/4', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/65cb2a6bc83005764c04e650253389fdb39680e58ba577887b0088377485a966.webp"
+      }
+    ]
   }
 ]

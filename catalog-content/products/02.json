@@ -19,12 +19,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 3500.0,
+        "price": 3500,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e30bb5e8-572a-5e34-85ba-d89810fda154-tiendanube-cc21562851943d273798d1732957f29bad6c271df62495c4339f34e21589af15",
+        "variantId": null,
+        "altText": "Banco esmeril 6\" Makita",
+        "sortOrder": 0,
+        "url": "/catalog/images/cc21562851943d273798d1732957f29bad6c271df62495c4339f34e21589af15.webp"
+      }
+    ]
   },
   {
     "id": "9663094d-dbf9-5519-b480-3dd14bcff677",
@@ -47,7 +55,7 @@
           "Presentación": "Pieza",
           "Medida": "3/16\""
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -59,7 +67,7 @@
           "Presentación": "Pieza",
           "Medida": "1/4\""
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -71,7 +79,7 @@
           "Presentación": "Pieza",
           "Medida": "5/16\""
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -83,12 +91,20 @@
           "Presentación": "Pieza",
           "Medida": "3/8\""
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9663094d-dbf9-5519-b480-3dd14bcff677-tiendanube-3650fdbd3a70e4ea069caad1ecd20bdb05358cbe46a8f8f46c0eeeedcc457276",
+        "variantId": null,
+        "altText": "Bandola de acero con seguro",
+        "sortOrder": 0,
+        "url": "/catalog/images/3650fdbd3a70e4ea069caad1ecd20bdb05358cbe46a8f8f46c0eeeedcc457276.webp"
+      }
+    ]
   },
   {
     "id": "5703f26f-8308-57cb-a278-c5bcd190fd7a",
@@ -111,7 +127,7 @@
           "Presentación": "Pieza",
           "Medida": "3/16\""
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -123,7 +139,7 @@
           "Presentación": "Pieza",
           "Medida": "1/4\""
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -135,12 +151,20 @@
           "Presentación": "Pieza",
           "Medida": "5/16\""
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5703f26f-8308-57cb-a278-c5bcd190fd7a-tiendanube-6a42448bc08dc9b41cafc79055dd7981a4ce804e33f8f72713a222614a630071",
+        "variantId": null,
+        "altText": "Bandola mosquetón de acero",
+        "sortOrder": 0,
+        "url": "/catalog/images/6a42448bc08dc9b41cafc79055dd7981a4ce804e33f8f72713a222614a630071.webp"
+      }
+    ]
   },
   {
     "id": "97d471b2-9d43-5fe6-b990-bd0c79e861b5",
@@ -162,12 +186,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 225.0,
+        "price": 225,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "97d471b2-9d43-5fe6-b990-bd0c79e861b5-tiendanube-3807f668d14120ed7f62fff7e3b26547cf257c63423144553af7e23a74aaa1f8",
+        "variantId": null,
+        "altText": "Barra de uña 3/4\" 75cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/3807f668d14120ed7f62fff7e3b26547cf257c63423144553af7e23a74aaa1f8.webp"
+      }
+    ]
   },
   {
     "id": "64458d32-e4c0-5d34-a8e0-206f472dad8d",
@@ -189,12 +221,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 199.0,
+        "price": 199,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "64458d32-e4c0-5d34-a8e0-206f472dad8d-tiendanube-ea84f2b5692a74a7146176d8918fedac9f6f00582edb10c2c3909188869e7d34",
+        "variantId": null,
+        "altText": "Barra Redonda 7/8\" 60cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/ea84f2b5692a74a7146176d8918fedac9f6f00582edb10c2c3909188869e7d34.webp"
+      }
+    ]
   },
   {
     "id": "f3efd72e-b1d4-5841-a88e-38709642789d",
@@ -227,12 +267,20 @@
         "attributes": {
           "Presentación": "Bolsa con 12pz"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f3efd72e-b1d4-5841-a88e-38709642789d-tiendanube-515a06a1a8ee775844f9977ac16d81adad497744ed9cbe454e294f1cfc631fc1",
+        "variantId": null,
+        "altText": "Barras de silicon de 5/16\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/515a06a1a8ee775844f9977ac16d81adad497744ed9cbe454e294f1cfc631fc1.webp"
+      }
+    ]
   },
   {
     "id": "b5b119bb-c112-5f3c-9498-ed52e8f74ad6",
@@ -254,12 +302,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b5b119bb-c112-5f3c-9498-ed52e8f74ad6-tiendanube-9c5484f39858f7d0129954b63d3636e7ecbfda67349de40d8f5b008c6b76f9c4",
+        "variantId": null,
+        "altText": "Bascula digital para cocina, plato de poliprop, 5 kg",
+        "sortOrder": 0,
+        "url": "/catalog/images/9c5484f39858f7d0129954b63d3636e7ecbfda67349de40d8f5b008c6b76f9c4.webp"
+      }
+    ]
   },
   {
     "id": "b449d6c7-0a4b-55f3-b951-e0f178c359ec",
@@ -279,12 +335,20 @@
         "sku": "29973",
         "barcode": null,
         "attributes": {},
-        "price": 139.0,
+        "price": 139,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b449d6c7-0a4b-55f3-b951-e0f178c359ec-tiendanube-4b8a902b32105979510b079e84640f9cfd15da52330e85eba40396dec0115776",
+        "variantId": null,
+        "altText": "Bascula mecanica para cocina, 5 kg, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/4b8a902b32105979510b079e84640f9cfd15da52330e85eba40396dec0115776.webp"
+      }
+    ]
   },
   {
     "id": "7ce708ad-45ee-504e-ae22-f5ee5373d7fa",
@@ -304,12 +368,20 @@
         "sku": "49971",
         "barcode": null,
         "attributes": {},
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7ce708ad-45ee-504e-ae22-f5ee5373d7fa-tiendanube-824eb1e78d4391e93b7c1cea17f9eb218f811ea7f1a8da807ce25e60b70ed160",
+        "variantId": null,
+        "altText": "Base para cinchos con pegamento, 3 x 3 cm, Bolsa de 10pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/824eb1e78d4391e93b7c1cea17f9eb218f811ea7f1a8da807ce25e60b70ed160.webp"
+      }
+    ]
   },
   {
     "id": "49cac71a-268e-5cfb-9f46-5e5764d6d74c",
@@ -331,12 +403,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 225.0,
+        "price": 225,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "49cac71a-268e-5cfb-9f46-5e5764d6d74c-tiendanube-740aad8a0442a0b3caedf91defefcf7748c0db2b56f0a9f8ccfd728be2a6dbf2",
+        "variantId": null,
+        "altText": "Base para Medidor Max 125A",
+        "sortOrder": 0,
+        "url": "/catalog/images/740aad8a0442a0b3caedf91defefcf7748c0db2b56f0a9f8ccfd728be2a6dbf2.webp"
+      }
+    ]
   },
   {
     "id": "cd96d1ac-7864-56e4-9919-6c82959ae377",
@@ -356,12 +436,20 @@
         "sku": "CR2025",
         "barcode": null,
         "attributes": {},
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cd96d1ac-7864-56e4-9919-6c82959ae377-tiendanube-e14cfe90d4c5829d2b09e90ddf0debf32bd3b9c707ce6191bd19ef46477fc2ab",
+        "variantId": null,
+        "altText": "Bateria tipo botton CR2025",
+        "sortOrder": 0,
+        "url": "/catalog/images/e14cfe90d4c5829d2b09e90ddf0debf32bd3b9c707ce6191bd19ef46477fc2ab.webp"
+      }
+    ]
   },
   {
     "id": "b48c0951-5d9e-5525-9148-47b19989d76b",
@@ -381,12 +469,20 @@
         "sku": "CR2032",
         "barcode": null,
         "attributes": {},
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b48c0951-5d9e-5525-9148-47b19989d76b-tiendanube-1e91e3e57a8dcb4b205700299cda9bc42a13afb8a097823b52092e8643a22ac6",
+        "variantId": null,
+        "altText": "Bateria tipo botton CR2032",
+        "sortOrder": 0,
+        "url": "/catalog/images/1e91e3e57a8dcb4b205700299cda9bc42a13afb8a097823b52092e8643a22ac6.webp"
+      }
+    ]
   },
   {
     "id": "6185f80f-c8a9-5357-8265-456680fe5af2",
@@ -406,12 +502,20 @@
         "sku": "10463",
         "barcode": null,
         "attributes": {},
-        "price": 445.0,
+        "price": 445,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6185f80f-c8a9-5357-8265-456680fe5af2-tiendanube-3c468057b27fc9e1a76846a445c44e5094bd9d9c1bc83224467c4bdb566ce6fd",
+        "variantId": null,
+        "altText": "Bieldo agricola 5 dientes Mango largo",
+        "sortOrder": 0,
+        "url": "/catalog/images/3c468057b27fc9e1a76846a445c44e5094bd9d9c1bc83224467c4bdb566ce6fd.webp"
+      }
+    ]
   },
   {
     "id": "0921d22e-6ef7-595f-bf62-796ad2003cc7",
@@ -433,12 +537,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0921d22e-6ef7-595f-bf62-796ad2003cc7-tiendanube-82a44c662ab07e848c3ece88fea32cc4c12f89e6483ff75282b8d896e8c5446d",
+        "variantId": null,
+        "altText": "Bieldo para jardín de 6\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/82a44c662ab07e848c3ece88fea32cc4c12f89e6483ff75282b8d896e8c5446d.webp"
+      }
+    ]
   },
   {
     "id": "3881f420-6871-570b-bcef-e6b3a1e473d8",
@@ -458,12 +570,20 @@
         "sku": "11018",
         "barcode": null,
         "attributes": {},
-        "price": 450.0,
+        "price": 450,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3881f420-6871-570b-bcef-e6b3a1e473d8-tiendanube-dad020861eadd175bb221248f679ac201262f714ed03cf32f4ccff5f7a43b97c",
+        "variantId": null,
+        "altText": "Bieldo para jardín, 4 dientes, mgo 29\", puño \"Y\", TRUPER",
+        "sortOrder": 0,
+        "url": "/catalog/images/dad020861eadd175bb221248f679ac201262f714ed03cf32f4ccff5f7a43b97c.webp"
+      }
+    ]
   },
   {
     "id": "e99882f7-27d6-52c3-b20e-3b0668a3c54f",
@@ -483,12 +603,20 @@
         "sku": "10436",
         "barcode": null,
         "attributes": {},
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e99882f7-27d6-52c3-b20e-3b0668a3c54f-tiendanube-e81cf8dd16f4f2d2d74c8d999f1bfe8179b35785c1936dc3bf46b41a3518e72b",
+        "variantId": null,
+        "altText": "Birlo para lamina 3/16\" x 6\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/e81cf8dd16f4f2d2d74c8d999f1bfe8179b35785c1936dc3bf46b41a3518e72b.webp"
+      }
+    ]
   },
   {
     "id": "03cd75a5-2437-51a2-b2bd-05d60e9f5bae",
@@ -508,12 +636,20 @@
         "sku": "10384",
         "barcode": null,
         "attributes": {},
-        "price": 6.0,
+        "price": 6,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "03cd75a5-2437-51a2-b2bd-05d60e9f5bae-tiendanube-919d8c8b7bdfcb91ee8bb8a0de992de8eee8d717839244006237ff969320d83d",
+        "variantId": null,
+        "altText": "Bisagra 1\"x1-1/16\" acero pulido c/tornillos",
+        "sortOrder": 0,
+        "url": "/catalog/images/919d8c8b7bdfcb91ee8bb8a0de992de8eee8d717839244006237ff969320d83d.webp"
+      }
+    ]
   },
   {
     "id": "af2c61c1-09b3-5a76-a157-9a6cc34df32e",
@@ -533,12 +669,20 @@
         "sku": "10385",
         "barcode": null,
         "attributes": {},
-        "price": 9.0,
+        "price": 9,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "af2c61c1-09b3-5a76-a157-9a6cc34df32e-tiendanube-7e4f94f1639246892567dc70d9513a124b522b266c68932562683fcd3be3a343",
+        "variantId": null,
+        "altText": "Bisagra 1-1/2\"x1-7/16\" acero pulido c/tornillos",
+        "sortOrder": 0,
+        "url": "/catalog/images/7e4f94f1639246892567dc70d9513a124b522b266c68932562683fcd3be3a343.webp"
+      }
+    ]
   },
   {
     "id": "324bc51a-4614-5edc-a596-da012be9e058",
@@ -558,12 +702,20 @@
         "sku": "10386",
         "barcode": null,
         "attributes": {},
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "324bc51a-4614-5edc-a596-da012be9e058-tiendanube-7e4f94f1639246892567dc70d9513a124b522b266c68932562683fcd3be3a343",
+        "variantId": null,
+        "altText": "Bisagra 2\"x1-5/8\" acero pulido c/tornillos",
+        "sortOrder": 0,
+        "url": "/catalog/images/7e4f94f1639246892567dc70d9513a124b522b266c68932562683fcd3be3a343.webp"
+      }
+    ]
   },
   {
     "id": "38a17315-be19-5de2-b232-c4f54cf4b9ab",
@@ -583,12 +735,20 @@
         "sku": "10388",
         "barcode": null,
         "attributes": {},
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "38a17315-be19-5de2-b232-c4f54cf4b9ab-tiendanube-919d8c8b7bdfcb91ee8bb8a0de992de8eee8d717839244006237ff969320d83d",
+        "variantId": null,
+        "altText": "Bisagra 2-1/2\"x1-3/4\" laton antiguo c/tornillos",
+        "sortOrder": 0,
+        "url": "/catalog/images/919d8c8b7bdfcb91ee8bb8a0de992de8eee8d717839244006237ff969320d83d.webp"
+      }
+    ]
   },
   {
     "id": "50986c3a-eb4c-5280-aaaf-2f79f8b68aa7",
@@ -608,12 +768,20 @@
         "sku": "10387",
         "barcode": null,
         "attributes": {},
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "50986c3a-eb4c-5280-aaaf-2f79f8b68aa7-tiendanube-919d8c8b7bdfcb91ee8bb8a0de992de8eee8d717839244006237ff969320d83d",
+        "variantId": null,
+        "altText": "Bisagra 3\"x2/16\" acero pulido c/tornillos",
+        "sortOrder": 0,
+        "url": "/catalog/images/919d8c8b7bdfcb91ee8bb8a0de992de8eee8d717839244006237ff969320d83d.webp"
+      }
+    ]
   },
   {
     "id": "252ae91c-9ec2-55c9-a023-ace2ded88a6b",
@@ -633,12 +801,20 @@
         "sku": "10281",
         "barcode": null,
         "attributes": {},
-        "price": 7.0,
+        "price": 7,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "252ae91c-9ec2-55c9-a023-ace2ded88a6b-tiendanube-10edcae5efc94ec8fb8149d804ba5257872d2ce7fb7791935e9554d88ec9cebd",
+        "variantId": null,
+        "altText": "Bisagra Tubular 1/2\" Soldable",
+        "sortOrder": 0,
+        "url": "/catalog/images/10edcae5efc94ec8fb8149d804ba5257872d2ce7fb7791935e9554d88ec9cebd.webp"
+      }
+    ]
   },
   {
     "id": "04b94380-204a-5921-93b6-25bc7cc50e53",
@@ -660,12 +836,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 69.0,
+        "price": 69,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "04b94380-204a-5921-93b6-25bc7cc50e53-tiendanube-fe7e6da32b2af13493d8574da54b6e4cd322ab92ea31c2768e0e66d783a3dfda",
+        "variantId": null,
+        "altText": "Blíster con 100 taquetes de madera ranurado 5/16\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/fe7e6da32b2af13493d8574da54b6e4cd322ab92ea31c2768e0e66d783a3dfda.webp"
+      }
+    ]
   },
   {
     "id": "0403dc43-0753-5049-87b7-67ead930b22a",
@@ -687,12 +871,20 @@
         "attributes": {
           "Presentación": "Blister"
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0403dc43-0753-5049-87b7-67ead930b22a-tiendanube-bcd9696907fb19a18b72880427bba9965e0315fc72b27645eaeb841ba9728a1c",
+        "variantId": null,
+        "altText": "Blíster con 5 cuchillas de repuesto",
+        "sortOrder": 0,
+        "url": "/catalog/images/bcd9696907fb19a18b72880427bba9965e0315fc72b27645eaeb841ba9728a1c.webp"
+      }
+    ]
   },
   {
     "id": "e2ef2f1e-4815-5f8f-8cd1-494c2d60118f",
@@ -712,12 +904,20 @@
         "sku": "10150",
         "barcode": null,
         "attributes": {},
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e2ef2f1e-4815-5f8f-8cd1-494c2d60118f-tiendanube-d8418fef63f74a3cef2e20c3dcc6f272494328b1bbc0dc686f3af99e56791042",
+        "variantId": null,
+        "altText": "bola de hilaza #6",
+        "sortOrder": 0,
+        "url": "/catalog/images/d8418fef63f74a3cef2e20c3dcc6f272494328b1bbc0dc686f3af99e56791042.webp"
+      }
+    ]
   },
   {
     "id": "c582fb5d-2749-529e-aacb-8c4cd8404db3",
@@ -739,7 +939,7 @@
         "attributes": {
           "Medida": "10 a 12 AWG"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -750,12 +950,20 @@
         "attributes": {
           "Medida": "12 a 14 AWG"
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c582fb5d-2749-529e-aacb-8c4cd8404db3-tiendanube-62cdc3a46c51456305056964a1b6f683c7a30e94efe95cdecf7365d108ceb44b",
+        "variantId": null,
+        "altText": "Bolsa con 10 capuchones para cable electrico",
+        "sortOrder": 0,
+        "url": "/catalog/images/62cdc3a46c51456305056964a1b6f683c7a30e94efe95cdecf7365d108ceb44b.webp"
+      }
+    ]
   },
   {
     "id": "ac97d98d-741c-5f4b-8015-e3073ff8e394",
@@ -778,7 +986,7 @@
           "Medida": "45 cm",
           "Presentación": "Pieza"
         },
-        "price": 33.0,
+        "price": 33,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -790,7 +998,7 @@
           "Medida": "60 cm",
           "Presentación": "Pieza"
         },
-        "price": 36.0,
+        "price": 36,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -802,12 +1010,20 @@
           "Medida": "90 cm",
           "Presentación": "Pieza"
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ac97d98d-741c-5f4b-8015-e3073ff8e394-tiendanube-94b69091602cd3e701acdac6b2d0e29c071662f4a3573c8fb20e62e553f75cc0",
+        "variantId": null,
+        "altText": "Bolsa con 2 tensores elásticos",
+        "sortOrder": 0,
+        "url": "/catalog/images/94b69091602cd3e701acdac6b2d0e29c071662f4a3573c8fb20e62e553f75cc0.webp"
+      }
+    ]
   },
   {
     "id": "3a6ace6b-fca7-5660-b7f0-922f2189872a",
@@ -842,7 +1058,7 @@
           "Medida": "12mm",
           "Presentación": "Bolsa"
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -859,7 +1075,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3a6ace6b-fca7-5660-b7f0-922f2189872a-tiendanube-bf7ad84adab2b67a55b5fe5cf2f4184881de4251a718a8f51509bfd73e9242c8",
+        "variantId": null,
+        "altText": "Bolsa con 20 grapas blancas para cable redondo",
+        "sortOrder": 0,
+        "url": "/catalog/images/bf7ad84adab2b67a55b5fe5cf2f4184881de4251a718a8f51509bfd73e9242c8.webp"
+      }
+    ]
   },
   {
     "id": "0ce6f6d1-2be4-5d37-945b-8b5e44fa38af",
@@ -879,12 +1103,20 @@
         "sku": "40972",
         "barcode": null,
         "attributes": {},
-        "price": 79.0,
+        "price": 79,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0ce6f6d1-2be4-5d37-945b-8b5e44fa38af-tiendanube-2230175b3f4d74ea1a3ff8321275a42807c091d5a65022500ececfed2840f43a",
+        "variantId": null,
+        "altText": "Bolsa de 1m de Cadena 1/4 Galvanizada",
+        "sortOrder": 0,
+        "url": "/catalog/images/2230175b3f4d74ea1a3ff8321275a42807c091d5a65022500ececfed2840f43a.webp"
+      }
+    ]
   },
   {
     "id": "cec0190f-7279-5119-baf0-4acf74f9d6d6",
@@ -904,12 +1136,20 @@
         "sku": "40966",
         "barcode": null,
         "attributes": {},
-        "price": 36.0,
+        "price": 36,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cec0190f-7279-5119-baf0-4acf74f9d6d6-tiendanube-2230175b3f4d74ea1a3ff8321275a42807c091d5a65022500ececfed2840f43a",
+        "variantId": null,
+        "altText": "Bolsa de 1m de Cadena 1/8 Galvanizada",
+        "sortOrder": 0,
+        "url": "/catalog/images/2230175b3f4d74ea1a3ff8321275a42807c091d5a65022500ececfed2840f43a.webp"
+      }
+    ]
   },
   {
     "id": "0619ec76-b4e5-57b4-88e9-aaa511a2ade8",
@@ -932,7 +1172,7 @@
           "Medida": "1 Kilo",
           "Color": "Blanco"
         },
-        "price": 76.0,
+        "price": 76,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -944,7 +1184,7 @@
           "Medida": "1 Kilo",
           "Color": "Beige"
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -956,7 +1196,7 @@
           "Medida": "500 grs",
           "Color": "Blanco"
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -968,7 +1208,7 @@
           "Medida": "500 grs",
           "Color": "Beige"
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -980,7 +1220,7 @@
           "Medida": "300 grs",
           "Color": "Blanco"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -992,7 +1232,7 @@
           "Medida": "300 grs",
           "Color": "Beige"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1004,7 +1244,7 @@
           "Medida": "100 grs",
           "Color": "Blanco"
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1016,12 +1256,20 @@
           "Medida": "100 grs",
           "Color": "Beige"
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0619ec76-b4e5-57b4-88e9-aaa511a2ade8-tiendanube-e078fe026367241bf6a339fe56f41c910d187f40465c811591cb5225b3708e86",
+        "variantId": null,
+        "altText": "Bolsa de estopa, KLINTEK",
+        "sortOrder": 0,
+        "url": "/catalog/images/e078fe026367241bf6a339fe56f41c910d187f40465c811591cb5225b3708e86.webp"
+      }
+    ]
   },
   {
     "id": "8afc4132-ccea-5eb4-9f77-dab53555d684",
@@ -1043,12 +1291,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 67.0,
+        "price": 67,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8afc4132-ccea-5eb4-9f77-dab53555d684-tiendanube-0af961837687a26bbb65cdf7d72be18709984a808e23dcda2144a92aa7f4cf09",
+        "variantId": null,
+        "altText": "Bomba destapacaños, 6'",
+        "sortOrder": 0,
+        "url": "/catalog/images/0af961837687a26bbb65cdf7d72be18709984a808e23dcda2144a92aa7f4cf09.webp"
+      }
+    ]
   },
   {
     "id": "ade8e822-3c6d-50c7-8609-9db54bd92d88",
@@ -1068,12 +1324,20 @@
         "sku": "46237",
         "barcode": null,
         "attributes": {},
-        "price": 515.0,
+        "price": 515,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ade8e822-3c6d-50c7-8609-9db54bd92d88-tiendanube-07e0aaf9985427a35e116641ef536772e9e8c44dba5eab1550ab11fd123ebd45",
+        "variantId": null,
+        "altText": "Bomba elctrica periferica para agua 1/2 HP, Foset",
+        "sortOrder": 0,
+        "url": "/catalog/images/07e0aaf9985427a35e116641ef536772e9e8c44dba5eab1550ab11fd123ebd45.webp"
+      }
+    ]
   },
   {
     "id": "0201bf9f-bd6f-5eef-bd9a-c324a3819972",
@@ -1095,12 +1359,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 485.0,
+        "price": 485,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0201bf9f-bd6f-5eef-bd9a-c324a3819972-tiendanube-7f9b5347cde05a6911053931a252691018abb0258f295002fa9fba5e94c49e27",
+        "variantId": null,
+        "altText": "Bomba elctrica periferica para agua 1/2 HP, Foset",
+        "sortOrder": 0,
+        "url": "/catalog/images/7f9b5347cde05a6911053931a252691018abb0258f295002fa9fba5e94c49e27.webp"
+      }
+    ]
   },
   {
     "id": "8cab278b-cea9-5b73-8985-6145efc117cd",
@@ -1122,12 +1394,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 655.0,
+        "price": 655,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8cab278b-cea9-5b73-8985-6145efc117cd-tiendanube-49e2a5b2dbec7fc3a4fd51e5f108aaa363c0f00bf03d57232eb9d02ccdd1dec5",
+        "variantId": null,
+        "altText": "Bomba electrica periferica para agua 1/2 HP",
+        "sortOrder": 0,
+        "url": "/catalog/images/49e2a5b2dbec7fc3a4fd51e5f108aaa363c0f00bf03d57232eb9d02ccdd1dec5.webp"
+      }
+    ]
   },
   {
     "id": "1b4bbd98-4211-5b01-a57e-c25cb289aa6b",
@@ -1149,12 +1429,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 172.0,
+        "price": 172,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1b4bbd98-4211-5b01-a57e-c25cb289aa6b-tiendanube-c612fde249c072169b712d82e826eedb3d618177729382d2d226f9fbcec56fb7",
+        "variantId": null,
+        "altText": "Bomba manual para inflar, 80 PSI, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/c612fde249c072169b712d82e826eedb3d618177729382d2d226f9fbcec56fb7.webp"
+      }
+    ]
   },
   {
     "id": "c6f981ca-bdfe-5046-8dc7-5944059983ba",
@@ -1174,12 +1462,20 @@
         "sku": "21518",
         "barcode": null,
         "attributes": {},
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c6f981ca-bdfe-5046-8dc7-5944059983ba-tiendanube-6e36c8717169fe3fffbfeb113f86e32d360d3cd911dcf00b4097dfbc55537ee6",
+        "variantId": null,
+        "altText": "Boquilla para corte #3, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/6e36c8717169fe3fffbfeb113f86e32d360d3cd911dcf00b4097dfbc55537ee6.webp"
+      }
+    ]
   },
   {
     "id": "5ffe7a3c-7fff-5c28-96f7-011acee2a893",
@@ -1201,12 +1497,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5ffe7a3c-7fff-5c28-96f7-011acee2a893-tiendanube-89aa9a52d894d27240b5b0adb661a75493de613226abea42c44465b69bf4fab5",
+        "variantId": null,
+        "altText": "Botón de plástico para WC",
+        "sortOrder": 0,
+        "url": "/catalog/images/89aa9a52d894d27240b5b0adb661a75493de613226abea42c44465b69bf4fab5.webp"
+      }
+    ]
   },
   {
     "id": "7c678f7f-54d8-5a79-b5ff-9fcac5ecde05",
@@ -1226,12 +1530,20 @@
         "sku": "48534",
         "barcode": null,
         "attributes": {},
-        "price": 44.0,
+        "price": 44,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7c678f7f-54d8-5a79-b5ff-9fcac5ecde05-tiendanube-004301be32eca207d59966bec34e02634c95eb0d086bda2b749fd358741b29f2",
+        "variantId": null,
+        "altText": "Brazo para valvula de flotador",
+        "sortOrder": 0,
+        "url": "/catalog/images/004301be32eca207d59966bec34e02634c95eb0d086bda2b749fd358741b29f2.webp"
+      }
+    ]
   },
   {
     "id": "664c4eb2-0b17-50af-98ee-7394a71c773d",
@@ -1253,11 +1565,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 215.0,
+        "price": 215,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "664c4eb2-0b17-50af-98ee-7394a71c773d-tiendanube-9b893199d2a221b706144664cc14b0624acf2f4b07312b36f75c7dd466952f0f",
+        "variantId": null,
+        "altText": "Brazo y chapeton de repuesto para regadera, Aqua, blister",
+        "sortOrder": 0,
+        "url": "/catalog/images/9b893199d2a221b706144664cc14b0624acf2f4b07312b36f75c7dd466952f0f.webp"
+      }
+    ]
   }
 ]

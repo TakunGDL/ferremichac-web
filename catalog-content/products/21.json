@@ -15,7 +15,7 @@
         "sku": "10152",
         "barcode": null,
         "attributes": {},
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -40,12 +40,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 385.0,
+        "price": 385,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8c2817f9-b4cf-5ca2-8c19-1fba849f5b65-tiendanube-e2ad2a46f1c369916b33f4c56148da8a7d28eecb7c2afa6e28ee7b2cb9647ae1",
+        "variantId": null,
+        "altText": "Parrilla electrica doble resistencia",
+        "sortOrder": 0,
+        "url": "/catalog/images/e2ad2a46f1c369916b33f4c56148da8a7d28eecb7c2afa6e28ee7b2cb9647ae1.webp"
+      }
+    ]
   },
   {
     "id": "902e772c-1912-5bf3-b758-3f42d2af9617",
@@ -63,7 +71,7 @@
         "sku": "23031",
         "barcode": null,
         "attributes": {},
-        "price": 195.0,
+        "price": 195,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -90,12 +98,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cc7f761b-c191-52c9-8dcb-6037d8135ceb-tiendanube-6d831423f917edc45642db1383239ee584bb7c4a211fbac5feb4d6dd0cace200",
+        "variantId": null,
+        "altText": "Pasador de cromo, 2'",
+        "sortOrder": 0,
+        "url": "/catalog/images/6d831423f917edc45642db1383239ee584bb7c4a211fbac5feb4d6dd0cace200.webp"
+      }
+    ]
   },
   {
     "id": "833fbfd5-d0ec-51ca-9f15-6ed33399ba54",
@@ -115,12 +131,20 @@
         "sku": "43714",
         "barcode": null,
         "attributes": {},
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "833fbfd5-d0ec-51ca-9f15-6ed33399ba54-tiendanube-39d4814435118b7531912e620e6271ce923403a4abc1b4df055add96c37a72ca",
+        "variantId": null,
+        "altText": "Pasador de cromo, 3'",
+        "sortOrder": 0,
+        "url": "/catalog/images/39d4814435118b7531912e620e6271ce923403a4abc1b4df055add96c37a72ca.webp"
+      }
+    ]
   },
   {
     "id": "f9440780-ae79-5379-b920-911bd7d73725",
@@ -138,7 +162,7 @@
         "sku": "10272",
         "barcode": null,
         "attributes": {},
-        "price": 26.0,
+        "price": 26,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -163,12 +187,20 @@
         "sku": "10270",
         "barcode": null,
         "attributes": {},
-        "price": 40.0,
+        "price": 40,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4bcc4359-5ecc-5a90-869e-adc0d55f7dc3-tiendanube-39d821d36072071dd340ca8bf4d645eb03b4cba5374bc5ecf92faa69a5a9a23a",
+        "variantId": null,
+        "altText": "Pasador Portacandado Grande",
+        "sortOrder": 0,
+        "url": "/catalog/images/39d821d36072071dd340ca8bf4d645eb03b4cba5374bc5ecf92faa69a5a9a23a.webp"
+      }
+    ]
   },
   {
     "id": "6a508575-fa2c-5ebe-9f93-8cd52252d2f0",
@@ -188,12 +220,20 @@
         "sku": "10271",
         "barcode": null,
         "attributes": {},
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6a508575-fa2c-5ebe-9f93-8cd52252d2f0-tiendanube-39d821d36072071dd340ca8bf4d645eb03b4cba5374bc5ecf92faa69a5a9a23a",
+        "variantId": null,
+        "altText": "Pasador Portacandado Mediano",
+        "sortOrder": 0,
+        "url": "/catalog/images/39d821d36072071dd340ca8bf4d645eb03b4cba5374bc5ecf92faa69a5a9a23a.webp"
+      }
+    ]
   },
   {
     "id": "40885c5e-d008-5239-9983-f2edb7f02012",
@@ -211,7 +251,7 @@
         "sku": "SOL-025",
         "barcode": null,
         "attributes": {},
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -236,12 +276,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3aee4967-411f-5ac5-9fe5-e53cd6f31b41-tiendanube-24b5287c4fe746d69d69dabc4842748bc2254e06b9e0c5e26729bfa09e6091c0",
+        "variantId": null,
+        "altText": "Pasta para soldar, 60 gramos",
+        "sortOrder": 0,
+        "url": "/catalog/images/24b5287c4fe746d69d69dabc4842748bc2254e06b9e0c5e26729bfa09e6091c0.webp"
+      }
+    ]
   },
   {
     "id": "2cc83806-c440-567a-884c-e846f1bf2c4b",
@@ -263,12 +311,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 36.0,
+        "price": 36,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2cc83806-c440-567a-884c-e846f1bf2c4b-tiendanube-117b04eb10f3133d255560665bdd095593a97d04a1107e72eca2d6f2b89848f5",
+        "variantId": null,
+        "altText": "Pasta sellador de roscas, 200 g",
+        "sortOrder": 0,
+        "url": "/catalog/images/117b04eb10f3133d255560665bdd095593a97d04a1107e72eca2d6f2b89848f5.webp"
+      }
+    ]
   },
   {
     "id": "0f9ac069-7be5-5632-bd32-c8c66cf9c64c",
@@ -286,7 +342,7 @@
         "sku": "10255",
         "barcode": null,
         "attributes": {},
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -313,12 +369,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "40e1a329-1c69-5f8f-9196-b42b096dadbe-tiendanube-f8c0c3be3df8866f3325879d00cabd97ee84f2b1ea03ae7d339ad8cf4c0a9bbd",
+        "variantId": null,
+        "altText": "Pastilla desodorante para sanitario",
+        "sortOrder": 0,
+        "url": "/catalog/images/f8c0c3be3df8866f3325879d00cabd97ee84f2b1ea03ae7d339ad8cf4c0a9bbd.webp"
+      }
+    ]
   },
   {
     "id": "06a8e2ac-5a8d-5abb-90b7-da123709d88d",
@@ -336,7 +400,7 @@
         "sku": "57019",
         "barcode": null,
         "attributes": {},
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -363,12 +427,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "39668ee8-1a39-54fe-88f9-ac224cb26c43-tiendanube-cf17998d7922b37b411c65f9b9ba9d79f541ddd91e320c291a8994483c929fd7",
+        "variantId": null,
+        "altText": "Pastillas desodorante para tanque, azul, 2 piezas",
+        "sortOrder": 0,
+        "url": "/catalog/images/cf17998d7922b37b411c65f9b9ba9d79f541ddd91e320c291a8994483c929fd7.webp"
+      }
+    ]
   },
   {
     "id": "50a076bf-9821-51ff-b84d-732330aeb135",
@@ -388,12 +460,20 @@
         "sku": "10249",
         "barcode": null,
         "attributes": {},
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "50a076bf-9821-51ff-b84d-732330aeb135-tiendanube-d4fb604c0aac69acd839b0f69f2de00d0b8ebde9276b7853221007b1bb8f0c6b",
+        "variantId": null,
+        "altText": "Pegamento amarillo Supermil5 125ml",
+        "sortOrder": 0,
+        "url": "/catalog/images/d4fb604c0aac69acd839b0f69f2de00d0b8ebde9276b7853221007b1bb8f0c6b.webp"
+      }
+    ]
   },
   {
     "id": "ca10d258-fb92-5257-9327-64b23da60da3",
@@ -413,12 +493,20 @@
         "sku": "10374",
         "barcode": null,
         "attributes": {},
-        "price": 93.0,
+        "price": 93,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ca10d258-fb92-5257-9327-64b23da60da3-tiendanube-cef85c8d730f1d95864099033ca7199d905d4781bd063d9f1ce48774c9c2dc7a",
+        "variantId": null,
+        "altText": "Pegamento amarillo Supermil5 250ml",
+        "sortOrder": 0,
+        "url": "/catalog/images/cef85c8d730f1d95864099033ca7199d905d4781bd063d9f1ce48774c9c2dc7a.webp"
+      }
+    ]
   },
   {
     "id": "0534bd9c-c144-5a7d-a849-73c1c0e69238",
@@ -438,12 +526,20 @@
         "sku": "10119",
         "barcode": null,
         "attributes": {},
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0534bd9c-c144-5a7d-a849-73c1c0e69238-tiendanube-030698055a91ebf58f581d43be74d611e2048b89ff81cc6d05bd446d9be648a9",
+        "variantId": null,
+        "altText": "Pegamento amarillo Supermil5 50g DEVCON",
+        "sortOrder": 0,
+        "url": "/catalog/images/030698055a91ebf58f581d43be74d611e2048b89ff81cc6d05bd446d9be648a9.webp"
+      }
+    ]
   },
   {
     "id": "d0b52556-f0af-5492-9e48-f2d929fa183a",
@@ -463,12 +559,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d0b52556-f0af-5492-9e48-f2d929fa183a-tiendanube-e983dc052f4ca8e1fd7195be7e16fd2b449cb47d8b1c9d2e573162149cec703d",
+        "variantId": null,
+        "altText": "Perilla para mueble",
+        "sortOrder": 0,
+        "url": "/catalog/images/e983dc052f4ca8e1fd7195be7e16fd2b449cb47d8b1c9d2e573162149cec703d.webp"
+      }
+    ]
   },
   {
     "id": "9035f9c7-f348-5401-8130-5532d1ed0b96",
@@ -488,12 +592,20 @@
         "sku": "49055",
         "barcode": null,
         "attributes": {},
-        "price": 180.0,
+        "price": 180,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9035f9c7-f348-5401-8130-5532d1ed0b96-tiendanube-2b441ee9c46c07104971da86071ea85f6f88302b5024ecc7249961fddadccf24",
+        "variantId": null,
+        "altText": "Pichancha 3/4\" Rejilla de inoxidable",
+        "sortOrder": 0,
+        "url": "/catalog/images/2b441ee9c46c07104971da86071ea85f6f88302b5024ecc7249961fddadccf24.webp"
+      }
+    ]
   },
   {
     "id": "b19f9c4c-8ca5-5859-b9d3-ef9b10036b27",
@@ -513,12 +625,20 @@
         "sku": "49045",
         "barcode": null,
         "attributes": {},
-        "price": 140.0,
+        "price": 140,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b19f9c4c-8ca5-5859-b9d3-ef9b10036b27-tiendanube-da4f9fdaa4433c7420c25c9905918461dbfb00e90605b7052b7ad471fbebe2e5",
+        "variantId": null,
+        "altText": "Pichancha con rejilla 3/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/da4f9fdaa4433c7420c25c9905918461dbfb00e90605b7052b7ad471fbebe2e5.webp"
+      }
+    ]
   },
   {
     "id": "1f09ec9e-85bb-59c3-bb13-c53fd62bea26",
@@ -538,12 +658,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1f09ec9e-85bb-59c3-bb13-c53fd62bea26-tiendanube-9bf93354f4b838b31a7da0ee6a81ca60a524ad6d3bcacbf973b71bf08971c013",
+        "variantId": null,
+        "altText": "piedra para guadana - carburo de silicio",
+        "sortOrder": 0,
+        "url": "/catalog/images/9bf93354f4b838b31a7da0ee6a81ca60a524ad6d3bcacbf973b71bf08971c013.webp"
+      }
+    ]
   },
   {
     "id": "3a436a3a-0e87-58c8-ae6f-20139eb8328e",
@@ -563,12 +691,20 @@
         "sku": "11669",
         "barcode": null,
         "attributes": {},
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3a436a3a-0e87-58c8-ae6f-20139eb8328e-tiendanube-56bf96e9add1b9480d5ccd4be7b354577bc3643df2d46e49a5818929f00873c0",
+        "variantId": null,
+        "altText": "piedra para guadana 120 carburo de silicio",
+        "sortOrder": 0,
+        "url": "/catalog/images/56bf96e9add1b9480d5ccd4be7b354577bc3643df2d46e49a5818929f00873c0.webp"
+      }
+    ]
   },
   {
     "id": "77cf690d-df24-5023-af92-7269712eb9c3",
@@ -590,12 +726,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "77cf690d-df24-5023-af92-7269712eb9c3-tiendanube-2dc353de7cede328492b7a60ca1179430c001aeb5529828d5be021d46a182754",
+        "variantId": null,
+        "altText": "Pigtail con tuerca izquierda, punta pool, 50 cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/2dc353de7cede328492b7a60ca1179430c001aeb5529828d5be021d46a182754.webp"
+      }
+    ]
   },
   {
     "id": "6b9b1176-57eb-55fc-9b92-e81e8d44fa57",
@@ -618,7 +762,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -630,7 +774,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 67.0,
+        "price": 67,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -642,12 +786,20 @@
           "Presentación": "Pieza",
           "Medida": "2-1/2\""
         },
-        "price": 87.0,
+        "price": 87,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6b9b1176-57eb-55fc-9b92-e81e8d44fa57-tiendanube-62774d10a0a927baa40b9418d2a91c0321f20082ac1ea7f53beae17201b7cace",
+        "variantId": null,
+        "altText": "Pija # 10 multiuso",
+        "sortOrder": 0,
+        "url": "/catalog/images/62774d10a0a927baa40b9418d2a91c0321f20082ac1ea7f53beae17201b7cace.webp"
+      }
+    ]
   },
   {
     "id": "b5348f5e-c94e-55c8-bb88-f3c5dd5be46a",
@@ -669,12 +821,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 87.0,
+        "price": 87,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b5348f5e-c94e-55c8-bb88-f3c5dd5be46a-tiendanube-62774d10a0a927baa40b9418d2a91c0321f20082ac1ea7f53beae17201b7cace",
+        "variantId": null,
+        "altText": "Pija # 12 multiuso",
+        "sortOrder": 0,
+        "url": "/catalog/images/62774d10a0a927baa40b9418d2a91c0321f20082ac1ea7f53beae17201b7cace.webp"
+      }
+    ]
   },
   {
     "id": "350731c3-7e5e-5e51-9b77-55bb9169c269",
@@ -723,7 +883,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -735,12 +895,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1c3746dc-0a95-566c-bef3-89006b1d1805-tiendanube-5f118f68bf5392f2be830d7bd9e6e0dfaa1b05a29ba7f3ff3bc83829c7656544",
+        "variantId": null,
+        "altText": "Pija # 6 multiuso",
+        "sortOrder": 0,
+        "url": "/catalog/images/5f118f68bf5392f2be830d7bd9e6e0dfaa1b05a29ba7f3ff3bc83829c7656544.webp"
+      }
+    ]
   },
   {
     "id": "96b034f1-c004-5bbe-9f87-363d37c424e6",
@@ -763,7 +931,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 63.0,
+        "price": 63,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -775,7 +943,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/4\""
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -787,7 +955,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 83.0,
+        "price": 83,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -799,7 +967,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -811,12 +979,20 @@
           "Presentación": "Pieza",
           "Medida": "2-1/2\""
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "96b034f1-c004-5bbe-9f87-363d37c424e6-tiendanube-387e4c2da380838eb4ec4546dff0f19eda27340ea0b94c4ca72b145ddcd6c11a",
+        "variantId": null,
+        "altText": "Pija # 8 Combinada",
+        "sortOrder": 0,
+        "url": "/catalog/images/387e4c2da380838eb4ec4546dff0f19eda27340ea0b94c4ca72b145ddcd6c11a.webp"
+      }
+    ]
   },
   {
     "id": "75d2e9b0-c7a5-547b-a26f-28aacfe29729",
@@ -839,7 +1015,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -851,7 +1027,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 41.0,
+        "price": 41,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -863,12 +1039,20 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "75d2e9b0-c7a5-547b-a26f-28aacfe29729-tiendanube-30f9efc469680b470d8c1e80bdea6ab6c13fa9e8f3447adeca42b9ac0f32de93",
+        "variantId": null,
+        "altText": "Pija # 8 multiuso",
+        "sortOrder": 0,
+        "url": "/catalog/images/30f9efc469680b470d8c1e80bdea6ab6c13fa9e8f3447adeca42b9ac0f32de93.webp"
+      }
+    ]
   },
   {
     "id": "1f6906e5-3b74-5970-8964-c46ab30b5f30",
@@ -891,7 +1075,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 31.0,
+        "price": 31,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -903,7 +1087,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -915,12 +1099,20 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1f6906e5-3b74-5970-8964-c46ab30b5f30-tiendanube-4235887be938d06960e4222f327ee32aef4285a38ded56bc5368301fe05caa52",
+        "variantId": null,
+        "altText": "Pija # 8 multiuso cuerda cerrada/ fina",
+        "sortOrder": 0,
+        "url": "/catalog/images/4235887be938d06960e4222f327ee32aef4285a38ded56bc5368301fe05caa52.webp"
+      }
+    ]
   },
   {
     "id": "dc16fb4a-9e9b-5b78-9818-a11ffb11517c",
@@ -943,7 +1135,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 139.0,
+        "price": 139,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -955,7 +1147,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 92.0,
+        "price": 92,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -967,12 +1159,20 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "dc16fb4a-9e9b-5b78-9818-a11ffb11517c-tiendanube-40c0206312a0f5f74f7c1fdafab4287a6576a444dbbcbb6da4ee85f6a381261f",
+        "variantId": null,
+        "altText": "Pija Acero #14 punta de broca con arandela",
+        "sortOrder": 0,
+        "url": "/catalog/images/40c0206312a0f5f74f7c1fdafab4287a6576a444dbbcbb6da4ee85f6a381261f.webp"
+      }
+    ]
   },
   {
     "id": "011fdf01-5c4b-593b-a8b0-5b492a1304e4",
@@ -995,7 +1195,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 113.0,
+        "price": 113,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1007,7 +1207,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 79.0,
+        "price": 79,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1019,12 +1219,20 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 93.0,
+        "price": 93,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "011fdf01-5c4b-593b-a8b0-5b492a1304e4-tiendanube-50d3918f906805ab81f7755136007fadd77dacbfefe1f1fb5f119782de613a8d",
+        "variantId": null,
+        "altText": "Pija broca #14 Hexagonal",
+        "sortOrder": 0,
+        "url": "/catalog/images/50d3918f906805ab81f7755136007fadd77dacbfefe1f1fb5f119782de613a8d.webp"
+      }
+    ]
   },
   {
     "id": "f86db578-42d7-5f21-a2a3-dd3659a0fdde",
@@ -1047,7 +1255,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1059,7 +1267,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1071,7 +1279,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1083,12 +1291,20 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 63.0,
+        "price": 63,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f86db578-42d7-5f21-a2a3-dd3659a0fdde-tiendanube-8a458201ccd6afe0acb952eff3086e0f4248683049a08b24fe579f7bb51d29d5",
+        "variantId": null,
+        "altText": "Pija broca Cruz #8",
+        "sortOrder": 0,
+        "url": "/catalog/images/8a458201ccd6afe0acb952eff3086e0f4248683049a08b24fe579f7bb51d29d5.webp"
+      }
+    ]
   },
   {
     "id": "65a25c24-9d99-530f-8598-3cf6e226c705",
@@ -1111,7 +1327,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1123,7 +1339,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 87.0,
+        "price": 87,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1135,7 +1351,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/4\""
         },
-        "price": 97.0,
+        "price": 97,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1147,7 +1363,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 107.0,
+        "price": 107,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1159,7 +1375,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 139.0,
+        "price": 139,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1171,7 +1387,7 @@
           "Presentación": "Pieza",
           "Medida": "2-1/2\""
         },
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1183,12 +1399,20 @@
           "Presentación": "Pieza",
           "Medida": "3\""
         },
-        "price": 195.0,
+        "price": 195,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "65a25c24-9d99-530f-8598-3cf6e226c705-tiendanube-b8f1ca82acc166e936430612da1eb7d00f4ce90fbf39b67ac3e8fc912d985185",
+        "variantId": null,
+        "altText": "Pija para lamina #10",
+        "sortOrder": 0,
+        "url": "/catalog/images/b8f1ca82acc166e936430612da1eb7d00f4ce90fbf39b67ac3e8fc912d985185.webp"
+      }
+    ]
   },
   {
     "id": "bde1965c-b240-521c-8a40-02283e51bfdb",
@@ -1263,7 +1487,7 @@
           "Presentación": "Pieza",
           "Medida": "1/4\""
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1275,7 +1499,7 @@
           "Presentación": "Pieza",
           "Medida": "3/8\""
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1287,7 +1511,7 @@
           "Presentación": "Pieza",
           "Medida": "5/8\""
         },
-        "price": 41.0,
+        "price": 41,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1299,7 +1523,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1311,12 +1535,20 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 47.0,
+        "price": 47,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a972ebba-eff9-551e-8b9d-17edefd71303-tiendanube-ffeca54a7f71994c7e98d9939d9c685b898c880ecf72d9f307be5df72697227c",
+        "variantId": null,
+        "altText": "Pija para lamina #4",
+        "sortOrder": 0,
+        "url": "/catalog/images/ffeca54a7f71994c7e98d9939d9c685b898c880ecf72d9f307be5df72697227c.webp"
+      }
+    ]
   },
   {
     "id": "84c92479-8143-5a75-9bb1-e95ba149bc12",
@@ -1365,7 +1597,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 53.0,
+        "price": 53,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1377,7 +1609,7 @@
           "Presentación": "Pieza",
           "Medida": "5/8\""
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1389,7 +1621,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 82.0,
+        "price": 82,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1401,7 +1633,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/4\""
         },
-        "price": 97.0,
+        "price": 97,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1413,7 +1645,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 115.0,
+        "price": 115,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1425,7 +1657,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 139.0,
+        "price": 139,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1437,11 +1669,19 @@
           "Presentación": "Pieza",
           "Medida": "2-1/2\""
         },
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "78fa0fe3-7796-5738-b806-d99db0153251-tiendanube-5890f4b56453ec18cf0d59169571f5d2f51cb12a3aaac82084450565edc0642c",
+        "variantId": null,
+        "altText": "Pija para lamina #8",
+        "sortOrder": 0,
+        "url": "/catalog/images/5890f4b56453ec18cf0d59169571f5d2f51cb12a3aaac82084450565edc0642c.webp"
+      }
+    ]
   }
 ]

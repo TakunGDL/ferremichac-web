@@ -19,12 +19,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 79.0,
+        "price": 79,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "75d9b149-a1e3-5f7c-99d8-9c57a45d0600-tiendanube-e547683cb04b5c575523efc26316a1185f0b939444b4335222ccb299a4b727ef",
+        "variantId": null,
+        "altText": "Maneral profesional para rodillo con jaula, 9' x 37 mm",
+        "sortOrder": 0,
+        "url": "/catalog/images/e547683cb04b5c575523efc26316a1185f0b939444b4335222ccb299a4b727ef.webp"
+      }
+    ]
   },
   {
     "id": "35274562-3df2-5498-b787-17f34742c0cc",
@@ -44,12 +52,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "35274562-3df2-5498-b787-17f34742c0cc-tiendanube-35d5527e6608c1f1aa41ecf87ecc3f16b4a5fd379456c0b4d28fbcd17eed188f",
+        "variantId": null,
+        "altText": "Mango articulado de 5-3/4'x 13 mm para dados cuadro 1/4'",
+        "sortOrder": 0,
+        "url": "/catalog/images/35d5527e6608c1f1aa41ecf87ecc3f16b4a5fd379456c0b4d28fbcd17eed188f.webp"
+      }
+    ]
   },
   {
     "id": "07dc19ee-890d-5f98-aaa8-519577bbdf2e",
@@ -69,12 +85,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "07dc19ee-890d-5f98-aaa8-519577bbdf2e-tiendanube-a0e048589bb70e7e9591dcdd8ae4aeaae69acca6c2a972b1c0b996acea69f2cb",
+        "variantId": null,
+        "altText": "Mango de madera para escobas de limpieza Klintek, 48\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/a0e048589bb70e7e9591dcdd8ae4aeaae69acca6c2a972b1c0b996acea69f2cb.webp"
+      }
+    ]
   },
   {
     "id": "fc361165-8d45-5c68-9fc9-49b4dd67583d",
@@ -94,12 +118,20 @@
         "sku": "15901",
         "barcode": null,
         "attributes": {},
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fc361165-8d45-5c68-9fc9-49b4dd67583d-tiendanube-62c749f3dccf9f6aedc8a06ed756aa50d77c00c630e4a499744c3ea0faaf1535",
+        "variantId": null,
+        "altText": "Mango/cabo de repuesto para pala",
+        "sortOrder": 0,
+        "url": "/catalog/images/62c749f3dccf9f6aedc8a06ed756aa50d77c00c630e4a499744c3ea0faaf1535.webp"
+      }
+    ]
   },
   {
     "id": "2fffb211-f261-553d-bd44-2d5339c41998",
@@ -119,12 +151,20 @@
         "sku": "15948",
         "barcode": null,
         "attributes": {},
-        "price": 215.0,
+        "price": 215,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2fffb211-f261-553d-bd44-2d5339c41998-tiendanube-3eff2b2f7a480b589e7a1d4446e9a24ff3541e9ff6c6888b685f1c337ea68b6c",
+        "variantId": null,
+        "altText": "Mango/Cabo De Repuesto Para Zacapico",
+        "sortOrder": 0,
+        "url": "/catalog/images/3eff2b2f7a480b589e7a1d4446e9a24ff3541e9ff6c6888b685f1c337ea68b6c.webp"
+      }
+    ]
   },
   {
     "id": "8018ab63-d449-5301-9cb4-6a763fcea90b",
@@ -144,12 +184,20 @@
         "sku": "22130",
         "barcode": null,
         "attributes": {},
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8018ab63-d449-5301-9cb4-6a763fcea90b-tiendanube-8336871a7c44ab514390a815b3c7dfd317ab586542f653d55d35a5e7207036d4",
+        "variantId": null,
+        "altText": "Manguera 1/2\" 10 m",
+        "sortOrder": 0,
+        "url": "/catalog/images/8336871a7c44ab514390a815b3c7dfd317ab586542f653d55d35a5e7207036d4.webp"
+      }
+    ]
   },
   {
     "id": "4f9281f0-f8f4-56cf-8482-897dc5a66478",
@@ -169,12 +217,20 @@
         "sku": "22132",
         "barcode": null,
         "attributes": {},
-        "price": 145.0,
+        "price": 145,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4f9281f0-f8f4-56cf-8482-897dc5a66478-tiendanube-21fda4f5dab739f28dc414e191ba22a71d4f44216f497c3315dbef8b3ba86341",
+        "variantId": null,
+        "altText": "Manguera 1/2\" 15m",
+        "sortOrder": 0,
+        "url": "/catalog/images/21fda4f5dab739f28dc414e191ba22a71d4f44216f497c3315dbef8b3ba86341.webp"
+      }
+    ]
   },
   {
     "id": "507b1efb-bcfc-57a7-9777-9d33e59c10f4",
@@ -194,12 +250,20 @@
         "sku": "47425",
         "barcode": null,
         "attributes": {},
-        "price": 215.0,
+        "price": 215,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "507b1efb-bcfc-57a7-9777-9d33e59c10f4-tiendanube-430e32bf1d65514b1a87bdb8c0dcd81e3330808a69e7f7679221d07dac13775b",
+        "variantId": null,
+        "altText": "Manguera 1/2\" X 3/4\" Boiler 120cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/430e32bf1d65514b1a87bdb8c0dcd81e3330808a69e7f7679221d07dac13775b.webp"
+      }
+    ]
   },
   {
     "id": "90bab5c6-0734-5ee4-8c3e-9b7a4c0e91d7",
@@ -221,7 +285,7 @@
         "attributes": {
           "Medida": "10 metros"
         },
-        "price": 159.0,
+        "price": 159,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -248,7 +312,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "90bab5c6-0734-5ee4-8c3e-9b7a4c0e91d7-tiendanube-f9daa2be19ae6eb8d4db4ac1fc4c8d67d5040e79df9147dddd32517eb6a3d08d",
+        "variantId": null,
+        "altText": "Manguera 1/2\"reforzada 3 capas",
+        "sortOrder": 0,
+        "url": "/catalog/images/f9daa2be19ae6eb8d4db4ac1fc4c8d67d5040e79df9147dddd32517eb6a3d08d.webp"
+      }
+    ]
   },
   {
     "id": "7cfc86d2-5a85-5508-b23d-511211d4fade",
@@ -268,12 +340,20 @@
         "sku": "47427",
         "barcode": null,
         "attributes": {},
-        "price": 200.0,
+        "price": 200,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7cfc86d2-5a85-5508-b23d-511211d4fade-tiendanube-fe490082c5cd1e0ce15b1372d266c9a4dbc8499bd07bc0c75ded37dab3b12ed5",
+        "variantId": null,
+        "altText": "Manguera 3/4\" Boiler 100cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/fe490082c5cd1e0ce15b1372d266c9a4dbc8499bd07bc0c75ded37dab3b12ed5.webp"
+      }
+    ]
   },
   {
     "id": "2edeb180-b1f8-5c49-aaac-709264bd3df1",
@@ -291,7 +371,7 @@
         "sku": "49133",
         "barcode": null,
         "attributes": {},
-        "price": 185.0,
+        "price": 185,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -316,12 +396,20 @@
         "sku": "102553",
         "barcode": null,
         "attributes": {},
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "dddf77d9-d730-5b85-851d-2ef75b15818f-tiendanube-f532fddf5d25ea0379f6cb81b8a5bfa20faa9fb4e6c06aa01dc7f12a5376e6c7",
+        "variantId": null,
+        "altText": "Manguera de 1/2 verde 3 capas",
+        "sortOrder": 0,
+        "url": "/catalog/images/f532fddf5d25ea0379f6cb81b8a5bfa20faa9fb4e6c06aa01dc7f12a5376e6c7.webp"
+      }
+    ]
   },
   {
     "id": "5ee37451-df77-5a9e-9ded-108d26606804",
@@ -343,12 +431,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 87.0,
+        "price": 87,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5ee37451-df77-5a9e-9ded-108d26606804-tiendanube-fdce74efd709a8c3cbf210a46059f2a4b50cc667869f5096cc7cf18a29999f9b",
+        "variantId": null,
+        "altText": "manguera de desague",
+        "sortOrder": 0,
+        "url": "/catalog/images/fdce74efd709a8c3cbf210a46059f2a4b50cc667869f5096cc7cf18a29999f9b.webp"
+      }
+    ]
   },
   {
     "id": "ae55c326-5b9b-5591-981e-925a5ddd701e",
@@ -368,12 +464,20 @@
         "sku": "10352",
         "barcode": null,
         "attributes": {},
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ae55c326-5b9b-5591-981e-925a5ddd701e-tiendanube-68eddb98fdd7d837b83c0f0622728c0d8a2b13b5a76286507a7dafdd8cd26a87",
+        "variantId": null,
+        "altText": "Manguera de gas Aluminio 2m",
+        "sortOrder": 0,
+        "url": "/catalog/images/68eddb98fdd7d837b83c0f0622728c0d8a2b13b5a76286507a7dafdd8cd26a87.webp"
+      }
+    ]
   },
   {
     "id": "ff65056d-a186-5335-a663-7efca9719253",
@@ -395,12 +499,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ff65056d-a186-5335-a663-7efca9719253-tiendanube-324ff3b04d876460a150ca1b68486731a4b9a1eb83cbe1543c6174808da80e77",
+        "variantId": null,
+        "altText": "Manguera de hule, 40 cm, aluminio, usos generales",
+        "sortOrder": 0,
+        "url": "/catalog/images/324ff3b04d876460a150ca1b68486731a4b9a1eb83cbe1543c6174808da80e77.webp"
+      }
+    ]
   },
   {
     "id": "094a9a54-19a8-5a99-a3b3-e53dd22d6cac",
@@ -422,12 +534,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 95.0,
+        "price": 95,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "094a9a54-19a8-5a99-a3b3-e53dd22d6cac-tiendanube-7fbde4cb4428a08c195855a4cb85149b28dff4973fe267cfdcfbb77d3eaa3fe6",
+        "variantId": null,
+        "altText": "Manguera Flexible 1/2\"-3/8\" 55cm Monomando",
+        "sortOrder": 0,
+        "url": "/catalog/images/7fbde4cb4428a08c195855a4cb85149b28dff4973fe267cfdcfbb77d3eaa3fe6.webp"
+      }
+    ]
   },
   {
     "id": "d6d0df51-5847-56dd-a1b8-8a23fb5dd537",
@@ -447,12 +567,20 @@
         "sku": "MF-4012",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d6d0df51-5847-56dd-a1b8-8a23fb5dd537-tiendanube-525a759f9f60f386efd2bff26c93a8a8533238c1879835c0a444f3d22cdb80eb",
+        "variantId": null,
+        "altText": "Manguera Flexible 40cm Lavabo y fregadero",
+        "sortOrder": 0,
+        "url": "/catalog/images/525a759f9f60f386efd2bff26c93a8a8533238c1879835c0a444f3d22cdb80eb.webp"
+      }
+    ]
   },
   {
     "id": "f38762a4-4c33-593a-bf21-62f5dcfc72cd",
@@ -472,12 +600,20 @@
         "sku": "MF-4078",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f38762a4-4c33-593a-bf21-62f5dcfc72cd-tiendanube-525a759f9f60f386efd2bff26c93a8a8533238c1879835c0a444f3d22cdb80eb",
+        "variantId": null,
+        "altText": "Manguera Flexible 40cm Sanitario",
+        "sortOrder": 0,
+        "url": "/catalog/images/525a759f9f60f386efd2bff26c93a8a8533238c1879835c0a444f3d22cdb80eb.webp"
+      }
+    ]
   },
   {
     "id": "cca49160-4f71-50ed-b3e0-3f4b5185fb6e",
@@ -512,7 +648,7 @@
           "Presentación": "Pieza",
           "Medida": "55cm"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -524,12 +660,20 @@
           "Presentación": "Pieza",
           "Medida": "100cm"
         },
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cca49160-4f71-50ed-b3e0-3f4b5185fb6e-tiendanube-3a8d4e258b54ce0085bda174f47293db2d9abd30df1a5a0419c37a28d3419859",
+        "variantId": null,
+        "altText": "manguera flexible de aluminio para lavabo/fregadero",
+        "sortOrder": 0,
+        "url": "/catalog/images/3a8d4e258b54ce0085bda174f47293db2d9abd30df1a5a0419c37a28d3419859.webp"
+      }
+    ]
   },
   {
     "id": "51339ca2-620c-5d8f-8201-8abf80fd1a18",
@@ -552,7 +696,7 @@
           "Medida": "60cm",
           "Presentación": "Pieza"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -564,7 +708,7 @@
           "Medida": "100cm",
           "Presentación": "Pieza"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -576,7 +720,7 @@
           "Medida": "200cm",
           "Presentación": "Pieza"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -588,7 +732,7 @@
           "Medida": "300cm",
           "Presentación": "Pieza"
         },
-        "price": 129.0,
+        "price": 129,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -600,12 +744,20 @@
           "Medida": "500cm",
           "Presentación": "Pieza"
         },
-        "price": 195.0,
+        "price": 195,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "51339ca2-620c-5d8f-8201-8abf80fd1a18-tiendanube-436a90dde2b2d919f8f6de71e47538d92647a2a0636e0c68c2a48c8a4ee714e0",
+        "variantId": null,
+        "altText": "Manguera para gas, aluminio, 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/436a90dde2b2d919f8f6de71e47538d92647a2a0636e0c68c2a48c8a4ee714e0.webp"
+      }
+    ]
   },
   {
     "id": "e411620c-6705-50d9-8c63-47e04ecd89be",
@@ -625,12 +777,20 @@
         "sku": "48969",
         "barcode": null,
         "attributes": {},
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e411620c-6705-50d9-8c63-47e04ecd89be-tiendanube-fd9fbd0418ef2301bbbe8792e01fb3b366e4e6cb34b2958d08fee0ec12c645c3",
+        "variantId": null,
+        "altText": "Manguera para Monomando 1/2 - M10",
+        "sortOrder": 0,
+        "url": "/catalog/images/fd9fbd0418ef2301bbbe8792e01fb3b366e4e6cb34b2958d08fee0ec12c645c3.webp"
+      }
+    ]
   },
   {
     "id": "46dcc0ad-20d4-5a4f-ac45-3913c2e5f74d",
@@ -652,12 +812,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "46dcc0ad-20d4-5a4f-ac45-3913c2e5f74d-tiendanube-576cdfe1a07d710721023e515ca2e6fa9ae16b426b3757c6b9753916e9a6c009",
+        "variantId": null,
+        "altText": "Manguera para wc 60cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/576cdfe1a07d710721023e515ca2e6fa9ae16b426b3757c6b9753916e9a6c009.webp"
+      }
+    ]
   },
   {
     "id": "8e530fb3-fa20-5a26-8c41-7f428f5e6c07",
@@ -679,12 +847,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 179.0,
+        "price": 179,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8e530fb3-fa20-5a26-8c41-7f428f5e6c07-tiendanube-3eefb4b4158d376b97a47b6a03fffd20a0722443f162eadd5a7f0bd3a1208d4d",
+        "variantId": null,
+        "altText": "Manguera siamesa de vinilo",
+        "sortOrder": 0,
+        "url": "/catalog/images/3eefb4b4158d376b97a47b6a03fffd20a0722443f162eadd5a7f0bd3a1208d4d.webp"
+      }
+    ]
   },
   {
     "id": "f7ee2a83-f4a0-5205-a4a3-5ac66025f712",
@@ -706,12 +882,20 @@
         "attributes": {
           "Presentación": "Por metro"
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f7ee2a83-f4a0-5205-a4a3-5ac66025f712-tiendanube-13d5efbcd0c4392f4add388323a94acc7aaedcb677806a386b772a963e684c3d",
+        "variantId": null,
+        "altText": "Manguera transparente 5/16\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/13d5efbcd0c4392f4add388323a94acc7aaedcb677806a386b772a963e684c3d.webp"
+      }
+    ]
   },
   {
     "id": "f208dd79-8407-5961-883b-e697d00246c6",
@@ -733,12 +917,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f208dd79-8407-5961-883b-e697d00246c6-tiendanube-c15260e1d6081de30bba53ab0b250f8fe06663bf747e6e0ab59b6774336d3fcd",
+        "variantId": null,
+        "altText": "Manguera vinilo blanco 3/4' x 3/4'x 120 cm para lavadora",
+        "sortOrder": 0,
+        "url": "/catalog/images/c15260e1d6081de30bba53ab0b250f8fe06663bf747e6e0ab59b6774336d3fcd.webp"
+      }
+    ]
   },
   {
     "id": "b1f33131-2053-5b74-a528-12c43f5618a5",
@@ -758,12 +950,20 @@
         "sku": "10325",
         "barcode": null,
         "attributes": {},
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b1f33131-2053-5b74-a528-12c43f5618a5-tiendanube-d54f47ed0bb4afaca11370cca4fcc04e40b34c93eb2dedb4dd86f249910d2d3d",
+        "variantId": null,
+        "altText": "Manitas de espejo",
+        "sortOrder": 0,
+        "url": "/catalog/images/d54f47ed0bb4afaca11370cca4fcc04e40b34c93eb2dedb4dd86f249910d2d3d.webp"
+      }
+    ]
   },
   {
     "id": "7587876e-e548-5678-8355-65d224f5d9fa",
@@ -783,12 +983,20 @@
         "sku": "47358",
         "barcode": null,
         "attributes": {},
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7587876e-e548-5678-8355-65d224f5d9fa-tiendanube-289f150a2eb99c4f89669c132903582ebe699dce8a813f575b4b4aebb8c25c34",
+        "variantId": null,
+        "altText": "Mariposa para tabla roca",
+        "sortOrder": 0,
+        "url": "/catalog/images/289f150a2eb99c4f89669c132903582ebe699dce8a813f575b4b4aebb8c25c34.webp"
+      }
+    ]
   },
   {
     "id": "08506b2d-ec53-57ee-925f-8b42cd64eb30",
@@ -810,12 +1018,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "08506b2d-ec53-57ee-925f-8b42cd64eb30-tiendanube-1140b4a70d47a76346f8652d2fe0ec46443e96d8a67f2b9357d304ed4dc0ee8d",
+        "variantId": null,
+        "altText": "Marro tipo nevada mango 27cm 3lb",
+        "sortOrder": 0,
+        "url": "/catalog/images/1140b4a70d47a76346f8652d2fe0ec46443e96d8a67f2b9357d304ed4dc0ee8d.webp"
+      }
+    ]
   },
   {
     "id": "3bf0413c-f59c-5c4f-81ee-cf1059327383",
@@ -833,7 +1049,7 @@
         "sku": "16750",
         "barcode": null,
         "attributes": {},
-        "price": 97.0,
+        "price": 97,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -858,12 +1074,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f9a38188-6dbb-5460-8b42-b1819115fe5d-tiendanube-f879f463d293293234285c4132879822f5d73f7a756cd1a9bd6aedffde6cf385",
+        "variantId": null,
+        "altText": "Martillo pulido, 16 oz, uña curva, mango madera",
+        "sortOrder": 0,
+        "url": "/catalog/images/f879f463d293293234285c4132879822f5d73f7a756cd1a9bd6aedffde6cf385.webp"
+      }
+    ]
   },
   {
     "id": "26a7c6ad-0518-5620-9ac6-d72da7b308a2",
@@ -883,12 +1107,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "26a7c6ad-0518-5620-9ac6-d72da7b308a2-tiendanube-0a8c62dc251ccf1851e60c3938a76d9a7cf32ba406b9d4bf284ecb30bb5d4f38",
+        "variantId": null,
+        "altText": "Martillo pulido, 16 oz, uña curva, mango tubular",
+        "sortOrder": 0,
+        "url": "/catalog/images/0a8c62dc251ccf1851e60c3938a76d9a7cf32ba406b9d4bf284ecb30bb5d4f38.webp"
+      }
+    ]
   },
   {
     "id": "41122210-19dd-50f3-b48f-b09aa2af97c4",
@@ -908,12 +1140,20 @@
         "sku": "22290",
         "barcode": null,
         "attributes": {},
-        "price": 115.0,
+        "price": 115,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "41122210-19dd-50f3-b48f-b09aa2af97c4-tiendanube-4e02f6d24ed32b1a33890c2d55b40afd9800fc0864ef583330c925dd95964852",
+        "variantId": null,
+        "altText": "Martillo uña curva 16oz",
+        "sortOrder": 0,
+        "url": "/catalog/images/4e02f6d24ed32b1a33890c2d55b40afd9800fc0864ef583330c925dd95964852.webp"
+      }
+    ]
   },
   {
     "id": "7b3522d1-884d-504e-b514-0c3f3c469c89",
@@ -933,12 +1173,20 @@
         "sku": "25000",
         "barcode": null,
         "attributes": {},
-        "price": 95.0,
+        "price": 95,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7b3522d1-884d-504e-b514-0c3f3c469c89-tiendanube-4e02f6d24ed32b1a33890c2d55b40afd9800fc0864ef583330c925dd95964852",
+        "variantId": null,
+        "altText": "Martillo uña curva 7oz",
+        "sortOrder": 0,
+        "url": "/catalog/images/4e02f6d24ed32b1a33890c2d55b40afd9800fc0864ef583330c925dd95964852.webp"
+      }
+    ]
   },
   {
     "id": "c7952623-66a2-5815-b425-fe0a50861d90",
@@ -960,12 +1208,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 495.0,
+        "price": 495,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c7952623-66a2-5815-b425-fe0a50861d90-tiendanube-338b8ec7547ca2048e9421b68e3453a644e7a92d2ebfec73b577978cce2e213e",
+        "variantId": null,
+        "altText": "Matraca liberacion rapida, cabeza de pera, cuadro 3/8'",
+        "sortOrder": 0,
+        "url": "/catalog/images/338b8ec7547ca2048e9421b68e3453a644e7a92d2ebfec73b577978cce2e213e.webp"
+      }
+    ]
   },
   {
     "id": "e83ea98c-ee92-52b9-9f97-4ada7a286d0f",
@@ -987,12 +1243,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e83ea98c-ee92-52b9-9f97-4ada7a286d0f-tiendanube-2697375d6f162623291939de5fe4bd7d6d791708e07205b8b0f92737cb7c5079",
+        "variantId": null,
+        "altText": "Mazo de hule 16 oz",
+        "sortOrder": 0,
+        "url": "/catalog/images/2697375d6f162623291939de5fe4bd7d6d791708e07205b8b0f92737cb7c5079.webp"
+      }
+    ]
   },
   {
     "id": "1a138796-4184-5af7-a97d-ba0f80e2f708",
@@ -1014,12 +1278,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 97.0,
+        "price": 97,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1a138796-4184-5af7-a97d-ba0f80e2f708-tiendanube-aa80bad91182589252ea4b12c97462319e1c91760ca425ae56744954ca09d9c9",
+        "variantId": null,
+        "altText": "Mazo de hule, 16 oz, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/aa80bad91182589252ea4b12c97462319e1c91760ca425ae56744954ca09d9c9.webp"
+      }
+    ]
   },
   {
     "id": "9d6599bc-8fc5-5bb1-a0d0-0e9ed2821757",
@@ -1039,12 +1311,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 138.0,
+        "price": 138,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9d6599bc-8fc5-5bb1-a0d0-0e9ed2821757-tiendanube-91931798fa3498dc64ab0f9d794d898a177b52e9eecdfca0720f9b34629a53c1",
+        "variantId": null,
+        "altText": "Mechero para lata de gas , 65 mm, 1/4 de vuelta",
+        "sortOrder": 0,
+        "url": "/catalog/images/91931798fa3498dc64ab0f9d794d898a177b52e9eecdfca0720f9b34629a53c1.webp"
+      }
+    ]
   },
   {
     "id": "4f3b7981-6b97-5092-8b05-fbe780d88ad1",
@@ -1064,12 +1344,20 @@
         "sku": "11986",
         "barcode": null,
         "attributes": {},
-        "price": 139.0,
+        "price": 139,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4f3b7981-6b97-5092-8b05-fbe780d88ad1-tiendanube-0b11ec211e1d1cb7d62a5bc82c6bce408b1bb94738c30d3f2c4cd61ba9aa04c4",
+        "variantId": null,
+        "altText": "Mechero para lata de gas, 65 mm, roscada",
+        "sortOrder": 0,
+        "url": "/catalog/images/0b11ec211e1d1cb7d62a5bc82c6bce408b1bb94738c30d3f2c4cd61ba9aa04c4.webp"
+      }
+    ]
   },
   {
     "id": "44d57ae2-6150-5ef6-8853-6e523146930c",
@@ -1089,12 +1377,20 @@
         "sku": "29953",
         "barcode": null,
         "attributes": {},
-        "price": 73.0,
+        "price": 73,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "44d57ae2-6150-5ef6-8853-6e523146930c-tiendanube-a0526b098fdcbb4139678e246e0a79dfd9bb293614dcb457d96e7bfec487353b",
+        "variantId": null,
+        "altText": "Mechero Recargable Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/a0526b098fdcbb4139678e246e0a79dfd9bb293614dcb457d96e7bfec487353b.webp"
+      }
+    ]
   },
   {
     "id": "0f7fcfd5-562d-5c2c-9ec7-63e29a165841",
@@ -1114,11 +1410,19 @@
         "sku": "334",
         "barcode": null,
         "attributes": {},
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0f7fcfd5-562d-5c2c-9ec7-63e29a165841-tiendanube-a9d8c2a7c395f5b38bf6e50589c0c405ef1cf71cca4eec59c453c40905a1964a",
+        "variantId": null,
+        "altText": "Mechudo para Limpiar",
+        "sortOrder": 0,
+        "url": "/catalog/images/a9d8c2a7c395f5b38bf6e50589c0c405ef1cf71cca4eec59c453c40905a1964a.webp"
+      }
+    ]
   }
 ]

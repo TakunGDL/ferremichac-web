@@ -19,12 +19,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8c0527d5-92f0-5535-9452-0a8d60eefa96-tiendanube-d345b83dc99c2a9d6a00091158076791a6a19b82a12ad2a7d17571deb0cd7064",
+        "variantId": null,
+        "altText": "Interruptor sencillo, linea Economica",
+        "sortOrder": 0,
+        "url": "/catalog/images/d345b83dc99c2a9d6a00091158076791a6a19b82a12ad2a7d17571deb0cd7064.webp"
+      }
+    ]
   },
   {
     "id": "a9df0d8a-9f66-5198-9098-0e9debf327c5",
@@ -47,7 +55,7 @@
           "Presentación": "Pieza",
           "Color": "Blanco"
         },
-        "price": 17.0,
+        "price": 17,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -59,12 +67,20 @@
           "Presentación": "Pieza",
           "Color": "Beige"
         },
-        "price": 17.0,
+        "price": 17,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a9df0d8a-9f66-5198-9098-0e9debf327c5-tiendanube-ea0aa2301e99b7922fe2b09e1e30b66c6c0f6fd7f9568121f2839aeefa3f5c36",
+        "variantId": null,
+        "altText": "Interruptor sencillo, Volteck Basic",
+        "sortOrder": 0,
+        "url": "/catalog/images/ea0aa2301e99b7922fe2b09e1e30b66c6c0f6fd7f9568121f2839aeefa3f5c36.webp"
+      }
+    ]
   },
   {
     "id": "958ac8b6-3d0b-537e-ac44-d5770c17cc9d",
@@ -87,7 +103,7 @@
           "Presentación": "Pieza",
           "Medida": "15A"
         },
-        "price": 90.0,
+        "price": 90,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -99,7 +115,7 @@
           "Presentación": "Pieza",
           "Medida": "20A"
         },
-        "price": 90.0,
+        "price": 90,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -111,7 +127,7 @@
           "Presentación": "Pieza",
           "Medida": "30A"
         },
-        "price": 90.0,
+        "price": 90,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -123,12 +139,20 @@
           "Presentación": "Pieza",
           "Medida": "50A"
         },
-        "price": 90.0,
+        "price": 90,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "958ac8b6-3d0b-537e-ac44-d5770c17cc9d-tiendanube-b7bbdfc47d3df87bbed8953cd5c5bb213f5f30f8da67607ca1e37561bc48256b",
+        "variantId": null,
+        "altText": "Interruptor termomagnetico 1 polo, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/b7bbdfc47d3df87bbed8953cd5c5bb213f5f30f8da67607ca1e37561bc48256b.webp"
+      }
+    ]
   },
   {
     "id": "e39f245c-622d-5f4b-aea6-aaa1c5438788",
@@ -150,12 +174,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 87.0,
+        "price": 87,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e39f245c-622d-5f4b-aea6-aaa1c5438788-tiendanube-e6dbbe9f85e0f2bdc7ab9f7074bd8451aedf5bbd5046176d2b970c0b58c9e0f1",
+        "variantId": null,
+        "altText": "Jalador con base de acero, goma de hule, 40 cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/e6dbbe9f85e0f2bdc7ab9f7074bd8451aedf5bbd5046176d2b970c0b58c9e0f1.webp"
+      }
+    ]
   },
   {
     "id": "320119a6-7d29-56fa-9fc6-cd539b45ab39",
@@ -173,7 +205,7 @@
         "sku": "10025",
         "barcode": null,
         "attributes": {},
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -201,12 +233,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 129.0,
+        "price": 129,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6707b2ae-1743-5500-aede-838c99a807e5-tiendanube-266fd34247756808c6ad009a1d8f960a6d5a2b1a59418e8e15ff5a8775c9943b",
+        "variantId": null,
+        "altText": "Jgo de 3 cepillos para taladro, Pretul.",
+        "sortOrder": 0,
+        "url": "/catalog/images/266fd34247756808c6ad009a1d8f960a6d5a2b1a59418e8e15ff5a8775c9943b.webp"
+      }
+    ]
   },
   {
     "id": "bbbf224c-f6e2-58f0-a6c5-3538050d8be1",
@@ -228,12 +268,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 495.0,
+        "price": 495,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bbbf224c-f6e2-58f0-a6c5-3538050d8be1-tiendanube-1b037524532a1ed258c584f116ac11ee9d2e599bd817b0c1ce46b8c8af1252e4",
+        "variantId": null,
+        "altText": "Juego 6 desarmadores dielectricos y 1 probador de corriente",
+        "sortOrder": 0,
+        "url": "/catalog/images/1b037524532a1ed258c584f116ac11ee9d2e599bd817b0c1ce46b8c8af1252e4.webp"
+      }
+    ]
   },
   {
     "id": "5fc120dc-971a-54c8-bf57-5fb3adb410bd",
@@ -256,7 +304,7 @@
           "Presentación": "Pieza",
           "Talla": "Milimetricas/mm"
         },
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -268,12 +316,20 @@
           "Presentación": "Pieza",
           "Talla": "Estandart/std"
         },
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5fc120dc-971a-54c8-bf57-5fb3adb410bd-tiendanube-e1fb26d1643609164fa8b512aed1b5319709c4b077a36dc45d952d5dc929484b",
+        "variantId": null,
+        "altText": "Juego 7 llaves allen largas punta bola",
+        "sortOrder": 0,
+        "url": "/catalog/images/e1fb26d1643609164fa8b512aed1b5319709c4b077a36dc45d952d5dc929484b.webp"
+      }
+    ]
   },
   {
     "id": "fde3d9bb-fa97-53df-a7d4-0405fe55f379",
@@ -296,7 +352,7 @@
           "Presentación": "Pieza",
           "Talla": "Milimetricas/mm"
         },
-        "price": 169.0,
+        "price": 169,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -308,12 +364,20 @@
           "Presentación": "Pieza",
           "Talla": "Estandart/std"
         },
-        "price": 169.0,
+        "price": 169,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fde3d9bb-fa97-53df-a7d4-0405fe55f379-tiendanube-24eaa9af9873dc59e38f2096d81fd0312206035722bc288fb9835ee82886755e",
+        "variantId": null,
+        "altText": "Juego 8 llaves Allen standard tipo navaja, cuerpo de lamina",
+        "sortOrder": 0,
+        "url": "/catalog/images/24eaa9af9873dc59e38f2096d81fd0312206035722bc288fb9835ee82886755e.webp"
+      }
+    ]
   },
   {
     "id": "58fd2f11-07de-5ee5-b66e-2015f2103bc9",
@@ -335,12 +399,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 139.0,
+        "price": 139,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "58fd2f11-07de-5ee5-b66e-2015f2103bc9-tiendanube-387a278bdd055e5820cb3b45e83f43d293fdcafc12f035a7dff94d6d32992939",
+        "variantId": null,
+        "altText": "Juego con 6 desarmadores de precisión",
+        "sortOrder": 0,
+        "url": "/catalog/images/387a278bdd055e5820cb3b45e83f43d293fdcafc12f035a7dff94d6d32992939.webp"
+      }
+    ]
   },
   {
     "id": "50e15d70-e0b1-5e32-a7d8-5ffeb00f0e1f",
@@ -363,7 +435,7 @@
           "Presentación": "Pieza",
           "Talla": "Estandart/std"
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -375,12 +447,20 @@
           "Presentación": "Pieza",
           "Talla": "Milimetricas/mm"
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "50e15d70-e0b1-5e32-a7d8-5ffeb00f0e1f-tiendanube-5ae73a6daa58e23132f6cc870eca20a9015b3a5f3e0688376a709ea43be97a10",
+        "variantId": null,
+        "altText": "Juego de 13 llaves Allen c/organizador, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/5ae73a6daa58e23132f6cc870eca20a9015b3a5f3e0688376a709ea43be97a10.webp"
+      }
+    ]
   },
   {
     "id": "395c1e96-af45-5c04-af47-fc09c71a2e7c",
@@ -400,12 +480,20 @@
         "sku": "101739",
         "barcode": null,
         "attributes": {},
-        "price": 195.0,
+        "price": 195,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "395c1e96-af45-5c04-af47-fc09c71a2e7c-tiendanube-d048c62f411d9b197a66077741806d95f39f204cb1977f0de1fcde717481b37f",
+        "variantId": null,
+        "altText": "Juego de 2 sujetadores con matraca de carga",
+        "sortOrder": 0,
+        "url": "/catalog/images/d048c62f411d9b197a66077741806d95f39f204cb1977f0de1fcde717481b37f.webp"
+      }
+    ]
   },
   {
     "id": "260d7bb5-c700-5ffd-b546-8b81c2cca474",
@@ -425,12 +513,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 180.0,
+        "price": 180,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "260d7bb5-c700-5ffd-b546-8b81c2cca474-tiendanube-dfe665ce398784e23dd9503fcdf7922a1c92935f81b4dbfa2324184420d4d563",
+        "variantId": null,
+        "altText": "Juego de 21 herramientas 1/4\" y 3/8\" para mecánico",
+        "sortOrder": 0,
+        "url": "/catalog/images/dfe665ce398784e23dd9503fcdf7922a1c92935f81b4dbfa2324184420d4d563.webp"
+      }
+    ]
   },
   {
     "id": "57afea21-6028-584e-9f86-c8244c5e39de",
@@ -452,12 +548,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "57afea21-6028-584e-9f86-c8244c5e39de-tiendanube-3340ecc758a3e8e51fb3dd3305351a11c670b04b04b6024820936df3aa6047e5",
+        "variantId": null,
+        "altText": "Juego de 3 adaptadores para dados de 1/4\", 3/8\" y 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/3340ecc758a3e8e51fb3dd3305351a11c670b04b04b6024820936df3aa6047e5.webp"
+      }
+    ]
   },
   {
     "id": "026f1d32-8e18-58dd-8819-38dfb0842632",
@@ -479,12 +583,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "026f1d32-8e18-58dd-8819-38dfb0842632-tiendanube-61f21945f1020c44c8ad465b5c3c2b72b158567283ccbbb8df2a3e13b5d3e75b",
+        "variantId": null,
+        "altText": "Juego de 3 mini cepillo de alambre",
+        "sortOrder": 0,
+        "url": "/catalog/images/61f21945f1020c44c8ad465b5c3c2b72b158567283ccbbb8df2a3e13b5d3e75b.webp"
+      }
+    ]
   },
   {
     "id": "ce8e750f-a159-5b88-a01f-b9adefd1dd5e",
@@ -506,12 +618,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ce8e750f-a159-5b88-a01f-b9adefd1dd5e-tiendanube-02d873b6bee80b03072e4e0dd2e4f349149897c1261f13f469d32f4aad278b4e",
+        "variantId": null,
+        "altText": "Juego de 3 piezas para instalar cerraduras",
+        "sortOrder": 0,
+        "url": "/catalog/images/02d873b6bee80b03072e4e0dd2e4f349149897c1261f13f469d32f4aad278b4e.webp"
+      }
+    ]
   },
   {
     "id": "6c287dca-7ac3-5caa-8807-d3a3ce7bebc8",
@@ -531,12 +651,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 195.0,
+        "price": 195,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6c287dca-7ac3-5caa-8807-d3a3ce7bebc8-tiendanube-bfe7d2c9c7fa53a382861396e0bc3e3d6d675a75e2d4731d5603a2006783ab56",
+        "variantId": null,
+        "altText": "juego de 39pzs.de herramientas",
+        "sortOrder": 0,
+        "url": "/catalog/images/bfe7d2c9c7fa53a382861396e0bc3e3d6d675a75e2d4731d5603a2006783ab56.webp"
+      }
+    ]
   },
   {
     "id": "288a473c-7694-58f4-97f8-a23138d1683d",
@@ -558,12 +686,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "288a473c-7694-58f4-97f8-a23138d1683d-tiendanube-93eae5e4f02a69f32a91ba7225e9df248cf98e29ff000928a3ab18c85f2e7659",
+        "variantId": null,
+        "altText": "Juego de 5 conectores de ABS de cambio rapido",
+        "sortOrder": 0,
+        "url": "/catalog/images/93eae5e4f02a69f32a91ba7225e9df248cf98e29ff000928a3ab18c85f2e7659.webp"
+      }
+    ]
   },
   {
     "id": "3fb11ad5-6233-5cfb-acba-5039e36a2407",
@@ -585,12 +721,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3fb11ad5-6233-5cfb-acba-5039e36a2407-tiendanube-5e4f368074e120af2717275638398f2389670614616d420ec24bf2e3c8c00834",
+        "variantId": null,
+        "altText": "Juego de 5 extractores de tornillos",
+        "sortOrder": 0,
+        "url": "/catalog/images/5e4f368074e120af2717275638398f2389670614616d420ec24bf2e3c8c00834.webp"
+      }
+    ]
   },
   {
     "id": "315accc5-db3b-5c5d-a7ca-63014434174b",
@@ -610,12 +754,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "315accc5-db3b-5c5d-a7ca-63014434174b-tiendanube-cb35d0a7e7d0554523908c68b3a79af363445eb2f8cdae745066c78c3e450487",
+        "variantId": null,
+        "altText": "Juego de 7 puntas torx combinadas largo 2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/cb35d0a7e7d0554523908c68b3a79af363445eb2f8cdae745066c78c3e450487.webp"
+      }
+    ]
   },
   {
     "id": "e218c59c-6bb1-51d4-b91e-db50b96d6590",
@@ -638,7 +790,7 @@
           "Presentación": "Pieza",
           "Talla": "Estandart/std"
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -650,12 +802,20 @@
           "Presentación": "Pieza",
           "Talla": "Milimetricas/mm"
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e218c59c-6bb1-51d4-b91e-db50b96d6590-tiendanube-988114c1a07f87004821e4b5cee47169b227bcec0cfc9a79fedc4cc8603b679d",
+        "variantId": null,
+        "altText": "Juego de 8 llaves allen tipo llavero",
+        "sortOrder": 0,
+        "url": "/catalog/images/988114c1a07f87004821e4b5cee47169b227bcec0cfc9a79fedc4cc8603b679d.webp"
+      }
+    ]
   },
   {
     "id": "4ed722fc-6bdb-5e11-8135-4c4e21150047",
@@ -675,12 +835,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4ed722fc-6bdb-5e11-8135-4c4e21150047-tiendanube-6a71beb34d34a5e6af3626ae9e48e0b1009bd69eeb4e363d5a71c0fd8f1da943",
+        "variantId": null,
+        "altText": "JUEGO DE 9 BROCAS",
+        "sortOrder": 0,
+        "url": "/catalog/images/6a71beb34d34a5e6af3626ae9e48e0b1009bd69eeb4e363d5a71c0fd8f1da943.webp"
+      }
+    ]
   },
   {
     "id": "37da1f76-551c-51d9-9d0f-e5f5262f7de1",
@@ -700,12 +868,20 @@
         "sku": "10090",
         "barcode": null,
         "attributes": {},
-        "price": 72.0,
+        "price": 72,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "37da1f76-551c-51d9-9d0f-e5f5262f7de1-tiendanube-6c413ad0c369db3a7cc05e66a0990ce040a20578ec10618520b3ffc872712ee3",
+        "variantId": null,
+        "altText": "Juego de 9 Puntas INGCO",
+        "sortOrder": 0,
+        "url": "/catalog/images/6c413ad0c369db3a7cc05e66a0990ce040a20578ec10618520b3ffc872712ee3.webp"
+      }
+    ]
   },
   {
     "id": "192d66e5-9002-5894-be2f-64f152f8b499",
@@ -727,12 +903,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 150.0,
+        "price": 150,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "192d66e5-9002-5894-be2f-64f152f8b499-tiendanube-5519cf3cc1351168e54a40ab3c549bb3d5cc20c34005feeb61f88d7e950a3274",
+        "variantId": null,
+        "altText": "Juego de accesorios descarga 2\" para WC c/empaque de acople",
+        "sortOrder": 0,
+        "url": "/catalog/images/5519cf3cc1351168e54a40ab3c549bb3d5cc20c34005feeb61f88d7e950a3274.webp"
+      }
+    ]
   },
   {
     "id": "12142e2d-097a-568f-ae11-6c7c08729d80",
@@ -754,12 +938,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 145.0,
+        "price": 145,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "12142e2d-097a-568f-ae11-6c7c08729d80-tiendanube-cfe6e4199b5f82905c9ea5cf9ff4b9a03cf4c08d4526c8f22a176458edee94a4",
+        "variantId": null,
+        "altText": "Juego de Brocas 5pz Metal",
+        "sortOrder": 0,
+        "url": "/catalog/images/cfe6e4199b5f82905c9ea5cf9ff4b9a03cf4c08d4526c8f22a176458edee94a4.webp"
+      }
+    ]
   },
   {
     "id": "ef97cb14-a7da-5717-80fc-38aca98c6aaa",
@@ -781,12 +973,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 165.0,
+        "price": 165,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ef97cb14-a7da-5717-80fc-38aca98c6aaa-tiendanube-820eed08d32a6e99b6ab46837fb67c5459d0e5c926b6c20d1a5d994b4cd1b603",
+        "variantId": null,
+        "altText": "Juego de Brocas de concreto",
+        "sortOrder": 0,
+        "url": "/catalog/images/820eed08d32a6e99b6ab46837fb67c5459d0e5c926b6c20d1a5d994b4cd1b603.webp"
+      }
+    ]
   },
   {
     "id": "13e2f44e-ff19-5519-8508-448edbbd270d",
@@ -804,7 +1004,7 @@
         "sku": "71984",
         "barcode": null,
         "attributes": {},
-        "price": 210.0,
+        "price": 210,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -831,12 +1031,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "24a83c63-1ae0-5f14-989e-9573217bd967-tiendanube-8ca9c87818e9d12a25c7f3d4cecc597fef3bf91d70ab948b9168bec059a7ffee",
+        "variantId": null,
+        "altText": "Juego de brocas mixto, 9 piezas, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/8ca9c87818e9d12a25c7f3d4cecc597fef3bf91d70ab948b9168bec059a7ffee.webp"
+      }
+    ]
   },
   {
     "id": "5e6876b6-f6fc-521d-b4f2-7ba6c537bc85",
@@ -856,12 +1064,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 105.0,
+        "price": 105,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5e6876b6-f6fc-521d-b4f2-7ba6c537bc85-tiendanube-19797ac046f04a9a2be491ec56f448b5f70c2ad947f78e5facc3df9d530a86f4",
+        "variantId": null,
+        "altText": "JUEGO DE BROCAS PARA MADERA 8Pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/19797ac046f04a9a2be491ec56f448b5f70c2ad947f78e5facc3df9d530a86f4.webp"
+      }
+    ]
   },
   {
     "id": "53f35e3c-9ad0-5803-8f2a-0b06624ce77a",
@@ -883,12 +1099,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "53f35e3c-9ad0-5803-8f2a-0b06624ce77a-tiendanube-657fb56b1d2d663139703bc4ada6750e118cc1c90739058d14d35bdabc08fe97",
+        "variantId": null,
+        "altText": "Juego de cables de prueba para multimetro",
+        "sortOrder": 0,
+        "url": "/catalog/images/657fb56b1d2d663139703bc4ada6750e118cc1c90739058d14d35bdabc08fe97.webp"
+      }
+    ]
   },
   {
     "id": "cc0abee8-2429-5fe3-84d9-3697dc12a6b6",
@@ -910,12 +1134,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 240.0,
+        "price": 240,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cc0abee8-2429-5fe3-84d9-3697dc12a6b6-tiendanube-48d61d8ea0a2d7dbaf48fc0f073a0380d5ba5092f6db87a641b4045a7471a921",
+        "variantId": null,
+        "altText": "Juego de dados cuadro 1/4', 10 piezas",
+        "sortOrder": 0,
+        "url": "/catalog/images/48d61d8ea0a2d7dbaf48fc0f073a0380d5ba5092f6db87a641b4045a7471a921.webp"
+      }
+    ]
   },
   {
     "id": "ea36f7b6-89fa-5694-add3-3d9130c9e791",
@@ -937,12 +1169,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 425.0,
+        "price": 425,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ea36f7b6-89fa-5694-add3-3d9130c9e791-tiendanube-ce048e9707ab97ffb1e0edc6dcbc8aeab3346ce94a8b2c8e88ba5528956f45d2",
+        "variantId": null,
+        "altText": "Juego de dados, cuadro 3/8', 9 piezas",
+        "sortOrder": 0,
+        "url": "/catalog/images/ce048e9707ab97ffb1e0edc6dcbc8aeab3346ce94a8b2c8e88ba5528956f45d2.webp"
+      }
+    ]
   },
   {
     "id": "3d2d1af6-3dc8-5a86-bbc2-e37f9e6cd103",
@@ -962,12 +1202,20 @@
         "sku": "10197",
         "barcode": null,
         "attributes": {},
-        "price": 675.0,
+        "price": 675,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3d2d1af6-3dc8-5a86-bbc2-e37f9e6cd103-tiendanube-95751bdcf392795711f83c83161610b4e7128e3650b2c479fb7db962006ffc24",
+        "variantId": null,
+        "altText": "Juego de Desarmadores 22Pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/95751bdcf392795711f83c83161610b4e7128e3650b2c479fb7db962006ffc24.webp"
+      }
+    ]
   },
   {
     "id": "4005b764-28c8-5710-820a-27170e9117da",
@@ -989,12 +1237,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 285.0,
+        "price": 285,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4005b764-28c8-5710-820a-27170e9117da-tiendanube-1fc3bab2d8f5cca0044f6618300a8246c76a0758dc0884742f799551c5dc4155",
+        "variantId": null,
+        "altText": "Juego de Herramientas Casero",
+        "sortOrder": 0,
+        "url": "/catalog/images/1fc3bab2d8f5cca0044f6618300a8246c76a0758dc0884742f799551c5dc4155.webp"
+      }
+    ]
   },
   {
     "id": "24a71a6d-f221-5ee1-a9d8-05ef525e95e3",
@@ -1014,12 +1270,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 635.0,
+        "price": 635,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "24a71a6d-f221-5ee1-a9d8-05ef525e95e3-tiendanube-e3d800f6001658f6a27367095a20281f317daf67083a9591f2eed8ebe4420178",
+        "variantId": null,
+        "altText": "Juego de Herramientas mm 42pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/e3d800f6001658f6a27367095a20281f317daf67083a9591f2eed8ebe4420178.webp"
+      }
+    ]
   },
   {
     "id": "82b7bdd9-1a89-521f-a74e-2af227fdde23",
@@ -1041,12 +1305,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 325.0,
+        "price": 325,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "82b7bdd9-1a89-521f-a74e-2af227fdde23-tiendanube-d8dfbcdea8e84b15cc39b624f2bc2d741463188f5b5f9c4aec64c8863505b79b",
+        "variantId": null,
+        "altText": "Juego de llaves combinadas, 10 piezas, std y mm, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/d8dfbcdea8e84b15cc39b624f2bc2d741463188f5b5f9c4aec64c8863505b79b.webp"
+      }
+    ]
   },
   {
     "id": "9e6a8229-19ed-5b65-aabd-43e5ac3f633d",
@@ -1068,12 +1340,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 215.0,
+        "price": 215,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9e6a8229-19ed-5b65-aabd-43e5ac3f633d-tiendanube-5a999e5edfe7bcb12a2cb2f645dcc3ba91f1b78892e8911527205ec0fd2ae8b2",
+        "variantId": null,
+        "altText": "Juego de Manerales con chapeton MR-100",
+        "sortOrder": 0,
+        "url": "/catalog/images/5a999e5edfe7bcb12a2cb2f645dcc3ba91f1b78892e8911527205ec0fd2ae8b2.webp"
+      }
+    ]
   },
   {
     "id": "48ae7114-ca04-5c09-960b-a97487cd5e99",
@@ -1095,12 +1375,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 215.0,
+        "price": 215,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "48ae7114-ca04-5c09-960b-a97487cd5e99-tiendanube-92851e90bf7bca8359e14be27651ffcc0219d5a7020a613ab1a8865b758199f5",
+        "variantId": null,
+        "altText": "JUEGO DE MANERALES GRANDES CON CHAPETON",
+        "sortOrder": 0,
+        "url": "/catalog/images/92851e90bf7bca8359e14be27651ffcc0219d5a7020a613ab1a8865b758199f5.webp"
+      }
+    ]
   },
   {
     "id": "9cead566-1b32-51ae-86e5-6da74f2a5869",
@@ -1122,12 +1410,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9cead566-1b32-51ae-86e5-6da74f2a5869-tiendanube-eec5e81c1b008a9654459b88b7030209ebc998b12200ccf6186c1206cf7bae1f",
+        "variantId": null,
+        "altText": "Juego de manerales hex de ABS p/lav-fregadero, cromo",
+        "sortOrder": 0,
+        "url": "/catalog/images/eec5e81c1b008a9654459b88b7030209ebc998b12200ccf6186c1206cf7bae1f.webp"
+      }
+    ]
   },
   {
     "id": "8f84d2fe-3977-57f0-8c2f-3b7d17c1d28a",
@@ -1149,11 +1445,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8f84d2fe-3977-57f0-8c2f-3b7d17c1d28a-tiendanube-a6138bfd94b38883ff0b603e20e486f0504b8b1e68bc1c2c0029b90916985f7c",
+        "variantId": null,
+        "altText": "Juego de manerales hex metálicos",
+        "sortOrder": 0,
+        "url": "/catalog/images/a6138bfd94b38883ff0b603e20e486f0504b8b1e68bc1c2c0029b90916985f7c.webp"
+      }
+    ]
   }
 ]

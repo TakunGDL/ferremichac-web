@@ -17,12 +17,20 @@
         "sku": "13657",
         "barcode": null,
         "attributes": {},
-        "price": 105.0,
+        "price": 105,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "78842426-d8de-5c24-a166-62a629b21a3e-tiendanube-ecb8010f0dfd8b2cd985cbaff57d7056179c161d15a55e05dd8a589b8a16dc5a",
+        "variantId": null,
+        "altText": "Dado para Bujia 13/16\" cuadro 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/ecb8010f0dfd8b2cd985cbaff57d7056179c161d15a55e05dd8a589b8a16dc5a.webp"
+      }
+    ]
   },
   {
     "id": "f32b6cb5-fc90-51a9-856b-14c3241ed343",
@@ -42,12 +50,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 69.0,
+        "price": 69,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f32b6cb5-fc90-51a9-856b-14c3241ed343-tiendanube-c22e7253907cbc6a39b04a2d228540d282f5934f604c64ae9c76f5c41569afee",
+        "variantId": null,
+        "altText": "Dado para Bujias de 6 puntas",
+        "sortOrder": 0,
+        "url": "/catalog/images/c22e7253907cbc6a39b04a2d228540d282f5934f604c64ae9c76f5c41569afee.webp"
+      }
+    ]
   },
   {
     "id": "bc133bc3-e789-5a93-b2f7-3fdeab22d873",
@@ -69,12 +85,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bc133bc3-e789-5a93-b2f7-3fdeab22d873-tiendanube-df58cee6cadd6ac9f9c40f19b59c8c25237b062e03d3e31c8f1a334575c46f09",
+        "variantId": null,
+        "altText": "Desarmador 2 puntas dobles y barra con 2 cajas hexagonales",
+        "sortOrder": 0,
+        "url": "/catalog/images/df58cee6cadd6ac9f9c40f19b59c8c25237b062e03d3e31c8f1a334575c46f09.webp"
+      }
+    ]
   },
   {
     "id": "8332b442-1fe8-5291-90bb-60ec3d185c19",
@@ -96,12 +120,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8332b442-1fe8-5291-90bb-60ec3d185c19-tiendanube-bd9f7c7289049a482558d0be18af362a3374bde69bce02be7ed64a47ed6aa0f5",
+        "variantId": null,
+        "altText": "Desarmador cabinet, 1/8 x 4', mango PVC, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/bd9f7c7289049a482558d0be18af362a3374bde69bce02be7ed64a47ed6aa0f5.webp"
+      }
+    ]
   },
   {
     "id": "71d0e4a5-7781-52b8-80d4-24bb0bed7371",
@@ -119,7 +151,7 @@
         "sku": "21467",
         "barcode": null,
         "attributes": {},
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -146,12 +178,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 31.0,
+        "price": 31,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8235f35b-fd0c-58da-ab12-fba3e3c57004-tiendanube-5d7a4443d8e81e12cbbe60a23356778d491e35f3b50237d3b4b72722e45e786f",
+        "variantId": null,
+        "altText": "Desarmador comfort grip 3/16\" X 4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/5d7a4443d8e81e12cbbe60a23356778d491e35f3b50237d3b4b72722e45e786f.webp"
+      }
+    ]
   },
   {
     "id": "f00fadde-e110-5e97-ac6b-0ce93f0cdd92",
@@ -173,12 +213,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f00fadde-e110-5e97-ac6b-0ce93f0cdd92-tiendanube-c2b6266cbd2b0c858673dc90baa450e3b1bdaf7b4ba0cfe21acf2db9d52292ef",
+        "variantId": null,
+        "altText": "desarmador de cruz 5/16\" x 6\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/c2b6266cbd2b0c858673dc90baa450e3b1bdaf7b4ba0cfe21acf2db9d52292ef.webp"
+      }
+    ]
   },
   {
     "id": "e0c58ab8-c7e3-53ce-8cd2-84eb394a640a",
@@ -200,12 +248,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e0c58ab8-c7e3-53ce-8cd2-84eb394a640a-tiendanube-eb0b94fd349f308c467d2a5bed885d9c7187381968f8a47e1d66b27f05fd13cc",
+        "variantId": null,
+        "altText": "Desarmador de precisión con 16 puntas intercambiables",
+        "sortOrder": 0,
+        "url": "/catalog/images/eb0b94fd349f308c467d2a5bed885d9c7187381968f8a47e1d66b27f05fd13cc.webp"
+      }
+    ]
   },
   {
     "id": "f75ed3b4-87b9-5790-9b6a-f5ce3e2dca7e",
@@ -227,12 +283,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f75ed3b4-87b9-5790-9b6a-f5ce3e2dca7e-tiendanube-3d3bbc14dd58001e4e9893cb76c0f7e08ec0054acf908475cad5947d7f53f4c9",
+        "variantId": null,
+        "altText": "Desarmador de precisión de cruz PH1 mango ergonómico",
+        "sortOrder": 0,
+        "url": "/catalog/images/3d3bbc14dd58001e4e9893cb76c0f7e08ec0054acf908475cad5947d7f53f4c9.webp"
+      }
+    ]
   },
   {
     "id": "c8ab699b-6901-57c0-872e-59dd73a23937",
@@ -254,12 +318,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c8ab699b-6901-57c0-872e-59dd73a23937-tiendanube-6544a3b99e4a12a389724d5c1606f687cc5a29e5bff8d6c97da10612003f1c2b",
+        "variantId": null,
+        "altText": "Desarmador de precisión plano de 1.8 mm mango ergonómico",
+        "sortOrder": 0,
+        "url": "/catalog/images/6544a3b99e4a12a389724d5c1606f687cc5a29e5bff8d6c97da10612003f1c2b.webp"
+      }
+    ]
   },
   {
     "id": "9573abba-134b-584b-9518-b4d8a282422c",
@@ -281,12 +353,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9573abba-134b-584b-9518-b4d8a282422c-tiendanube-94976ec7078fa5ad8952ccaf505fcdf82dc0ac387e0228ca752b8d17457bed77",
+        "variantId": null,
+        "altText": "Desarmador de precisión punta torx T4 mango ergonómico",
+        "sortOrder": 0,
+        "url": "/catalog/images/94976ec7078fa5ad8952ccaf505fcdf82dc0ac387e0228ca752b8d17457bed77.webp"
+      }
+    ]
   },
   {
     "id": "a707bb0f-dbef-5dd4-8001-96eb1cfc54ca",
@@ -308,12 +388,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 165.0,
+        "price": 165,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a707bb0f-dbef-5dd4-8001-96eb1cfc54ca-tiendanube-719312c19d50daa484f99027543e9f66f28e26837d7726793c2268e56ab787a3",
+        "variantId": null,
+        "altText": "Desarmador multipunta, con 33 puntas",
+        "sortOrder": 0,
+        "url": "/catalog/images/719312c19d50daa484f99027543e9f66f28e26837d7726793c2268e56ab787a3.webp"
+      }
+    ]
   },
   {
     "id": "f2c7c137-9d61-5a6a-ac21-0257838f9783",
@@ -333,12 +421,20 @@
         "sku": "10498",
         "barcode": null,
         "attributes": {},
-        "price": 121.0,
+        "price": 121,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f2c7c137-9d61-5a6a-ac21-0257838f9783-tiendanube-ab3e39ce2d25946d2859136e8f27c1b7d60904206ca695d5007b778788652dfc",
+        "variantId": null,
+        "altText": "DESARMADOR PARA DADO CUADRO 1/4\" Surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/ab3e39ce2d25946d2859136e8f27c1b7d60904206ca695d5007b778788652dfc.webp"
+      }
+    ]
   },
   {
     "id": "cedc5a70-969d-5b76-9b54-4ec45f4e54d7",
@@ -360,12 +456,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cedc5a70-969d-5b76-9b54-4ec45f4e54d7-tiendanube-b92ed06e1b1b380d3dd30ac0915d8b08c16dd5509a0f5caa04564f090658377c",
+        "variantId": null,
+        "altText": "Desarmador Plano 5/16\" x 6\" (Mango Comfort Grip)",
+        "sortOrder": 0,
+        "url": "/catalog/images/b92ed06e1b1b380d3dd30ac0915d8b08c16dd5509a0f5caa04564f090658377c.webp"
+      }
+    ]
   },
   {
     "id": "2c48b6e4-79ac-57ba-a7d6-e2b20b7da5fe",
@@ -387,12 +491,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2c48b6e4-79ac-57ba-a7d6-e2b20b7da5fe-tiendanube-1e119e3aceab94bbc4f0727adae2b1696d1e1f70b1413955aa93d2af98563261",
+        "variantId": null,
+        "altText": "Desarmador plano, 1/4 x 4', mango PVC, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/1e119e3aceab94bbc4f0727adae2b1696d1e1f70b1413955aa93d2af98563261.webp"
+      }
+    ]
   },
   {
     "id": "f61023ea-6747-5abd-a679-8e7643a44ab5",
@@ -412,12 +524,20 @@
         "sku": "21458",
         "barcode": null,
         "attributes": {},
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f61023ea-6747-5abd-a679-8e7643a44ab5-tiendanube-075418000a64d7b28c6373ced64639226899885a55cacf8d0fedc696399e2115",
+        "variantId": null,
+        "altText": "Desarmador plano, 3/16 x 4', mango PVC, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/075418000a64d7b28c6373ced64639226899885a55cacf8d0fedc696399e2115.webp"
+      }
+    ]
   },
   {
     "id": "bceec0e3-190a-5dc5-991f-e87b9b68a8a9",
@@ -439,12 +559,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bceec0e3-190a-5dc5-991f-e87b9b68a8a9-tiendanube-bd8e41db0ba2e207644d15bc85842ac44443a8cee1cf57a41c99d9c9120b38ad",
+        "variantId": null,
+        "altText": "Desarmador plano, 3/16x4', mgo Comfort Grip, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/bd8e41db0ba2e207644d15bc85842ac44443a8cee1cf57a41c99d9c9120b38ad.webp"
+      }
+    ]
   },
   {
     "id": "64b1dff9-d728-5d43-ad96-3b45fea74e65",
@@ -464,12 +592,20 @@
         "sku": "21481",
         "barcode": null,
         "attributes": {},
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "64b1dff9-d728-5d43-ad96-3b45fea74e65-tiendanube-fcbbe60d37ec0d4173e5e7631d19ad6b51b61043a22a7708b2220431750d161a",
+        "variantId": null,
+        "altText": "Desarmador plano,1/4x4',mango Comfort Grip, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/fcbbe60d37ec0d4173e5e7631d19ad6b51b61043a22a7708b2220431750d161a.webp"
+      }
+    ]
   },
   {
     "id": "dafe983c-cb9d-5a3c-b374-13cb706e44de",
@@ -489,12 +625,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 36.0,
+        "price": 36,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "dafe983c-cb9d-5a3c-b374-13cb706e44de-tiendanube-ec2f17f667167275d0cb23303531007af798e420379e23f5db9e3e6cc06efb5b",
+        "variantId": null,
+        "altText": "Desarmador punta Phillips, 1/4 x 4', mango PVC, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/ec2f17f667167275d0cb23303531007af798e420379e23f5db9e3e6cc06efb5b.webp"
+      }
+    ]
   },
   {
     "id": "ad14ce99-f5fe-5ca4-aace-f19425704e50",
@@ -516,12 +660,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 36.0,
+        "price": 36,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ad14ce99-f5fe-5ca4-aace-f19425704e50-tiendanube-a60e1a28902a6db5364f7b863972b907804a419840db3e917371e0d9d39fd6fb",
+        "variantId": null,
+        "altText": "Desarmador punta Phillips, 1/4x4', mgo Comfort Grip, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/a60e1a28902a6db5364f7b863972b907804a419840db3e917371e0d9d39fd6fb.webp"
+      }
+    ]
   },
   {
     "id": "e8effe43-479c-5871-865b-5fc5f5addbb1",
@@ -541,12 +693,20 @@
         "sku": "28076",
         "barcode": null,
         "attributes": {},
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e8effe43-479c-5871-865b-5fc5f5addbb1-tiendanube-8edc1aa922e9a4ad9347256697cbda8a1771c7deaf386a4f6371fbc59870fc1b",
+        "variantId": null,
+        "altText": "Desarmador punta Phillips, 1/8' x 4', mango PVC, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/8edc1aa922e9a4ad9347256697cbda8a1771c7deaf386a4f6371fbc59870fc1b.webp"
+      }
+    ]
   },
   {
     "id": "cdf4214c-89e3-5bba-b73d-fa0d5443ae67",
@@ -568,12 +728,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cdf4214c-89e3-5bba-b73d-fa0d5443ae67-tiendanube-646c2b193508a39ee6778477972f4c8e60e13142b2a70179bcdb6414adcd468d",
+        "variantId": null,
+        "altText": "Desarmador punta Phillips,1/8x4', mango Comfort Grip, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/646c2b193508a39ee6778477972f4c8e60e13142b2a70179bcdb6414adcd468d.webp"
+      }
+    ]
   },
   {
     "id": "1564621b-5933-5bc3-a9e5-ec6327889464",
@@ -595,12 +763,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 80.0,
+        "price": 80,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1564621b-5933-5bc3-a9e5-ec6327889464-tiendanube-4fec2835a5131e4f61d7ac1e8ad2d9e0807eb801135187844baecd2dc2f4706e",
+        "variantId": null,
+        "altText": "Desarmador tipo trompo con 7 puntas",
+        "sortOrder": 0,
+        "url": "/catalog/images/4fec2835a5131e4f61d7ac1e8ad2d9e0807eb801135187844baecd2dc2f4706e.webp"
+      }
+    ]
   },
   {
     "id": "7106b522-0773-50ea-8db9-d15fdc23bd2c",
@@ -622,12 +798,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7106b522-0773-50ea-8db9-d15fdc23bd2c-tiendanube-f1717b0ef043439b83194faad0dc0c76f9777e74cac59824048869dd662f16b1",
+        "variantId": null,
+        "altText": "Desarmador y 6 puntas, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/f1717b0ef043439b83194faad0dc0c76f9777e74cac59824048869dd662f16b1.webp"
+      }
+    ]
   },
   {
     "id": "cca63290-2015-590d-8299-ee2178bdb720",
@@ -647,12 +831,20 @@
         "sku": "10108",
         "barcode": null,
         "attributes": {},
-        "price": 71.0,
+        "price": 71,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cca63290-2015-590d-8299-ee2178bdb720-tiendanube-65e508b599cdb15085f106bf63f826d8510c187c3cb6fee9ed30be8692bf7cb0",
+        "variantId": null,
+        "altText": "Desengrasante Alcalino 1L",
+        "sortOrder": 0,
+        "url": "/catalog/images/65e508b599cdb15085f106bf63f826d8510c187c3cb6fee9ed30be8692bf7cb0.webp"
+      }
+    ]
   },
   {
     "id": "52542d3b-ca6f-5861-bba2-9c9c019dd3f0",
@@ -677,7 +869,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "52542d3b-ca6f-5861-bba2-9c9c019dd3f0-tiendanube-cc5df9c7f297fdc78abb70915b72304a39de8b0c244f8bc84d07073a0f61304c",
+        "variantId": null,
+        "altText": "Deshierbador para jardín, mango de 6\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/cc5df9c7f297fdc78abb70915b72304a39de8b0c244f8bc84d07073a0f61304c.webp"
+      }
+    ]
   },
   {
     "id": "46e5f7fb-7112-5d48-b4ee-8cde8fea4e3f",
@@ -699,12 +899,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 92.0,
+        "price": 92,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "46e5f7fb-7112-5d48-b4ee-8cde8fea4e3f-tiendanube-890b92cd436c695335a93699aaaea0215e87d0b676e67ccb395d03f81131540a",
+        "variantId": null,
+        "altText": "destapacaños 1.8 metros",
+        "sortOrder": 0,
+        "url": "/catalog/images/890b92cd436c695335a93699aaaea0215e87d0b676e67ccb395d03f81131540a.webp"
+      }
+    ]
   },
   {
     "id": "687898b7-74b2-52cc-a4ca-2a08435832d5",
@@ -726,12 +934,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "687898b7-74b2-52cc-a4ca-2a08435832d5-tiendanube-286807f7245695f92ef5dce828d493fd7d873784f18f863ecb7b4a28126163ac",
+        "variantId": null,
+        "altText": "destapacaños 20\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/286807f7245695f92ef5dce828d493fd7d873784f18f863ecb7b4a28126163ac.webp"
+      }
+    ]
   },
   {
     "id": "9235e478-d757-5212-8fef-bae517732945",
@@ -749,7 +965,7 @@
         "sku": "10027",
         "barcode": null,
         "attributes": {},
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -776,12 +992,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b0b8dfce-2209-5029-bb29-532c6a36ae94-tiendanube-e81902d13bfe2b07b474b9a7214fc2db18110260bdf8bc146a5eea4597e162a0",
+        "variantId": null,
+        "altText": "Destapador de Cubetas",
+        "sortOrder": 0,
+        "url": "/catalog/images/e81902d13bfe2b07b474b9a7214fc2db18110260bdf8bc146a5eea4597e162a0.webp"
+      }
+    ]
   },
   {
     "id": "1297d278-272d-5b5c-9466-108b98df8602",
@@ -801,12 +1025,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 435.0,
+        "price": 435,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1297d278-272d-5b5c-9466-108b98df8602-tiendanube-f84bc49fbf20467336c06c8709f896281d0b47466eb512e6e4b907da31e0aa0b",
+        "variantId": null,
+        "altText": "Destornillador inalambrico, bateria ion litio 3.6 V",
+        "sortOrder": 0,
+        "url": "/catalog/images/f84bc49fbf20467336c06c8709f896281d0b47466eb512e6e4b907da31e0aa0b.webp"
+      }
+    ]
   },
   {
     "id": "866554f6-d33a-5b8b-bac4-9080e5ead958",
@@ -829,7 +1061,7 @@
           "Presentación": "Pieza",
           "Medida": "4-1/2\""
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -841,12 +1073,20 @@
           "Presentación": "Pieza",
           "Medida": "7\""
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "866554f6-d33a-5b8b-bac4-9080e5ead958-tiendanube-27769e3b4e9deed75f0bfafea42ce1795623cb451fbf16ae4f5fb08e01795fe3",
+        "variantId": null,
+        "altText": "disco abrasivo para desbaste",
+        "sortOrder": 0,
+        "url": "/catalog/images/27769e3b4e9deed75f0bfafea42ce1795623cb451fbf16ae4f5fb08e01795fe3.webp"
+      }
+    ]
   },
   {
     "id": "bc45e0c1-a4fb-51fd-82dc-3f1791dd6d0e",
@@ -868,12 +1108,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bc45e0c1-a4fb-51fd-82dc-3f1791dd6d0e-tiendanube-01e4a80c0b49720339f918dd3690de2627c88e114388c0b65e53c46c666baf48",
+        "variantId": null,
+        "altText": "Disco corte metal, tipo42, diametro 4-1/2', alto rendimiento",
+        "sortOrder": 0,
+        "url": "/catalog/images/01e4a80c0b49720339f918dd3690de2627c88e114388c0b65e53c46c666baf48.webp"
+      }
+    ]
   },
   {
     "id": "1c15fafe-c437-54ab-9da0-61d0052c03a0",
@@ -893,12 +1141,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1c15fafe-c437-54ab-9da0-61d0052c03a0-tiendanube-ee916de9ea8e679e983bbcd0326a7947a4a8a284e94c7b7a409458f2e16120bc",
+        "variantId": null,
+        "altText": "Disco de carburo de Tungsteno 4-1/2', multiusos",
+        "sortOrder": 0,
+        "url": "/catalog/images/ee916de9ea8e679e983bbcd0326a7947a4a8a284e94c7b7a409458f2e16120bc.webp"
+      }
+    ]
   },
   {
     "id": "d315ed74-1239-5b61-a552-ac37e0a4ddb1",
@@ -918,12 +1174,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d315ed74-1239-5b61-a552-ac37e0a4ddb1-tiendanube-91746e7a9dc69888134bec3a586fc2e1982b7564e0b461dc45e2e69b9e0236b0",
+        "variantId": null,
+        "altText": "disco de corte delgado 7\" x 1/16\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/91746e7a9dc69888134bec3a586fc2e1982b7564e0b461dc45e2e69b9e0236b0.webp"
+      }
+    ]
   },
   {
     "id": "8c7852b7-50e6-5181-8e0a-1f196c7d28f9",
@@ -943,12 +1207,20 @@
         "sku": "856",
         "barcode": null,
         "attributes": {},
-        "price": 54.0,
+        "price": 54,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8c7852b7-50e6-5181-8e0a-1f196c7d28f9-tiendanube-287fd100edfc0f1a5d6ba1653e4fe79c373b15e8009b8fdf18956836c57d0f8a",
+        "variantId": null,
+        "altText": "Disco de Diamante 4 1/2\" rin turbo",
+        "sortOrder": 0,
+        "url": "/catalog/images/287fd100edfc0f1a5d6ba1653e4fe79c373b15e8009b8fdf18956836c57d0f8a.webp"
+      }
+    ]
   },
   {
     "id": "85c1bf87-69e1-59b6-a07a-673a2828fa11",
@@ -968,12 +1240,20 @@
         "sku": "3251",
         "barcode": null,
         "attributes": {},
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "85c1bf87-69e1-59b6-a07a-673a2828fa11-tiendanube-4be38c437e54058c3d3cf6105ea7db250c8114b7b15c09cbc7997bf48c17144a",
+        "variantId": null,
+        "altText": "Disco de Diamante Continuo 4 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/4be38c437e54058c3d3cf6105ea7db250c8114b7b15c09cbc7997bf48c17144a.webp"
+      }
+    ]
   },
   {
     "id": "1ffaf6fc-46f8-5a4a-8a7c-c31affe04e03",
@@ -995,12 +1275,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 179.0,
+        "price": 179,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1ffaf6fc-46f8-5a4a-8a7c-c31affe04e03-tiendanube-e4a7e9a0adc457d00b4eaeef419b4fdc5fa76620af657993112d51fe7cfc459c",
+        "variantId": null,
+        "altText": "Disco de diamante de 4-1/2\" x 1.6 mm, rin continuo, TRUPER",
+        "sortOrder": 0,
+        "url": "/catalog/images/e4a7e9a0adc457d00b4eaeef419b4fdc5fa76620af657993112d51fe7cfc459c.webp"
+      }
+    ]
   },
   {
     "id": "8172a14d-eb58-5f30-b306-b494df5d481b",
@@ -1020,12 +1308,20 @@
         "sku": "3250",
         "barcode": null,
         "attributes": {},
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8172a14d-eb58-5f30-b306-b494df5d481b-tiendanube-f94552b069409a79ae2db5a7a691380fbe82559987623b7b720e0f23ecea003c",
+        "variantId": null,
+        "altText": "Disco de Diamante Segmentado 4 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/f94552b069409a79ae2db5a7a691380fbe82559987623b7b720e0f23ecea003c.webp"
+      }
+    ]
   },
   {
     "id": "81484880-a3a3-54f8-b3f5-47c069ea2250",
@@ -1048,7 +1344,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 36"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1060,11 +1356,19 @@
           "Presentación": "Pieza",
           "Medida": "Grano 80"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "81484880-a3a3-54f8-b3f5-47c069ea2250-tiendanube-a40ced038017e9aa024b432f00be33c628f46b165503fde0f65968982a7ab6ad",
+        "variantId": null,
+        "altText": "Disco de lija 4-1/2' con respaldo de fibra",
+        "sortOrder": 0,
+        "url": "/catalog/images/a40ced038017e9aa024b432f00be33c628f46b165503fde0f65968982a7ab6ad.webp"
+      }
+    ]
   }
 ]

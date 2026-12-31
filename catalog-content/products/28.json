@@ -17,12 +17,20 @@
         "sku": "45534",
         "barcode": null,
         "attributes": {},
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5c1a102d-1d0e-580c-aa10-07197775e7a3-tiendanube-ba18dd8ad3a7138b158aabc8a7f36b93f87633d85d876d996ba14d8652fe539a",
+        "variantId": null,
+        "altText": "tee sencilla 2\" hidraulico",
+        "sortOrder": 0,
+        "url": "/catalog/images/ba18dd8ad3a7138b158aabc8a7f36b93f87633d85d876d996ba14d8652fe539a.webp"
+      }
+    ]
   },
   {
     "id": "f07c6c79-8c60-5769-baa3-190fa99309a5",
@@ -44,12 +52,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f07c6c79-8c60-5769-baa3-190fa99309a5-tiendanube-2c780e671500e679d7891c84d3abcb5cf0a234bc4b420f3f21f972c4fd8c6354",
+        "variantId": null,
+        "altText": "Tee terminal centro de laton 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/2c780e671500e679d7891c84d3abcb5cf0a234bc4b420f3f21f972c4fd8c6354.webp"
+      }
+    ]
   },
   {
     "id": "e564078c-1058-53e8-b2fa-a31a1f0482ec",
@@ -71,12 +87,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e564078c-1058-53e8-b2fa-a31a1f0482ec-tiendanube-e4128467d43d112a1fd300d76cbcf8d3059a5352a342d039020c394f7b597757",
+        "variantId": null,
+        "altText": "Tee Union 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/e4128467d43d112a1fd300d76cbcf8d3059a5352a342d039020c394f7b597757.webp"
+      }
+    ]
   },
   {
     "id": "8dec4568-86a2-54ff-b902-9c99626ad28a",
@@ -98,12 +122,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 180.0,
+        "price": 180,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8dec4568-86a2-54ff-b902-9c99626ad28a-tiendanube-e2b2a87cacac2843830f4dc38871731ce96fcfcc7fe34a144d9adabbe5cbe235",
+        "variantId": null,
+        "altText": "Temporizador para exteriores",
+        "sortOrder": 0,
+        "url": "/catalog/images/e2b2a87cacac2843830f4dc38871731ce96fcfcc7fe34a144d9adabbe5cbe235.webp"
+      }
+    ]
   },
   {
     "id": "3d3ca4d5-4969-5394-a4e2-2993b86d6f62",
@@ -125,7 +157,7 @@
         "attributes": {
           "Medida": "Mini de 15min"
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -163,7 +195,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3d3ca4d5-4969-5394-a4e2-2993b86d6f62-tiendanube-58176ff4c8606e7c73c86e76cfa16317d004296d9e94170dbc063d8feb3ce758",
+        "variantId": null,
+        "altText": "Temporizadores",
+        "sortOrder": 0,
+        "url": "/catalog/images/58176ff4c8606e7c73c86e76cfa16317d004296d9e94170dbc063d8feb3ce758.webp"
+      }
+    ]
   },
   {
     "id": "bfd0c920-60f3-5031-9b62-44fbbd3bf005",
@@ -185,12 +225,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 305.0,
+        "price": 305,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bfd0c920-60f3-5031-9b62-44fbbd3bf005-tiendanube-bd7f97038379a95434ff34f111ee807c1e79335165c40f14473f1228afe9d99f",
+        "variantId": null,
+        "altText": "Tenaza para azulejo 8'",
+        "sortOrder": 0,
+        "url": "/catalog/images/bd7f97038379a95434ff34f111ee807c1e79335165c40f14473f1228afe9d99f.webp"
+      }
+    ]
   },
   {
     "id": "7b83ef90-5137-53ad-bdf7-1fbbdd12818d",
@@ -212,12 +260,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7b83ef90-5137-53ad-bdf7-1fbbdd12818d-tiendanube-4c41e587892264b6feff073b6410f2664f20a090ff798f8c9f51ab5d3d2d849f",
+        "variantId": null,
+        "altText": "Termocople 60cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/4c41e587892264b6feff073b6410f2664f20a090ff798f8c9f51ab5d3d2d849f.webp"
+      }
+    ]
   },
   {
     "id": "75b113bf-3e28-55cb-94e8-4bd95b7d8886",
@@ -239,12 +295,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 86.0,
+        "price": 86,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "75b113bf-3e28-55cb-94e8-4bd95b7d8886-tiendanube-a4f5f434dc99915e38fdb79a8c07dfcdb258d1a657c4e487691ce10bb2ae3f4b",
+        "variantId": null,
+        "altText": "Termopar con piloto",
+        "sortOrder": 0,
+        "url": "/catalog/images/a4f5f434dc99915e38fdb79a8c07dfcdb258d1a657c4e487691ce10bb2ae3f4b.webp"
+      }
+    ]
   },
   {
     "id": "02316da8-df48-5d66-bc15-7cc102dcafbd",
@@ -264,12 +328,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "02316da8-df48-5d66-bc15-7cc102dcafbd-tiendanube-56ac876b75205fb7924ab0ec89f8359946b6a8ea6e9020df4b0d452bd4aadf0c",
+        "variantId": null,
+        "altText": "Tijera para casa y oficina 7', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/56ac876b75205fb7924ab0ec89f8359946b6a8ea6e9020df4b0d452bd4aadf0c.webp"
+      }
+    ]
   },
   {
     "id": "2e8745c9-d03d-5633-ba84-5f2adf6b966d",
@@ -289,12 +361,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 98.0,
+        "price": 98,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2e8745c9-d03d-5633-ba84-5f2adf6b966d-tiendanube-1bea36446fdfa0cb8e2b928925441fedb915bb0e5a13e50b338059588e1b16b5",
+        "variantId": null,
+        "altText": "Tijera para oficina 8', de acero inoxidable",
+        "sortOrder": 0,
+        "url": "/catalog/images/1bea36446fdfa0cb8e2b928925441fedb915bb0e5a13e50b338059588e1b16b5.webp"
+      }
+    ]
   },
   {
     "id": "0eff8fdb-0f9f-5af1-b616-70c8f29ad1b0",
@@ -314,12 +394,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 95.0,
+        "price": 95,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0eff8fdb-0f9f-5af1-b616-70c8f29ad1b0-tiendanube-f28ee2784007735a222da2cf6ba35fd5ee169e4289f2102bbf0a4d12879a0355",
+        "variantId": null,
+        "altText": "Tijera para poda , cuchilla curva de paso, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/f28ee2784007735a222da2cf6ba35fd5ee169e4289f2102bbf0a4d12879a0355.webp"
+      }
+    ]
   },
   {
     "id": "6ac415d3-88b6-5e98-9101-9099fe0d6419",
@@ -339,12 +427,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 170.0,
+        "price": 170,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6ac415d3-88b6-5e98-9101-9099fe0d6419-tiendanube-8ce53ac0427081625265e3faf033eba8fecd91886c5be01783923f93e7740fc1",
+        "variantId": null,
+        "altText": "Tijera para poda 49 cm, mgos de madera",
+        "sortOrder": 0,
+        "url": "/catalog/images/8ce53ac0427081625265e3faf033eba8fecd91886c5be01783923f93e7740fc1.webp"
+      }
+    ]
   },
   {
     "id": "e2135d7f-2dab-5afb-b911-61466e5ad948",
@@ -366,12 +462,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 225.0,
+        "price": 225,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e2135d7f-2dab-5afb-b911-61466e5ad948-tiendanube-1e42d7bdbe296439705de374dedff33eb5f3cc477db15900d031f8e8ea649849",
+        "variantId": null,
+        "altText": "Tijera para poda 56 cm ligera, mangos tubulares",
+        "sortOrder": 0,
+        "url": "/catalog/images/1e42d7bdbe296439705de374dedff33eb5f3cc477db15900d031f8e8ea649849.webp"
+      }
+    ]
   },
   {
     "id": "7fedf112-0188-5c6e-a4e1-a243367de60a",
@@ -391,12 +495,20 @@
         "sku": "18399",
         "barcode": null,
         "attributes": {},
-        "price": 269.0,
+        "price": 269,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7fedf112-0188-5c6e-a4e1-a243367de60a-tiendanube-ecdcdbc77bf5e3c0ec1af6e0dd8d08753fd0b18b37445b54f38cf203341200fb",
+        "variantId": null,
+        "altText": "Tijera para ramas 68cm mango ergonomico",
+        "sortOrder": 0,
+        "url": "/catalog/images/ecdcdbc77bf5e3c0ec1af6e0dd8d08753fd0b18b37445b54f38cf203341200fb.webp"
+      }
+    ]
   },
   {
     "id": "071fd192-79d2-5b68-a9d2-e4965cf13bdd",
@@ -419,7 +531,7 @@
           "Presentación": "Pieza",
           "Color": "Beige"
         },
-        "price": 56.0,
+        "price": 56,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -436,7 +548,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "071fd192-79d2-5b68-a9d2-e4965cf13bdd-tiendanube-dfb16427e562973d5e2ded9805078e36cdc304540760ba43c573fd38285f8d6f",
+        "variantId": null,
+        "altText": "Timbre placa interruptor",
+        "sortOrder": 0,
+        "url": "/catalog/images/dfb16427e562973d5e2ded9805078e36cdc304540760ba43c573fd38285f8d6f.webp"
+      }
+    ]
   },
   {
     "id": "b6764938-4fbe-5aff-addd-9e6a5c65f884",
@@ -459,7 +579,7 @@
           "Presentación": "Pieza",
           "Color": "Beige"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -471,12 +591,20 @@
           "Presentación": "Pieza",
           "Color": "Blanco"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b6764938-4fbe-5aff-addd-9e6a5c65f884-tiendanube-4f1d6082a07f16288e4989c4f64ed4336a5b36faec49974e249355509ff0d24e",
+        "variantId": null,
+        "altText": "Timbre volteck interruptor",
+        "sortOrder": 0,
+        "url": "/catalog/images/4f1d6082a07f16288e4989c4f64ed4336a5b36faec49974e249355509ff0d24e.webp"
+      }
+    ]
   },
   {
     "id": "7ce2d61c-6d4c-57c7-87cc-a159d30aae40",
@@ -496,12 +624,20 @@
         "sku": "1005.9",
         "barcode": null,
         "attributes": {},
-        "price": 230.0,
+        "price": 230,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7ce2d61c-6d4c-57c7-87cc-a159d30aae40-tiendanube-aa50eb5e55400f7670eaab2c1b26e0736adb7f91c9f671701006b02d88671ce2",
+        "variantId": null,
+        "altText": "Toallero de Barra",
+        "sortOrder": 0,
+        "url": "/catalog/images/aa50eb5e55400f7670eaab2c1b26e0736adb7f91c9f671701006b02d88671ce2.webp"
+      }
+    ]
   },
   {
     "id": "c3ebaea5-489d-5491-ad03-d9f48ccde8d3",
@@ -523,12 +659,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c3ebaea5-489d-5491-ad03-d9f48ccde8d3-tiendanube-6850819a883275078222b4aacb9836f71716bcecc67c24069807e677d2c18abf",
+        "variantId": null,
+        "altText": "Tope de hule para puerta de 12 cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/6850819a883275078222b4aacb9836f71716bcecc67c24069807e677d2c18abf.webp"
+      }
+    ]
   },
   {
     "id": "9a8f6d4e-15d4-5ee4-b67b-66cafc94a089",
@@ -550,12 +694,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9a8f6d4e-15d4-5ee4-b67b-66cafc94a089-tiendanube-f56009d6bba7ae8be2a1b5728657b8d837088af2621e273ca3f56f277f529bb9",
+        "variantId": null,
+        "altText": "Tope recto, cromado",
+        "sortOrder": 0,
+        "url": "/catalog/images/f56009d6bba7ae8be2a1b5728657b8d837088af2621e273ca3f56f277f529bb9.webp"
+      }
+    ]
   },
   {
     "id": "936c81d9-0a69-56bf-ad0c-bd58d79a2cd1",
@@ -577,12 +729,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "936c81d9-0a69-56bf-ad0c-bd58d79a2cd1-tiendanube-70a73882eaab553bc10379dbee43042f6bf41fd73a55bc4a131ac632c2e591ca",
+        "variantId": null,
+        "altText": "Tope tipo domo, cromado",
+        "sortOrder": 0,
+        "url": "/catalog/images/70a73882eaab553bc10379dbee43042f6bf41fd73a55bc4a131ac632c2e591ca.webp"
+      }
+    ]
   },
   {
     "id": "f057d14a-e2fb-5d54-b2d4-c6978cd2559e",
@@ -605,7 +765,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 215.0,
+        "price": 215,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -617,12 +777,20 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 265.0,
+        "price": 265,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f057d14a-e2fb-5d54-b2d4-c6978cd2559e-tiendanube-c8637d476a0586427cd16a15fe1b7b050172e41e6ed837681fb381f4d00c915e",
+        "variantId": null,
+        "altText": "TORNILLO MAQUINA 1/2\" Grado #5",
+        "sortOrder": 0,
+        "url": "/catalog/images/c8637d476a0586427cd16a15fe1b7b050172e41e6ed837681fb381f4d00c915e.webp"
+      }
+    ]
   },
   {
     "id": "a2451d89-24bb-5c7c-b68d-c8980565549d",
@@ -645,7 +813,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 95.0,
+        "price": 95,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -657,7 +825,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 107.0,
+        "price": 107,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -669,7 +837,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -681,7 +849,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 107.0,
+        "price": 107,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -693,7 +861,7 @@
           "Presentación": "Pieza",
           "Medida": "2-1/2\""
         },
-        "price": 107.0,
+        "price": 107,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -705,7 +873,7 @@
           "Presentación": "Pieza",
           "Medida": "3\""
         },
-        "price": 115.0,
+        "price": 115,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -717,12 +885,20 @@
           "Presentación": "Pieza",
           "Medida": "4\""
         },
-        "price": 112.0,
+        "price": 112,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a2451d89-24bb-5c7c-b68d-c8980565549d-tiendanube-d095fa0be999286ad0d224acded07d3335a75f6fd0c537da0cc99c4931017977",
+        "variantId": null,
+        "altText": "TORNILLO MAQUINA GALV 1/4",
+        "sortOrder": 0,
+        "url": "/catalog/images/d095fa0be999286ad0d224acded07d3335a75f6fd0c537da0cc99c4931017977.webp"
+      }
+    ]
   },
   {
     "id": "0c68e3a5-bbbc-5ecb-b568-f30ea9b5cf26",
@@ -745,7 +921,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -757,7 +933,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 2.0,
+        "price": 2,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -769,7 +945,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 2.0,
+        "price": 2,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -781,7 +957,7 @@
           "Presentación": "Pieza",
           "Medida": "2-1/2\""
         },
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -793,12 +969,20 @@
           "Presentación": "Pieza",
           "Medida": "3\""
         },
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0c68e3a5-bbbc-5ecb-b568-f30ea9b5cf26-tiendanube-8d932d35ed11163a0955a396205a1684ecc228d04fec12fc58ef453b5536c1e4",
+        "variantId": null,
+        "altText": "TORNILLO MAQUINA GALV 3/8",
+        "sortOrder": 0,
+        "url": "/catalog/images/8d932d35ed11163a0955a396205a1684ecc228d04fec12fc58ef453b5536c1e4.webp"
+      }
+    ]
   },
   {
     "id": "09a15231-0c36-58d6-9f5d-2efe578583a9",
@@ -821,7 +1005,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -833,7 +1017,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -845,7 +1029,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 2.0,
+        "price": 2,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -857,7 +1041,7 @@
           "Presentación": "Pieza",
           "Medida": "2-1/2\""
         },
-        "price": 2.0,
+        "price": 2,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -869,12 +1053,20 @@
           "Presentación": "Pieza",
           "Medida": "3\""
         },
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "09a15231-0c36-58d6-9f5d-2efe578583a9-tiendanube-86d6e747efaf8f0769a65f82105e7f014a02c315f3b674db94f564bfe376282c",
+        "variantId": null,
+        "altText": "TORNILLO MAQUINA GALV 5/16",
+        "sortOrder": 0,
+        "url": "/catalog/images/86d6e747efaf8f0769a65f82105e7f014a02c315f3b674db94f564bfe376282c.webp"
+      }
+    ]
   },
   {
     "id": "a3f6c1cc-4555-5055-a69a-d0ff03c3320c",
@@ -897,7 +1089,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -909,7 +1101,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -921,7 +1113,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 2.0,
+        "price": 2,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -933,7 +1125,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 2.0,
+        "price": 2,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -945,7 +1137,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 2.0,
+        "price": 2,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -957,12 +1149,20 @@
           "Presentación": "Pieza",
           "Medida": "2-1/2\""
         },
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a3f6c1cc-4555-5055-a69a-d0ff03c3320c-tiendanube-b33f00d155ad2ceeaddb8f5c0a0de348ce5ed26e59da91913ce0fcf9d90baa16",
+        "variantId": null,
+        "altText": "Tornillo tipo estufa galv de 1/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/b33f00d155ad2ceeaddb8f5c0a0de348ce5ed26e59da91913ce0fcf9d90baa16.webp"
+      }
+    ]
   },
   {
     "id": "3318acaf-e6d9-5ea4-994c-6fd1d8850a8d",
@@ -985,7 +1185,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -997,7 +1197,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1009,7 +1209,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1021,12 +1221,20 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3318acaf-e6d9-5ea4-994c-6fd1d8850a8d-tiendanube-74499ea4645ffd18a243be28b7eb0d69191ecfbd19b7d5c681c3e5457e4b8b74",
+        "variantId": null,
+        "altText": "Tornillo tipo estufa galv de 1/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/74499ea4645ffd18a243be28b7eb0d69191ecfbd19b7d5c681c3e5457e4b8b74.webp"
+      }
+    ]
   },
   {
     "id": "07e260c7-7f29-55ce-8cb1-d484f8f65081",
@@ -1049,7 +1257,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1061,7 +1269,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1073,7 +1281,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1085,7 +1293,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1097,7 +1305,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1109,12 +1317,20 @@
           "Presentación": "Pieza",
           "Medida": "2-1/2\""
         },
-        "price": 2.0,
+        "price": 2,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "07e260c7-7f29-55ce-8cb1-d484f8f65081-tiendanube-62293b18d56880556c504d2e0aeba499c8f1f2a67cc0ecfc376ef09d1f7a72cb",
+        "variantId": null,
+        "altText": "Tornillo tipo estufa galv de 3/16\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/62293b18d56880556c504d2e0aeba499c8f1f2a67cc0ecfc376ef09d1f7a72cb.webp"
+      }
+    ]
   },
   {
     "id": "e72973a2-50c7-5336-aff2-bf122255ba62",
@@ -1137,7 +1353,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1149,7 +1365,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1161,7 +1377,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1173,7 +1389,7 @@
           "Presentación": "Pieza",
           "Medida": "1-1/2\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1185,7 +1401,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1197,12 +1413,20 @@
           "Presentación": "Pieza",
           "Medida": "2-1/2\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e72973a2-50c7-5336-aff2-bf122255ba62-tiendanube-0d67622e1d3d776e0988972282ff92190362f9f85b281e546551c50a7e39cdfa",
+        "variantId": null,
+        "altText": "Tornillo tipo estufa galv. de 5/32\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/0d67622e1d3d776e0988972282ff92190362f9f85b281e546551c50a7e39cdfa.webp"
+      }
+    ]
   },
   {
     "id": "8b61c21c-8d2b-5ed4-b638-0036fc703911",
@@ -1224,12 +1448,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8b61c21c-8d2b-5ed4-b638-0036fc703911-tiendanube-17e5570206c04281cfa19dc75355daa7c1e7685201c30fd05c4d264725a3236d",
+        "variantId": null,
+        "altText": "tornillos para wc 5/16\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/17e5570206c04281cfa19dc75355daa7c1e7685201c30fd05c4d264725a3236d.webp"
+      }
+    ]
   },
   {
     "id": "72a7aca3-d8fa-507a-8fa3-7abd39db431d",
@@ -1252,7 +1484,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 57.0,
+        "price": 57,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1264,12 +1496,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 87.0,
+        "price": 87,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "72a7aca3-d8fa-507a-8fa3-7abd39db431d-tiendanube-67e3cff3acbee2c376f2e98d48137bf30985c463d6461e9dce36023a6a54707c",
+        "variantId": null,
+        "altText": "Tramo de 3mts tubo CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/67e3cff3acbee2c376f2e98d48137bf30985c463d6461e9dce36023a6a54707c.webp"
+      }
+    ]
   },
   {
     "id": "ed5ddc5c-754a-57dd-880b-05ccbb481f31",
@@ -1292,7 +1532,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1304,12 +1544,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 100.0,
+        "price": 100,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ed5ddc5c-754a-57dd-880b-05ccbb481f31-tiendanube-4169210c46acf79f19091824b88b158cba5227da04757d8b9c651675bad19226",
+        "variantId": null,
+        "altText": "Tramo de 4mts TuboPlus - PPR",
+        "sortOrder": 0,
+        "url": "/catalog/images/4169210c46acf79f19091824b88b158cba5227da04757d8b9c651675bad19226.webp"
+      }
+    ]
   },
   {
     "id": "23173ab3-d838-5ddb-8741-d7ecb93e6746",
@@ -1329,12 +1577,20 @@
         "sku": "10239",
         "barcode": null,
         "attributes": {},
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "23173ab3-d838-5ddb-8741-d7ecb93e6746-tiendanube-fd65f57ce9ada698761e75c2a4da72d33f77891310f98fad52ee5c284ab0d96b",
+        "variantId": null,
+        "altText": "Trampa adhesivas con atrayentes 2pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/fd65f57ce9ada698761e75c2a4da72d33f77891310f98fad52ee5c284ab0d96b.webp"
+      }
+    ]
   },
   {
     "id": "e3561751-0c98-5d0e-9445-d6a583333bf5",
@@ -1370,7 +1626,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e3561751-0c98-5d0e-9445-d6a583333bf5-tiendanube-f1d1e18242b89728887890f32c9eecc1c4673c4140d3f04a3565ec5aab0fd48c",
+        "variantId": null,
+        "altText": "Transplantador para jardín",
+        "sortOrder": 0,
+        "url": "/catalog/images/f1d1e18242b89728887890f32c9eecc1c4673c4140d3f04a3565ec5aab0fd48c.webp"
+      }
+    ]
   },
   {
     "id": "f76203fe-3a80-51f0-a896-196dbb9e0b38",
@@ -1390,12 +1654,20 @@
         "sku": "10316",
         "barcode": null,
         "attributes": {},
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f76203fe-3a80-51f0-a896-196dbb9e0b38-tiendanube-208055b587f6e35ff4b6e40ceef151b097323f8857753cbf578bd51dc8e260f9",
+        "variantId": null,
+        "altText": "Trapeador economico Microfibra",
+        "sortOrder": 0,
+        "url": "/catalog/images/208055b587f6e35ff4b6e40ceef151b097323f8857753cbf578bd51dc8e260f9.webp"
+      }
+    ]
   },
   {
     "id": "28582b97-7c49-5663-928a-38fc16b175a5",
@@ -1417,12 +1689,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 115.0,
+        "price": 115,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "28582b97-7c49-5663-928a-38fc16b175a5-tiendanube-c20fe76a52cebd87e673f86dcb1c3ca03c6043afeb1f6a62952027240c642aca",
+        "variantId": null,
+        "altText": "Trapeador sintetico, 185 g",
+        "sortOrder": 0,
+        "url": "/catalog/images/c20fe76a52cebd87e673f86dcb1c3ca03c6043afeb1f6a62952027240c642aca.webp"
+      }
+    ]
   },
   {
     "id": "126ac63b-e8c0-58c5-8e27-6566eead3e7e",
@@ -1444,12 +1724,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "126ac63b-e8c0-58c5-8e27-6566eead3e7e-tiendanube-2134f7cab3cfbe3c77a21008e56d59399db5541a2a615fe219042776a3f22c19",
+        "variantId": null,
+        "altText": "trapeador tipo mechudo 350g",
+        "sortOrder": 0,
+        "url": "/catalog/images/2134f7cab3cfbe3c77a21008e56d59399db5541a2a615fe219042776a3f22c19.webp"
+      }
+    ]
   },
   {
     "id": "988d9cca-da2c-5490-af52-88fd3505575c",
@@ -1469,12 +1757,20 @@
         "sku": "10180",
         "barcode": null,
         "attributes": {},
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "988d9cca-da2c-5490-af52-88fd3505575c-tiendanube-2d7ac273af0b3ec83b20eab46dea8dd929b484f49c3acdf08de9b7a6211b0ba8",
+        "variantId": null,
+        "altText": "Trapo por kilo",
+        "sortOrder": 0,
+        "url": "/catalog/images/2d7ac273af0b3ec83b20eab46dea8dd929b484f49c3acdf08de9b7a6211b0ba8.webp"
+      }
+    ]
   },
   {
     "id": "3079c824-bcd3-54eb-b9dc-9632fd34a20b",
@@ -1497,7 +1793,7 @@
           "Presentación": "Pieza",
           "Medida": "44cm"
         },
-        "price": 275.0,
+        "price": 275,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1509,12 +1805,20 @@
           "Presentación": "Pieza",
           "Medida": "29cm"
         },
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3079c824-bcd3-54eb-b9dc-9632fd34a20b-tiendanube-c594069da7fba8713e4d270a799a7c52bdf88d4a21cddab623d7d98cee0a9c42",
+        "variantId": null,
+        "altText": "Triangulo de seguridad",
+        "sortOrder": 0,
+        "url": "/catalog/images/c594069da7fba8713e4d270a799a7c52bdf88d4a21cddab623d7d98cee0a9c42.webp"
+      }
+    ]
   },
   {
     "id": "13610bed-fb18-5eae-b12b-08413e0348f0",
@@ -1534,12 +1838,20 @@
         "sku": "10355",
         "barcode": null,
         "attributes": {},
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "13610bed-fb18-5eae-b12b-08413e0348f0-tiendanube-12fa63728213857ac48588c26a8ccd70067115ec27224f646dcfd0b1a39b604e",
+        "variantId": null,
+        "altText": "Tubo de 17grs de Soldadura 60/40",
+        "sortOrder": 0,
+        "url": "/catalog/images/12fa63728213857ac48588c26a8ccd70067115ec27224f646dcfd0b1a39b604e.webp"
+      }
+    ]
   },
   {
     "id": "822bb367-7703-5620-afbd-8112794fc776",
@@ -1594,7 +1906,7 @@
         "attributes": {
           "Medida": "1-1/2\""
         },
-        "price": 105.0,
+        "price": 105,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1605,7 +1917,7 @@
         "attributes": {
           "Medida": "2\""
         },
-        "price": 158.0,
+        "price": 158,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1616,7 +1928,7 @@
         "attributes": {
           "Medida": "3\""
         },
-        "price": 240.0,
+        "price": 240,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1627,7 +1939,7 @@
         "attributes": {
           "Medida": "4\""
         },
-        "price": 355.0,
+        "price": 355,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1638,11 +1950,19 @@
         "attributes": {
           "Medida": "6\""
         },
-        "price": 890.0,
+        "price": 890,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "822bb367-7703-5620-afbd-8112794fc776-tiendanube-15798265210a91041e9e6b83535141f1c3400535299b696a5cc64d4177dd4cdd",
+        "variantId": null,
+        "altText": "Tubo de PVC, tramo de 6mts",
+        "sortOrder": 0,
+        "url": "/catalog/images/15798265210a91041e9e6b83535141f1c3400535299b696a5cc64d4177dd4cdd.webp"
+      }
+    ]
   }
 ]

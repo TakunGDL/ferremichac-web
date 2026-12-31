@@ -17,12 +17,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cc7ed251-210e-5ee1-aa90-5e19731507ae-tiendanube-86583aeca252c4d656ed5562595004a355d4d23da1209d1c829b4d319c1573ce",
+        "variantId": null,
+        "altText": "Disco desbaste metal,tipo27,diametro 4-1/2',alto rendimiento",
+        "sortOrder": 0,
+        "url": "/catalog/images/86583aeca252c4d656ed5562595004a355d4d23da1209d1c829b4d319c1573ce.webp"
+      }
+    ]
   },
   {
     "id": "b4068972-691d-5fa6-8c24-8b76dfffc2e9",
@@ -45,7 +53,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 40"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -57,7 +65,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 60"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -69,12 +77,20 @@
           "Presentación": "Pieza",
           "Medida": "Grano 80"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b4068972-691d-5fa6-8c24-8b76dfffc2e9-tiendanube-d1e8d9c7dbf3234186cb112a6499f44112a7c13414aef3c8402f870821bd0fa4",
+        "variantId": null,
+        "altText": "Disco laminado, 4-1/2', centro 7/8', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/d1e8d9c7dbf3234186cb112a6499f44112a7c13414aef3c8402f870821bd0fa4.webp"
+      }
+    ]
   },
   {
     "id": "c6401202-b88d-5c6a-b925-5f5d2fe3c6a1",
@@ -109,7 +125,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 60"
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -126,7 +142,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c6401202-b88d-5c6a-b925-5f5d2fe3c6a1-tiendanube-f5bc7c28758bfa19e0af52116f287467f2f82395ca1137b12e2fdaa1e6446323",
+        "variantId": null,
+        "altText": "Disco laminado, 7', centro 7/8', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/f5bc7c28758bfa19e0af52116f287467f2f82395ca1137b12e2fdaa1e6446323.webp"
+      }
+    ]
   },
   {
     "id": "9b21b920-f8c4-56e9-8759-82b8af1c3943",
@@ -146,12 +170,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9b21b920-f8c4-56e9-8759-82b8af1c3943-tiendanube-b11fde62d3e141c0b324910938e9978ce4fb0dd037bff39d5ced539a88f47353",
+        "variantId": null,
+        "altText": "Disco para corte acero inoxidable, tipo 41, diametro 4-1/2'",
+        "sortOrder": 0,
+        "url": "/catalog/images/b11fde62d3e141c0b324910938e9978ce4fb0dd037bff39d5ced539a88f47353.webp"
+      }
+    ]
   },
   {
     "id": "6b1f2569-bd0f-54ee-b412-e68a906bbe15",
@@ -171,12 +203,20 @@
         "sku": "301",
         "barcode": null,
         "attributes": {},
-        "price": 21.0,
+        "price": 21,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6b1f2569-bd0f-54ee-b412-e68a906bbe15-tiendanube-4bd7dde9cc19306945855a3c3184181e80e93a796285974784c242c63c7bf3c5",
+        "variantId": null,
+        "altText": "DISCO PARA CORTE DE METAL 4.1/2\"X3/32\"X7/8\" LARGA DURACION",
+        "sortOrder": 0,
+        "url": "/catalog/images/4bd7dde9cc19306945855a3c3184181e80e93a796285974784c242c63c7bf3c5.webp"
+      }
+    ]
   },
   {
     "id": "a303704f-f722-5745-8ae1-a06a5fc522e8",
@@ -198,12 +238,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a303704f-f722-5745-8ae1-a06a5fc522e8-tiendanube-687ef0401230c2fb296e1e928d0f6c1af3123e391b92e3a90939282922d6050b",
+        "variantId": null,
+        "altText": "Disco para desbaste de acero inoxidable, tipo 27, 4-1/2'",
+        "sortOrder": 0,
+        "url": "/catalog/images/687ef0401230c2fb296e1e928d0f6c1af3123e391b92e3a90939282922d6050b.webp"
+      }
+    ]
   },
   {
     "id": "9e03441f-1810-5d1d-9bf1-5e45ab5246c7",
@@ -223,12 +271,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9e03441f-1810-5d1d-9bf1-5e45ab5246c7-tiendanube-bd814c8baae3066934a4b5419428b2989bce425aba578a5ce88b90f4ccc77c42",
+        "variantId": null,
+        "altText": "Disco para desbaste de metal,tipo 27,diametro 4-1/2', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/bd814c8baae3066934a4b5419428b2989bce425aba578a5ce88b90f4ccc77c42.webp"
+      }
+    ]
   },
   {
     "id": "af3223c2-aa99-5a1f-bfe3-83e4932dc4d5",
@@ -250,12 +306,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 13.0,
+        "price": 13,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "af3223c2-aa99-5a1f-bfe3-83e4932dc4d5-tiendanube-2bd32b976305d5d28e48d080ce467797d6b036c219d75a595a91e6acc339f8d9",
+        "variantId": null,
+        "altText": "Disco Tipo 41 para corte fino de metal 4-1/2', 1.2 mm Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/2bd32b976305d5d28e48d080ce467797d6b036c219d75a595a91e6acc339f8d9.webp"
+      }
+    ]
   },
   {
     "id": "1b6686ec-0146-5088-837e-bd1f04e2874e",
@@ -302,7 +366,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 80"
         },
-        "price": 120.0,
+        "price": 120,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -331,7 +395,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1b6686ec-0146-5088-837e-bd1f04e2874e-tiendanube-95a00160c9c6c263f37f2f6cee01d1e1895d4e317cbf10b1a316f686405028eb",
+        "variantId": null,
+        "altText": "Discos de lija 6\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/95a00160c9c6c263f37f2f6cee01d1e1895d4e317cbf10b1a316f686405028eb.webp"
+      }
+    ]
   },
   {
     "id": "f3c7074c-1e38-574c-9791-aaf6e39b4e24",
@@ -354,7 +426,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 80"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -366,7 +438,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 120"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -378,7 +450,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 180"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -390,7 +462,7 @@
           "Presentación": "Pieza",
           "Medida": "Grano 240"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -402,12 +474,20 @@
           "Presentación": "Pieza",
           "Medida": "Grano 150"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f3c7074c-1e38-574c-9791-aaf6e39b4e24-tiendanube-78d81cb1633c642dbf746196fa28503f0427ff0454919791eb98a5eda874cfe8",
+        "variantId": null,
+        "altText": "Discos de lija para lijadora roto-orbital",
+        "sortOrder": 0,
+        "url": "/catalog/images/78d81cb1633c642dbf746196fa28503f0427ff0454919791eb98a5eda874cfe8.webp"
+      }
+    ]
   },
   {
     "id": "11a9fef0-ab64-546e-bf57-e1a20ca1280f",
@@ -427,12 +507,20 @@
         "sku": "16953",
         "barcode": null,
         "attributes": {},
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "11a9fef0-ab64-546e-bf57-e1a20ca1280f-tiendanube-e299976868523d17f7965c92f851b03907af6e1105b7011ba54c29b01fcad435",
+        "variantId": null,
+        "altText": "Dispensador con 5 cuchillas",
+        "sortOrder": 0,
+        "url": "/catalog/images/e299976868523d17f7965c92f851b03907af6e1105b7011ba54c29b01fcad435.webp"
+      }
+    ]
   },
   {
     "id": "22af551b-f4ca-5321-8123-c3762de99ac2",
@@ -452,12 +540,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "22af551b-f4ca-5321-8123-c3762de99ac2-tiendanube-4103bcf38da1aff9b38f41b8d6b6d9c8d238e3e0181dabc300a2f019990c6bbb",
+        "variantId": null,
+        "altText": "Dispensador electrico de agua para garrafon",
+        "sortOrder": 0,
+        "url": "/catalog/images/4103bcf38da1aff9b38f41b8d6b6d9c8d238e3e0181dabc300a2f019990c6bbb.webp"
+      }
+    ]
   },
   {
     "id": "5b099fce-5d4f-56bc-b9cc-49570e3c1bcf",
@@ -480,7 +576,7 @@
           "Medida": "6013 x 3/32",
           "Presentación": "1 Kilo"
         },
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -545,7 +641,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5b099fce-5d4f-56bc-b9cc-49570e3c1bcf-tiendanube-4cf2011b2ddaa3d83f8f115a462d238ecb352a0caad97f5a392a0353fcca6a57",
+        "variantId": null,
+        "altText": "Electrodos para soldadura",
+        "sortOrder": 0,
+        "url": "/catalog/images/4cf2011b2ddaa3d83f8f115a462d238ecb352a0caad97f5a392a0353fcca6a57.webp"
+      }
+    ]
   },
   {
     "id": "a93d561c-68fd-568c-a213-c40ffbb48bac",
@@ -567,12 +671,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a93d561c-68fd-568c-a213-c40ffbb48bac-tiendanube-ca6ab1afff3609cbc1ce3d12fac7f0ea4b395f624d00e7138d066e94345c41ca",
+        "variantId": null,
+        "altText": "Embudo plastico flexible con filtro 5'",
+        "sortOrder": 0,
+        "url": "/catalog/images/ca6ab1afff3609cbc1ce3d12fac7f0ea4b395f624d00e7138d066e94345c41ca.webp"
+      }
+    ]
   },
   {
     "id": "fa16c9fa-dde6-5a17-b52a-b409167b26de",
@@ -594,12 +706,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fa16c9fa-dde6-5a17-b52a-b409167b26de-tiendanube-ad918a913c687a982abb5ebc04666abef0f2506421d4067323c33b0d132b2de6",
+        "variantId": null,
+        "altText": "Embudo plástico 250 ml, cuello rígido",
+        "sortOrder": 0,
+        "url": "/catalog/images/ad918a913c687a982abb5ebc04666abef0f2506421d4067323c33b0d132b2de6.webp"
+      }
+    ]
   },
   {
     "id": "95e5a1ff-e583-56be-8c60-47915720ca6e",
@@ -622,7 +742,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -634,12 +754,20 @@
           "Presentación": "Pieza",
           "Medida": "3\""
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "95e5a1ff-e583-56be-8c60-47915720ca6e-tiendanube-fa17826dd02ac97ce36d2f914a516ef1e08d06393f526deb55daea3e667d39c3",
+        "variantId": null,
+        "altText": "Empaque union tanque-taza para WC",
+        "sortOrder": 0,
+        "url": "/catalog/images/fa17826dd02ac97ce36d2f914a516ef1e08d06393f526deb55daea3e667d39c3.webp"
+      }
+    ]
   },
   {
     "id": "03cd0f62-01bf-5927-ad7c-a38bfba7880c",
@@ -661,12 +789,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 2.0,
+        "price": 2,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "03cd0f62-01bf-5927-ad7c-a38bfba7880c-tiendanube-2cc7bfbe5fa3635b9e2d120bc6ba4e8f3792344be200827de74d73ef027514f3",
+        "variantId": null,
+        "altText": "Empaques de PVC antifuga para manguera",
+        "sortOrder": 0,
+        "url": "/catalog/images/2cc7bfbe5fa3635b9e2d120bc6ba4e8f3792344be200827de74d73ef027514f3.webp"
+      }
+    ]
   },
   {
     "id": "50da25b6-4c56-5ed1-8b31-6e08bb786ade",
@@ -686,12 +822,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "50da25b6-4c56-5ed1-8b31-6e08bb786ade-tiendanube-7fe89c13d993fef2e42c359d2c5fea17331ad912c29aa7d877812358d725a079",
+        "variantId": null,
+        "altText": "Encendedor para cocina, 27 cm, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/7fe89c13d993fef2e42c359d2c5fea17331ad912c29aa7d877812358d725a079.webp"
+      }
+    ]
   },
   {
     "id": "46c6fda6-9172-5d97-a287-20cb88858f93",
@@ -711,12 +855,20 @@
         "sku": "17977",
         "barcode": null,
         "attributes": {},
-        "price": 269.0,
+        "price": 269,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "46c6fda6-9172-5d97-a287-20cb88858f93-tiendanube-4730701b82a19a658b0dd3f4f4684b057f3ca8ae05e665fc46ca1e08fa4037dd",
+        "variantId": null,
+        "altText": "Engrapadora tipo pistola para ¼\" y 5/16\", con 200 grapas",
+        "sortOrder": 0,
+        "url": "/catalog/images/4730701b82a19a658b0dd3f4f4684b057f3ca8ae05e665fc46ca1e08fa4037dd.webp"
+      }
+    ]
   },
   {
     "id": "2a31f2a1-3f2d-5b74-9acc-3d6a2db4ce37",
@@ -736,12 +888,20 @@
         "sku": "10337",
         "barcode": null,
         "attributes": {},
-        "price": 2900.0,
+        "price": 2900,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2a31f2a1-3f2d-5b74-9acc-3d6a2db4ce37-tiendanube-47de29da564dcb0a48311cd3bcfcceabb5ed88a35928e6b7fd642dc97e162cf2",
+        "variantId": null,
+        "altText": "Escalera de Aluminio 7 Peldaños 2.40m",
+        "sortOrder": 0,
+        "url": "/catalog/images/47de29da564dcb0a48311cd3bcfcceabb5ed88a35928e6b7fd642dc97e162cf2.webp"
+      }
+    ]
   },
   {
     "id": "2323b35b-7625-5e4b-9355-a2fe8f1def22",
@@ -759,7 +919,7 @@
         "sku": "10264",
         "barcode": null,
         "attributes": {},
-        "price": 1490.0,
+        "price": 1490,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -784,12 +944,20 @@
         "sku": "57030",
         "barcode": null,
         "attributes": {},
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d93e38c7-2d6a-5cd4-8d9b-e92340993b22-tiendanube-cdc47a6006ad46d880f25ea42a09768cc40d79146a69fcab696cc3340120b402",
+        "variantId": null,
+        "altText": "Escoba estándar suave",
+        "sortOrder": 0,
+        "url": "/catalog/images/cdc47a6006ad46d880f25ea42a09768cc40d79146a69fcab696cc3340120b402.webp"
+      }
+    ]
   },
   {
     "id": "e3e4841e-36f2-5db5-b0fb-dd8d29b3056d",
@@ -809,12 +977,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e3e4841e-36f2-5db5-b0fb-dd8d29b3056d-tiendanube-a29497325b23fabe4d67f9e00589a53d43255d6ae00976e8de6c071a77be9de6",
+        "variantId": null,
+        "altText": "Escobas metalicas curvas",
+        "sortOrder": 0,
+        "url": "/catalog/images/a29497325b23fabe4d67f9e00589a53d43255d6ae00976e8de6c071a77be9de6.webp"
+      }
+    ]
   },
   {
     "id": "82fdd8e3-f2e1-57ee-a996-5af5e7274cb6",
@@ -834,12 +1010,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "82fdd8e3-f2e1-57ee-a996-5af5e7274cb6-tiendanube-b6e1b0e177ca4ec10ef22afc0fd857ecda42b5b60a62f163b6cf03b2f9c4701c",
+        "variantId": null,
+        "altText": "Escuadra 8\"x12\" de acero para cantero",
+        "sortOrder": 0,
+        "url": "/catalog/images/b6e1b0e177ca4ec10ef22afc0fd857ecda42b5b60a62f163b6cf03b2f9c4701c.webp"
+      }
+    ]
   },
   {
     "id": "6dc7c703-b94c-5717-af38-6e78d7f1ff21",
@@ -857,7 +1041,7 @@
         "sku": "26087",
         "barcode": null,
         "attributes": {},
-        "price": 73.0,
+        "price": 73,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -884,12 +1068,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "db688d94-8ef8-54f0-8ba5-f9c7eb80bf63-tiendanube-e990d5591a40a7c08ab19b0e565d775491bde299bbbf30a24ab4f5aec380fb84",
+        "variantId": null,
+        "altText": "Escuadra magnetica para soldar, 11 kg",
+        "sortOrder": 0,
+        "url": "/catalog/images/e990d5591a40a7c08ab19b0e565d775491bde299bbbf30a24ab4f5aec380fb84.webp"
+      }
+    ]
   },
   {
     "id": "4b5365dc-5d81-55e3-bc07-353a8ee4d46a",
@@ -909,12 +1101,20 @@
         "sku": "15407",
         "barcode": null,
         "attributes": {},
-        "price": 117.0,
+        "price": 117,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4b5365dc-5d81-55e3-bc07-353a8ee4d46a-tiendanube-a02be000fca1191051949c53597f9c893f87071c1cf490f849ba61956888551d",
+        "variantId": null,
+        "altText": "Escuadra magnetica para soldar, 23 kg",
+        "sortOrder": 0,
+        "url": "/catalog/images/a02be000fca1191051949c53597f9c893f87071c1cf490f849ba61956888551d.webp"
+      }
+    ]
   },
   {
     "id": "ac6b143a-48f2-5981-a9d9-b2c7c320780d",
@@ -934,12 +1134,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ac6b143a-48f2-5981-a9d9-b2c7c320780d-tiendanube-3a9d98ca9bb4ae5ba0c5cd6389bbc9ed9de583666a3275ce1b571ef138c16048",
+        "variantId": null,
+        "altText": "Escuadra para carpintero 12\", Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/3a9d98ca9bb4ae5ba0c5cd6389bbc9ed9de583666a3275ce1b571ef138c16048.webp"
+      }
+    ]
   },
   {
     "id": "35e5c65e-b9ab-5371-8232-af9cef471e7a",
@@ -962,7 +1170,7 @@
           "Presentación": "Pieza",
           "Medida": "1\"x1\""
         },
-        "price": 2.0,
+        "price": 2,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -974,7 +1182,7 @@
           "Presentación": "Pieza",
           "Medida": "2\"x2\""
         },
-        "price": 4.0,
+        "price": 4,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -986,12 +1194,20 @@
           "Presentación": "Pieza",
           "Medida": "3\"x3\""
         },
-        "price": 7.0,
+        "price": 7,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "35e5c65e-b9ab-5371-8232-af9cef471e7a-tiendanube-982770eb94e6e4585f21ef782ca3dd84492396f4dadc382829414e7cfd00ca75",
+        "variantId": null,
+        "altText": "Escuadras esquineras 3' x 3', Fiero",
+        "sortOrder": 0,
+        "url": "/catalog/images/982770eb94e6e4585f21ef782ca3dd84492396f4dadc382829414e7cfd00ca75.webp"
+      }
+    ]
   },
   {
     "id": "a07c628d-95f8-56fe-99de-bd027734ce90",
@@ -1026,7 +1242,7 @@
           "Presentación": "Pieza",
           "Medida": "2\"x2\""
         },
-        "price": 4.0,
+        "price": 4,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1043,7 +1259,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a07c628d-95f8-56fe-99de-bd027734ce90-tiendanube-dc8b353d8b938fb8eb6350b8be551672b176f81eb1215906652b11f4859fd7aa",
+        "variantId": null,
+        "altText": "Escuadras planas cantoneras",
+        "sortOrder": 0,
+        "url": "/catalog/images/dc8b353d8b938fb8eb6350b8be551672b176f81eb1215906652b11f4859fd7aa.webp"
+      }
+    ]
   },
   {
     "id": "c1d002fb-5074-5e31-899b-5f3190532cbe",
@@ -1065,12 +1289,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 760.0,
+        "price": 760,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c1d002fb-5074-5e31-899b-5f3190532cbe-tiendanube-be3f2f444c4686410dcb95551920b1aaece85da28da5cb5a772e67881596e105",
+        "variantId": null,
+        "altText": "Esmeriladora angular 4-1/2', profesional, 800 W",
+        "sortOrder": 0,
+        "url": "/catalog/images/be3f2f444c4686410dcb95551920b1aaece85da28da5cb5a772e67881596e105.webp"
+      }
+    ]
   },
   {
     "id": "47ee0376-6229-545d-8977-15cd60659845",
@@ -1092,12 +1324,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 2950.0,
+        "price": 2950,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "47ee0376-6229-545d-8977-15cd60659845-tiendanube-5e93a9131e47b7a73e5cec440cd83b2a60a87dcd2627e827f82c0790e8f4937a",
+        "variantId": null,
+        "altText": "Esmeriladora SJSII 4 1/2\" 1900W Makita",
+        "sortOrder": 0,
+        "url": "/catalog/images/5e93a9131e47b7a73e5cec440cd83b2a60a87dcd2627e827f82c0790e8f4937a.webp"
+      }
+    ]
   },
   {
     "id": "740cb536-9330-5384-b5d7-cd2c55482b6e",
@@ -1119,12 +1359,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "740cb536-9330-5384-b5d7-cd2c55482b6e-tiendanube-8f699e036a3403c674bfcff857c2c7174345d6541a0cf2d3db211e6b5632e33d",
+        "variantId": null,
+        "altText": "Espatula Multiusos 6\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/8f699e036a3403c674bfcff857c2c7174345d6541a0cf2d3db211e6b5632e33d.webp"
+      }
+    ]
   },
   {
     "id": "04688307-5baa-52a9-b59c-84d46d1a038b",
@@ -1142,7 +1390,7 @@
         "sku": "340",
         "barcode": null,
         "attributes": {},
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -1167,12 +1415,20 @@
         "sku": "EPO",
         "barcode": null,
         "attributes": {},
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c691e814-b5ba-5409-a3e0-b9f027313a1b-tiendanube-5f1351fa051ba131ccaccd37a5a99ff692ebae54ffa7159dad7312e788a97d35",
+        "variantId": null,
+        "altText": "Espuma de Poliuterano 340ml de BYP",
+        "sortOrder": 0,
+        "url": "/catalog/images/5f1351fa051ba131ccaccd37a5a99ff692ebae54ffa7159dad7312e788a97d35.webp"
+      }
+    ]
   },
   {
     "id": "843d8fd5-4498-5864-9438-9f46e528c0a1",
@@ -1194,12 +1450,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "843d8fd5-4498-5864-9438-9f46e528c0a1-tiendanube-1f8a4a36b437a23bfec07d317ef4d2f5925a27172b2f3191b3ddd22ccbb308bc",
+        "variantId": null,
+        "altText": "Espuma expansiva, 300 ml, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/1f8a4a36b437a23bfec07d317ef4d2f5925a27172b2f3191b3ddd22ccbb308bc.webp"
+      }
+    ]
   },
   {
     "id": "2c783954-5ff9-5d05-989f-98bf38c725bb",
@@ -1222,7 +1486,7 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 29.0,
+        "price": 29,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1234,7 +1498,7 @@
           "Presentación": "Pieza",
           "Medida": "3\""
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1246,12 +1510,20 @@
           "Presentación": "Pieza",
           "Medida": "4\""
         },
-        "price": 31.0,
+        "price": 31,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2c783954-5ff9-5d05-989f-98bf38c725bb-tiendanube-44374354bfc94912755d0a7addcbd8ba7c68ca30cdc38487235ce444a81f6ecf",
+        "variantId": null,
+        "altText": "Espátula flexible",
+        "sortOrder": 0,
+        "url": "/catalog/images/44374354bfc94912755d0a7addcbd8ba7c68ca30cdc38487235ce444a81f6ecf.webp"
+      }
+    ]
   },
   {
     "id": "f6cea94a-d8b0-5d33-a06b-02f60f736e92",
@@ -1269,7 +1541,7 @@
         "sku": "58006",
         "barcode": null,
         "attributes": {},
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -1296,12 +1568,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ce5305cb-2d8b-5e45-ab67-63f8524d182e-tiendanube-b1743df3455e1b998beab065c0d963c52800a88305a79db2abf2d7d3a7154606",
+        "variantId": null,
+        "altText": "Estuche 26 taquetes c/pijas",
+        "sortOrder": 0,
+        "url": "/catalog/images/b1743df3455e1b998beab065c0d963c52800a88305a79db2abf2d7d3a7154606.webp"
+      }
+    ]
   },
   {
     "id": "634644d5-2591-58e1-9543-31cc8fe2a011",
@@ -1321,11 +1601,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "634644d5-2591-58e1-9543-31cc8fe2a011-tiendanube-24d0dcd8ac597319fde67791b97fd5454b1b209dcda6a24bc6f94ac575541358",
+        "variantId": null,
+        "altText": "Estuche con 5 puntas de cruz y planas largo 2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/24d0dcd8ac597319fde67791b97fd5454b1b209dcda6a24bc6f94ac575541358.webp"
+      }
+    ]
   }
 ]

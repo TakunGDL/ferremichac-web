@@ -19,12 +19,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a0dab172-d97c-5acb-9fc1-aae8eec64d0b-tiendanube-72c43c3f6d1342c271effe09b3f700fc39a81633a7b53348128fc87f0cacc2d0",
+        "variantId": null,
+        "altText": "Gancho plastico para manguera de jardin, naranja",
+        "sortOrder": 0,
+        "url": "/catalog/images/72c43c3f6d1342c271effe09b3f700fc39a81633a7b53348128fc87f0cacc2d0.webp"
+      }
+    ]
   },
   {
     "id": "9f135c81-13f0-541c-8f43-0f7583d6f2f3",
@@ -46,12 +54,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9f135c81-13f0-541c-8f43-0f7583d6f2f3-tiendanube-50a4d117d564b9df17971b6d37f738fcc8d9108cd7dbe83dd2254d70142bcefc",
+        "variantId": null,
+        "altText": "Gancho sencillo tipo perchero, cromo mate",
+        "sortOrder": 0,
+        "url": "/catalog/images/50a4d117d564b9df17971b6d37f738fcc8d9108cd7dbe83dd2254d70142bcefc.webp"
+      }
+    ]
   },
   {
     "id": "df0687bd-3d36-5594-aeec-082f24f56aaf",
@@ -69,7 +85,7 @@
         "sku": "103277",
         "barcode": null,
         "attributes": {},
-        "price": 395.0,
+        "price": 395,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -94,12 +110,20 @@
         "sku": "10348",
         "barcode": null,
         "attributes": {},
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0b1bab1f-f1a5-514e-9e09-a14bfbe0a6f9-tiendanube-ac42f00c783338ef697dfe27308c66057a2d5d0fd44310daac455640f048ffd8",
+        "variantId": null,
+        "altText": "Gel Brillante para llantas 500ml",
+        "sortOrder": 0,
+        "url": "/catalog/images/ac42f00c783338ef697dfe27308c66057a2d5d0fd44310daac455640f048ffd8.webp"
+      }
+    ]
   },
   {
     "id": "143568e9-7ab3-5ff9-bdd3-7c90163cf21c",
@@ -117,7 +141,7 @@
         "sku": "320",
         "barcode": null,
         "attributes": {},
-        "price": 40.0,
+        "price": 40,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -142,12 +166,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4be397e4-f854-5021-b3aa-5c17d252ce89-tiendanube-170c186db4067a8b93acc1c18671d686f2f35617dd58e4f41b021e8ad473103f",
+        "variantId": null,
+        "altText": "Gis de repuesto para tiralíneas",
+        "sortOrder": 0,
+        "url": "/catalog/images/170c186db4067a8b93acc1c18671d686f2f35617dd58e4f41b021e8ad473103f.webp"
+      }
+    ]
   },
   {
     "id": "fd4374e2-ca6f-5ab8-b4aa-04035d9aa5e2",
@@ -169,12 +201,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 47.0,
+        "price": 47,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fd4374e2-ca6f-5ab8-b4aa-04035d9aa5e2-tiendanube-de9c98ed822c05f3814750634b8310cfedaf17589839a80a4e11988165bf77a0",
+        "variantId": null,
+        "altText": "Goggles de seguridad, Pretul con ventilacion directa",
+        "sortOrder": 0,
+        "url": "/catalog/images/de9c98ed822c05f3814750634b8310cfedaf17589839a80a4e11988165bf77a0.webp"
+      }
+    ]
   },
   {
     "id": "28a84dd6-0f9c-5c7e-b2d8-dd7cd835d19b",
@@ -194,12 +234,20 @@
         "sku": "10349",
         "barcode": null,
         "attributes": {},
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "28a84dd6-0f9c-5c7e-b2d8-dd7cd835d19b-tiendanube-e3aa5008e21747092ff0e277282dc0ad15c50dba9b5b2ad22d739587e3fd2893",
+        "variantId": null,
+        "altText": "Grasa Multiusos 125grs",
+        "sortOrder": 0,
+        "url": "/catalog/images/e3aa5008e21747092ff0e277282dc0ad15c50dba9b5b2ad22d739587e3fd2893.webp"
+      }
+    ]
   },
   {
     "id": "999632ad-cae9-52f0-9dd1-f780bd927a19",
@@ -219,12 +267,20 @@
         "sku": "10347",
         "barcode": null,
         "attributes": {},
-        "price": 37.0,
+        "price": 37,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "999632ad-cae9-52f0-9dd1-f780bd927a19-tiendanube-e3aa5008e21747092ff0e277282dc0ad15c50dba9b5b2ad22d739587e3fd2893",
+        "variantId": null,
+        "altText": "Grasa Multiusos 250grs",
+        "sortOrder": 0,
+        "url": "/catalog/images/e3aa5008e21747092ff0e277282dc0ad15c50dba9b5b2ad22d739587e3fd2893.webp"
+      }
+    ]
   },
   {
     "id": "d4aea28d-8a92-5e5b-a246-4873fc29efea",
@@ -244,12 +300,20 @@
         "sku": "10486",
         "barcode": null,
         "attributes": {},
-        "price": 323.0,
+        "price": 323,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d4aea28d-8a92-5e5b-a246-4873fc29efea-tiendanube-2bf6158beac60ca62600c20bf5a9e7619b718790d98089262a000f77d6689722",
+        "variantId": null,
+        "altText": "Grifa para varilla 2 Bocas 3/8\" - 1/2\" SURTEK",
+        "sortOrder": 0,
+        "url": "/catalog/images/2bf6158beac60ca62600c20bf5a9e7619b718790d98089262a000f77d6689722.webp"
+      }
+    ]
   },
   {
     "id": "acfc4c9a-2f03-5bad-b2cb-2737c6f556aa",
@@ -269,12 +333,20 @@
         "sku": "10372",
         "barcode": null,
         "attributes": {},
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "acfc4c9a-2f03-5bad-b2cb-2737c6f556aa-tiendanube-c31ec23ccfc604624097b90892b82d0db0fcae01fed353a21c4db2b89f434059",
+        "variantId": null,
+        "altText": "Guante de latex rojo grande",
+        "sortOrder": 0,
+        "url": "/catalog/images/c31ec23ccfc604624097b90892b82d0db0fcae01fed353a21c4db2b89f434059.webp"
+      }
+    ]
   },
   {
     "id": "df985f2f-01ef-50f4-9c34-9780ee819907",
@@ -294,12 +366,20 @@
         "sku": "10373",
         "barcode": null,
         "attributes": {},
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "df985f2f-01ef-50f4-9c34-9780ee819907-tiendanube-c31ec23ccfc604624097b90892b82d0db0fcae01fed353a21c4db2b89f434059",
+        "variantId": null,
+        "altText": "Guante latex mediano rojo",
+        "sortOrder": 0,
+        "url": "/catalog/images/c31ec23ccfc604624097b90892b82d0db0fcae01fed353a21c4db2b89f434059.webp"
+      }
+    ]
   },
   {
     "id": "bf56831c-335d-5bb8-8669-ac6a6448ccac",
@@ -321,12 +401,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bf56831c-335d-5bb8-8669-ac6a6448ccac-tiendanube-074addd3956148b79b12ae27e7908b94e92feb50bc1e65a28d184a035e40a2e3",
+        "variantId": null,
+        "altText": "Guantes de algodon con puntos de PVC en palma y dorso,Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/074addd3956148b79b12ae27e7908b94e92feb50bc1e65a28d184a035e40a2e3.webp"
+      }
+    ]
   },
   {
     "id": "cb997d72-e3b1-5fb1-98b4-44e08b20518e",
@@ -348,12 +436,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 139.0,
+        "price": 139,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cb997d72-e3b1-5fb1-98b4-44e08b20518e-tiendanube-65dc6f490556365e58d0057ab382044808a98df78aea382c0aa8ef53943c75a8",
+        "variantId": null,
+        "altText": "Guantes de carnaza premium para electricista",
+        "sortOrder": 0,
+        "url": "/catalog/images/65dc6f490556365e58d0057ab382044808a98df78aea382c0aa8ef53943c75a8.webp"
+      }
+    ]
   },
   {
     "id": "c265eaa7-376b-5085-820a-f2428ff66d30",
@@ -375,12 +471,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c265eaa7-376b-5085-820a-f2428ff66d30-tiendanube-c6047086c69297401635d481e651607213f9c2a86adc3bcc0ce64b810071ecaa",
+        "variantId": null,
+        "altText": "Guantes de carnaza, cortos, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/c6047086c69297401635d481e651607213f9c2a86adc3bcc0ce64b810071ecaa.webp"
+      }
+    ]
   },
   {
     "id": "eab5429f-7793-523d-9a29-6202d3ffb1b2",
@@ -402,12 +506,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "eab5429f-7793-523d-9a29-6202d3ffb1b2-tiendanube-79240f9a21629af4d35ef01a16e350a5f2066ffd4af092637b7badb9980dde5b",
+        "variantId": null,
+        "altText": "Guantes de carnaza, usos generales, grandes",
+        "sortOrder": 0,
+        "url": "/catalog/images/79240f9a21629af4d35ef01a16e350a5f2066ffd4af092637b7badb9980dde5b.webp"
+      }
+    ]
   },
   {
     "id": "912d270f-1f79-5a55-9d41-3ca65f918f40",
@@ -428,7 +540,7 @@
           "Presentación": "Pieza",
           "Talla": "M"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -440,7 +552,7 @@
           "Presentación": "Pieza",
           "Talla": "L"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -457,7 +569,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "912d270f-1f79-5a55-9d41-3ca65f918f40-tiendanube-6ff1d9873c0202aad38b5e9f10dbf3592e8acb38fc6d38355cfb4f78d2787f00",
+        "variantId": null,
+        "altText": "Guantes de látex",
+        "sortOrder": 0,
+        "url": "/catalog/images/6ff1d9873c0202aad38b5e9f10dbf3592e8acb38fc6d38355cfb4f78d2787f00.webp"
+      }
+    ]
   },
   {
     "id": "e24712af-93b9-5523-b0ef-d171c5ef8b8a",
@@ -477,12 +597,20 @@
         "sku": "GNN09",
         "barcode": null,
         "attributes": {},
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e24712af-93b9-5523-b0ef-d171c5ef8b8a-tiendanube-82fd89469ca265dd02afb670047782d053c8656a4d3cd1fc7c7128ead05943b4",
+        "variantId": null,
+        "altText": "Guantes de nylon recubrimiento de nitrilo Grandes",
+        "sortOrder": 0,
+        "url": "/catalog/images/82fd89469ca265dd02afb670047782d053c8656a4d3cd1fc7c7128ead05943b4.webp"
+      }
+    ]
   },
   {
     "id": "1ef85834-71ea-5add-ae17-2d2788e7885c",
@@ -502,12 +630,20 @@
         "sku": "GNN08",
         "barcode": null,
         "attributes": {},
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1ef85834-71ea-5add-ae17-2d2788e7885c-tiendanube-82fd89469ca265dd02afb670047782d053c8656a4d3cd1fc7c7128ead05943b4",
+        "variantId": null,
+        "altText": "Guantes de nylon recubrimiento de nitrilo Mediano",
+        "sortOrder": 0,
+        "url": "/catalog/images/82fd89469ca265dd02afb670047782d053c8656a4d3cd1fc7c7128ead05943b4.webp"
+      }
+    ]
   },
   {
     "id": "766a6150-469c-5b33-b7cb-75b1319f8ebe",
@@ -527,12 +663,20 @@
         "sku": "10430",
         "barcode": null,
         "attributes": {},
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "766a6150-469c-5b33-b7cb-75b1319f8ebe-tiendanube-0ad70eae3f613b208fc0addec77bc217d23331f8a0ff4146e0da56866c42d6aa",
+        "variantId": null,
+        "altText": "Guantes de polieste con latex L-9",
+        "sortOrder": 0,
+        "url": "/catalog/images/0ad70eae3f613b208fc0addec77bc217d23331f8a0ff4146e0da56866c42d6aa.webp"
+      }
+    ]
   },
   {
     "id": "d3917580-bfa1-5146-a936-c9bcfe0ff258",
@@ -552,12 +696,20 @@
         "sku": "GPNS09",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d3917580-bfa1-5146-a936-c9bcfe0ff258-tiendanube-b42247aec4ce1405bf76cf0d50b21ae6f64ab3f576ead134824fbfa7c8dfa196",
+        "variantId": null,
+        "altText": "Guantes de poliéster recubrimiento de nitrilo Grandes",
+        "sortOrder": 0,
+        "url": "/catalog/images/b42247aec4ce1405bf76cf0d50b21ae6f64ab3f576ead134824fbfa7c8dfa196.webp"
+      }
+    ]
   },
   {
     "id": "71b1eff2-1151-5737-9e21-7a9ba82e913d",
@@ -577,12 +729,20 @@
         "sku": "GPNS08",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "71b1eff2-1151-5737-9e21-7a9ba82e913d-tiendanube-b42247aec4ce1405bf76cf0d50b21ae6f64ab3f576ead134824fbfa7c8dfa196",
+        "variantId": null,
+        "altText": "Guantes de poliéster recubrimiento de nitrilo Mediano",
+        "sortOrder": 0,
+        "url": "/catalog/images/b42247aec4ce1405bf76cf0d50b21ae6f64ab3f576ead134824fbfa7c8dfa196.webp"
+      }
+    ]
   },
   {
     "id": "5efd15a7-c40d-5eb9-ad9f-9c2f6fbab9b4",
@@ -604,12 +764,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 195.0,
+        "price": 195,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5efd15a7-c40d-5eb9-ad9f-9c2f6fbab9b4-tiendanube-5ea6f379d171e35ce36773a0bddde2e7e48d0f00663643027bcebafb9b76fdd5",
+        "variantId": null,
+        "altText": "Guantes rojos para soldador",
+        "sortOrder": 0,
+        "url": "/catalog/images/5ea6f379d171e35ce36773a0bddde2e7e48d0f00663643027bcebafb9b76fdd5.webp"
+      }
+    ]
   },
   {
     "id": "51bf4288-19cb-5823-9289-2da78bf30926",
@@ -631,12 +799,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "51bf4288-19cb-5823-9289-2da78bf30926-tiendanube-787700dce5916d07c3673ac07ba9e039955b78b4fdbeed242c11ccc307469dc4",
+        "variantId": null,
+        "altText": "Guardapolvo, 120 cm, aluminio",
+        "sortOrder": 0,
+        "url": "/catalog/images/787700dce5916d07c3673ac07ba9e039955b78b4fdbeed242c11ccc307469dc4.webp"
+      }
+    ]
   },
   {
     "id": "dcedd6f7-82d7-5c7f-a81a-38f64c5f92dc",
@@ -656,12 +832,20 @@
         "sku": "62121",
         "barcode": null,
         "attributes": {},
-        "price": 495.0,
+        "price": 495,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "dcedd6f7-82d7-5c7f-a81a-38f64c5f92dc-tiendanube-2267196db90ebab60728b3661ab9c13c6a69c525a75ade8cb3f0dc48bb1c5785",
+        "variantId": null,
+        "altText": "Hielera de 9.4 L",
+        "sortOrder": 0,
+        "url": "/catalog/images/2267196db90ebab60728b3661ab9c13c6a69c525a75ade8cb3f0dc48bb1c5785.webp"
+      }
+    ]
   },
   {
     "id": "557db27f-42fe-5f13-8e44-bcaecae018b2",
@@ -681,12 +865,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "557db27f-42fe-5f13-8e44-bcaecae018b2-tiendanube-d5f3dcd3fef0a2174bf5cc1d356dcfdc987e67ba959b335310dd65554564a22b",
+        "variantId": null,
+        "altText": "Hilo para albañil, carrete de 65 m",
+        "sortOrder": 0,
+        "url": "/catalog/images/d5f3dcd3fef0a2174bf5cc1d356dcfdc987e67ba959b335310dd65554564a22b.webp"
+      }
+    ]
   },
   {
     "id": "cf25958c-cfdc-5d76-9f7a-a29046656b10",
@@ -709,12 +901,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cf25958c-cfdc-5d76-9f7a-a29046656b10-tiendanube-300d2129369c14ecfab56db3f88c3ecdf00cb9801098c484a9254c6efa5d05fd",
+        "variantId": null,
+        "altText": "hilo para pesca 100 con 100mts",
+        "sortOrder": 0,
+        "url": "/catalog/images/300d2129369c14ecfab56db3f88c3ecdf00cb9801098c484a9254c6efa5d05fd.webp"
+      }
+    ]
   },
   {
     "id": "5f78f482-6d67-57a8-9cc3-e078e5e3eb8c",
@@ -736,12 +936,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5f78f482-6d67-57a8-9cc3-e078e5e3eb8c-tiendanube-7337d6282e1998888d71d4199b937ec0af95c68d38322472f0939173b94a88af",
+        "variantId": null,
+        "altText": "Hilo redondo para desbrozadora, 12 m, 2.4 mm, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/7337d6282e1998888d71d4199b937ec0af95c68d38322472f0939173b94a88af.webp"
+      }
+    ]
   },
   {
     "id": "14f84c58-4c38-53e2-83c2-97a11e513859",
@@ -761,12 +969,20 @@
         "sku": "17643",
         "barcode": null,
         "attributes": {},
-        "price": 525.0,
+        "price": 525,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "14f84c58-4c38-53e2-83c2-97a11e513859-tiendanube-6a4fb6b0e4c93f8803e13a3a083b0a8fe343f9c8d12afafd4375b0c430c0c024",
+        "variantId": null,
+        "altText": "Hilo redondo, para desbrozadora, 2.4mm x 262m,carrete",
+        "sortOrder": 0,
+        "url": "/catalog/images/6a4fb6b0e4c93f8803e13a3a083b0a8fe343f9c8d12afafd4375b0c430c0c024.webp"
+      }
+    ]
   },
   {
     "id": "d6bd5f1b-004b-5c4e-a6e8-6b92fc8c7364",
@@ -786,12 +1002,20 @@
         "sku": "18406",
         "barcode": null,
         "attributes": {},
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d6bd5f1b-004b-5c4e-a6e8-6b92fc8c7364-tiendanube-2b08795d707cd4bff741da4a8aa7d61691c825e1f251aa39840dcdac3dd707e2",
+        "variantId": null,
+        "altText": "Hoja de repuesto para cortador de ramas altas",
+        "sortOrder": 0,
+        "url": "/catalog/images/2b08795d707cd4bff741da4a8aa7d61691c825e1f251aa39840dcdac3dd707e2.webp"
+      }
+    ]
   },
   {
     "id": "43f6987f-bcf9-50cf-9ce6-7ee322477231",
@@ -811,12 +1035,20 @@
         "sku": "12698",
         "barcode": null,
         "attributes": {},
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "43f6987f-bcf9-50cf-9ce6-7ee322477231-tiendanube-e39297a63f7f538ab897f5bf00e489470b1f5132447e7d31875afedd9a223348",
+        "variantId": null,
+        "altText": "Hoja de repuesto para cortador de ramas altas 16\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/e39297a63f7f538ab897f5bf00e489470b1f5132447e7d31875afedd9a223348.webp"
+      }
+    ]
   },
   {
     "id": "705e0178-a6c9-5f52-887a-aada2f22bf10",
@@ -838,12 +1070,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 82.0,
+        "price": 82,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "705e0178-a6c9-5f52-887a-aada2f22bf10-tiendanube-275fd15bc945a7b521ad03e26b823a7a4feda95c09aa4ae4c826dcce6397603b",
+        "variantId": null,
+        "altText": "Inflallantas 350 ml",
+        "sortOrder": 0,
+        "url": "/catalog/images/275fd15bc945a7b521ad03e26b823a7a4feda95c09aa4ae4c826dcce6397603b.webp"
+      }
+    ]
   },
   {
     "id": "27b96f07-3928-56bb-9d48-1bd603491953",
@@ -866,7 +1106,7 @@
           "Presentación": "Pieza",
           "Color": "Blanco"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -878,12 +1118,20 @@
           "Presentación": "Pieza",
           "Color": "Beige"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "27b96f07-3928-56bb-9d48-1bd603491953-tiendanube-e43f3369bc325f61216c85e92050bfde46561ef8bfcbdd47cd7a2bd236cc0a81",
+        "variantId": null,
+        "altText": "Interruptor de 3 vias, Volteck Basic",
+        "sortOrder": 0,
+        "url": "/catalog/images/e43f3369bc325f61216c85e92050bfde46561ef8bfcbdd47cd7a2bd236cc0a81.webp"
+      }
+    ]
   },
   {
     "id": "b9677cea-b92d-5d24-a0f0-ca2cc1023147",
@@ -903,12 +1151,20 @@
         "sku": "46001",
         "barcode": null,
         "attributes": {},
-        "price": 44.0,
+        "price": 44,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b9677cea-b92d-5d24-a0f0-ca2cc1023147-tiendanube-46dc80faae2adcac157780ab85ae6ad52f143ee17824a89cada62a42c4462203",
+        "variantId": null,
+        "altText": "Interruptor de palanca con contacto, Standard, marfil",
+        "sortOrder": 0,
+        "url": "/catalog/images/46dc80faae2adcac157780ab85ae6ad52f143ee17824a89cada62a42c4462203.webp"
+      }
+    ]
   },
   {
     "id": "cd82d537-c9eb-5deb-8d4e-7fbef08c486b",
@@ -930,12 +1186,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cd82d537-c9eb-5deb-8d4e-7fbef08c486b-tiendanube-e5dbaa0478dc9d1fd7a79b321bfc10fcd799895fab4fd68508a0d479c50866be",
+        "variantId": null,
+        "altText": "Interruptor de pie",
+        "sortOrder": 0,
+        "url": "/catalog/images/e5dbaa0478dc9d1fd7a79b321bfc10fcd799895fab4fd68508a0d479c50866be.webp"
+      }
+    ]
   },
   {
     "id": "48c22503-63a5-5e9f-ba9d-397baa464866",
@@ -957,7 +1221,7 @@
         "attributes": {
           "Marca": "IGESA"
         },
-        "price": 253.0,
+        "price": 253,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -968,12 +1232,20 @@
         "attributes": {
           "Marca": "VOLTECK"
         },
-        "price": 269.0,
+        "price": 269,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "48c22503-63a5-5e9f-ba9d-397baa464866-tiendanube-bcd90b7ff584c8380703ace015f02eecb47accde031b2dab2f9d5e6923200367",
+        "variantId": null,
+        "altText": "Interruptor de seguridad 2 polos",
+        "sortOrder": 0,
+        "url": "/catalog/images/bcd90b7ff584c8380703ace015f02eecb47accde031b2dab2f9d5e6923200367.webp"
+      }
+    ]
   },
   {
     "id": "5a1f12bb-f7ed-53c8-b455-a6875400809b",
@@ -993,12 +1265,20 @@
         "sku": "46004",
         "barcode": null,
         "attributes": {},
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5a1f12bb-f7ed-53c8-b455-a6875400809b-tiendanube-638c4f6a681d510d08b63ac94e8aa2d903de62b67f650bb53a40ceb78c841bd4",
+        "variantId": null,
+        "altText": "Interruptor de sobreponer sencillo",
+        "sortOrder": 0,
+        "url": "/catalog/images/638c4f6a681d510d08b63ac94e8aa2d903de62b67f650bb53a40ceb78c841bd4.webp"
+      }
+    ]
   },
   {
     "id": "965adb1a-e36f-5caa-918e-4aec0eba50af",
@@ -1020,12 +1300,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 13.0,
+        "price": 13,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "965adb1a-e36f-5caa-918e-4aec0eba50af-tiendanube-a9c8e3d4e76701f3895e84a65e997e70cf0c72a79912b57da84d4e59a82edd4b",
+        "variantId": null,
+        "altText": "Interruptor de sobreponer sencillo",
+        "sortOrder": 0,
+        "url": "/catalog/images/a9c8e3d4e76701f3895e84a65e997e70cf0c72a79912b57da84d4e59a82edd4b.webp"
+      }
+    ]
   },
   {
     "id": "76a3cc51-31d9-519c-89d7-b8789bb60748",
@@ -1047,12 +1335,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 117.0,
+        "price": 117,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "76a3cc51-31d9-519c-89d7-b8789bb60748-tiendanube-bc5d57ab7d840a32cfd42c2b541170db5ef920e480498dc020199606b0081d87",
+        "variantId": null,
+        "altText": "Interruptor fotoELECTRICO",
+        "sortOrder": 0,
+        "url": "/catalog/images/bc5d57ab7d840a32cfd42c2b541170db5ef920e480498dc020199606b0081d87.webp"
+      }
+    ]
   },
   {
     "id": "82d8609b-f771-549c-a8be-3de5be1a1ce3",
@@ -1074,11 +1370,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "82d8609b-f771-549c-a8be-3de5be1a1ce3-tiendanube-a275e6a5be1894929f6b5e7704fe3857f35b45d68d0913d2026f61bf9dbb8d1d",
+        "variantId": null,
+        "altText": "Interruptor sencillo de paso para lampara",
+        "sortOrder": 0,
+        "url": "/catalog/images/a275e6a5be1894929f6b5e7704fe3857f35b45d68d0913d2026f61bf9dbb8d1d.webp"
+      }
+    ]
   }
 ]

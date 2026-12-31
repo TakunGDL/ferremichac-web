@@ -17,12 +17,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6a7c2fcf-96a9-5312-b43e-321816c5c862-tiendanube-0c7bb1e7fb7c218a3185537cb7801462c8c301b04367f8c7af1b66c4314e2eec",
+        "variantId": null,
+        "altText": "llana con remaches",
+        "sortOrder": 0,
+        "url": "/catalog/images/0c7bb1e7fb7c218a3185537cb7801462c8c301b04367f8c7af1b66c4314e2eec.webp"
+      }
+    ]
   },
   {
     "id": "fcc013f6-4d8f-5216-9811-5f15eb669d98",
@@ -44,12 +52,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fcc013f6-4d8f-5216-9811-5f15eb669d98-tiendanube-d9766a20caf5d6cc294df408236e18876dce93096f6b8c5cde38d57a7a6a8a7b",
+        "variantId": null,
+        "altText": "Llana con tornillos",
+        "sortOrder": 0,
+        "url": "/catalog/images/d9766a20caf5d6cc294df408236e18876dce93096f6b8c5cde38d57a7a6a8a7b.webp"
+      }
+    ]
   },
   {
     "id": "66c0206f-518f-53fa-9c13-200de2e3de4f",
@@ -71,12 +87,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 165.0,
+        "price": 165,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "66c0206f-518f-53fa-9c13-200de2e3de4f-tiendanube-895373a75dc069e1db42128f2f1081b661d557f72345b4d7eecd4b180adc0b0f",
+        "variantId": null,
+        "altText": "Llave ajustable (perico), pavonado 10' Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/895373a75dc069e1db42128f2f1081b661d557f72345b4d7eecd4b180adc0b0f.webp"
+      }
+    ]
   },
   {
     "id": "5bfb124a-b60c-57bf-b1d1-5a8b0948e2f8",
@@ -98,12 +122,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5bfb124a-b60c-57bf-b1d1-5a8b0948e2f8-tiendanube-8f6441c0ffec1e42bbb5915685cc64911cace2985f88cdb62e24f2da9a2fe2fa",
+        "variantId": null,
+        "altText": "Llave angular 1/2\" x 1/2\", 1/4 de vuelta",
+        "sortOrder": 0,
+        "url": "/catalog/images/8f6441c0ffec1e42bbb5915685cc64911cace2985f88cdb62e24f2da9a2fe2fa.webp"
+      }
+    ]
   },
   {
     "id": "cc5de257-1b64-5ca8-ade7-eabe31692511",
@@ -125,12 +157,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cc5de257-1b64-5ca8-ade7-eabe31692511-tiendanube-edce66d6d0c1bcaf85f0761206f2f2590aed75a12e06fce03f0f6fda5366d7d0",
+        "variantId": null,
+        "altText": "Llave angular de 1/4 de vuelta",
+        "sortOrder": 0,
+        "url": "/catalog/images/edce66d6d0c1bcaf85f0761206f2f2590aed75a12e06fce03f0f6fda5366d7d0.webp"
+      }
+    ]
   },
   {
     "id": "fb61ddff-6094-5b90-94dd-13e2fe147a41",
@@ -150,12 +190,20 @@
         "sku": "21887",
         "barcode": null,
         "attributes": {},
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fb61ddff-6094-5b90-94dd-13e2fe147a41-tiendanube-9e65663bd9ba2eb84d5a31921498384ae595f772f49dc9a558b0faa689b4bb83",
+        "variantId": null,
+        "altText": "Llave combinada 11/16\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/9e65663bd9ba2eb84d5a31921498384ae595f772f49dc9a558b0faa689b4bb83.webp"
+      }
+    ]
   },
   {
     "id": "c98e333f-26ec-54c1-a545-c68efa9eb9fc",
@@ -178,7 +226,7 @@
           "Medida": "10mm",
           "Presentación": "Pieza"
         },
-        "price": 29.0,
+        "price": 29,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -190,7 +238,7 @@
           "Medida": "15mm",
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -202,12 +250,20 @@
           "Medida": "10mm  X  11mm",
           "Presentación": "Pieza"
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c98e333f-26ec-54c1-a545-c68efa9eb9fc-tiendanube-4e66ef6898da7bc9dc1b8598d51d8beed9b91487fdec643fd93efd39a12ad803",
+        "variantId": null,
+        "altText": "Llave combinada milimetrica PRETUL",
+        "sortOrder": 0,
+        "url": "/catalog/images/4e66ef6898da7bc9dc1b8598d51d8beed9b91487fdec643fd93efd39a12ad803.webp"
+      }
+    ]
   },
   {
     "id": "32f02e91-9776-5bd8-a470-c2f92e96e33c",
@@ -230,7 +286,7 @@
           "Medida": "1/4\"",
           "Presentación": "Pieza"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -242,7 +298,7 @@
           "Medida": "5/16\"",
           "Presentación": "Pieza"
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -254,7 +310,7 @@
           "Medida": "3/8\"",
           "Presentación": "Pieza"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -266,7 +322,7 @@
           "Medida": "7/16\"",
           "Presentación": "Pieza"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -278,7 +334,7 @@
           "Medida": "1/2\"",
           "Presentación": "Pieza"
         },
-        "price": 36.0,
+        "price": 36,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -290,7 +346,7 @@
           "Medida": "9/16\"",
           "Presentación": "Pieza"
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -302,7 +358,7 @@
           "Medida": "5/16\" - 1/4\"",
           "Presentación": "Pieza"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -314,7 +370,7 @@
           "Medida": "5/16\" - 3/8\"",
           "Presentación": "Pieza"
         },
-        "price": 31.0,
+        "price": 31,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -326,7 +382,7 @@
           "Medida": "3/8\" - 7/16\"",
           "Presentación": "Pieza"
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -338,7 +394,7 @@
           "Medida": "7/16\" - 1/2\"",
           "Presentación": "Pieza"
         },
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -350,12 +406,20 @@
           "Medida": "1/2\" - 9/16\"",
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "32f02e91-9776-5bd8-a470-c2f92e96e33c-tiendanube-8377d73ef808694364e9508bec3e34cb28dcc77d794e198c88cf8f83474b395e",
+        "variantId": null,
+        "altText": "Llave combinada std PRETUL",
+        "sortOrder": 0,
+        "url": "/catalog/images/8377d73ef808694364e9508bec3e34cb28dcc77d794e198c88cf8f83474b395e.webp"
+      }
+    ]
   },
   {
     "id": "c5ebb8bf-1a96-597f-aeb5-0f579ef88a6c",
@@ -375,12 +439,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c5ebb8bf-1a96-597f-aeb5-0f579ef88a6c-tiendanube-3849ace6aff1fa153252af8570a9fcce3eb5b54e897a86061a98930b31e8f616",
+        "variantId": null,
+        "altText": "Llave de cruz 14\" Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/3849ace6aff1fa153252af8570a9fcce3eb5b54e897a86061a98930b31e8f616.webp"
+      }
+    ]
   },
   {
     "id": "092f25a0-7903-5277-b108-a4fbf8755315",
@@ -402,12 +474,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "092f25a0-7903-5277-b108-a4fbf8755315-tiendanube-0c97d32a89bf24416224ed24c30801d074b91c41f6212ff1e7d85684133a280c",
+        "variantId": null,
+        "altText": "Llave de jardín de nariz 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/0c97d32a89bf24416224ed24c30801d074b91c41f6212ff1e7d85684133a280c.webp"
+      }
+    ]
   },
   {
     "id": "0d21db6f-812d-5d08-a0f9-3e612a096b62",
@@ -425,7 +505,7 @@
         "sku": "10158",
         "barcode": null,
         "attributes": {},
-        "price": 75.0,
+        "price": 75,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -452,12 +532,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 205.0,
+        "price": 205,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a96526e3-cf1d-502e-ba7a-0799fe6259a2-tiendanube-f855da2c6e6c2aaf57be71c0058423a430b8b12a849c0a258b8f341951e222d6",
+        "variantId": null,
+        "altText": "Llave de plomero",
+        "sortOrder": 0,
+        "url": "/catalog/images/f855da2c6e6c2aaf57be71c0058423a430b8b12a849c0a258b8f341951e222d6.webp"
+      }
+    ]
   },
   {
     "id": "ed9563ac-3266-5d16-8c51-a86ebed33cb1",
@@ -477,12 +565,20 @@
         "sku": "103014",
         "barcode": null,
         "attributes": {},
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ed9563ac-3266-5d16-8c51-a86ebed33cb1-tiendanube-3d8dadfb81e2b2b013a8b20e954b172fc3ed2dc82948b684df310a182725bc6d",
+        "variantId": null,
+        "altText": "Llave de repuesto para esmeriladora 4-1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/3d8dadfb81e2b2b013a8b20e954b172fc3ed2dc82948b684df310a182725bc6d.webp"
+      }
+    ]
   },
   {
     "id": "6f6ff511-1b19-5453-89a5-03c999c032d9",
@@ -504,12 +600,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 115.0,
+        "price": 115,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6f6ff511-1b19-5453-89a5-03c999c032d9-tiendanube-163658478042b79777a4fb6a49c1c308df2279740adb1f039e0e44aafaa23817",
+        "variantId": null,
+        "altText": "Llave individual para lavabo, ABS, maneral hexagonal, Basic",
+        "sortOrder": 0,
+        "url": "/catalog/images/163658478042b79777a4fb6a49c1c308df2279740adb1f039e0e44aafaa23817.webp"
+      }
+    ]
   },
   {
     "id": "2cc8364f-c8af-5747-ac0e-231482ce85a6",
@@ -531,12 +635,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2cc8364f-c8af-5747-ac0e-231482ce85a6-tiendanube-93d3e1ccb0081b4144ee7a294a7edb342a6de23e8a7b48c2c5ff39dffcea119a",
+        "variantId": null,
+        "altText": "Llave para broquero de 1/2', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/93d3e1ccb0081b4144ee7a294a7edb342a6de23e8a7b48c2c5ff39dffcea119a.webp"
+      }
+    ]
   },
   {
     "id": "deb87673-5231-5330-93ce-3601d5ace3d3",
@@ -558,12 +670,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 83.0,
+        "price": 83,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "deb87673-5231-5330-93ce-3601d5ace3d3-tiendanube-071bd98ddec6dad97a6f204bb09605b94403d52c1f24477614f2e1a330e0b90a",
+        "variantId": null,
+        "altText": "Llave para tanque de gas",
+        "sortOrder": 0,
+        "url": "/catalog/images/071bd98ddec6dad97a6f204bb09605b94403d52c1f24477614f2e1a330e0b90a.webp"
+      }
+    ]
   },
   {
     "id": "41c547d2-ee1c-542b-b47f-e20efba08187",
@@ -581,7 +701,7 @@
         "sku": "22012",
         "barcode": null,
         "attributes": {},
-        "price": 195.0,
+        "price": 195,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -606,12 +726,20 @@
         "sku": "10443",
         "barcode": null,
         "attributes": {},
-        "price": 127.0,
+        "price": 127,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "664e11a5-3153-587f-b888-7c38f89cc0ee-tiendanube-44027e40b70cf402e1cf8fb367b9771a897800f2f232bffb375c7ab287331935",
+        "variantId": null,
+        "altText": "Llave stilson 10\" TopForge",
+        "sortOrder": 0,
+        "url": "/catalog/images/44027e40b70cf402e1cf8fb367b9771a897800f2f232bffb375c7ab287331935.webp"
+      }
+    ]
   },
   {
     "id": "68161007-4ad4-5b84-9bb8-fc706ac68a99",
@@ -631,12 +759,20 @@
         "sku": "10442",
         "barcode": null,
         "attributes": {},
-        "price": 295.0,
+        "price": 295,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "68161007-4ad4-5b84-9bb8-fc706ac68a99-tiendanube-27e0fb27c177f0d5cf6f8441bbc011eecfefc7bdfe1838adddc7caf4ea167cc2",
+        "variantId": null,
+        "altText": "Llave stilson 12\" Surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/27e0fb27c177f0d5cf6f8441bbc011eecfefc7bdfe1838adddc7caf4ea167cc2.webp"
+      }
+    ]
   },
   {
     "id": "85692a30-2a0b-5fda-ad5c-f7c45189622b",
@@ -658,12 +794,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 120.0,
+        "price": 120,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "85692a30-2a0b-5fda-ad5c-f7c45189622b-tiendanube-4df98c04b7eaab4ec182123e6113607ba886148113985b472305b516a1eb240e",
+        "variantId": null,
+        "altText": "Llaves tipo Navaja Torx 8pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/4df98c04b7eaab4ec182123e6113607ba886148113985b472305b516a1eb240e.webp"
+      }
+    ]
   },
   {
     "id": "b80b6878-7a61-54a9-a48a-f5feb6ba647e",
@@ -686,7 +830,7 @@
           "Color": "Azul",
           "Medida": "2 X 3 m"
         },
-        "price": 120.0,
+        "price": 120,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -698,7 +842,7 @@
           "Color": "Azul",
           "Medida": "3 X 4 m"
         },
-        "price": 210.0,
+        "price": 210,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -710,7 +854,7 @@
           "Color": "Azul",
           "Medida": "4 X 5 m"
         },
-        "price": 345.0,
+        "price": 345,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -751,7 +895,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b80b6878-7a61-54a9-a48a-f5feb6ba647e-tiendanube-8f285ff34166cecb8670895248e876bf10f1b7ad483dc4d04bbd33bd680d72fc",
+        "variantId": null,
+        "altText": "Lona de polietileno de 110 g/m2 PRETUL",
+        "sortOrder": 0,
+        "url": "/catalog/images/8f285ff34166cecb8670895248e876bf10f1b7ad483dc4d04bbd33bd680d72fc.webp"
+      }
+    ]
   },
   {
     "id": "b93e2168-61d0-508e-b822-23ae38ec18cd",
@@ -769,7 +921,7 @@
         "sku": "23764",
         "barcode": null,
         "attributes": {},
-        "price": 165.0,
+        "price": 165,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -797,7 +949,7 @@
           "Presentación": "Pieza",
           "Medida": "110ml"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -809,7 +961,7 @@
           "Presentación": "Pieza",
           "Medida": "235ml"
         },
-        "price": 59.0,
+        "price": 59,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -821,12 +973,20 @@
           "Presentación": "Pieza",
           "Medida": "400ml"
         },
-        "price": 87.0,
+        "price": 87,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d6faada0-e75a-508f-8248-46a0cc6213d6-tiendanube-3d7f8ad4025df0e2907bac95e3a2c460f18963c1d3f8312d3067c8b1f1580370",
+        "variantId": null,
+        "altText": "Lubricante multiusos en aerosol - Aflojatodo",
+        "sortOrder": 0,
+        "url": "/catalog/images/3d7f8ad4025df0e2907bac95e3a2c460f18963c1d3f8312d3067c8b1f1580370.webp"
+      }
+    ]
   },
   {
     "id": "7624ee5b-8910-5e20-9fab-ee4b1ba741d8",
@@ -844,7 +1004,7 @@
         "sku": "47348",
         "barcode": null,
         "attributes": {},
-        "price": 160.0,
+        "price": 160,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -867,7 +1027,7 @@
         "sku": "46711",
         "barcode": null,
         "attributes": {},
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -895,7 +1055,7 @@
           "Medida": "Redondo 12W / 950lm",
           "Presentación": "Pieza"
         },
-        "price": 120.0,
+        "price": 120,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -907,7 +1067,7 @@
           "Medida": "Redondo 18W / 1600lm",
           "Presentación": "Pieza"
         },
-        "price": 160.0,
+        "price": 160,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -919,7 +1079,7 @@
           "Medida": "Redondo 24W / 2000lm",
           "Presentación": "Pieza"
         },
-        "price": 230.0,
+        "price": 230,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -960,7 +1120,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e056122f-d9b1-558e-b74f-67c4801f6a97-tiendanube-56e5b2a8f777f5edbb6d347180c373c8548ea9276b9cb1e8a2fdce4f7f107cab",
+        "variantId": null,
+        "altText": "Luminario LED tipo plafón, luz de día, blanco",
+        "sortOrder": 0,
+        "url": "/catalog/images/56e5b2a8f777f5edbb6d347180c373c8548ea9276b9cb1e8a2fdce4f7f107cab.webp"
+      }
+    ]
   },
   {
     "id": "93483b07-582f-5305-a986-70512c4f39cf",
@@ -983,7 +1151,7 @@
           "Medida": "18w / 1,800lm",
           "Presentación": "Pieza"
         },
-        "price": 180.0,
+        "price": 180,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -995,12 +1163,20 @@
           "Medida": "36w / 3,600lm",
           "Presentación": "Pieza"
         },
-        "price": 290.0,
+        "price": 290,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "93483b07-582f-5305-a986-70512c4f39cf-tiendanube-d8dc2f35770ebaeb46f669642139845cfd973f1a655e1879f0aefd7b27106822",
+        "variantId": null,
+        "altText": "Luminario lineal delgado de LED",
+        "sortOrder": 0,
+        "url": "/catalog/images/d8dc2f35770ebaeb46f669642139845cfd973f1a655e1879f0aefd7b27106822.webp"
+      }
+    ]
   },
   {
     "id": "402bc966-66d1-52d8-b04e-2823a9241cab",
@@ -1022,12 +1198,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 44.0,
+        "price": 44,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "402bc966-66d1-52d8-b04e-2823a9241cab-tiendanube-745896ddc5c64c37aad4e999ccdf849cc35a23675298f5c90815bc0b1971dbe0",
+        "variantId": null,
+        "altText": "Lámpara de LED tipo barra 8 W luz de día, blíster, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/745896ddc5c64c37aad4e999ccdf849cc35a23675298f5c90815bc0b1971dbe0.webp"
+      }
+    ]
   },
   {
     "id": "d3c1aaa6-12cb-5e4e-95bd-22d97b778758",
@@ -1049,12 +1233,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d3c1aaa6-12cb-5e4e-95bd-22d97b778758-tiendanube-c7f22026a9ad0d81a8b3ac912967997b972518e6c2472eadff562d0cf80194ab",
+        "variantId": null,
+        "altText": "Líquido destapacaños de 946 ml",
+        "sortOrder": 0,
+        "url": "/catalog/images/c7f22026a9ad0d81a8b3ac912967997b972518e6c2472eadff562d0cf80194ab.webp"
+      }
+    ]
   },
   {
     "id": "97694f00-939c-53cc-885b-85a2cddb1114",
@@ -1076,12 +1268,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 97.0,
+        "price": 97,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "97694f00-939c-53cc-885b-85a2cddb1114-tiendanube-68a2b434965d01db4644a5096acc849bfe47a466ddaaf9a523803b4dc7d2e1ef",
+        "variantId": null,
+        "altText": "Machete 18\" estandar",
+        "sortOrder": 0,
+        "url": "/catalog/images/68a2b434965d01db4644a5096acc849bfe47a466ddaaf9a523803b4dc7d2e1ef.webp"
+      }
+    ]
   },
   {
     "id": "d179c709-0efd-52d2-8a75-195ab956bc54",
@@ -1101,12 +1301,20 @@
         "sku": "10426",
         "barcode": null,
         "attributes": {},
-        "price": 78.0,
+        "price": 78,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d179c709-0efd-52d2-8a75-195ab956bc54-tiendanube-66aefa4f9477cadd80da4b3662dad4c1d2afd08d1353d34ca12485b4c9eec032",
+        "variantId": null,
+        "altText": "Machete Gavilan 20\" Natural",
+        "sortOrder": 0,
+        "url": "/catalog/images/66aefa4f9477cadd80da4b3662dad4c1d2afd08d1353d34ca12485b4c9eec032.webp"
+      }
+    ]
   },
   {
     "id": "cc52ace9-e76e-571d-8bbb-c2fe935e875c",
@@ -1126,12 +1334,20 @@
         "sku": "10428",
         "barcode": null,
         "attributes": {},
-        "price": 82.0,
+        "price": 82,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cc52ace9-e76e-571d-8bbb-c2fe935e875c-tiendanube-66aefa4f9477cadd80da4b3662dad4c1d2afd08d1353d34ca12485b4c9eec032",
+        "variantId": null,
+        "altText": "Machete Gavilan 20\" Pulido",
+        "sortOrder": 0,
+        "url": "/catalog/images/66aefa4f9477cadd80da4b3662dad4c1d2afd08d1353d34ca12485b4c9eec032.webp"
+      }
+    ]
   },
   {
     "id": "1b96e71e-fa6c-5621-b0b9-a5fa09967168",
@@ -1151,12 +1367,20 @@
         "sku": "10427",
         "barcode": null,
         "attributes": {},
-        "price": 78.0,
+        "price": 78,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1b96e71e-fa6c-5621-b0b9-a5fa09967168-tiendanube-66aefa4f9477cadd80da4b3662dad4c1d2afd08d1353d34ca12485b4c9eec032",
+        "variantId": null,
+        "altText": "Machete Gavilan 22\" Natural",
+        "sortOrder": 0,
+        "url": "/catalog/images/66aefa4f9477cadd80da4b3662dad4c1d2afd08d1353d34ca12485b4c9eec032.webp"
+      }
+    ]
   },
   {
     "id": "eede4f1b-d24a-5f11-835b-32cdb7cfc3bb",
@@ -1176,12 +1400,20 @@
         "sku": "10429",
         "barcode": null,
         "attributes": {},
-        "price": 82.0,
+        "price": 82,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "eede4f1b-d24a-5f11-835b-32cdb7cfc3bb-tiendanube-66aefa4f9477cadd80da4b3662dad4c1d2afd08d1353d34ca12485b4c9eec032",
+        "variantId": null,
+        "altText": "Machete Gavilan 22\" Pulido",
+        "sortOrder": 0,
+        "url": "/catalog/images/66aefa4f9477cadd80da4b3662dad4c1d2afd08d1353d34ca12485b4c9eec032.webp"
+      }
+    ]
   },
   {
     "id": "71bcc007-a9b2-567c-9d0f-3053620f1d7f",
@@ -1204,7 +1436,7 @@
           "Presentación": "Pieza",
           "Medida": "5/16 x 18"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1216,7 +1448,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\" x 13"
         },
-        "price": 195.0,
+        "price": 195,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1228,12 +1460,20 @@
           "Presentación": "Pieza",
           "Medida": "1/8\" x 40"
         },
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "71bcc007-a9b2-567c-9d0f-3053620f1d7f-tiendanube-7fbc7d7ec10aa5adddb0669dbbe58497150ae10d182a6916291b536c5494c464",
+        "variantId": null,
+        "altText": "Machuelo semiconico cuerda gruesa",
+        "sortOrder": 0,
+        "url": "/catalog/images/7fbc7d7ec10aa5adddb0669dbbe58497150ae10d182a6916291b536c5494c464.webp"
+      }
+    ]
   },
   {
     "id": "a6ed3aed-ea64-5b9d-9139-47eb7fa6d38b",
@@ -1255,12 +1495,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 240.0,
+        "price": 240,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a6ed3aed-ea64-5b9d-9139-47eb7fa6d38b-tiendanube-1217d750b1623273623df95740779d17db4d7803389c81316ca288fdcc537041",
+        "variantId": null,
+        "altText": "Maleta flexible portaherramientas 14\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/1217d750b1623273623df95740779d17db4d7803389c81316ca288fdcc537041.webp"
+      }
+    ]
   },
   {
     "id": "5faea14d-bc32-5eee-92e2-21a3dbfd523b",
@@ -1282,7 +1530,7 @@
         "attributes": {
           "Medida": "Altura de 60cm"
         },
-        "price": 17.0,
+        "price": 17,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1309,7 +1557,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5faea14d-bc32-5eee-92e2-21a3dbfd523b-tiendanube-c199c0d768637a7115ca863c6ea82183fe0d38061d5be11ff90f2d94dcce01d1",
+        "variantId": null,
+        "altText": "Malla mosquitera de fibra de vidrio 30mts",
+        "sortOrder": 0,
+        "url": "/catalog/images/c199c0d768637a7115ca863c6ea82183fe0d38061d5be11ff90f2d94dcce01d1.webp"
+      }
+    ]
   },
   {
     "id": "67919d76-2321-50e2-829c-8536a6858039",
@@ -1329,12 +1585,20 @@
         "sku": "10742",
         "barcode": null,
         "attributes": {},
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "67919d76-2321-50e2-829c-8536a6858039-tiendanube-35ef6118c199ca3cdddd83edebae3796702854621fed176869a64aeacbc74f4e",
+        "variantId": null,
+        "altText": "Maneral de 4 para rodillo",
+        "sortOrder": 0,
+        "url": "/catalog/images/35ef6118c199ca3cdddd83edebae3796702854621fed176869a64aeacbc74f4e.webp"
+      }
+    ]
   },
   {
     "id": "4c0e82b2-43c7-5c54-b0a3-1437166398fe",
@@ -1354,12 +1618,20 @@
         "sku": "19225",
         "barcode": null,
         "attributes": {},
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4c0e82b2-43c7-5c54-b0a3-1437166398fe-tiendanube-bc3d7b76a559d32bb971064be61b831a43656e2c86701cac69c96945c5551e02",
+        "variantId": null,
+        "altText": "Maneral de 9 con jaula para rodillo",
+        "sortOrder": 0,
+        "url": "/catalog/images/bc3d7b76a559d32bb971064be61b831a43656e2c86701cac69c96945c5551e02.webp"
+      }
+    ]
   },
   {
     "id": "1d761da3-fdc8-59d3-bb7a-4fdf0d32d331",
@@ -1379,11 +1651,19 @@
         "sku": "48535",
         "barcode": null,
         "attributes": {},
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1d761da3-fdc8-59d3-bb7a-4fdf0d32d331-tiendanube-9ed75d19db3093252e93f1ff01c7f5b16f1788ec26a18747b4489e8eeac42c1b",
+        "variantId": null,
+        "altText": "Maneral de repuesto",
+        "sortOrder": 0,
+        "url": "/catalog/images/9ed75d19db3093252e93f1ff01c7f5b16f1788ec26a18747b4489e8eeac42c1b.webp"
+      }
+    ]
   }
 ]

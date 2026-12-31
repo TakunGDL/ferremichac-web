@@ -17,12 +17,20 @@
         "sku": "10434",
         "barcode": null,
         "attributes": {},
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "81743cfd-d7dc-5aac-8c1a-e5bb4d8ff6fb-tiendanube-3ffd2a03b5ff473637b6b8ec81e44a3fa7c57e101662312fcd76beb4e513b13a",
+        "variantId": null,
+        "altText": "Conector de bronce para varilla",
+        "sortOrder": 0,
+        "url": "/catalog/images/3ffd2a03b5ff473637b6b8ec81e44a3fa7c57e101662312fcd76beb4e513b13a.webp"
+      }
+    ]
   },
   {
     "id": "65df5dfd-2200-5f9c-b644-2ae85a278e4c",
@@ -44,12 +52,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "65df5dfd-2200-5f9c-b644-2ae85a278e4c-tiendanube-9d6e8d542ed74fa7f885c95191efc4f53747f618573845c4b338750920f6c092",
+        "variantId": null,
+        "altText": "Conector Flare Soldable 3/8\" x 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/9d6e8d542ed74fa7f885c95191efc4f53747f618573845c4b338750920f6c092.webp"
+      }
+    ]
   },
   {
     "id": "5506ab01-7b8e-525c-930b-25f2afe3ec9b",
@@ -71,12 +87,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5506ab01-7b8e-525c-930b-25f2afe3ec9b-tiendanube-6bb3d0e1266c62c27ba9fd3201a99c8806b49aef43be85e080990b8c8df7c081",
+        "variantId": null,
+        "altText": "CONECTOR HEMBRA 1/4NPT",
+        "sortOrder": 0,
+        "url": "/catalog/images/6bb3d0e1266c62c27ba9fd3201a99c8806b49aef43be85e080990b8c8df7c081.webp"
+      }
+    ]
   },
   {
     "id": "eecc80ee-6ab1-5aff-9c48-9aae26e81f23",
@@ -98,12 +122,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "eecc80ee-6ab1-5aff-9c48-9aae26e81f23-tiendanube-358bcde458421f7151837410abaf9bc32aee5aeef0cd000ab9052ed2e4fd717a",
+        "variantId": null,
+        "altText": "Conector Hembra ABS",
+        "sortOrder": 0,
+        "url": "/catalog/images/358bcde458421f7151837410abaf9bc32aee5aeef0cd000ab9052ed2e4fd717a.webp"
+      }
+    ]
   },
   {
     "id": "29937257-ed09-5628-9a20-b2905abcae9f",
@@ -125,12 +157,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "29937257-ed09-5628-9a20-b2905abcae9f-tiendanube-719bfc539c920aa9055fe48a7846f71e888fa3799fbc0cf981e6de8ae9908f3f",
+        "variantId": null,
+        "altText": "CONECTOR MACHO 1/4NPT",
+        "sortOrder": 0,
+        "url": "/catalog/images/719bfc539c920aa9055fe48a7846f71e888fa3799fbc0cf981e6de8ae9908f3f.webp"
+      }
+    ]
   },
   {
     "id": "55cd7bf9-84f9-51ee-a523-48faceffc970",
@@ -152,12 +192,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "55cd7bf9-84f9-51ee-a523-48faceffc970-tiendanube-6876b480f6e263dd78958017b0a65fe77163d8b29af4e78a34a71be95eb08f6f",
+        "variantId": null,
+        "altText": "Conector Macho ABS",
+        "sortOrder": 0,
+        "url": "/catalog/images/6876b480f6e263dd78958017b0a65fe77163d8b29af4e78a34a71be95eb08f6f.webp"
+      }
+    ]
   },
   {
     "id": "8dfd8d04-3bda-5cfa-a279-bbb348ff5e3e",
@@ -177,12 +225,20 @@
         "sku": "10380",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8dfd8d04-3bda-5cfa-a279-bbb348ff5e3e-tiendanube-1a11abb28f2fa5109cf5d722892d811fbd9ed7765f23cb27745060ee1b9a9257",
+        "variantId": null,
+        "altText": "Conector manguera bronce 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/1a11abb28f2fa5109cf5d722892d811fbd9ed7765f23cb27745060ee1b9a9257.webp"
+      }
+    ]
   },
   {
     "id": "16c14f0a-d810-5c08-8386-87066ad215d7",
@@ -202,12 +258,20 @@
         "sku": "10382",
         "barcode": null,
         "attributes": {},
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "16c14f0a-d810-5c08-8386-87066ad215d7-tiendanube-1a11abb28f2fa5109cf5d722892d811fbd9ed7765f23cb27745060ee1b9a9257",
+        "variantId": null,
+        "altText": "Conector manguera bronce 3/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/1a11abb28f2fa5109cf5d722892d811fbd9ed7765f23cb27745060ee1b9a9257.webp"
+      }
+    ]
   },
   {
     "id": "3e0a1373-c53f-521e-83ef-4651e1e4d9e8",
@@ -229,12 +293,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3e0a1373-c53f-521e-83ef-4651e1e4d9e8-tiendanube-e1a588e02b621e422f69f1f9841eb797fda3e6a2c4b683950861e207a678e495",
+        "variantId": null,
+        "altText": "Conector plastico, hembra 1/2'",
+        "sortOrder": 0,
+        "url": "/catalog/images/e1a588e02b621e422f69f1f9841eb797fda3e6a2c4b683950861e207a678e495.webp"
+      }
+    ]
   },
   {
     "id": "ae26a041-8a73-5e0f-8613-9e4cb890c84e",
@@ -256,12 +328,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ae26a041-8a73-5e0f-8613-9e4cb890c84e-tiendanube-d46c9de5ed12d3c217b525776e41d645740ed0b74fb6cd67515f473093870bdf",
+        "variantId": null,
+        "altText": "Conector plastico, macho 1/2'",
+        "sortOrder": 0,
+        "url": "/catalog/images/d46c9de5ed12d3c217b525776e41d645740ed0b74fb6cd67515f473093870bdf.webp"
+      }
+    ]
   },
   {
     "id": "bf54a41d-97a5-589e-b4b4-aaffdf7137ff",
@@ -283,12 +363,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bf54a41d-97a5-589e-b4b4-aaffdf7137ff-tiendanube-4f62cf98a4fe9f5979b51c1056c311f12b297135f47be0f2eae008ae770f00d6",
+        "variantId": null,
+        "altText": "Conector rapido, grifo-manguera",
+        "sortOrder": 0,
+        "url": "/catalog/images/4f62cf98a4fe9f5979b51c1056c311f12b297135f47be0f2eae008ae770f00d6.webp"
+      }
+    ]
   },
   {
     "id": "c15e89bf-c8dd-5239-942c-59a5d0c50198",
@@ -310,12 +398,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c15e89bf-c8dd-5239-942c-59a5d0c50198-tiendanube-74aa3f07f4a0073cba45f9aa7157d4850f36192061c2389f0cfe50e33a8a4519",
+        "variantId": null,
+        "altText": "Conector rapido, manguera-accesorio",
+        "sortOrder": 0,
+        "url": "/catalog/images/74aa3f07f4a0073cba45f9aa7157d4850f36192061c2389f0cfe50e33a8a4519.webp"
+      }
+    ]
   },
   {
     "id": "c57ee82c-1a1f-542f-bfee-d5f2b3801830",
@@ -337,12 +433,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c57ee82c-1a1f-542f-bfee-d5f2b3801830-tiendanube-bbb7155c26b9d0f02e15fbac0a15ad107a66a11588959f60b26feca131d69f8e",
+        "variantId": null,
+        "altText": "Conector sencillo 1/2', hembra, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/bbb7155c26b9d0f02e15fbac0a15ad107a66a11588959f60b26feca131d69f8e.webp"
+      }
+    ]
   },
   {
     "id": "24e3aa7b-bbc9-5f70-a2c6-67b50595bc14",
@@ -364,12 +468,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "24e3aa7b-bbc9-5f70-a2c6-67b50595bc14-tiendanube-76c786a0085753ca36ca1bc1c6d2406324af3d083bcd8793074f661139cbe4bd",
+        "variantId": null,
+        "altText": "Conector sencillo 1/2', macho, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/76c786a0085753ca36ca1bc1c6d2406324af3d083bcd8793074f661139cbe4bd.webp"
+      }
+    ]
   },
   {
     "id": "47ef4fec-ece2-5281-959d-31efb06e880e",
@@ -389,12 +501,20 @@
         "sku": "10058",
         "barcode": null,
         "attributes": {},
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "47ef4fec-ece2-5281-959d-31efb06e880e-tiendanube-9f4852801c03069841ad346a60e4228c91590080b00f9956b072329b9b00940d",
+        "variantId": null,
+        "altText": "Conector UTP",
+        "sortOrder": 0,
+        "url": "/catalog/images/9f4852801c03069841ad346a60e4228c91590080b00f9956b072329b9b00940d.webp"
+      }
+    ]
   },
   {
     "id": "90e08790-ee15-5bcc-b8c9-18a248b90e8a",
@@ -416,12 +536,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "90e08790-ee15-5bcc-b8c9-18a248b90e8a-tiendanube-6bcc0baf1be7f8ffeed9d6b9708ca1a48d7db8a328dabf1a6db1e40e0295692c",
+        "variantId": null,
+        "altText": "Conectores macho y hembra 1/2', de laton Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/6bcc0baf1be7f8ffeed9d6b9708ca1a48d7db8a328dabf1a6db1e40e0295692c.webp"
+      }
+    ]
   },
   {
     "id": "871851c0-2b67-51e8-877b-85bebc3ecf96",
@@ -444,7 +572,7 @@
           "Presentación": "Pieza",
           "Color": "Blanco"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -456,12 +584,20 @@
           "Presentación": "Pieza",
           "Color": "Beige"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "871851c0-2b67-51e8-877b-85bebc3ecf96-tiendanube-51c7effc5e51617bcb3bfd91ba2d8c2d5c0bc841749d3f84c79ee49ce5c2f7a1",
+        "variantId": null,
+        "altText": "Contacto 2 polos + tierra, Volteck Basic",
+        "sortOrder": 0,
+        "url": "/catalog/images/51c7effc5e51617bcb3bfd91ba2d8c2d5c0bc841749d3f84c79ee49ce5c2f7a1.webp"
+      }
+    ]
   },
   {
     "id": "6e4747bf-afdc-5893-a342-e9ac699b7f45",
@@ -483,12 +619,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6e4747bf-afdc-5893-a342-e9ac699b7f45-tiendanube-6da793285aaa9c4a43f9c6fa4a6fcdd3f6296b6c880a6fa8a75a0018c5f70607",
+        "variantId": null,
+        "altText": "Contacto de hule, bolsa con 2 pzas, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/6da793285aaa9c4a43f9c6fa4a6fcdd3f6296b6c880a6fa8a75a0018c5f70607.webp"
+      }
+    ]
   },
   {
     "id": "626e4dbe-b1d6-55d0-8520-3f4b7facd73d",
@@ -510,12 +654,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "626e4dbe-b1d6-55d0-8520-3f4b7facd73d-tiendanube-cc3a83990fbd65528b9b4951ee454b9623978b0818a705106601b8f3c1f3a8ca",
+        "variantId": null,
+        "altText": "Contacto de sobreponer duplex, 2 polos+tierra a granel",
+        "sortOrder": 0,
+        "url": "/catalog/images/cc3a83990fbd65528b9b4951ee454b9623978b0818a705106601b8f3c1f3a8ca.webp"
+      }
+    ]
   },
   {
     "id": "e39c3bb0-cc0d-5214-b5e9-9b156eabe45f",
@@ -535,12 +687,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e39c3bb0-cc0d-5214-b5e9-9b156eabe45f-tiendanube-1bd65cdbc229ccc5aa3548b46fab6f5c8e595e1849ad49931db0dc16e6f79829",
+        "variantId": null,
+        "altText": "Contacto de sobreponer duplex, sin tierra",
+        "sortOrder": 0,
+        "url": "/catalog/images/1bd65cdbc229ccc5aa3548b46fab6f5c8e595e1849ad49931db0dc16e6f79829.webp"
+      }
+    ]
   },
   {
     "id": "67c49d7c-4427-52ce-aab1-2543c3bb207e",
@@ -562,12 +722,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "67c49d7c-4427-52ce-aab1-2543c3bb207e-tiendanube-4fceb1142a558355bc877c8b20fba2008656b7b98d902feec73ffa4614363a5d",
+        "variantId": null,
+        "altText": "Contacto de sobreponer sencillo, sin tierra",
+        "sortOrder": 0,
+        "url": "/catalog/images/4fceb1142a558355bc877c8b20fba2008656b7b98d902feec73ffa4614363a5d.webp"
+      }
+    ]
   },
   {
     "id": "78ebf01f-88ee-55dd-b4cb-886196d3fa0e",
@@ -590,7 +758,7 @@
           "Presentación": "Pieza",
           "Color": "Blanco"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -602,12 +770,20 @@
           "Presentación": "Pieza",
           "Color": "Beige"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "78ebf01f-88ee-55dd-b4cb-886196d3fa0e-tiendanube-18387fc682fca822a1f2a9d1feaacaa79c1314cb1d6477eb0cd62da49c45ccfd",
+        "variantId": null,
+        "altText": "Contacto duplex aterrizado",
+        "sortOrder": 0,
+        "url": "/catalog/images/18387fc682fca822a1f2a9d1feaacaa79c1314cb1d6477eb0cd62da49c45ccfd.webp"
+      }
+    ]
   },
   {
     "id": "bd4e9dcc-1a27-5a02-9e3b-955ad7692782",
@@ -625,7 +801,7 @@
         "sku": "48022",
         "barcode": null,
         "attributes": {},
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -650,12 +826,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7c76797d-fe24-5118-9bc0-b9a01df7f217-tiendanube-6d7f5efa5632d319b3af84680aaf46f5996c677764da86f1c5b2dd4b425a0ee3",
+        "variantId": null,
+        "altText": "Contacto dúplex tierra aislada",
+        "sortOrder": 0,
+        "url": "/catalog/images/6d7f5efa5632d319b3af84680aaf46f5996c677764da86f1c5b2dd4b425a0ee3.webp"
+      }
+    ]
   },
   {
     "id": "b06e76b0-c244-5d79-816a-e0fffe172aac",
@@ -675,12 +859,20 @@
         "sku": "46102",
         "barcode": null,
         "attributes": {},
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b06e76b0-c244-5d79-816a-e0fffe172aac-tiendanube-043a8137d06945406536f6148423670630415bef59fabd4189746171251a4ce5",
+        "variantId": null,
+        "altText": "Contacto dúplex, 2 polos 3 hilos, Standard, marfil",
+        "sortOrder": 0,
+        "url": "/catalog/images/043a8137d06945406536f6148423670630415bef59fabd4189746171251a4ce5.webp"
+      }
+    ]
   },
   {
     "id": "690f4afc-f15d-5d53-b765-524947c57536",
@@ -702,12 +894,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "690f4afc-f15d-5d53-b765-524947c57536-tiendanube-f429d2d8f8785b3e089510c0603390b93c9a1dad802862fce837348e878bdafa",
+        "variantId": null,
+        "altText": "Contacto industrial, plastico, 2 polos, 3 hilos, 15A, 127V",
+        "sortOrder": 0,
+        "url": "/catalog/images/f429d2d8f8785b3e089510c0603390b93c9a1dad802862fce837348e878bdafa.webp"
+      }
+    ]
   },
   {
     "id": "3bb98f9d-45bf-5e2f-8872-39f74930386e",
@@ -729,12 +929,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3bb98f9d-45bf-5e2f-8872-39f74930386e-tiendanube-cef2a8b6527d4f268411b949fdaa89f27f86d973e9f31091bf836c5ba728cfc6",
+        "variantId": null,
+        "altText": "Contacto industrial, reforzado, sin tierra",
+        "sortOrder": 0,
+        "url": "/catalog/images/cef2a8b6527d4f268411b949fdaa89f27f86d973e9f31091bf836c5ba728cfc6.webp"
+      }
+    ]
   },
   {
     "id": "eeb64c42-1596-5f70-83e1-1e8d0067f261",
@@ -754,12 +962,20 @@
         "sku": "46109",
         "barcode": null,
         "attributes": {},
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "eeb64c42-1596-5f70-83e1-1e8d0067f261-tiendanube-7ae2da6a93a9d41c4911a53f9db2d4bf07869b14624b77556c66c190d0c9f431",
+        "variantId": null,
+        "altText": "Contacto sencillo, 2 polos 3 hilos, Standard, marfil",
+        "sortOrder": 0,
+        "url": "/catalog/images/7ae2da6a93a9d41c4911a53f9db2d4bf07869b14624b77556c66c190d0c9f431.webp"
+      }
+    ]
   },
   {
     "id": "bdb61f64-d7fb-5705-91c4-2a9c35c93218",
@@ -779,12 +995,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bdb61f64-d7fb-5705-91c4-2a9c35c93218-tiendanube-5ec078af85eec5343e6062f2fd08c40cf9598f9a7b9f875c978293d1db8b6f25",
+        "variantId": null,
+        "altText": "Contacto sencillo, sin tierra, linea Economica",
+        "sortOrder": 0,
+        "url": "/catalog/images/5ec078af85eec5343e6062f2fd08c40cf9598f9a7b9f875c978293d1db8b6f25.webp"
+      }
+    ]
   },
   {
     "id": "344dbd88-4413-5429-bc0d-15d0023a2859",
@@ -806,12 +1030,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "344dbd88-4413-5429-bc0d-15d0023a2859-tiendanube-14ece6ca491fd862e4a56ca480c7d7dddf5ce92ec1ceab54444ae5194bab95e6",
+        "variantId": null,
+        "altText": "Contacto triple de sobreponer sin tierra",
+        "sortOrder": 0,
+        "url": "/catalog/images/14ece6ca491fd862e4a56ca480c7d7dddf5ce92ec1ceab54444ae5194bab95e6.webp"
+      }
+    ]
   },
   {
     "id": "6eea22a8-d373-5afe-8575-8f684a2526cd",
@@ -844,7 +1076,7 @@
           "Medida": "Contacto Duplex tierra aislada",
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -873,7 +1105,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6eea22a8-d373-5afe-8575-8f684a2526cd-tiendanube-de5c5b543990fb8682ac183cbe2d8081722e67e99b696da5b74ce990c88b2b22",
+        "variantId": null,
+        "altText": "contactos e interruptores",
+        "sortOrder": 0,
+        "url": "/catalog/images/de5c5b543990fb8682ac183cbe2d8081722e67e99b696da5b74ce990c88b2b22.webp"
+      }
+    ]
   },
   {
     "id": "97f47c77-4705-5d4f-9b05-b62c59ca4fb7",
@@ -895,12 +1135,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "97f47c77-4705-5d4f-9b05-b62c59ca4fb7-tiendanube-714016edd73c4afda4293848cfe400ca09ec7eebbc6bb47a691596bb77c1ed2d",
+        "variantId": null,
+        "altText": "Contracanasta de plastico con tubo de plastico, 3-1/2'",
+        "sortOrder": 0,
+        "url": "/catalog/images/714016edd73c4afda4293848cfe400ca09ec7eebbc6bb47a691596bb77c1ed2d.webp"
+      }
+    ]
   },
   {
     "id": "bf2c7c4e-3813-51e2-98d4-0485bcb1c3ca",
@@ -921,7 +1169,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -938,7 +1186,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bf2c7c4e-3813-51e2-98d4-0485bcb1c3ca-tiendanube-e0ece1308101ccc375ab457c8a91ede08ef0b20fdfd8d81ad02fd5eaa78efcc3",
+        "variantId": null,
+        "altText": "Cople conduit",
+        "sortOrder": 0,
+        "url": "/catalog/images/e0ece1308101ccc375ab457c8a91ede08ef0b20fdfd8d81ad02fd5eaa78efcc3.webp"
+      }
+    ]
   },
   {
     "id": "5c623779-3b5c-5859-b108-5f1b8fe0b6d4",
@@ -961,7 +1217,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 2.0,
+        "price": 2,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -973,12 +1229,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 4.0,
+        "price": 4,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5c623779-3b5c-5859-b108-5f1b8fe0b6d4-tiendanube-2b2efa80c7c8736001259060a80f4aecfb80997c5aeb4c91666d7aad6a716a47",
+        "variantId": null,
+        "altText": "Cople CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/2b2efa80c7c8736001259060a80f4aecfb80997c5aeb4c91666d7aad6a716a47.webp"
+      }
+    ]
   },
   {
     "id": "1fdac64d-c96d-5da0-90c6-7a2a12d80acd",
@@ -1001,7 +1265,7 @@
           "Presentación": "Pieza",
           "Medida": "3/8\""
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1013,7 +1277,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 9.0,
+        "price": 9,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1025,12 +1289,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1fdac64d-c96d-5da0-90c6-7a2a12d80acd-tiendanube-60f779a634245a3b1c36ec17e7fef874c2164cec5e15f1c09bc1c442a98011ad",
+        "variantId": null,
+        "altText": "Cople de insercion 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/60f779a634245a3b1c36ec17e7fef874c2164cec5e15f1c09bc1c442a98011ad.webp"
+      }
+    ]
   },
   {
     "id": "2ab3da4d-d1f9-5e6d-aac1-aedbd10c7f93",
@@ -1053,7 +1325,7 @@
           "Medida": "1/2\"",
           "Presentación": "Pieza"
         },
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1065,7 +1337,7 @@
           "Medida": "3/4\"",
           "Presentación": "Pieza"
         },
-        "price": 6.0,
+        "price": 6,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1077,7 +1349,7 @@
           "Medida": "1\"",
           "Presentación": "Pieza"
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1089,7 +1361,7 @@
           "Medida": "1-1/2\"",
           "Presentación": "Pieza"
         },
-        "price": 5.0,
+        "price": 5,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1101,7 +1373,7 @@
           "Medida": "2\"",
           "Presentación": "Pieza"
         },
-        "price": 6.0,
+        "price": 6,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1113,7 +1385,7 @@
           "Medida": "3\"",
           "Presentación": "Pieza"
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1125,7 +1397,7 @@
           "Medida": "4\"",
           "Presentación": "Pieza"
         },
-        "price": 13.0,
+        "price": 13,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1137,12 +1409,20 @@
           "Medida": "6\"",
           "Presentación": "Pieza"
         },
-        "price": 33.0,
+        "price": 33,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2ab3da4d-d1f9-5e6d-aac1-aedbd10c7f93-tiendanube-92737cbe4b35bed10c1e763ee33979f284c876031c92b93215fcf5f7ce482a04",
+        "variantId": null,
+        "altText": "Cople de PVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/92737cbe4b35bed10c1e763ee33979f284c876031c92b93215fcf5f7ce482a04.webp"
+      }
+    ]
   },
   {
     "id": "3146638b-39ec-5b5f-9871-b4353ff870ac",
@@ -1160,7 +1440,7 @@
         "sku": "45418",
         "barcode": null,
         "attributes": {},
-        "price": 6.0,
+        "price": 6,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -1188,7 +1468,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1200,12 +1480,20 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ca95c94c-2c13-5da8-aad5-1481ac43ecba-tiendanube-b4b5c12629d6ca16b9a9fe5d33e279c3b463b14383c57c444c3130b7b4c06fbd",
+        "variantId": null,
+        "altText": "Cople de reparacion CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/b4b5c12629d6ca16b9a9fe5d33e279c3b463b14383c57c444c3130b7b4c06fbd.webp"
+      }
+    ]
   },
   {
     "id": "1bec7dec-eb5e-5aa6-ba79-518c1630369f",
@@ -1227,12 +1515,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1bec7dec-eb5e-5aa6-ba79-518c1630369f-tiendanube-17c002b00b2908382148096a125353adb91469d9d4f81f5ea72a2481a6b2ab75",
+        "variantId": null,
+        "altText": "Cople Espiga 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/17c002b00b2908382148096a125353adb91469d9d4f81f5ea72a2481a6b2ab75.webp"
+      }
+    ]
   },
   {
     "id": "d6720ab2-f1d9-5402-9331-f65eb9533aeb",
@@ -1254,11 +1550,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 92.0,
+        "price": 92,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d6720ab2-f1d9-5402-9331-f65eb9533aeb-tiendanube-a105a30232890ffb1962e74e3bd51322a57b5a1daebd2968e05c797f0db560c8",
+        "variantId": null,
+        "altText": "COPLE HEMBRA 1/4NPT",
+        "sortOrder": 0,
+        "url": "/catalog/images/a105a30232890ffb1962e74e3bd51322a57b5a1daebd2968e05c797f0db560c8.webp"
+      }
+    ]
   }
 ]

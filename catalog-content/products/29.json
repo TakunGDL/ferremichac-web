@@ -17,12 +17,20 @@
         "sku": "45899",
         "barcode": null,
         "attributes": {},
-        "price": 95.0,
+        "price": 95,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4597d611-0287-502b-9e46-7f47bb0a14c0-tiendanube-e97a221ed29fb87e5b8e8ac152ba231dfaec8e7bbdbad2cb5606241123f77b16",
+        "variantId": null,
+        "altText": "Tubo ovalado closet 1.2m",
+        "sortOrder": 0,
+        "url": "/catalog/images/e97a221ed29fb87e5b8e8ac152ba231dfaec8e7bbdbad2cb5606241123f77b16.webp"
+      }
+    ]
   },
   {
     "id": "95c2124b-6bcf-51ad-a092-e3549ed589e1",
@@ -42,12 +50,20 @@
         "sku": "45895",
         "barcode": null,
         "attributes": {},
-        "price": 95.0,
+        "price": 95,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "95c2124b-6bcf-51ad-a092-e3549ed589e1-tiendanube-1e1a7537f93674eab0a73d7d25b53fe60eada961129968226ce544530db620a2",
+        "variantId": null,
+        "altText": "Tubo Redondo closet 1.2m",
+        "sortOrder": 0,
+        "url": "/catalog/images/1e1a7537f93674eab0a73d7d25b53fe60eada961129968226ce544530db620a2.webp"
+      }
+    ]
   },
   {
     "id": "32176e93-49ea-56c5-902f-d11081b86fca",
@@ -65,7 +81,7 @@
         "sku": "45894",
         "barcode": null,
         "attributes": {},
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -90,12 +106,20 @@
         "sku": "48974",
         "barcode": null,
         "attributes": {},
-        "price": 180.0,
+        "price": 180,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6fcbe04a-503a-5503-901b-e41597e9d2f9-tiendanube-1e1a7537f93674eab0a73d7d25b53fe60eada961129968226ce544530db620a2",
+        "variantId": null,
+        "altText": "Tubo Redondo closet 3m",
+        "sortOrder": 0,
+        "url": "/catalog/images/1e1a7537f93674eab0a73d7d25b53fe60eada961129968226ce544530db620a2.webp"
+      }
+    ]
   },
   {
     "id": "c9ac9cac-3158-5cb6-ad16-415890f17b24",
@@ -118,7 +142,7 @@
           "Presentación": "Pieza",
           "Medida": "1/4\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -130,7 +154,7 @@
           "Presentación": "Pieza",
           "Medida": "5/16\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -142,7 +166,7 @@
           "Presentación": "Pieza",
           "Medida": "3/8\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -154,7 +178,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -166,7 +190,7 @@
           "Presentación": "Pieza",
           "Medida": "1/8\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -178,7 +202,7 @@
           "Presentación": "Pieza",
           "Medida": "5/32\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -190,12 +214,20 @@
           "Presentación": "Pieza",
           "Medida": "3/16\""
         },
-        "price": 1.0,
+        "price": 1,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c9ac9cac-3158-5cb6-ad16-415890f17b24-tiendanube-4fd356898bab007ef8cac952978ae1666159adaf133dbb55d3e6a85ddedbb277",
+        "variantId": null,
+        "altText": "Tuerca Hexagonal de Acerro Galvanizado cuerda estandar",
+        "sortOrder": 0,
+        "url": "/catalog/images/4fd356898bab007ef8cac952978ae1666159adaf133dbb55d3e6a85ddedbb277.webp"
+      }
+    ]
   },
   {
     "id": "9607b3fa-8081-5c01-a607-34b1338d83dc",
@@ -217,12 +249,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9607b3fa-8081-5c01-a607-34b1338d83dc-tiendanube-c68188777fb4a521f906f2a661cb06288953216b396684938d7e2bea8febef2f",
+        "variantId": null,
+        "altText": "Tuerca Hexagonal de Acerro Grado 5 de 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/c68188777fb4a521f906f2a661cb06288953216b396684938d7e2bea8febef2f.webp"
+      }
+    ]
   },
   {
     "id": "6e475b59-338a-5732-8d4c-324dc6278cb6",
@@ -244,12 +284,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6e475b59-338a-5732-8d4c-324dc6278cb6-tiendanube-3bb9f6d7dab3d6cd7538269a27eb8c5e2c72a17138c0617650ac377dcae6041c",
+        "variantId": null,
+        "altText": "Tuerca izquierda 7/8'",
+        "sortOrder": 0,
+        "url": "/catalog/images/3bb9f6d7dab3d6cd7538269a27eb8c5e2c72a17138c0617650ac377dcae6041c.webp"
+      }
+    ]
   },
   {
     "id": "b3fcd3e8-4af4-5dbe-99bc-21b27aa3d822",
@@ -271,12 +319,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b3fcd3e8-4af4-5dbe-99bc-21b27aa3d822-tiendanube-f334f303ccb6ba861de3b8419445b3d3c6f66c63a762b350c44c016cd58dffb0",
+        "variantId": null,
+        "altText": "Tuerca izquierda 7/8' con maneral plastico",
+        "sortOrder": 0,
+        "url": "/catalog/images/f334f303ccb6ba861de3b8419445b3d3c6f66c63a762b350c44c016cd58dffb0.webp"
+      }
+    ]
   },
   {
     "id": "dd01e3dd-6c7e-54c7-9d07-45e4e5ffa876",
@@ -299,7 +355,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -311,7 +367,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -323,12 +379,20 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 40.0,
+        "price": 40,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "dd01e3dd-6c7e-54c7-9d07-45e4e5ffa876-tiendanube-69aae3b2c6c6ae6e435e704f81892e100b4a2bf8d7fcf3ad9cc1ebbbce96be44",
+        "variantId": null,
+        "altText": "tuerca union de pvc",
+        "sortOrder": 0,
+        "url": "/catalog/images/69aae3b2c6c6ae6e435e704f81892e100b4a2bf8d7fcf3ad9cc1ebbbce96be44.webp"
+      }
+    ]
   },
   {
     "id": "c566c599-76c7-5cdf-8599-3a5c0a0ed246",
@@ -351,7 +415,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 13.0,
+        "price": 13,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -363,12 +427,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c566c599-76c7-5cdf-8599-3a5c0a0ed246-tiendanube-d87e7c3959dfd51cc6d04d8b336b42488852845534e579acf0bc43eee842330c",
+        "variantId": null,
+        "altText": "Tuerca union PPR-tuboplus",
+        "sortOrder": 0,
+        "url": "/catalog/images/d87e7c3959dfd51cc6d04d8b336b42488852845534e579acf0bc43eee842330c.webp"
+      }
+    ]
   },
   {
     "id": "6d7de048-86fe-5be9-87c1-19a9d5503e3f",
@@ -391,7 +463,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 56.0,
+        "price": 56,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -403,12 +475,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 78.0,
+        "price": 78,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6d7de048-86fe-5be9-87c1-19a9d5503e3f-tiendanube-510c4fdb0d4d88aa5aee37e2300e403af9e0b9120aea81b9214f4e6ce2cc10b7",
+        "variantId": null,
+        "altText": "Tuerca union, acero galvanizado",
+        "sortOrder": 0,
+        "url": "/catalog/images/510c4fdb0d4d88aa5aee37e2300e403af9e0b9120aea81b9214f4e6ce2cc10b7.webp"
+      }
+    ]
   },
   {
     "id": "4a9354e2-4137-57be-8cba-2cfdb437ae5f",
@@ -431,7 +511,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 13.0,
+        "price": 13,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -443,12 +523,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4a9354e2-4137-57be-8cba-2cfdb437ae5f-tiendanube-85d11fc2db8bcd707cd3c793220090dff8ddfd5e2780a16faad5abd5123f72c2",
+        "variantId": null,
+        "altText": "Tuerca unión lisa de CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/85d11fc2db8bcd707cd3c793220090dff8ddfd5e2780a16faad5abd5123f72c2.webp"
+      }
+    ]
   },
   {
     "id": "30d262ee-a083-587a-8bb0-45b47887ef06",
@@ -468,12 +556,20 @@
         "sku": "10217",
         "barcode": null,
         "attributes": {},
-        "price": 76.0,
+        "price": 76,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "30d262ee-a083-587a-8bb0-45b47887ef06-tiendanube-7bc11a874e53efd9743609d931f031b8799fe85d7aca7daaccb959dc06795d02",
+        "variantId": null,
+        "altText": "Ultra Alum",
+        "sortOrder": 0,
+        "url": "/catalog/images/7bc11a874e53efd9743609d931f031b8799fe85d7aca7daaccb959dc06795d02.webp"
+      }
+    ]
   },
   {
     "id": "a049113a-41b1-5549-a637-3e128ebdc65d",
@@ -493,12 +589,20 @@
         "sku": "10066",
         "barcode": null,
         "attributes": {},
-        "price": 100.0,
+        "price": 100,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a049113a-41b1-5549-a637-3e128ebdc65d-tiendanube-ff6c474fc4fede3fc60d3449dffccc5641187d0718dec2b4c74c13d868db0ab1",
+        "variantId": null,
+        "altText": "Ultra Wax 1/2L",
+        "sortOrder": 0,
+        "url": "/catalog/images/ff6c474fc4fede3fc60d3449dffccc5641187d0718dec2b4c74c13d868db0ab1.webp"
+      }
+    ]
   },
   {
     "id": "b840d66a-5cb5-5450-b1a1-66aa3f3de1c2",
@@ -533,12 +637,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 179.0,
+        "price": 179,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b840d66a-5cb5-5450-b1a1-66aa3f3de1c2-tiendanube-cd363e45ec7c139afc8b75d777750ce03a310a9ca1ba60ec579a11f138b0897b",
+        "variantId": null,
+        "altText": "Valvula check horizontal de laton",
+        "sortOrder": 0,
+        "url": "/catalog/images/cd363e45ec7c139afc8b75d777750ce03a310a9ca1ba60ec579a11f138b0897b.webp"
+      }
+    ]
   },
   {
     "id": "5e667eb2-43ba-5460-9ff1-98a069d4dabe",
@@ -560,12 +672,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 76.0,
+        "price": 76,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5e667eb2-43ba-5460-9ff1-98a069d4dabe-tiendanube-9a5702e036ece3ca8940ad09069ee4b1e1e5c9bb22dd979805c8b85d6c092803",
+        "variantId": null,
+        "altText": "Valvula de adminision con flotador",
+        "sortOrder": 0,
+        "url": "/catalog/images/9a5702e036ece3ca8940ad09069ee4b1e1e5c9bb22dd979805c8b85d6c092803.webp"
+      }
+    ]
   },
   {
     "id": "53e1ffb1-da7a-5213-bde9-3051b4fff26b",
@@ -587,12 +707,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 52.0,
+        "price": 52,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "53e1ffb1-da7a-5213-bde9-3051b4fff26b-tiendanube-ddd57057835e7c88ed2daefe45f656e5cf9669317cf811345c4260f23ec97cb4",
+        "variantId": null,
+        "altText": "Valvula de admision",
+        "sortOrder": 0,
+        "url": "/catalog/images/ddd57057835e7c88ed2daefe45f656e5cf9669317cf811345c4260f23ec97cb4.webp"
+      }
+    ]
   },
   {
     "id": "1b2fbe9c-2077-56e8-a07c-b05fbcdd92d4",
@@ -614,12 +742,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1b2fbe9c-2077-56e8-a07c-b05fbcdd92d4-tiendanube-7c57d00f03fdadd627a06979fb7d46bb26efeb80ab495f6244e1c60fb0f7940a",
+        "variantId": null,
+        "altText": "Valvula de alivio 1/2'",
+        "sortOrder": 0,
+        "url": "/catalog/images/7c57d00f03fdadd627a06979fb7d46bb26efeb80ab495f6244e1c60fb0f7940a.webp"
+      }
+    ]
   },
   {
     "id": "4c31b1a6-799a-5c5d-b89e-4e9536dee0cd",
@@ -642,7 +778,7 @@
           "Medida": "1/2\"",
           "Presentación": "Pieza"
         },
-        "price": 117.0,
+        "price": 117,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -654,12 +790,20 @@
           "Medida": "3/4\"",
           "Presentación": "Pieza"
         },
-        "price": 229.0,
+        "price": 229,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4c31b1a6-799a-5c5d-b89e-4e9536dee0cd-tiendanube-58b1718137f3fb5716bb8ede32fe61d1718c2c2328b611430dec3969ab23883d",
+        "variantId": null,
+        "altText": "Valvula de bronce para flotador",
+        "sortOrder": 0,
+        "url": "/catalog/images/58b1718137f3fb5716bb8ede32fe61d1718c2c2328b611430dec3969ab23883d.webp"
+      }
+    ]
   },
   {
     "id": "46084712-bcd4-5140-af1b-d2e0a6e5ee57",
@@ -682,7 +826,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -699,7 +843,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "46084712-bcd4-5140-af1b-d2e0a6e5ee57-tiendanube-22f0251a217cbe3e18fbb7d460032edf43d5aa4272c523536ba4cd44cfb18a33",
+        "variantId": null,
+        "altText": "Valvula de compuerta de laton roscable",
+        "sortOrder": 0,
+        "url": "/catalog/images/22f0251a217cbe3e18fbb7d460032edf43d5aa4272c523536ba4cd44cfb18a33.webp"
+      }
+    ]
   },
   {
     "id": "96baa19b-6e2e-5dae-a1fd-d1cd6aadd333",
@@ -721,12 +873,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 82.0,
+        "price": 82,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "96baa19b-6e2e-5dae-a1fd-d1cd6aadd333-tiendanube-4098d40928643a0af04272ded43cda8558d5245b7dae7bcfebf697bd07d0e9fb",
+        "variantId": null,
+        "altText": "Valvula de control de gas 3/8\" - 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/4098d40928643a0af04272ded43cda8558d5245b7dae7bcfebf697bd07d0e9fb.webp"
+      }
+    ]
   },
   {
     "id": "3f7ec37f-ca64-5a92-a798-440b26922b2b",
@@ -748,12 +908,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 117.0,
+        "price": 117,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3f7ec37f-ca64-5a92-a798-440b26922b2b-tiendanube-1cdc49f13d001abbb131d0e7a25109c50bbec2aa864b5b51ea068317e1413e03",
+        "variantId": null,
+        "altText": "Valvula de descarga de 3' p/sanitario 2 pzas, cadena plast",
+        "sortOrder": 0,
+        "url": "/catalog/images/1cdc49f13d001abbb131d0e7a25109c50bbec2aa864b5b51ea068317e1413e03.webp"
+      }
+    ]
   },
   {
     "id": "b7ae712e-5feb-5d50-a6e7-b06f3a737955",
@@ -775,12 +943,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b7ae712e-5feb-5d50-a6e7-b06f3a737955-tiendanube-0f93c7532dbaeffc9d8a801f1cb4bd9aec8485c9166ecfb38041cab4cde58de7",
+        "variantId": null,
+        "altText": "Valvula de descarga de plastico para tanque bajo",
+        "sortOrder": 0,
+        "url": "/catalog/images/0f93c7532dbaeffc9d8a801f1cb4bd9aec8485c9166ecfb38041cab4cde58de7.webp"
+      }
+    ]
   },
   {
     "id": "83e5e09e-44a5-5a96-abfb-cd582323872d",
@@ -800,7 +976,7 @@
         "sku": "41983",
         "barcode": null,
         "attributes": {},
-        "price": 93.0,
+        "price": 93,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -825,12 +1001,20 @@
         "sku": "41984",
         "barcode": null,
         "attributes": {},
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d1195a01-5aa9-5fbe-a523-f002ac05e2ea-tiendanube-b17b55645473e2b1a63dcc08b892a57a76ac92e12187ae6e6bbd1fba532ed780",
+        "variantId": null,
+        "altText": "Valvula de esfera de PPR 3/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/b17b55645473e2b1a63dcc08b892a57a76ac92e12187ae6e6bbd1fba532ed780.webp"
+      }
+    ]
   },
   {
     "id": "f6873d30-07ca-5f1c-83e4-dc6db0d08a82",
@@ -850,12 +1034,20 @@
         "sku": "49158",
         "barcode": null,
         "attributes": {},
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f6873d30-07ca-5f1c-83e4-dc6db0d08a82-tiendanube-42cbdc69e4362b10d821948ef9fe9a71fbe89b84533b2ef3d0a4e1e21aed0796",
+        "variantId": null,
+        "altText": "Valvula de esfera de PVC, de 1', para cementar",
+        "sortOrder": 0,
+        "url": "/catalog/images/42cbdc69e4362b10d821948ef9fe9a71fbe89b84533b2ef3d0a4e1e21aed0796.webp"
+      }
+    ]
   },
   {
     "id": "f3310d78-c3fc-502f-897a-75ed66e37451",
@@ -875,12 +1067,20 @@
         "sku": "49156",
         "barcode": null,
         "attributes": {},
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f3310d78-c3fc-502f-897a-75ed66e37451-tiendanube-76a1e6d4fdadde678bd8c7da461125a74a00c4dca389a6e580e9c1e5257f7eb4",
+        "variantId": null,
+        "altText": "Valvula de esfera de PVC, de 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/76a1e6d4fdadde678bd8c7da461125a74a00c4dca389a6e580e9c1e5257f7eb4.webp"
+      }
+    ]
   },
   {
     "id": "c22f6256-d9de-5a9d-8646-a14966d091c3",
@@ -900,12 +1100,20 @@
         "sku": "49157",
         "barcode": null,
         "attributes": {},
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c22f6256-d9de-5a9d-8646-a14966d091c3-tiendanube-f9f8f7f1d987e2bbce584b6dc1083b2088298d7a96eeb05a09d49e8abea1d960",
+        "variantId": null,
+        "altText": "Valvula de esfera de PVC, de 3/4', para cementar",
+        "sortOrder": 0,
+        "url": "/catalog/images/f9f8f7f1d987e2bbce584b6dc1083b2088298d7a96eeb05a09d49e8abea1d960.webp"
+      }
+    ]
   },
   {
     "id": "9317c286-5ee6-54b5-b947-0cc7124c6a02",
@@ -925,7 +1133,7 @@
         "sku": "3553C.13",
         "barcode": null,
         "attributes": {},
-        "price": 68.0,
+        "price": 68,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -950,7 +1158,7 @@
         "sku": "3553C.19",
         "barcode": null,
         "attributes": {},
-        "price": 88.0,
+        "price": 88,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -978,7 +1186,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 86.0,
+        "price": 86,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -990,12 +1198,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "489616e3-35bc-5e63-9e94-92f516c46af6-tiendanube-00fc0022210b401b2169fe182bf71ad1ac2fa78b74dfe2038e000464d600217f",
+        "variantId": null,
+        "altText": "Valvula de esfera, de laton 200psi",
+        "sortOrder": 0,
+        "url": "/catalog/images/00fc0022210b401b2169fe182bf71ad1ac2fa78b74dfe2038e000464d600217f.webp"
+      }
+    ]
   },
   {
     "id": "3bf026c2-0596-5108-b42b-c6ac2f7e8c63",
@@ -1018,7 +1234,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1035,7 +1251,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3bf026c2-0596-5108-b42b-c6ac2f7e8c63-tiendanube-fb24fe12d42860656ad592058b809bccb20ab19e0d300891fe371c13e0227eac",
+        "variantId": null,
+        "altText": "Valvula de esfera, de laton, roscable, alta presión 600psi",
+        "sortOrder": 0,
+        "url": "/catalog/images/fb24fe12d42860656ad592058b809bccb20ab19e0d300891fe371c13e0227eac.webp"
+      }
+    ]
   },
   {
     "id": "10baed07-363c-531e-a343-cad6b4ee9d09",
@@ -1058,7 +1282,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1075,7 +1299,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "10baed07-363c-531e-a343-cad6b4ee9d09-tiendanube-0d5a7a4db608b44533c81a8294caac03543f40f2270ea6b4ecb1e4a63bfa672f",
+        "variantId": null,
+        "altText": "Valvula de esfera, de laton, soldable, alta presion 600psi",
+        "sortOrder": 0,
+        "url": "/catalog/images/0d5a7a4db608b44533c81a8294caac03543f40f2270ea6b4ecb1e4a63bfa672f.webp"
+      }
+    ]
   },
   {
     "id": "9080aa16-120a-5bb3-a4c7-3b6b924b01ed",
@@ -1097,12 +1329,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 44.0,
+        "price": 44,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9080aa16-120a-5bb3-a4c7-3b6b924b01ed-tiendanube-a1d36fc272e3949176f473a9c7c462f4108bcf1b396a6ffd1e51792867160db9",
+        "variantId": null,
+        "altText": "Valvula de Globo 1/2\" CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/a1d36fc272e3949176f473a9c7c462f4108bcf1b396a6ffd1e51792867160db9.webp"
+      }
+    ]
   },
   {
     "id": "f132547c-ca60-529a-a13a-b1ff3b0f8897",
@@ -1125,7 +1365,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1142,7 +1382,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f132547c-ca60-529a-a13a-b1ff3b0f8897-tiendanube-ae12bb409d75ff83623d355a966fe76e34f19a12387da6646bdc9433426e871f",
+        "variantId": null,
+        "altText": "Valvula de globo de laton roscable de 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/ae12bb409d75ff83623d355a966fe76e34f19a12387da6646bdc9433426e871f.webp"
+      }
+    ]
   },
   {
     "id": "f327698f-2777-5550-8099-93b76c917b29",
@@ -1164,12 +1412,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f327698f-2777-5550-8099-93b76c917b29-tiendanube-41518d277bbf7c6c4660336bfdadc410b092f4c9bf7ab7bb7f3d0b2201e7ae4b",
+        "variantId": null,
+        "altText": "Valvula de pie Pichancha 1\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/41518d277bbf7c6c4660336bfdadc410b092f4c9bf7ab7bb7f3d0b2201e7ae4b.webp"
+      }
+    ]
   },
   {
     "id": "32350aa7-ea91-51c8-8ce6-d5fe8c5ca822",
@@ -1192,7 +1448,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 36.0,
+        "price": 36,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1204,12 +1460,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "32350aa7-ea91-51c8-8ce6-d5fe8c5ca822-tiendanube-898823eabe9925467b547be0cb6d60fc90f18ac2c422de6dbdc2c49fed7f184d",
+        "variantId": null,
+        "altText": "Valvula esfera CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/898823eabe9925467b547be0cb6d60fc90f18ac2c422de6dbdc2c49fed7f184d.webp"
+      }
+    ]
   },
   {
     "id": "a70406da-c14f-5652-81f0-0275cfbca10b",
@@ -1231,12 +1495,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a70406da-c14f-5652-81f0-0275cfbca10b-tiendanube-876a7cd69abb1fadf4e74505ddbb4053fd79db4e07dde1524842f09ea3928797",
+        "variantId": null,
+        "altText": "Valvula horizontal con maneral 1/8' para gas LP",
+        "sortOrder": 0,
+        "url": "/catalog/images/876a7cd69abb1fadf4e74505ddbb4053fd79db4e07dde1524842f09ea3928797.webp"
+      }
+    ]
   },
   {
     "id": "58fba72a-7eda-5b7e-a3aa-d7172c231cb3",
@@ -1256,12 +1528,20 @@
         "sku": "10189",
         "barcode": null,
         "attributes": {},
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "58fba72a-7eda-5b7e-a3aa-d7172c231cb3-tiendanube-1709a04f5ab967450620fb6ea3d3fae7875f9f60419edfbd3b8d912dec9e5f70",
+        "variantId": null,
+        "altText": "Valvula para coladeras anti-olores",
+        "sortOrder": 0,
+        "url": "/catalog/images/1709a04f5ab967450620fb6ea3d3fae7875f9f60419edfbd3b8d912dec9e5f70.webp"
+      }
+    ]
   },
   {
     "id": "aa45b115-02df-5fea-9d9f-d135cd260a29",
@@ -1284,7 +1564,7 @@
           "Presentación": "Pieza",
           "Medida": "1/4\""
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1296,7 +1576,7 @@
           "Presentación": "Pieza",
           "Medida": "5/16\""
         },
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1308,7 +1588,7 @@
           "Presentación": "Pieza",
           "Medida": "3/8\""
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1320,11 +1600,19 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 120.0,
+        "price": 120,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "aa45b115-02df-5fea-9d9f-d135cd260a29-tiendanube-ca3b35100f8c9bfb8b017d7a1b822acdaffc784da2ef93afbc9702e8095200a1",
+        "variantId": null,
+        "altText": "varilla cuerda sin fin x 1m",
+        "sortOrder": 0,
+        "url": "/catalog/images/ca3b35100f8c9bfb8b017d7a1b822acdaffc784da2ef93afbc9702e8095200a1.webp"
+      }
+    ]
   }
 ]

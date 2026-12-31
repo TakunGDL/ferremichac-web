@@ -444,7 +444,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9b5788cf-e87c-5325-83b8-ac8ddd466d19-tiendanube-266d6d10403523be8af4065b2e1549d9addbbc5bee73c4cc05eb4b0461cac8b0",
+        "variantId": null,
+        "altText": "Aceite sintético para motor de 2 tiempos",
+        "sortOrder": 0,
+        "url": "/catalog/images/266d6d10403523be8af4065b2e1549d9addbbc5bee73c4cc05eb4b0461cac8b0.webp"
+      }
+    ]
   },
   {
     "id": "226458eb-6527-5a52-a16a-c75d8e7e5c8d",
@@ -471,7 +479,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "226458eb-6527-5a52-a16a-c75d8e7e5c8d-tiendanube-9060dd7d7d3f25c5cd32a98a0a87efb3142830d35a3925023944214d466f6f98",
+        "variantId": null,
+        "altText": "Aceitera con aplicador flexible 6oz",
+        "sortOrder": 0,
+        "url": "/catalog/images/9060dd7d7d3f25c5cd32a98a0a87efb3142830d35a3925023944214d466f6f98.webp"
+      }
+    ]
   },
   {
     "id": "077f79ff-9d23-5974-8d49-44bc729e845a",
@@ -496,7 +512,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "077f79ff-9d23-5974-8d49-44bc729e845a-tiendanube-79882af12694c57fad314bc3a69135ac0d699ca33781e2adfd6daa8512fae026",
+        "variantId": null,
+        "altText": "Acido Muriatico 1L",
+        "sortOrder": 0,
+        "url": "/catalog/images/79882af12694c57fad314bc3a69135ac0d699ca33781e2adfd6daa8512fae026.webp"
+      }
+    ]
   },
   {
     "id": "8477d0f5-090a-53f3-9f59-3eca5373a719",
@@ -521,7 +545,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8477d0f5-090a-53f3-9f59-3eca5373a719-tiendanube-86d28e907cd20dd54783c653c901920ca4431658cb5059bca48af89f2515e67b",
+        "variantId": null,
+        "altText": "Acriflex 280ml DEVCON",
+        "sortOrder": 0,
+        "url": "/catalog/images/86d28e907cd20dd54783c653c901920ca4431658cb5059bca48af89f2515e67b.webp"
+      }
+    ]
   },
   {
     "id": "c2c4a4b5-f6cc-5064-9a93-0c4edae974af",
@@ -548,7 +580,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c2c4a4b5-f6cc-5064-9a93-0c4edae974af-tiendanube-e07e5ac449b8c8176de2cac108bc62e1a15011f1c9d468948aefc37181f2c59f",
+        "variantId": null,
+        "altText": "Adaptador a tierra naranja",
+        "sortOrder": 0,
+        "url": "/catalog/images/e07e5ac449b8c8176de2cac108bc62e1a15011f1c9d468948aefc37181f2c59f.webp"
+      }
+    ]
   },
   {
     "id": "eb22b277-8d48-5dd2-b598-3ee80b6d3792",
@@ -573,7 +613,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "eb22b277-8d48-5dd2-b598-3ee80b6d3792-tiendanube-bb02bb494cd1bea85b23e13744234d87cd55aeed5d238beaf9d938c9e11e6fd1",
+        "variantId": null,
+        "altText": "Adaptador de 1/4 a 3/8",
+        "sortOrder": 0,
+        "url": "/catalog/images/bb02bb494cd1bea85b23e13744234d87cd55aeed5d238beaf9d938c9e11e6fd1.webp"
+      }
+    ]
   },
   {
     "id": "a79d5aca-e931-5ee0-be63-c315e6cc86ea",
@@ -598,7 +646,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a79d5aca-e931-5ee0-be63-c315e6cc86ea-tiendanube-53ed9c6e040ef470a346dc55f784089702524e7b817526e38f5e955d212fdb6a",
+        "variantId": null,
+        "altText": "Adaptador de 3/8 a 1/4",
+        "sortOrder": 0,
+        "url": "/catalog/images/53ed9c6e040ef470a346dc55f784089702524e7b817526e38f5e955d212fdb6a.webp"
+      }
+    ]
   },
   {
     "id": "b55cb328-d2a9-56c4-90a0-27612669dc34",
@@ -638,7 +694,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b55cb328-d2a9-56c4-90a0-27612669dc34-tiendanube-33be27314af34743321a84a9cde401a90543aac96f73a797739d53074de9e18c",
+        "variantId": null,
+        "altText": "Adaptador Hembra CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/33be27314af34743321a84a9cde401a90543aac96f73a797739d53074de9e18c.webp"
+      }
+    ]
   },
   {
     "id": "fad2502a-db55-59cb-8c7c-cf304064f479",
@@ -690,7 +754,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fad2502a-db55-59cb-8c7c-cf304064f479-tiendanube-666c75f7318d982452838ac7c3868842283b811883644cec2774a8ddcff30ec0",
+        "variantId": null,
+        "altText": "Adaptador hembra de PVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/666c75f7318d982452838ac7c3868842283b811883644cec2774a8ddcff30ec0.webp"
+      }
+    ]
   },
   {
     "id": "da42b6cb-ebfc-551e-a109-8ddfe1ba2165",
@@ -715,7 +787,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "da42b6cb-ebfc-551e-a109-8ddfe1ba2165-tiendanube-6b41f858b033fcdb80170f164cacca199d6739e183f366c38dfd00df120139b2",
+        "variantId": null,
+        "altText": "Adaptador hembra movible Polipropileno 3/4\" - 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/6b41f858b033fcdb80170f164cacca199d6739e183f366c38dfd00df120139b2.webp"
+      }
+    ]
   },
   {
     "id": "51a0c066-4645-5331-a235-f0e8be334c4f",
@@ -740,7 +820,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "51a0c066-4645-5331-a235-f0e8be334c4f-tiendanube-6b41f858b033fcdb80170f164cacca199d6739e183f366c38dfd00df120139b2",
+        "variantId": null,
+        "altText": "Adaptador hembra movible Polipropileno 3/4\" - 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/6b41f858b033fcdb80170f164cacca199d6739e183f366c38dfd00df120139b2.webp"
+      }
+    ]
   },
   {
     "id": "5de19c44-93d9-5cc9-8541-28a92f0ad402",
@@ -765,7 +853,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5de19c44-93d9-5cc9-8541-28a92f0ad402-tiendanube-b3ac33dbeb10091d084998c1fcd084a0db985632c2452d13076e0993f71c5d38",
+        "variantId": null,
+        "altText": "Adaptador insercion rosca interna 1/2\" -1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/b3ac33dbeb10091d084998c1fcd084a0db985632c2452d13076e0993f71c5d38.webp"
+      }
+    ]
   },
   {
     "id": "9d660c5c-fa4c-5898-b70a-bf6a53acd8fe",
@@ -805,7 +901,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9d660c5c-fa4c-5898-b70a-bf6a53acd8fe-tiendanube-3c76619a24e5b96f237f2ad9957580571574f7b85a167c689a4dcd46bc6633da",
+        "variantId": null,
+        "altText": "Adaptador Macho CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/3c76619a24e5b96f237f2ad9957580571574f7b85a167c689a4dcd46bc6633da.webp"
+      }
+    ]
   },
   {
     "id": "282d6de2-62d9-50b9-9b82-b45ff0d6a45b",
@@ -857,7 +961,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "282d6de2-62d9-50b9-9b82-b45ff0d6a45b-tiendanube-de243a5ccdb2b5ec1fed7a08aded7320f3dd2604cd538ec77cb8c5cadc80b8fb",
+        "variantId": null,
+        "altText": "Adaptador macho de PVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/de243a5ccdb2b5ec1fed7a08aded7320f3dd2604cd538ec77cb8c5cadc80b8fb.webp"
+      }
+    ]
   },
   {
     "id": "6c7239cf-3c4d-533b-b7e6-f8fab1ff1c17",
@@ -882,7 +994,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6c7239cf-3c4d-533b-b7e6-f8fab1ff1c17-tiendanube-34d86e030225d4579498b8f48b7a9be1914df251a045b32cc31bce60006fc9ff",
+        "variantId": null,
+        "altText": "Adaptador PPR 1/2\" hembra con inserto metálico",
+        "sortOrder": 0,
+        "url": "/catalog/images/34d86e030225d4579498b8f48b7a9be1914df251a045b32cc31bce60006fc9ff.webp"
+      }
+    ]
   },
   {
     "id": "8e881712-6a15-5d3d-b5fb-d7acd089984e",
@@ -907,7 +1027,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8e881712-6a15-5d3d-b5fb-d7acd089984e-tiendanube-f31796eba5904ed39230c52b13b408adeb82abb58768cfdf388b1e3459d4187b",
+        "variantId": null,
+        "altText": "Adaptador PPR 1/2\" macho con inserto metálico",
+        "sortOrder": 0,
+        "url": "/catalog/images/f31796eba5904ed39230c52b13b408adeb82abb58768cfdf388b1e3459d4187b.jpg"
+      }
+    ]
   },
   {
     "id": "fbe14cd1-51dd-579e-832c-2c13997230c5",
@@ -947,7 +1075,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fbe14cd1-51dd-579e-832c-2c13997230c5-tiendanube-9316688aa57374a46475352c4a979a257e6002470092aea8e0e880c72c8d4e46",
+        "variantId": null,
+        "altText": "Adhesivo de montaje Adios clavos",
+        "sortOrder": 0,
+        "url": "/catalog/images/9316688aa57374a46475352c4a979a257e6002470092aea8e0e880c72c8d4e46.webp"
+      }
+    ]
   },
   {
     "id": "ed6c2fdc-d90e-590c-9edc-64230d755c1d",
@@ -972,7 +1108,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ed6c2fdc-d90e-590c-9edc-64230d755c1d-tiendanube-d2c1a09585ce312d7d6cc1b2b612af431ee028e702edd928abfd46d938195d02",
+        "variantId": null,
+        "altText": "Adhesivo TOP 3grs",
+        "sortOrder": 0,
+        "url": "/catalog/images/d2c1a09585ce312d7d6cc1b2b612af431ee028e702edd928abfd46d938195d02.webp"
+      }
+    ]
   },
   {
     "id": "2eb3d2df-acbe-5ed9-8000-9545ea48e151",
@@ -999,7 +1143,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2eb3d2df-acbe-5ed9-8000-9545ea48e151-tiendanube-f5eb1e76a44ceab3cea1daeb357db2ae86e09c3cca1f668e6ba16b1e1eb2dfe3",
+        "variantId": null,
+        "altText": "Alambre Recocido por Kilo",
+        "sortOrder": 0,
+        "url": "/catalog/images/f5eb1e76a44ceab3cea1daeb357db2ae86e09c3cca1f668e6ba16b1e1eb2dfe3.webp"
+      }
+    ]
   },
   {
     "id": "7745c51c-fd7d-5068-ac1c-5ab21ae09192",
@@ -1024,7 +1176,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7745c51c-fd7d-5068-ac1c-5ab21ae09192-tiendanube-be3f6fbaf35aec0188fe797cd4344a5aa67dc457599bd320f1f9793d39e13b70",
+        "variantId": null,
+        "altText": "Alcayatas Roscadas 21 x 80",
+        "sortOrder": 0,
+        "url": "/catalog/images/be3f6fbaf35aec0188fe797cd4344a5aa67dc457599bd320f1f9793d39e13b70.webp"
+      }
+    ]
   },
   {
     "id": "038602db-c198-5778-ab23-b95c04989901",
@@ -1049,7 +1209,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "038602db-c198-5778-ab23-b95c04989901-tiendanube-4255d1bcf8b4e3710ed46fcb79559d73a066cbe21c932d543c61f37c1c0acd9a",
+        "variantId": null,
+        "altText": "Aldaba redonda N°4 22x80",
+        "sortOrder": 0,
+        "url": "/catalog/images/4255d1bcf8b4e3710ed46fcb79559d73a066cbe21c932d543c61f37c1c0acd9a.webp"
+      }
+    ]
   },
   {
     "id": "203e6ba3-fe57-5120-a08f-fd7143a454d8",
@@ -1074,7 +1242,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "203e6ba3-fe57-5120-a08f-fd7143a454d8-tiendanube-4255d1bcf8b4e3710ed46fcb79559d73a066cbe21c932d543c61f37c1c0acd9a",
+        "variantId": null,
+        "altText": "Aldaba redonda N°5 22x100",
+        "sortOrder": 0,
+        "url": "/catalog/images/4255d1bcf8b4e3710ed46fcb79559d73a066cbe21c932d543c61f37c1c0acd9a.webp"
+      }
+    ]
   },
   {
     "id": "8f8dde53-e139-55f8-80fa-ac2eb996dcdd",
@@ -1099,7 +1275,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8f8dde53-e139-55f8-80fa-ac2eb996dcdd-tiendanube-b81a8a2b77727d8d184666f9c758b5eb341dcc51bca57512f4bd66630d96099f",
+        "variantId": null,
+        "altText": "Anillo 10 x 20 Estribo",
+        "sortOrder": 0,
+        "url": "/catalog/images/b81a8a2b77727d8d184666f9c758b5eb341dcc51bca57512f4bd66630d96099f.webp"
+      }
+    ]
   },
   {
     "id": "9852f854-5482-54df-83ab-898183132578",
@@ -1124,7 +1308,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9852f854-5482-54df-83ab-898183132578-tiendanube-4d370b5383e68aa5288c50f6922e0fefa6aacb19aa4c4155392dc9230792facd",
+        "variantId": null,
+        "altText": "Anillo 10 x 25 Estribo",
+        "sortOrder": 0,
+        "url": "/catalog/images/4d370b5383e68aa5288c50f6922e0fefa6aacb19aa4c4155392dc9230792facd.jpg"
+      }
+    ]
   },
   {
     "id": "1acfa7cc-5dd6-51f4-ad7c-11c3067cc9ac",
@@ -1149,7 +1341,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1acfa7cc-5dd6-51f4-ad7c-11c3067cc9ac-tiendanube-b81a8a2b77727d8d184666f9c758b5eb341dcc51bca57512f4bd66630d96099f",
+        "variantId": null,
+        "altText": "Anillo 10x15 estribo",
+        "sortOrder": 0,
+        "url": "/catalog/images/b81a8a2b77727d8d184666f9c758b5eb341dcc51bca57512f4bd66630d96099f.webp"
+      }
+    ]
   },
   {
     "id": "2e3fea16-b02e-5ad2-9856-7dd284490706",
@@ -1176,7 +1376,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2e3fea16-b02e-5ad2-9856-7dd284490706-tiendanube-c3236f69b5da14bb3116893c04d14e0657a152590bc043f19dfb56f4b3cc2e30",
+        "variantId": null,
+        "altText": "Arco de solera para segueta 12', Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/c3236f69b5da14bb3116893c04d14e0657a152590bc043f19dfb56f4b3cc2e30.webp"
+      }
+    ]
   },
   {
     "id": "169d45a0-2ecc-5575-a563-d4e995e88f03",
@@ -1203,7 +1411,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "169d45a0-2ecc-5575-a563-d4e995e88f03-tiendanube-d9cd708fd571d89ee11d18dcd84cc9d88fdbc07588dea934b1e0dbf56f73b14c",
+        "variantId": null,
+        "altText": "Arco profesional de solera para segueta 12'",
+        "sortOrder": 0,
+        "url": "/catalog/images/d9cd708fd571d89ee11d18dcd84cc9d88fdbc07588dea934b1e0dbf56f73b14c.webp"
+      }
+    ]
   },
   {
     "id": "3c43bf02-1576-5212-810f-7d27a2dd2355",
@@ -1387,7 +1603,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3c43bf02-1576-5212-810f-7d27a2dd2355-tiendanube-fa96b85bc5d45febe947705de8a40318d4d9590d77a43467eda9b54487313a25",
+        "variantId": null,
+        "altText": "Armella Abierta",
+        "sortOrder": 0,
+        "url": "/catalog/images/fa96b85bc5d45febe947705de8a40318d4d9590d77a43467eda9b54487313a25.webp"
+      }
+    ]
   },
   {
     "id": "2f7999ed-ee9e-59d6-b135-b5daf5fd1659",
@@ -1571,7 +1795,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2f7999ed-ee9e-59d6-b135-b5daf5fd1659-tiendanube-f283d6e344b821087e1d7fc2f65733a399d8a7caad010739e6a29a04553a9cc0",
+        "variantId": null,
+        "altText": "Armella Cerrada de Acero Galvanizado - Alta Resistencia",
+        "sortOrder": 0,
+        "url": "/catalog/images/f283d6e344b821087e1d7fc2f65733a399d8a7caad010739e6a29a04553a9cc0.webp"
+      }
+    ]
   },
   {
     "id": "1bba55a7-e448-5daa-ae9a-f346380a896b",
@@ -1598,7 +1830,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1bba55a7-e448-5daa-ae9a-f346380a896b-tiendanube-df6b0d68beaa7e1f1cfc91e6b1a48698e4d15ab9927d041b11faaeb9286fd4ed",
+        "variantId": null,
+        "altText": "Aspersor giratorio de 3 brazos con base plástica",
+        "sortOrder": 0,
+        "url": "/catalog/images/df6b0d68beaa7e1f1cfc91e6b1a48698e4d15ab9927d041b11faaeb9286fd4ed.webp"
+      }
+    ]
   },
   {
     "id": "cdc13930-8cc6-5fde-8600-40120d9ebfd3",
@@ -1625,7 +1865,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cdc13930-8cc6-5fde-8600-40120d9ebfd3-tiendanube-b05ed35de5d46d77b05e639647665d083aefe927ace1984c354ef477bcbc0ddb",
+        "variantId": null,
+        "altText": "Aspersor plástico 11\" una vía estaca metálica",
+        "sortOrder": 0,
+        "url": "/catalog/images/b05ed35de5d46d77b05e639647665d083aefe927ace1984c354ef477bcbc0ddb.webp"
+      }
+    ]
   },
   {
     "id": "589c0464-f406-5cbe-82fa-6ac4f5529a8d",
@@ -1652,7 +1900,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "589c0464-f406-5cbe-82fa-6ac4f5529a8d-tiendanube-34f80e71c2e8f37efebedfa5d900c3d16fb891b58d803748cf528b43c8f5d5df",
+        "variantId": null,
+        "altText": "Aspersor plástico 11\", dos vías, estaca metálica",
+        "sortOrder": 0,
+        "url": "/catalog/images/34f80e71c2e8f37efebedfa5d900c3d16fb891b58d803748cf528b43c8f5d5df.webp"
+      }
+    ]
   },
   {
     "id": "fda49621-6408-5a41-b274-76baea3aff3c",
@@ -1692,7 +1948,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fda49621-6408-5a41-b274-76baea3aff3c-tiendanube-342abf1afdbb66ac8c417ceb07f72f5c1f4abdd80487c2421af6346d1180bdb9",
+        "variantId": null,
+        "altText": "Atomizador de agua",
+        "sortOrder": 0,
+        "url": "/catalog/images/342abf1afdbb66ac8c417ceb07f72f5c1f4abdd80487c2421af6346d1180bdb9.webp"
+      }
+    ]
   },
   {
     "id": "5db64211-3100-5752-bfe8-dfadfbfb16a4",
@@ -1732,7 +1996,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5db64211-3100-5752-bfe8-dfadfbfb16a4-tiendanube-5adc4dbf2a35b9c94f2b43ce6d93bf2ee16ddb32ce04e9654068d15e027eb860",
+        "variantId": null,
+        "altText": "Azadon jardinero",
+        "sortOrder": 0,
+        "url": "/catalog/images/5adc4dbf2a35b9c94f2b43ce6d93bf2ee16ddb32ce04e9654068d15e027eb860.webp"
+      }
+    ]
   },
   {
     "id": "18216c6f-9812-58aa-9dc4-4d9763d38067",
@@ -1759,6 +2031,14 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "18216c6f-9812-58aa-9dc4-4d9763d38067-tiendanube-bff9b8d17bedf82dfc9e913920e9fdc622e71c18b2fb47a95f7c6323ed9c436c",
+        "variantId": null,
+        "altText": "Azadón para jardín, mango de 12-1/4\" (36cm)",
+        "sortOrder": 0,
+        "url": "/catalog/images/bff9b8d17bedf82dfc9e913920e9fdc622e71c18b2fb47a95f7c6323ed9c436c.webp"
+      }
+    ]
   }
 ]

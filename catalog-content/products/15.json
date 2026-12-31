@@ -19,12 +19,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "630e1f90-16a5-5feb-8e9b-6bdc62d1a6de-tiendanube-4ded6aae45527c9b614f25a36f59d49f45c7c9bd4a39dff3197d289d6ac76728",
+        "variantId": null,
+        "altText": "JUEGO DE MANERALES TIPO PALANCA",
+        "sortOrder": 0,
+        "url": "/catalog/images/4ded6aae45527c9b614f25a36f59d49f45c7c9bd4a39dff3197d289d6ac76728.webp"
+      }
+    ]
   },
   {
     "id": "87bd54c5-0edb-5179-abd6-20d903d25463",
@@ -46,12 +54,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 47.0,
+        "price": 47,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "87bd54c5-0edb-5179-abd6-20d903d25463-tiendanube-533bc799829ee223aa211e9a81a641ed7837bb4afbded539403aa3f59935bb1f",
+        "variantId": null,
+        "altText": "Juego de pinceles en blister con 5 piezas, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/533bc799829ee223aa211e9a81a641ed7837bb4afbded539403aa3f59935bb1f.webp"
+      }
+    ]
   },
   {
     "id": "d0eebe74-aede-5967-817a-2b941a6f534d",
@@ -71,12 +87,20 @@
         "sku": "306",
         "barcode": null,
         "attributes": {},
-        "price": 350.0,
+        "price": 350,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d0eebe74-aede-5967-817a-2b941a6f534d-tiendanube-5b897c187926c04752cf9b9b623c26e08e7a8f81eb04f57a78e163c174eb8750",
+        "variantId": null,
+        "altText": "JUEGO DE PUNTAS COMBINADAS (31 PZAS) DeWalt",
+        "sortOrder": 0,
+        "url": "/catalog/images/5b897c187926c04752cf9b9b623c26e08e7a8f81eb04f57a78e163c174eb8750.webp"
+      }
+    ]
   },
   {
     "id": "0ae0ac3f-2854-5306-bb03-7c9dbbdb2494",
@@ -96,12 +120,20 @@
         "sku": "10194",
         "barcode": null,
         "attributes": {},
-        "price": 95.0,
+        "price": 95,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0ae0ac3f-2854-5306-bb03-7c9dbbdb2494-tiendanube-10898d8061c38fbbcf230688ba95b2726d8ce4a2b77b867967a35e14e4d8bcb2",
+        "variantId": null,
+        "altText": "Juego de puntas variado 10Pz IRWIN",
+        "sortOrder": 0,
+        "url": "/catalog/images/10898d8061c38fbbcf230688ba95b2726d8ce4a2b77b867967a35e14e4d8bcb2.webp"
+      }
+    ]
   },
   {
     "id": "2f54687e-be97-5ebe-acc5-5851780e1935",
@@ -121,12 +153,20 @@
         "sku": "2607017408",
         "barcode": null,
         "attributes": {},
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2f54687e-be97-5ebe-acc5-5851780e1935-tiendanube-eb69027833684571b171fc23a35697134053435cdc690206fcd6e4df683eb624",
+        "variantId": null,
+        "altText": "JUEGO DE PUNTAS Y BROCAS MINI X-LINE C12(15PZS)",
+        "sortOrder": 0,
+        "url": "/catalog/images/eb69027833684571b171fc23a35697134053435cdc690206fcd6e4df683eb624.webp"
+      }
+    ]
   },
   {
     "id": "1876e1d0-8103-5052-b6ab-0f0286927079",
@@ -148,12 +188,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 249.0,
+        "price": 249,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1876e1d0-8103-5052-b6ab-0f0286927079-tiendanube-9e6ca28433bddd6d089552644c67982536771ac386db00df9d280fca5c69f7be",
+        "variantId": null,
+        "altText": "Juego de reparación p/WC con válvula de descarga de 3\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/9e6ca28433bddd6d089552644c67982536771ac386db00df9d280fca5c69f7be.webp"
+      }
+    ]
   },
   {
     "id": "18217868-207a-537d-a39c-5e593ade5e7a",
@@ -173,12 +221,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 429.0,
+        "price": 429,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "18217868-207a-537d-a39c-5e593ade5e7a-tiendanube-8a042346d622ec0a6bf7bc58fa880f2f55ce51a9535015735a80d99686f463ad",
+        "variantId": null,
+        "altText": "Juego de sujetadores c/matraca, carga max 675 kg, 4 piezas",
+        "sortOrder": 0,
+        "url": "/catalog/images/8a042346d622ec0a6bf7bc58fa880f2f55ce51a9535015735a80d99686f463ad.webp"
+      }
+    ]
   },
   {
     "id": "761675fc-ec75-56e4-aab5-e7185436cd51",
@@ -200,12 +256,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 52.0,
+        "price": 52,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "761675fc-ec75-56e4-aab5-e7185436cd51-tiendanube-18f55aae2a53a46ef21fadfbe2e311db5756757a307360bddcc31641c1810809",
+        "variantId": null,
+        "altText": "Juego desarmadores, tipo trompo, 2 piezas, PVC, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/18f55aae2a53a46ef21fadfbe2e311db5756757a307360bddcc31641c1810809.webp"
+      }
+    ]
   },
   {
     "id": "a335a523-a393-581f-943a-617a941cff7f",
@@ -227,12 +291,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a335a523-a393-581f-943a-617a941cff7f-tiendanube-7d62eda05aeb3fe7a3f33d6c382644d7c865ba4f8a31c8d0688845693fad9326",
+        "variantId": null,
+        "altText": "Juego desarmadores, tipo trompo, 2 pzas,Comfort Grip, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/7d62eda05aeb3fe7a3f33d6c382644d7c865ba4f8a31c8d0688845693fad9326.webp"
+      }
+    ]
   },
   {
     "id": "042dba69-379d-505c-9c61-ebfe1c5c3f2c",
@@ -254,12 +326,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 305.0,
+        "price": 305,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "042dba69-379d-505c-9c61-ebfe1c5c3f2c-tiendanube-fcf1ae4b294fa815d9be9acb4bdcf53e590d91e7bf9e7aee593cfd8abfa0bd6b",
+        "variantId": null,
+        "altText": "Juego herramientas para jardin 4 piezas, 15'",
+        "sortOrder": 0,
+        "url": "/catalog/images/fcf1ae4b294fa815d9be9acb4bdcf53e590d91e7bf9e7aee593cfd8abfa0bd6b.webp"
+      }
+    ]
   },
   {
     "id": "29ef7b5e-d5e1-5377-81e3-70b504b8aac6",
@@ -281,12 +361,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 245.0,
+        "price": 245,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "29ef7b5e-d5e1-5377-81e3-70b504b8aac6-tiendanube-34868d768238b13f21d850c6795482755598d5a0069c4476328b925033082111",
+        "variantId": null,
+        "altText": "Juego herramientas para jardin 4 piezas, 6\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/34868d768238b13f21d850c6795482755598d5a0069c4476328b925033082111.webp"
+      }
+    ]
   },
   {
     "id": "97867640-4090-568f-9c2c-d5049d19e853",
@@ -306,12 +394,20 @@
         "sku": "13843",
         "barcode": null,
         "attributes": {},
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "97867640-4090-568f-9c2c-d5049d19e853-tiendanube-37469a5d06b90506eec0811da9a6e13de40cf3d06fa35d5a1fc79ab3f09f290a",
+        "variantId": null,
+        "altText": "Juego para pintar, rodillo y charola",
+        "sortOrder": 0,
+        "url": "/catalog/images/37469a5d06b90506eec0811da9a6e13de40cf3d06fa35d5a1fc79ab3f09f290a.webp"
+      }
+    ]
   },
   {
     "id": "a42c1e4d-2563-5165-a9a5-1ec7129abe58",
@@ -334,12 +430,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a42c1e4d-2563-5165-a9a5-1ec7129abe58-tiendanube-da5eb02b1cd89489c3531ea37d04e8f93f8370501b23cf2277989029b7cce197",
+        "variantId": null,
+        "altText": "Juego terminales p/bateria, poste superior, plomo, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/da5eb02b1cd89489c3531ea37d04e8f93f8370501b23cf2277989029b7cce197.webp"
+      }
+    ]
   },
   {
     "id": "87ce6f6b-466d-51b4-9af1-4f3b6f41ce0b",
@@ -359,12 +463,20 @@
         "sku": "10335",
         "barcode": null,
         "attributes": {},
-        "price": 92.0,
+        "price": 92,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "87ce6f6b-466d-51b4-9af1-4f3b6f41ce0b-tiendanube-156cd2f600faa896c8a6419b1a24755e6a91a30c3c868db7f25c94116a2fe360",
+        "variantId": null,
+        "altText": "JuntaFlex 280ml Baños y cocinas",
+        "sortOrder": 0,
+        "url": "/catalog/images/156cd2f600faa896c8a6419b1a24755e6a91a30c3c868db7f25c94116a2fe360.webp"
+      }
+    ]
   },
   {
     "id": "6a4fd201-3b62-5e2d-9c05-6740049dd749",
@@ -384,12 +496,20 @@
         "sku": "10244",
         "barcode": null,
         "attributes": {},
-        "price": 76.0,
+        "price": 76,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6a4fd201-3b62-5e2d-9c05-6740049dd749-tiendanube-d630a391d91e0d9589623882b7bf04933dff1dd74144f457169e63716a3a1e7c",
+        "variantId": null,
+        "altText": "JuntaFlex 280ml Blanco DEVCON",
+        "sortOrder": 0,
+        "url": "/catalog/images/d630a391d91e0d9589623882b7bf04933dff1dd74144f457169e63716a3a1e7c.webp"
+      }
+    ]
   },
   {
     "id": "2d1df9f4-b273-5fc6-bc51-27de0c2955d0",
@@ -409,12 +529,20 @@
         "sku": "10122",
         "barcode": null,
         "attributes": {},
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2d1df9f4-b273-5fc6-bc51-27de0c2955d0-tiendanube-d6b4458092427a2dcb6d13a829c00578f88e87d4941e60932b1db78790fbb694",
+        "variantId": null,
+        "altText": "JuntaFlex 280ml Negro DEVCON",
+        "sortOrder": 0,
+        "url": "/catalog/images/d6b4458092427a2dcb6d13a829c00578f88e87d4941e60932b1db78790fbb694.webp"
+      }
+    ]
   },
   {
     "id": "89d7ade0-09d9-5616-9d01-e09060fd639b",
@@ -434,12 +562,20 @@
         "sku": "10123",
         "barcode": null,
         "attributes": {},
-        "price": 76.0,
+        "price": 76,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "89d7ade0-09d9-5616-9d01-e09060fd639b-tiendanube-4c9a5a683d355a25be1a316e17b634b44614bcb7ddc1cec6fd7588359dc5c3df",
+        "variantId": null,
+        "altText": "JuntaFlex 280ml Transparente DEVCON",
+        "sortOrder": 0,
+        "url": "/catalog/images/4c9a5a683d355a25be1a316e17b634b44614bcb7ddc1cec6fd7588359dc5c3df.webp"
+      }
+    ]
   },
   {
     "id": "53ef7c32-b297-5222-a206-1a1e43f3f4ae",
@@ -459,12 +595,20 @@
         "sku": "10120",
         "barcode": null,
         "attributes": {},
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "53ef7c32-b297-5222-a206-1a1e43f3f4ae-tiendanube-64b2ed9b0f9054c659dcff37710cf07201a7c0e96595f1dcb26f544fbd99f4c3",
+        "variantId": null,
+        "altText": "JuntaFlex 75g DEVCON",
+        "sortOrder": 0,
+        "url": "/catalog/images/64b2ed9b0f9054c659dcff37710cf07201a7c0e96595f1dcb26f544fbd99f4c3.webp"
+      }
+    ]
   },
   {
     "id": "9272f443-e5a1-5020-8358-3e3c52bb20dd",
@@ -486,12 +630,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9272f443-e5a1-5020-8358-3e3c52bb20dd-tiendanube-f0ca77bd6e8af60e1c6b2839264f65c8330c73123232c3cb7a6753987db322a6",
+        "variantId": null,
+        "altText": "Kit 5 brocasierras para madera, blister, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/f0ca77bd6e8af60e1c6b2839264f65c8330c73123232c3cb7a6753987db322a6.webp"
+      }
+    ]
   },
   {
     "id": "e19013f8-42bb-5f3e-95da-0a02cc8cf4ca",
@@ -511,12 +663,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e19013f8-42bb-5f3e-95da-0a02cc8cf4ca-tiendanube-614938953b187a14bb8f30f6c799ee9e408dda56b73e37bee909d756d9b62c24",
+        "variantId": null,
+        "altText": "Kit de Accesorios para Aerografo",
+        "sortOrder": 0,
+        "url": "/catalog/images/614938953b187a14bb8f30f6c799ee9e408dda56b73e37bee909d756d9b62c24.webp"
+      }
+    ]
   },
   {
     "id": "b8a70fdc-389f-5bfb-be94-44627d863c3a",
@@ -538,12 +698,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b8a70fdc-389f-5bfb-be94-44627d863c3a-tiendanube-d03a38a1ae47fb604450e7f41547ab862b3c640ed1465b2a091b44a5eb2115a2",
+        "variantId": null,
+        "altText": "Kit de rodillo para pintar, 4' (maneral, charola y felpa)",
+        "sortOrder": 0,
+        "url": "/catalog/images/d03a38a1ae47fb604450e7f41547ab862b3c640ed1465b2a091b44a5eb2115a2.webp"
+      }
+    ]
   },
   {
     "id": "07fae19a-8124-57c9-8aa5-dd023a66fb99",
@@ -563,12 +731,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "07fae19a-8124-57c9-8aa5-dd023a66fb99-tiendanube-3068bd90e7be6131a1c57303e66592906201e2e40ff018fe8304e715fb3841ef",
+        "variantId": null,
+        "altText": "KIT de Tiralineas",
+        "sortOrder": 0,
+        "url": "/catalog/images/3068bd90e7be6131a1c57303e66592906201e2e40ff018fe8304e715fb3841ef.webp"
+      }
+    ]
   },
   {
     "id": "19c30a45-3f2d-5d33-a285-b45f5e772566",
@@ -590,12 +766,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "19c30a45-3f2d-5d33-a285-b45f5e772566-tiendanube-ce66e0f91e9ca502729035954ecb5761caa56f14e69bea5b91df10c347198107",
+        "variantId": null,
+        "altText": "Kit3 brocasierras para madera para cerraduras,blister,Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/ce66e0f91e9ca502729035954ecb5761caa56f14e69bea5b91df10c347198107.webp"
+      }
+    ]
   },
   {
     "id": "bc43a145-e3f3-564f-a4ff-d0166d01de49",
@@ -615,12 +799,20 @@
         "sku": "349",
         "barcode": null,
         "attributes": {},
-        "price": 33.0,
+        "price": 33,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bc43a145-e3f3-564f-a4ff-d0166d01de49-tiendanube-19708f70f0c0882bacc0874b6ab4dea565b0b57e15c94f3ddf8d8e626727bcc9",
+        "variantId": null,
+        "altText": "Kolaloka brocha rojo",
+        "sortOrder": 0,
+        "url": "/catalog/images/19708f70f0c0882bacc0874b6ab4dea565b0b57e15c94f3ddf8d8e626727bcc9.webp"
+      }
+    ]
   },
   {
     "id": "24808822-5c84-5130-97b5-16b29f3a33c7",
@@ -640,12 +832,20 @@
         "sku": "10013",
         "barcode": null,
         "attributes": {},
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "24808822-5c84-5130-97b5-16b29f3a33c7-tiendanube-711e9328e9eb71ad6492ca8521239e60e7e8d9a012d5ec43a0c2ccd9bea0476a",
+        "variantId": null,
+        "altText": "Kolaloka Clasico",
+        "sortOrder": 0,
+        "url": "/catalog/images/711e9328e9eb71ad6492ca8521239e60e7e8d9a012d5ec43a0c2ccd9bea0476a.webp"
+      }
+    ]
   },
   {
     "id": "0133ef7f-313e-5bcb-b5b1-3d7270b0c1e9",
@@ -663,7 +863,7 @@
         "sku": "10012",
         "barcode": null,
         "attributes": {},
-        "price": 23.0,
+        "price": 23,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -691,7 +891,7 @@
           "Color": "Azul",
           "Presentación": "Pieza"
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -703,7 +903,7 @@
           "Color": "Verde",
           "Presentación": "Pieza"
         },
-        "price": 29.0,
+        "price": 29,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -715,7 +915,7 @@
           "Color": "Amarillo",
           "Presentación": "Pieza"
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -727,12 +927,20 @@
           "Color": "Rojo",
           "Presentación": "Pieza"
         },
-        "price": 29.0,
+        "price": 29,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "42ef7421-aa5e-5c85-b6da-0f684ec25611-tiendanube-79be3382e9be0545e6437b7e3a6c49d94cd07587fea471191a7bebac467ea3b3",
+        "variantId": null,
+        "altText": "Lampara de LED, G45, 127 V, 1 W",
+        "sortOrder": 0,
+        "url": "/catalog/images/79be3382e9be0545e6437b7e3a6c49d94cd07587fea471191a7bebac467ea3b3.webp"
+      }
+    ]
   },
   {
     "id": "d774464e-9e94-5d5f-bdf1-14ba0c641c27",
@@ -754,12 +962,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 295.0,
+        "price": 295,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d774464e-9e94-5d5f-bdf1-14ba0c641c27-tiendanube-4ec4c855d78a4c1cd91f8f90b68c088a037f0ad775e5b5f4eeb2ed4b3e32369d",
+        "variantId": null,
+        "altText": "Lampara de taller 7.5 mts",
+        "sortOrder": 0,
+        "url": "/catalog/images/4ec4c855d78a4c1cd91f8f90b68c088a037f0ad775e5b5f4eeb2ed4b3e32369d.webp"
+      }
+    ]
   },
   {
     "id": "f81a5ecb-6a41-5743-9053-49bd2e7040b2",
@@ -777,7 +993,7 @@
         "sku": "46225",
         "barcode": null,
         "attributes": {},
-        "price": 75.0,
+        "price": 75,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -805,7 +1021,7 @@
           "Presentación": "Pieza",
           "Talla": "30w"
         },
-        "price": 130.0,
+        "price": 130,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -817,7 +1033,7 @@
           "Presentación": "Pieza",
           "Talla": "40w"
         },
-        "price": 170.0,
+        "price": 170,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -829,12 +1045,20 @@
           "Presentación": "Pieza",
           "Talla": "50w"
         },
-        "price": 230.0,
+        "price": 230,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a987c8a5-6785-5ece-8f81-63707d4ab799-tiendanube-f654af1fda6a29c232d064918803bb1d3c5b1b37b6ccd1188a277984c4869edb",
+        "variantId": null,
+        "altText": "Lampara LED alta potencia tipo T, luz de dia",
+        "sortOrder": 0,
+        "url": "/catalog/images/f654af1fda6a29c232d064918803bb1d3c5b1b37b6ccd1188a277984c4869edb.webp"
+      }
+    ]
   },
   {
     "id": "6323d862-95a5-5dac-a6c2-2022963cfd96",
@@ -854,12 +1078,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 34.0,
+        "price": 34,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6323d862-95a5-5dac-a6c2-2022963cfd96-tiendanube-1cc0fb68c9f96ce6541357aeaed210a6ce317292fb7f1c4fdd53f63a26722a6d",
+        "variantId": null,
+        "altText": "Lapiz bicolor grueso para carpintero, 18cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/1cc0fb68c9f96ce6541357aeaed210a6ce317292fb7f1c4fdd53f63a26722a6d.webp"
+      }
+    ]
   },
   {
     "id": "a3d63ba0-e94e-53a4-8dde-ec0b4fd0d17a",
@@ -881,12 +1113,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a3d63ba0-e94e-53a4-8dde-ec0b4fd0d17a-tiendanube-7fe27190346a864c623e39872daa0a02d7fde58ece89c91f59aa668015ec9a0b",
+        "variantId": null,
+        "altText": "Lapiz para carpintero, 18 cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/7fe27190346a864c623e39872daa0a02d7fde58ece89c91f59aa668015ec9a0b.webp"
+      }
+    ]
   },
   {
     "id": "ced9d89c-c2f2-5a25-95b5-4191124b2fd2",
@@ -908,12 +1148,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ced9d89c-c2f2-5a25-95b5-4191124b2fd2-tiendanube-3d67f25e7ca78415acc93da75676a5ab67045c1b78d410c652078413d04ad657",
+        "variantId": null,
+        "altText": "Lata de gas butano para encendedor, 125 g, PRETUL",
+        "sortOrder": 0,
+        "url": "/catalog/images/3d67f25e7ca78415acc93da75676a5ab67045c1b78d410c652078413d04ad657.webp"
+      }
+    ]
   },
   {
     "id": "0476e993-2574-54de-a982-fceae7e2da92",
@@ -935,12 +1183,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0476e993-2574-54de-a982-fceae7e2da92-tiendanube-16d87e94d2fd88fd0d14e0e2fa22830d690d2adcf9451544464d469f0079e010",
+        "variantId": null,
+        "altText": "Lata de gas con valvula roscada, 275 gr",
+        "sortOrder": 0,
+        "url": "/catalog/images/16d87e94d2fd88fd0d14e0e2fa22830d690d2adcf9451544464d469f0079e010.webp"
+      }
+    ]
   },
   {
     "id": "cfff515e-1a8c-5a34-922f-30cc2da6f539",
@@ -962,12 +1218,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cfff515e-1a8c-5a34-922f-30cc2da6f539-tiendanube-6466ccec72c73282a2587ff1e7b4ad430f581377b6d5b99c7e78353bcba191a4",
+        "variantId": null,
+        "altText": "Lata de gas, 220 gr, 1/4 de vuelta",
+        "sortOrder": 0,
+        "url": "/catalog/images/6466ccec72c73282a2587ff1e7b4ad430f581377b6d5b99c7e78353bcba191a4.webp"
+      }
+    ]
   },
   {
     "id": "819c92cb-6ceb-5ac7-9511-e48b0f35be29",
@@ -990,7 +1254,7 @@
           "Presentación": "Pieza",
           "Medida": "10m"
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1002,12 +1266,20 @@
           "Presentación": "Pieza",
           "Medida": "15m"
         },
-        "price": 31.0,
+        "price": 31,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "819c92cb-6ceb-5ac7-9511-e48b0f35be29-tiendanube-72e2b81e1c395530c96b0944e3e391b1f969f88b97e6264fa5c2e218a2493ab8",
+        "variantId": null,
+        "altText": "Lazo tendedero de polietileno",
+        "sortOrder": 0,
+        "url": "/catalog/images/72e2b81e1c395530c96b0944e3e391b1f969f88b97e6264fa5c2e218a2493ab8.webp"
+      }
+    ]
   },
   {
     "id": "41d76369-2640-5ed8-b2f6-308712c54aab",
@@ -1027,12 +1299,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "41d76369-2640-5ed8-b2f6-308712c54aab-tiendanube-a174e5f2a57c9c13508695ab796a5e5953341f60b531687ca9acf1448f4292cf",
+        "variantId": null,
+        "altText": "Lentes de seguridad ajustables, mica transparente, Classic",
+        "sortOrder": 0,
+        "url": "/catalog/images/a174e5f2a57c9c13508695ab796a5e5953341f60b531687ca9acf1448f4292cf.webp"
+      }
+    ]
   },
   {
     "id": "87601b33-85e1-5613-8166-8b8d52f80223",
@@ -1054,12 +1334,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "87601b33-85e1-5613-8166-8b8d52f80223-tiendanube-002026e3e2eb9842c75e85e5f344bd37825c17a6d7bec07fc1a0789e288baf77",
+        "variantId": null,
+        "altText": "Lentes de seguridad negro/gris",
+        "sortOrder": 0,
+        "url": "/catalog/images/002026e3e2eb9842c75e85e5f344bd37825c17a6d7bec07fc1a0789e288baf77.webp"
+      }
+    ]
   },
   {
     "id": "bb3d8fd0-6b9b-54d1-baf8-4c04d16cb009",
@@ -1077,7 +1365,7 @@
         "sku": "20403",
         "barcode": null,
         "attributes": {},
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -1104,11 +1392,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "db6886d6-615c-5f7a-acc5-e8ef890de311-tiendanube-371d66135c7e8d16f7351d8045330ba861bc18dc5f2c8924f345b57488b2d882",
+        "variantId": null,
+        "altText": "Letrero de señalizacion 'EXTINTOR', 19 x 19 cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/371d66135c7e8d16f7351d8045330ba861bc18dc5f2c8924f345b57488b2d882.webp"
+      }
+    ]
   }
 ]

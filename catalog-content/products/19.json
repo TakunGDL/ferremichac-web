@@ -17,12 +17,20 @@
         "sku": "10118",
         "barcode": null,
         "attributes": {},
-        "price": 88.0,
+        "price": 88,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c38c534b-1fd0-5c2b-a002-c8b8a48892c0-tiendanube-fdf79155766f33d331185b331679320ad1eaa6a6a6e060efd982caa1bd2b0fe2",
+        "variantId": null,
+        "altText": "Megabrillo Azul 1/2L",
+        "sortOrder": 0,
+        "url": "/catalog/images/fdf79155766f33d331185b331679320ad1eaa6a6a6e060efd982caa1bd2b0fe2.webp"
+      }
+    ]
   },
   {
     "id": "35a4c04f-bd2c-5ea3-81a1-603ce9bc0476",
@@ -42,12 +50,20 @@
         "sku": "10117",
         "barcode": null,
         "attributes": {},
-        "price": 160.0,
+        "price": 160,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "35a4c04f-bd2c-5ea3-81a1-603ce9bc0476-tiendanube-fdf79155766f33d331185b331679320ad1eaa6a6a6e060efd982caa1bd2b0fe2",
+        "variantId": null,
+        "altText": "Megabrillo Azul 1L",
+        "sortOrder": 0,
+        "url": "/catalog/images/fdf79155766f33d331185b331679320ad1eaa6a6a6e060efd982caa1bd2b0fe2.webp"
+      }
+    ]
   },
   {
     "id": "ff992e1b-e89c-58ed-b51a-d514ee6a6e46",
@@ -69,12 +85,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 87.0,
+        "price": 87,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ff992e1b-e89c-58ed-b51a-d514ee6a6e46-tiendanube-600b9e83c07bf1c8ef260ff91827b8033fcc80d6ab0f9d83b8f279d1f0bf74fe",
+        "variantId": null,
+        "altText": "Mensula reforzada, 8 x 12', blanca",
+        "sortOrder": 0,
+        "url": "/catalog/images/600b9e83c07bf1c8ef260ff91827b8033fcc80d6ab0f9d83b8f279d1f0bf74fe.webp"
+      }
+    ]
   },
   {
     "id": "8890d9ff-c237-58bd-abbf-11eb70a86a44",
@@ -92,7 +116,7 @@
         "sku": "44014",
         "barcode": null,
         "attributes": {},
-        "price": 29.0,
+        "price": 29,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -117,12 +141,20 @@
         "sku": "44000",
         "barcode": null,
         "attributes": {},
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "422aadee-3e5a-5c68-b635-2b21d9145754-tiendanube-1997b3cd784ac9b04b77e0370b46c78d3c07f3fbaa93cad319f7a6fbb346b7d7",
+        "variantId": null,
+        "altText": "Mensulas de acero, 4 x 5', blanco",
+        "sortOrder": 0,
+        "url": "/catalog/images/1997b3cd784ac9b04b77e0370b46c78d3c07f3fbaa93cad319f7a6fbb346b7d7.webp"
+      }
+    ]
   },
   {
     "id": "be1b9d07-04af-5f40-bec4-afcc5ee73725",
@@ -142,12 +174,20 @@
         "sku": "44003",
         "barcode": null,
         "attributes": {},
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "be1b9d07-04af-5f40-bec4-afcc5ee73725-tiendanube-4021fe581636ebc512a11825a2b4d102d774b6ae3fae5147e0a003cfa01d3f7c",
+        "variantId": null,
+        "altText": "Mensulas de acero, 5 X 6\", blanco",
+        "sortOrder": 0,
+        "url": "/catalog/images/4021fe581636ebc512a11825a2b4d102d774b6ae3fae5147e0a003cfa01d3f7c.webp"
+      }
+    ]
   },
   {
     "id": "9726abc4-0f7b-5727-bbb3-eb8638d9e739",
@@ -165,7 +205,7 @@
         "sku": "44006",
         "barcode": null,
         "attributes": {},
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -192,12 +232,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 225.0,
+        "price": 225,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b9284dcf-b844-55bb-af27-b53f85fbed97-tiendanube-064b9388ca03f79b46da536b31c5896e9120d3b5bc2d6e718c39da82b99899ac",
+        "variantId": null,
+        "altText": "Mezcladora 4' lavabo, ABS, cuello bar, palanca, BASIC",
+        "sortOrder": 0,
+        "url": "/catalog/images/064b9388ca03f79b46da536b31c5896e9120d3b5bc2d6e718c39da82b99899ac.webp"
+      }
+    ]
   },
   {
     "id": "f5df9f79-54e5-5923-8299-cf574b305b9d",
@@ -219,12 +267,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 255.0,
+        "price": 255,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f5df9f79-54e5-5923-8299-cf574b305b9d-tiendanube-31277275c13034c15da29fdc211443b8cd973a6484e925938afd19d8cd3d52bf",
+        "variantId": null,
+        "altText": "Mezcladora 8' fregadero, ABS, cuello corto, hexagonal, BASIC",
+        "sortOrder": 0,
+        "url": "/catalog/images/31277275c13034c15da29fdc211443b8cd973a6484e925938afd19d8cd3d52bf.webp"
+      }
+    ]
   },
   {
     "id": "11cdf72f-ec95-5528-b9a6-a3c4402f3a74",
@@ -246,12 +302,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 270.0,
+        "price": 270,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "11cdf72f-ec95-5528-b9a6-a3c4402f3a74-tiendanube-2760e1994b4cd4f90c93c4bc32c4bd993a251e0df890889f01c0698b1cb29d5e",
+        "variantId": null,
+        "altText": "Mezcladora 8' fregadero, ABS, cuello largo, hexagonal, BASIC",
+        "sortOrder": 0,
+        "url": "/catalog/images/2760e1994b4cd4f90c93c4bc32c4bd993a251e0df890889f01c0698b1cb29d5e.webp"
+      }
+    ]
   },
   {
     "id": "965c93e8-70a6-5164-8cb1-396c37f3c79b",
@@ -273,12 +337,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 270.0,
+        "price": 270,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "965c93e8-70a6-5164-8cb1-396c37f3c79b-tiendanube-2760e1994b4cd4f90c93c4bc32c4bd993a251e0df890889f01c0698b1cb29d5e",
+        "variantId": null,
+        "altText": "Mezcladora 8' fregadero, ABS, cuello largo, palanca, BASIC",
+        "sortOrder": 0,
+        "url": "/catalog/images/2760e1994b4cd4f90c93c4bc32c4bd993a251e0df890889f01c0698b1cb29d5e.webp"
+      }
+    ]
   },
   {
     "id": "53901e00-b146-5572-8f09-6f27871c7f54",
@@ -300,12 +372,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 285.0,
+        "price": 285,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "53901e00-b146-5572-8f09-6f27871c7f54-tiendanube-b5103682f37d11f53359709e9fa173ff1bd3020eb91dabc6fa974b26ae35a6ba",
+        "variantId": null,
+        "altText": "Mezcladora de ABS p/fregadero, cuello alto, palanca, Basic",
+        "sortOrder": 0,
+        "url": "/catalog/images/b5103682f37d11f53359709e9fa173ff1bd3020eb91dabc6fa974b26ae35a6ba.webp"
+      }
+    ]
   },
   {
     "id": "b1057218-21dc-542f-b64e-e28b1e16dff5",
@@ -327,12 +407,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 632.0,
+        "price": 632,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b1057218-21dc-542f-b64e-e28b1e16dff5-tiendanube-291af028b17d7e20b2aa27836f77a65516e09d2ff521a7956dc3db32a17aa8b3",
+        "variantId": null,
+        "altText": "Mezcladora para fregadero, manerales cono,cuello cobra,Basic",
+        "sortOrder": 0,
+        "url": "/catalog/images/291af028b17d7e20b2aa27836f77a65516e09d2ff521a7956dc3db32a17aa8b3.webp"
+      }
+    ]
   },
   {
     "id": "3fd60de8-fbec-5afe-8130-ac2e1d6c95b1",
@@ -354,12 +442,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 225.0,
+        "price": 225,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3fd60de8-fbec-5afe-8130-ac2e1d6c95b1-tiendanube-5e9d9d8361a00291cd839636e66956160b10e9265127946e2f0b89a3024933fc",
+        "variantId": null,
+        "altText": "Mezcladora para lavabo",
+        "sortOrder": 0,
+        "url": "/catalog/images/5e9d9d8361a00291cd839636e66956160b10e9265127946e2f0b89a3024933fc.webp"
+      }
+    ]
   },
   {
     "id": "614ec539-291e-5dae-867b-42eed18d2d89",
@@ -381,12 +477,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 225.0,
+        "price": 225,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "614ec539-291e-5dae-867b-42eed18d2d89-tiendanube-d853e2192cf00794e12ac9dc02e20d538de55e891e4ad4f0a9617235a1c3b07e",
+        "variantId": null,
+        "altText": "Mezcladora plastica lavabo, cuello curvo, manerales estandar",
+        "sortOrder": 0,
+        "url": "/catalog/images/d853e2192cf00794e12ac9dc02e20d538de55e891e4ad4f0a9617235a1c3b07e.webp"
+      }
+    ]
   },
   {
     "id": "97932c13-18bd-5db4-8596-5fba530a9073",
@@ -408,12 +512,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 255.0,
+        "price": 255,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "97932c13-18bd-5db4-8596-5fba530a9073-tiendanube-2760e1994b4cd4f90c93c4bc32c4bd993a251e0df890889f01c0698b1cb29d5e",
+        "variantId": null,
+        "altText": "Mezcladora plastica para Fregadero",
+        "sortOrder": 0,
+        "url": "/catalog/images/2760e1994b4cd4f90c93c4bc32c4bd993a251e0df890889f01c0698b1cb29d5e.webp"
+      }
+    ]
   },
   {
     "id": "d6fdb693-c7b8-5667-a739-7a73d4ddacd2",
@@ -435,12 +547,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 240.0,
+        "price": 240,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d6fdb693-c7b8-5667-a739-7a73d4ddacd2-tiendanube-289b2fcfba3b13395f4890d9a92236342122b1f6cd4a35e973399804743f61a4",
+        "variantId": null,
+        "altText": "Mezcladora plastica para lavabo, cuello tipo bar, Basic",
+        "sortOrder": 0,
+        "url": "/catalog/images/289b2fcfba3b13395f4890d9a92236342122b1f6cd4a35e973399804743f61a4.webp"
+      }
+    ]
   },
   {
     "id": "124100a3-6894-51e9-bf46-0ea02f5314f6",
@@ -458,7 +578,7 @@
         "sku": "343",
         "barcode": null,
         "attributes": {},
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -483,12 +603,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bd6aa742-1cc5-5412-ac36-c04d76533a37-tiendanube-7542da1a2ea7c3d1de697897dcf81796af79b40a09e1941ffcf2a49a7a4cc0b8",
+        "variantId": null,
+        "altText": "Mini arco 12\" de plástico para segueta",
+        "sortOrder": 0,
+        "url": "/catalog/images/7542da1a2ea7c3d1de697897dcf81796af79b40a09e1941ffcf2a49a7a4cc0b8.webp"
+      }
+    ]
   },
   {
     "id": "18aaf35b-9e59-54b3-9e25-b46e6dee9d92",
@@ -508,12 +636,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "18aaf35b-9e59-54b3-9e25-b46e6dee9d92-tiendanube-57987764e49fae7679f60af344c47742d9d89008da1fbdaf43fbb6658b0096c6",
+        "variantId": null,
+        "altText": "Mini bomba manual para inflar balones, 14.5 PSI",
+        "sortOrder": 0,
+        "url": "/catalog/images/57987764e49fae7679f60af344c47742d9d89008da1fbdaf43fbb6658b0096c6.webp"
+      }
+    ]
   },
   {
     "id": "ac40209b-8460-5909-a2e1-6dd010dccb06",
@@ -535,12 +671,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 1350.0,
+        "price": 1350,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ac40209b-8460-5909-a2e1-6dd010dccb06-tiendanube-658b5b158db450954c07daef023f16e501ccbe944de66932bdb0d7cf629ab5e0",
+        "variantId": null,
+        "altText": "MINI ESMERILADORA ANGULAR 4-1/2",
+        "sortOrder": 0,
+        "url": "/catalog/images/658b5b158db450954c07daef023f16e501ccbe944de66932bdb0d7cf629ab5e0.webp"
+      }
+    ]
   },
   {
     "id": "0aa9f251-5904-5cfd-9e42-e17da215a9e1",
@@ -562,12 +706,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 17.0,
+        "price": 17,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0aa9f251-5904-5cfd-9e42-e17da215a9e1-tiendanube-57b9c51bfabf6e3d178ec508b2223771193087c70feda2734278faad7dde751e",
+        "variantId": null,
+        "altText": "Mini raspador",
+        "sortOrder": 0,
+        "url": "/catalog/images/57b9c51bfabf6e3d178ec508b2223771193087c70feda2734278faad7dde751e.webp"
+      }
+    ]
   },
   {
     "id": "caf0f300-c8ed-5d8b-ac74-201f5d44246d",
@@ -589,12 +741,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "caf0f300-c8ed-5d8b-ac74-201f5d44246d-tiendanube-9d0b3c072cc980a2943e8ed6fd2fd5820af26ce802f04bbf8338861ebbd319ee",
+        "variantId": null,
+        "altText": "Mini rodillo para pintar, felpa de nylon, 4 x 3/8'",
+        "sortOrder": 0,
+        "url": "/catalog/images/9d0b3c072cc980a2943e8ed6fd2fd5820af26ce802f04bbf8338861ebbd319ee.webp"
+      }
+    ]
   },
   {
     "id": "7e86df24-363e-5753-bf06-3de40a2b1808",
@@ -616,12 +776,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7e86df24-363e-5753-bf06-3de40a2b1808-tiendanube-219cf54a1a7a6971ba6db46f03e8e40771bfbf27a80334c2e7488a8f35447bb8",
+        "variantId": null,
+        "altText": "Mini rodillo para pintar, felpa de poliester, 4 x 3/4'",
+        "sortOrder": 0,
+        "url": "/catalog/images/219cf54a1a7a6971ba6db46f03e8e40771bfbf27a80334c2e7488a8f35447bb8.webp"
+      }
+    ]
   },
   {
     "id": "6bad8704-0237-56bf-ab8b-d18994afca27",
@@ -641,12 +809,20 @@
         "sku": "13289",
         "barcode": null,
         "attributes": {},
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6bad8704-0237-56bf-ab8b-d18994afca27-tiendanube-5ea3f408cf53b169393684847c304cb116af0641c5588221ca25fdc349660106",
+        "variantId": null,
+        "altText": "Mini Soldadura solida 95/5 para tuberia",
+        "sortOrder": 0,
+        "url": "/catalog/images/5ea3f408cf53b169393684847c304cb116af0641c5588221ca25fdc349660106.webp"
+      }
+    ]
   },
   {
     "id": "a5f4ca67-f1bf-5708-8286-f76fa058abac",
@@ -669,12 +845,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a5f4ca67-f1bf-5708-8286-f76fa058abac-tiendanube-be0e4e2eeeafc8770dc730e3e7fa8a04239b1767b120d02be3ec7bc7deee81b4",
+        "variantId": null,
+        "altText": "Mini Temporizador analógico 1 evento, intervalos de 15 min.",
+        "sortOrder": 0,
+        "url": "/catalog/images/be0e4e2eeeafc8770dc730e3e7fa8a04239b1767b120d02be3ec7bc7deee81b4.webp"
+      }
+    ]
   },
   {
     "id": "f6a46f3b-3ad6-5592-94a1-2b16fcfbf135",
@@ -696,12 +880,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 1350.0,
+        "price": 1350,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f6a46f3b-3ad6-5592-94a1-2b16fcfbf135-tiendanube-64bda9cb4ff026b201501ad7503dfa6cb7c31f066648ba09b1892f8b38f59cdb",
+        "variantId": null,
+        "altText": "Miniesmeriladora angular Makita 115mm - 4-1/2",
+        "sortOrder": 0,
+        "url": "/catalog/images/64bda9cb4ff026b201501ad7503dfa6cb7c31f066648ba09b1892f8b38f59cdb.webp"
+      }
+    ]
   },
   {
     "id": "529eee10-47c9-5cb8-b3d7-8cfeb6556e38",
@@ -723,12 +915,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "529eee10-47c9-5cb8-b3d7-8cfeb6556e38-tiendanube-69fa5b8dafd93622f9c6fc7656bf506c8246c71159f093f3d1aee086e8150fb3",
+        "variantId": null,
+        "altText": "Mirilla de seguridad de cromo",
+        "sortOrder": 0,
+        "url": "/catalog/images/69fa5b8dafd93622f9c6fc7656bf506c8246c71159f093f3d1aee086e8150fb3.webp"
+      }
+    ]
   },
   {
     "id": "77f2f6d0-dda8-5b5f-a0f8-27d9cc9e2b2b",
@@ -748,12 +948,20 @@
         "sku": "10328",
         "barcode": null,
         "attributes": {},
-        "price": 130.0,
+        "price": 130,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "77f2f6d0-dda8-5b5f-a0f8-27d9cc9e2b2b-tiendanube-30fbc57b21285bdc3f408fe6c1828119c9f2bc5b51cf0d81d4d0272237a76bde",
+        "variantId": null,
+        "altText": "Mortero Tolteca bulto 25kg",
+        "sortOrder": 0,
+        "url": "/catalog/images/30fbc57b21285bdc3f408fe6c1828119c9f2bc5b51cf0d81d4d0272237a76bde.webp"
+      }
+    ]
   },
   {
     "id": "e0e705b9-a16b-5c4a-b0d8-ecb828dc1a4e",
@@ -775,12 +983,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e0e705b9-a16b-5c4a-b0d8-ecb828dc1a4e-tiendanube-1c6d23fa08828392a1daa8762786789ffaea8703a8e6f28d5b55b72873dc4d88",
+        "variantId": null,
+        "altText": "Multiconector polipropileno para tinaco, con válvula",
+        "sortOrder": 0,
+        "url": "/catalog/images/1c6d23fa08828392a1daa8762786789ffaea8703a8e6f28d5b55b72873dc4d88.webp"
+      }
+    ]
   },
   {
     "id": "42bba2a4-17c1-5f5f-be9f-71d34bd0da61",
@@ -802,12 +1018,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "42bba2a4-17c1-5f5f-be9f-71d34bd0da61-tiendanube-c3cbd954fdd8d88c633704eea8a2e540cd6aa61537f3b82e46e64bc7cf0511f9",
+        "variantId": null,
+        "altText": "Multiconector polipropileno para tinaco, sin válvula",
+        "sortOrder": 0,
+        "url": "/catalog/images/c3cbd954fdd8d88c633704eea8a2e540cd6aa61537f3b82e46e64bc7cf0511f9.webp"
+      }
+    ]
   },
   {
     "id": "d6b0bed7-44c9-55ba-a300-d4dc79f4e10b",
@@ -829,12 +1053,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d6b0bed7-44c9-55ba-a300-d4dc79f4e10b-tiendanube-54ccf887e680c200c88b449d79dad334aacf979c20a9a56173f9696ee6b0fb34",
+        "variantId": null,
+        "altText": "Multicontacto 16 AWG doméstico 6 entradas, colores varios",
+        "sortOrder": 0,
+        "url": "/catalog/images/54ccf887e680c200c88b449d79dad334aacf979c20a9a56173f9696ee6b0fb34.webp"
+      }
+    ]
   },
   {
     "id": "2eb49d58-dbb6-5dc1-9480-5b45e4b28f4b",
@@ -856,12 +1088,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2eb49d58-dbb6-5dc1-9480-5b45e4b28f4b-tiendanube-4c7c1a7321af50b3d37338245ff3e11635879203c954d5de10e584273e3ccb60",
+        "variantId": null,
+        "altText": "Multicontacto tipo bisagra",
+        "sortOrder": 0,
+        "url": "/catalog/images/4c7c1a7321af50b3d37338245ff3e11635879203c954d5de10e584273e3ccb60.webp"
+      }
+    ]
   },
   {
     "id": "59d96978-6263-5e9e-ae80-86a41a7ff4d9",
@@ -881,12 +1121,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "59d96978-6263-5e9e-ae80-86a41a7ff4d9-tiendanube-358e8bde62ce7ae3949bc337061cef67c20171aad99bc7348f566a185f68762b",
+        "variantId": null,
+        "altText": "Multicontacto triple aterrizado, tipo 'T' reforzado, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/358e8bde62ce7ae3949bc337061cef67c20171aad99bc7348f566a185f68762b.webp"
+      }
+    ]
   },
   {
     "id": "7131f101-33f6-5826-9bd2-6400759ef3f5",
@@ -908,12 +1156,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7131f101-33f6-5826-9bd2-6400759ef3f5-tiendanube-358e8bde62ce7ae3949bc337061cef67c20171aad99bc7348f566a185f68762b",
+        "variantId": null,
+        "altText": "Multicontacto triple aterrizado, tipo 'Y',reforzado, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/358e8bde62ce7ae3949bc337061cef67c20171aad99bc7348f566a185f68762b.webp"
+      }
+    ]
   },
   {
     "id": "faba5b4a-81f0-5493-890f-ed4efe4f5f64",
@@ -935,12 +1191,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "faba5b4a-81f0-5493-890f-ed4efe4f5f64-tiendanube-533f6938909a918a7f3293bbf7d5b597a98d9ba02fa54f41cecdeded31d45956",
+        "variantId": null,
+        "altText": "Multicontacto triple para extension",
+        "sortOrder": 0,
+        "url": "/catalog/images/533f6938909a918a7f3293bbf7d5b597a98d9ba02fa54f41cecdeded31d45956.webp"
+      }
+    ]
   },
   {
     "id": "70f12665-d4e1-5a12-a029-440da27ab493",
@@ -960,12 +1224,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "70f12665-d4e1-5a12-a029-440da27ab493-tiendanube-2eb1289df452724346bee3d5085e4544650f99828ca15d7bbf0d6fdec8b99641",
+        "variantId": null,
+        "altText": "Multicontacto triple, 2 polos + tierra",
+        "sortOrder": 0,
+        "url": "/catalog/images/2eb1289df452724346bee3d5085e4544650f99828ca15d7bbf0d6fdec8b99641.webp"
+      }
+    ]
   },
   {
     "id": "4111be60-406e-5b2c-a0cb-b18065b245b3",
@@ -987,12 +1259,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4111be60-406e-5b2c-a0cb-b18065b245b3-tiendanube-7ff8154c9c777a3a3bc83e8eac9efe1a413883227aa5567aadd05e1c4d8fddd8",
+        "variantId": null,
+        "altText": "Multicontacto triple,tipo bisagra,entradas laterales,Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/7ff8154c9c777a3a3bc83e8eac9efe1a413883227aa5567aadd05e1c4d8fddd8.webp"
+      }
+    ]
   },
   {
     "id": "d1bf380f-5b5e-51a9-abcd-c5be131ee2a2",
@@ -1014,12 +1294,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 245.0,
+        "price": 245,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d1bf380f-5b5e-51a9-abcd-c5be131ee2a2-tiendanube-a9634cb0e6104ff40fea444d602b81f051814ab54c1433537754a39afa765dc2",
+        "variantId": null,
+        "altText": "Multicontacto, 2 entradas,con 2 entradas USB, aterrizado",
+        "sortOrder": 0,
+        "url": "/catalog/images/a9634cb0e6104ff40fea444d602b81f051814ab54c1433537754a39afa765dc2.webp"
+      }
+    ]
   },
   {
     "id": "36f1685a-d094-5a32-8854-ea24bff78063",
@@ -1041,11 +1329,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 1015.0,
+        "price": 1015,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "36f1685a-d094-5a32-8854-ea24bff78063-tiendanube-18be869a7d64f6aeeb9ff2ce71839be90841107dc473266f818de93a0ef631db",
+        "variantId": null,
+        "altText": "Multimetro para mantenimiento industrial con gancho",
+        "sortOrder": 0,
+        "url": "/catalog/images/18be869a7d64f6aeeb9ff2ce71839be90841107dc473266f818de93a0ef631db.webp"
+      }
+    ]
   }
 ]

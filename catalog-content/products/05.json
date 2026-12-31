@@ -21,7 +21,7 @@
           "Marca": "CONTACT",
           "Presentación": "Pieza"
         },
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -34,7 +34,7 @@
           "Marca": "CONTACT",
           "Presentación": "Pieza"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -47,12 +47,20 @@
           "Marca": "CONTACT",
           "Presentación": "Pieza"
         },
-        "price": 88.0,
+        "price": 88,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a750608a-1c1f-562f-bedd-b8a51811baa1-tiendanube-32669cbd1a0f9ff0475fdd011374caeaf99e47db65eba5f081754d2d34393f9b",
+        "variantId": null,
+        "altText": "Cemento para PVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/32669cbd1a0f9ff0475fdd011374caeaf99e47db65eba5f081754d2d34393f9b.webp"
+      }
+    ]
   },
   {
     "id": "8f338136-b37b-5a09-90e9-f43cdb6fee85",
@@ -74,7 +82,7 @@
         "attributes": {
           "Marca": "IGESA"
         },
-        "price": 115.0,
+        "price": 115,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -85,12 +93,20 @@
         "attributes": {
           "Marca": "VOLTECK"
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8f338136-b37b-5a09-90e9-f43cdb6fee85-tiendanube-a3768bec6c07bfbd21bd45b40a56190c02fd3fcd6f3559cff5fef62d3d821870",
+        "variantId": null,
+        "altText": "Centro de carga empotrable, 1 polos",
+        "sortOrder": 0,
+        "url": "/catalog/images/a3768bec6c07bfbd21bd45b40a56190c02fd3fcd6f3559cff5fef62d3d821870.webp"
+      }
+    ]
   },
   {
     "id": "8ad2e1af-bc2b-5c68-9a2c-60b01021fb6e",
@@ -112,7 +128,7 @@
         "attributes": {
           "Marca": "IGESA"
         },
-        "price": 115.0,
+        "price": 115,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -123,12 +139,20 @@
         "attributes": {
           "Marca": "VOLTECK"
         },
-        "price": 115.0,
+        "price": 115,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8ad2e1af-bc2b-5c68-9a2c-60b01021fb6e-tiendanube-cecf5c3dee95c7605d45becb4d07d8deb940c3626963a5fa227cb742fd02aef8",
+        "variantId": null,
+        "altText": "Centro de carga empotrable, 2 polos",
+        "sortOrder": 0,
+        "url": "/catalog/images/cecf5c3dee95c7605d45becb4d07d8deb940c3626963a5fa227cb742fd02aef8.webp"
+      }
+    ]
   },
   {
     "id": "5b899850-9b27-5414-aae3-7408960ba9e2",
@@ -150,7 +174,7 @@
         "attributes": {
           "Marca": "IGESA"
         },
-        "price": 132.0,
+        "price": 132,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -161,12 +185,20 @@
         "attributes": {
           "Marca": "VOLTECK"
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5b899850-9b27-5414-aae3-7408960ba9e2-tiendanube-d827067c3c033539c62fbce716d27ba7c818b8a85cb058595e9b6dc38071a64b",
+        "variantId": null,
+        "altText": "Centro de carga metálico 1 polo de sobreponer",
+        "sortOrder": 0,
+        "url": "/catalog/images/d827067c3c033539c62fbce716d27ba7c818b8a85cb058595e9b6dc38071a64b.webp"
+      }
+    ]
   },
   {
     "id": "f1ecac6b-1655-57f2-bbb3-4fc3fcb9535c",
@@ -188,7 +220,7 @@
         "attributes": {
           "Marca": "IGESA"
         },
-        "price": 132.0,
+        "price": 132,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -199,12 +231,20 @@
         "attributes": {
           "Marca": "VOLTECK"
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f1ecac6b-1655-57f2-bbb3-4fc3fcb9535c-tiendanube-0639088af32e010b75c3e163ac73d28ecb6a57387083cbb38196861523582fc6",
+        "variantId": null,
+        "altText": "Centro de carga metálico 2 polos de sobreponer",
+        "sortOrder": 0,
+        "url": "/catalog/images/0639088af32e010b75c3e163ac73d28ecb6a57387083cbb38196861523582fc6.webp"
+      }
+    ]
   },
   {
     "id": "3d3b741a-052f-5271-9e3c-80da1c965f64",
@@ -226,12 +266,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3d3b741a-052f-5271-9e3c-80da1c965f64-tiendanube-e2042cd120780e463f54296e0d3d68ece1d81e1812b566f44888181b93ad55fc",
+        "variantId": null,
+        "altText": "cepillo curvo alambre ondulado",
+        "sortOrder": 0,
+        "url": "/catalog/images/e2042cd120780e463f54296e0d3d68ece1d81e1812b566f44888181b93ad55fc.webp"
+      }
+    ]
   },
   {
     "id": "2aeff45f-4ace-5381-a045-7ced86ac7c45",
@@ -253,12 +301,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2aeff45f-4ace-5381-a045-7ced86ac7c45-tiendanube-4c5621083d5a94331f30175e252df58b608eb44088067a7e34c4e0f63a2b1c08",
+        "variantId": null,
+        "altText": "Cepillo de alambre, cerdas acero carbono, 64 pinceles,Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/4c5621083d5a94331f30175e252df58b608eb44088067a7e34c4e0f63a2b1c08.webp"
+      }
+    ]
   },
   {
     "id": "af11ba7a-35fc-5015-885c-56cad3368097",
@@ -280,12 +336,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "af11ba7a-35fc-5015-885c-56cad3368097-tiendanube-1dacfd9d4a600491db0b8917e45fe1429c6cbc49b788bf141dcba5e2618915ca",
+        "variantId": null,
+        "altText": "Cepillo de ixtle para impermeabilizar, con mango",
+        "sortOrder": 0,
+        "url": "/catalog/images/1dacfd9d4a600491db0b8917e45fe1429c6cbc49b788bf141dcba5e2618915ca.webp"
+      }
+    ]
   },
   {
     "id": "67f1d3fc-2cc6-5539-a511-4967e9035d8a",
@@ -307,12 +371,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "67f1d3fc-2cc6-5539-a511-4967e9035d8a-tiendanube-c862120797473b5f048aa220e22e00244b2864478720c791602e1d3800241b85",
+        "variantId": null,
+        "altText": "Cepillo de plastico, chico",
+        "sortOrder": 0,
+        "url": "/catalog/images/c862120797473b5f048aa220e22e00244b2864478720c791602e1d3800241b85.webp"
+      }
+    ]
   },
   {
     "id": "8eb96827-2796-5ff7-8e3b-dc81ef73cd93",
@@ -334,12 +406,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8eb96827-2796-5ff7-8e3b-dc81ef73cd93-tiendanube-92e12699a7e4692b93785421710bed133b7a521ff0159b802e5236c453ec840e",
+        "variantId": null,
+        "altText": "Cepillo de plastico, tipo escobeta",
+        "sortOrder": 0,
+        "url": "/catalog/images/92e12699a7e4692b93785421710bed133b7a521ff0159b802e5236c453ec840e.webp"
+      }
+    ]
   },
   {
     "id": "dab03532-5630-51db-bad2-666b80cd782c",
@@ -361,12 +441,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 18.0,
+        "price": 18,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "dab03532-5630-51db-bad2-666b80cd782c-tiendanube-dbd956d660e7fa65a72e69f29db02c251c306268daf207c4597a297e7374ae2a",
+        "variantId": null,
+        "altText": "Cepillo de plastico, tipo plancha",
+        "sortOrder": 0,
+        "url": "/catalog/images/dbd956d660e7fa65a72e69f29db02c251c306268daf207c4597a297e7374ae2a.webp"
+      }
+    ]
   },
   {
     "id": "70ea01c2-a787-53c5-97ec-30b0bd7dc539",
@@ -388,12 +476,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "70ea01c2-a787-53c5-97ec-30b0bd7dc539-tiendanube-f3e462b62bee065f06cec45f2429900ce58e87d84504900e7166754ee2a88a22",
+        "variantId": null,
+        "altText": "Cepillo de plastico, tipo plancha, estilo italiano",
+        "sortOrder": 0,
+        "url": "/catalog/images/f3e462b62bee065f06cec45f2429900ce58e87d84504900e7166754ee2a88a22.webp"
+      }
+    ]
   },
   {
     "id": "5bd749f9-24c4-5eaf-babd-4484abb37241",
@@ -413,12 +509,20 @@
         "sku": "57031",
         "barcode": null,
         "attributes": {},
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5bd749f9-24c4-5eaf-babd-4484abb37241-tiendanube-a5330c9b995d2e6b0c5f53c17b225205f9e7b8c99c05175694af131354d1e514",
+        "variantId": null,
+        "altText": "Cepillo flexible de plastico",
+        "sortOrder": 0,
+        "url": "/catalog/images/a5330c9b995d2e6b0c5f53c17b225205f9e7b8c99c05175694af131354d1e514.webp"
+      }
+    ]
   },
   {
     "id": "81675702-4d9a-5f2e-87e7-45c83f850e4b",
@@ -440,12 +544,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "81675702-4d9a-5f2e-87e7-45c83f850e4b-tiendanube-ac7e55a55c91851d338e4cbe1a161f15a6ce422bdd1dea38897d6d3f530189f6",
+        "variantId": null,
+        "altText": "Cepillo grande de plástico",
+        "sortOrder": 0,
+        "url": "/catalog/images/ac7e55a55c91851d338e4cbe1a161f15a6ce422bdd1dea38897d6d3f530189f6.webp"
+      }
+    ]
   },
   {
     "id": "21b81845-adbd-5f0b-8288-98db0f4d095e",
@@ -465,12 +577,20 @@
         "sku": "57034",
         "barcode": null,
         "attributes": {},
-        "price": 69.0,
+        "price": 69,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "21b81845-adbd-5f0b-8288-98db0f4d095e-tiendanube-bed570273b45c98fbc1a0f382af3425d48f12134d5a1cd4b1b1cccd1d9998eaa",
+        "variantId": null,
+        "altText": "Cepillo industrial rigido 30cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/bed570273b45c98fbc1a0f382af3425d48f12134d5a1cd4b1b1cccd1d9998eaa.webp"
+      }
+    ]
   },
   {
     "id": "a8586adb-596f-56b2-ac21-6a0e7bd801a2",
@@ -492,12 +612,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a8586adb-596f-56b2-ac21-6a0e7bd801a2-tiendanube-4a16024a462f7e7147b02d460b545693481bdec9b8495136a70f4cfb5506407c",
+        "variantId": null,
+        "altText": "Cepillo para pintor, multiusos con cerdas sintéticas",
+        "sortOrder": 0,
+        "url": "/catalog/images/4a16024a462f7e7147b02d460b545693481bdec9b8495136a70f4cfb5506407c.webp"
+      }
+    ]
   },
   {
     "id": "e478b215-8bd1-531d-b4c4-678ab43ac21c",
@@ -517,12 +645,20 @@
         "sku": "333",
         "barcode": null,
         "attributes": {},
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e478b215-8bd1-531d-b4c4-678ab43ac21c-tiendanube-fc0f628f21eeef31f9e33062757099791da1e946605936fd4cb770c11fd84b01",
+        "variantId": null,
+        "altText": "Cepillo para tazas de baño c/base",
+        "sortOrder": 0,
+        "url": "/catalog/images/fc0f628f21eeef31f9e33062757099791da1e946605936fd4cb770c11fd84b01.webp"
+      }
+    ]
   },
   {
     "id": "3147aebe-ff09-5a5d-8b8f-a809a064caa7",
@@ -542,12 +678,20 @@
         "sku": "14497",
         "barcode": null,
         "attributes": {},
-        "price": 86.0,
+        "price": 86,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3147aebe-ff09-5a5d-8b8f-a809a064caa7-tiendanube-13fbce65e32d5d3a177542ff93dabe97b82d8ac553ae869a2d90242d0a7cc2d8",
+        "variantId": null,
+        "altText": "Cepillo rugosas de 7x14 pinceles",
+        "sortOrder": 0,
+        "url": "/catalog/images/13fbce65e32d5d3a177542ff93dabe97b82d8ac553ae869a2d90242d0a7cc2d8.webp"
+      }
+    ]
   },
   {
     "id": "b351c9f3-725a-5549-a5c1-24563b807717",
@@ -569,12 +713,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 47.0,
+        "price": 47,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b351c9f3-725a-5549-a5c1-24563b807717-tiendanube-3b200cecc2977092bc55a38750598c2fc615d6b711bfe9175a574500615ba481",
+        "variantId": null,
+        "altText": "cepillo sanitario",
+        "sortOrder": 0,
+        "url": "/catalog/images/3b200cecc2977092bc55a38750598c2fc615d6b711bfe9175a574500615ba481.webp"
+      }
+    ]
   },
   {
     "id": "903c5326-f2e1-5985-bbdc-da5dc8326a63",
@@ -594,12 +746,20 @@
         "sku": "10286",
         "barcode": null,
         "attributes": {},
-        "price": 98.0,
+        "price": 98,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "903c5326-f2e1-5985-bbdc-da5dc8326a63-tiendanube-49a65be4ed01c5c59fd9f53010654fb74c8e11ea52e70680c9663051c46cd6a0",
+        "variantId": null,
+        "altText": "Cera en pasta Margrey",
+        "sortOrder": 0,
+        "url": "/catalog/images/49a65be4ed01c5c59fd9f53010654fb74c8e11ea52e70680c9663051c46cd6a0.webp"
+      }
+    ]
   },
   {
     "id": "77a2720d-64cc-57e7-b267-d4d01116ac24",
@@ -619,12 +779,20 @@
         "sku": "57090",
         "barcode": null,
         "attributes": {},
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "77a2720d-64cc-57e7-b267-d4d01116ac24-tiendanube-c1931f35894248800458fac4f91fe9d0593ce8fa46d60598cec4f7b12b192f76",
+        "variantId": null,
+        "altText": "Cera liquida acrilica",
+        "sortOrder": 0,
+        "url": "/catalog/images/c1931f35894248800458fac4f91fe9d0593ce8fa46d60598cec4f7b12b192f76.webp"
+      }
+    ]
   },
   {
     "id": "295cc17c-5945-517b-bf70-03d0856e5d43",
@@ -644,12 +812,20 @@
         "sku": "57089",
         "barcode": null,
         "attributes": {},
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "295cc17c-5945-517b-bf70-03d0856e5d43-tiendanube-e9873c4e6f435dc0bbac82db46d3ead11b1cfac78179d9ea0609e1a91494eb1f",
+        "variantId": null,
+        "altText": "Cera liquida PTFE",
+        "sortOrder": 0,
+        "url": "/catalog/images/e9873c4e6f435dc0bbac82db46d3ead11b1cfac78179d9ea0609e1a91494eb1f.webp"
+      }
+    ]
   },
   {
     "id": "27d926ec-5489-5f3a-8ab4-9f451b96141d",
@@ -669,12 +845,20 @@
         "sku": "57088",
         "barcode": null,
         "attributes": {},
-        "price": 93.0,
+        "price": 93,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "27d926ec-5489-5f3a-8ab4-9f451b96141d-tiendanube-d155ef28f893f9dcfeb1e3ebe2f8f7bdf72fc0aae4236fda235ce8a62d98d46e",
+        "variantId": null,
+        "altText": "Cera liquida Silicon",
+        "sortOrder": 0,
+        "url": "/catalog/images/d155ef28f893f9dcfeb1e3ebe2f8f7bdf72fc0aae4236fda235ce8a62d98d46e.webp"
+      }
+    ]
   },
   {
     "id": "839675d9-a71c-54df-b1bf-5cdee67ec643",
@@ -697,7 +881,7 @@
           "Presentación": "Pieza",
           "LADO": "DERECHA"
         },
-        "price": 355.0,
+        "price": 355,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -709,12 +893,20 @@
           "Presentación": "Pieza",
           "LADO": "IZQUIERDA"
         },
-        "price": 355.0,
+        "price": 355,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "839675d9-a71c-54df-b1bf-5cdee67ec643-tiendanube-8d9e5322e5f66beaee558a890874dbc4ee902ed503aa41fac943c5a551d026ca",
+        "variantId": null,
+        "altText": "Cerradura de barra fija con llave tetra",
+        "sortOrder": 0,
+        "url": "/catalog/images/8d9e5322e5f66beaee558a890874dbc4ee902ed503aa41fac943c5a551d026ca.webp"
+      }
+    ]
   },
   {
     "id": "2194a5a6-9d9c-594c-8ae1-2a91bcb481f2",
@@ -734,12 +926,20 @@
         "sku": "43505",
         "barcode": null,
         "attributes": {},
-        "price": 260.0,
+        "price": 260,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2194a5a6-9d9c-594c-8ae1-2a91bcb481f2-tiendanube-f69f879ea13dd5cfc708298fc1a95fc5f2aa43e5bd9682e98c6addf0f4b185b4",
+        "variantId": null,
+        "altText": "Cerradura de barra fija, derecha",
+        "sortOrder": 0,
+        "url": "/catalog/images/f69f879ea13dd5cfc708298fc1a95fc5f2aa43e5bd9682e98c6addf0f4b185b4.webp"
+      }
+    ]
   },
   {
     "id": "8682f9ee-a4f3-5096-8e63-a13c0272447e",
@@ -759,12 +959,20 @@
         "sku": "43507",
         "barcode": null,
         "attributes": {},
-        "price": 260.0,
+        "price": 260,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8682f9ee-a4f3-5096-8e63-a13c0272447e-tiendanube-5e8bab048a303c1bd6307c94a8c38a7668b8fc322a90d0aef87a80f9c5888596",
+        "variantId": null,
+        "altText": "Cerradura de barra fija, lizquierda",
+        "sortOrder": 0,
+        "url": "/catalog/images/5e8bab048a303c1bd6307c94a8c38a7668b8fc322a90d0aef87a80f9c5888596.webp"
+      }
+    ]
   },
   {
     "id": "c8fcbd73-745a-5e09-b45b-2f3700e96741",
@@ -784,12 +992,20 @@
         "sku": "10220",
         "barcode": null,
         "attributes": {},
-        "price": 340.0,
+        "price": 340,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c8fcbd73-745a-5e09-b45b-2f3700e96741-tiendanube-f4da99f2ec595af593da7cef6782a81ea5565058f494eb2fae312aa8ede8f7ec",
+        "variantId": null,
+        "altText": "Cerradura de barra fija, llave larga Derecha",
+        "sortOrder": 0,
+        "url": "/catalog/images/f4da99f2ec595af593da7cef6782a81ea5565058f494eb2fae312aa8ede8f7ec.webp"
+      }
+    ]
   },
   {
     "id": "63982e46-7d63-5131-950c-1d1997823df3",
@@ -809,12 +1025,20 @@
         "sku": "10076",
         "barcode": null,
         "attributes": {},
-        "price": 340.0,
+        "price": 340,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "63982e46-7d63-5131-950c-1d1997823df3-tiendanube-d308616798b46b1f1938cff4afc951a6b56a22a941258c37ee65fe4304bed2ee",
+        "variantId": null,
+        "altText": "Cerradura de barra fija, llave larga izquierda",
+        "sortOrder": 0,
+        "url": "/catalog/images/d308616798b46b1f1938cff4afc951a6b56a22a941258c37ee65fe4304bed2ee.webp"
+      }
+    ]
   },
   {
     "id": "06e3fc6a-5e71-56a4-b8e8-39bab29806eb",
@@ -837,7 +1061,7 @@
           "Presentación": "Pieza",
           "LADO": "DERECHA"
         },
-        "price": 270.0,
+        "price": 270,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -849,12 +1073,20 @@
           "Presentación": "Pieza",
           "LADO": "IZQUIERDA"
         },
-        "price": 270.0,
+        "price": 270,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "06e3fc6a-5e71-56a4-b8e8-39bab29806eb-tiendanube-8f19afc113efbf0bc1f042a3d869b31ec06072a73e73d1fd56cb19bf6c25646d",
+        "variantId": null,
+        "altText": "Cerradura de barra libre",
+        "sortOrder": 0,
+        "url": "/catalog/images/8f19afc113efbf0bc1f042a3d869b31ec06072a73e73d1fd56cb19bf6c25646d.webp"
+      }
+    ]
   },
   {
     "id": "7f212cb5-b1f6-513e-a965-129a287ade94",
@@ -874,12 +1106,20 @@
         "sku": "43028",
         "barcode": null,
         "attributes": {},
-        "price": 1185.0,
+        "price": 1185,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7f212cb5-b1f6-513e-a965-129a287ade94-tiendanube-96149a83a497f8164999546ba086ea898046b2f643899cf6b1989402bee2e670",
+        "variantId": null,
+        "altText": "CERRADURA DE ENTRADA PRINCIPAL",
+        "sortOrder": 0,
+        "url": "/catalog/images/96149a83a497f8164999546ba086ea898046b2f643899cf6b1989402bee2e670.webp"
+      }
+    ]
   },
   {
     "id": "b925b402-089c-5ac1-b95d-f2e0e5a316a3",
@@ -901,12 +1141,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 145.0,
+        "price": 145,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b925b402-089c-5ac1-b95d-f2e0e5a316a3-tiendanube-3d3fabb3ecfc76d7b30ada0aa17a8cb6b3ea40c286dcb152b71456f835da49aa",
+        "variantId": null,
+        "altText": "CERRADURA DE POMO-BAÑO",
+        "sortOrder": 0,
+        "url": "/catalog/images/3d3fabb3ecfc76d7b30ada0aa17a8cb6b3ea40c286dcb152b71456f835da49aa.webp"
+      }
+    ]
   },
   {
     "id": "46e47703-29bd-5d80-8fb6-899d8bcb2b93",
@@ -928,12 +1176,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "46e47703-29bd-5d80-8fb6-899d8bcb2b93-tiendanube-ccce82b6fe46b40b0b26de8b012a8e5006ea44c96e2b263e0de45882d2fd45d2",
+        "variantId": null,
+        "altText": "CERRADURA DE POMO-ENTRADA",
+        "sortOrder": 0,
+        "url": "/catalog/images/ccce82b6fe46b40b0b26de8b012a8e5006ea44c96e2b263e0de45882d2fd45d2.webp"
+      }
+    ]
   },
   {
     "id": "398ef17c-cd13-56c0-8056-93b92305836b",
@@ -955,12 +1211,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "398ef17c-cd13-56c0-8056-93b92305836b-tiendanube-8da11008c9cc77e18b6e368dd27b03cebd48eebf4515438fa13d92c4d32567a7",
+        "variantId": null,
+        "altText": "CERRADURA DE POMO-RECAMARA",
+        "sortOrder": 0,
+        "url": "/catalog/images/8da11008c9cc77e18b6e368dd27b03cebd48eebf4515438fa13d92c4d32567a7.webp"
+      }
+    ]
   },
   {
     "id": "6461f98f-3167-540e-8eb9-2784dd3a4082",
@@ -980,12 +1244,20 @@
         "sku": "715ifd",
         "barcode": null,
         "attributes": {},
-        "price": 220.0,
+        "price": 220,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6461f98f-3167-540e-8eb9-2784dd3a4082-tiendanube-1c49fb792d924ac01c22aeb69879d843c6648cc53685d0e10b91a6a784d39b31",
+        "variantId": null,
+        "altText": "Cerradura de Sobreponer Derecha",
+        "sortOrder": 0,
+        "url": "/catalog/images/1c49fb792d924ac01c22aeb69879d843c6648cc53685d0e10b91a6a784d39b31.webp"
+      }
+    ]
   },
   {
     "id": "c171e063-1927-520f-86e5-4b07b34e8159",
@@ -1005,12 +1277,20 @@
         "sku": "715ifi",
         "barcode": null,
         "attributes": {},
-        "price": 220.0,
+        "price": 220,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c171e063-1927-520f-86e5-4b07b34e8159-tiendanube-1c49fb792d924ac01c22aeb69879d843c6648cc53685d0e10b91a6a784d39b31",
+        "variantId": null,
+        "altText": "cerradura de sobreponer izquierda",
+        "sortOrder": 0,
+        "url": "/catalog/images/1c49fb792d924ac01c22aeb69879d843c6648cc53685d0e10b91a6a784d39b31.webp"
+      }
+    ]
   },
   {
     "id": "0b86dbac-90a8-5835-91f1-03207c98f213",
@@ -1033,7 +1313,7 @@
           "Presentación": "Pieza",
           "LADO": "IZQUIERDA"
         },
-        "price": 215.0,
+        "price": 215,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1045,12 +1325,20 @@
           "Presentación": "Pieza",
           "LADO": "DERECHA"
         },
-        "price": 215.0,
+        "price": 215,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0b86dbac-90a8-5835-91f1-03207c98f213-tiendanube-ac8ed70a0e96a8a312ad25e7e7676ddec245371557b7124152af5fd972031976",
+        "variantId": null,
+        "altText": "Cerradura de sobreponer, clasica, instala-facil, derecha",
+        "sortOrder": 0,
+        "url": "/catalog/images/ac8ed70a0e96a8a312ad25e7e7676ddec245371557b7124152af5fd972031976.webp"
+      }
+    ]
   },
   {
     "id": "9bb3b1eb-040f-5ed8-a0c2-cae81d30565f",
@@ -1072,12 +1360,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9bb3b1eb-040f-5ed8-a0c2-cae81d30565f-tiendanube-073fb106b09dcf505108a736cb91521bd681b5bff7ae8c619f50145b4169f56d",
+        "variantId": null,
+        "altText": "Cerradura para mueble color laton",
+        "sortOrder": 0,
+        "url": "/catalog/images/073fb106b09dcf505108a736cb91521bd681b5bff7ae8c619f50145b4169f56d.webp"
+      }
+    ]
   },
   {
     "id": "6e084577-24c4-5dd3-8709-0525f27db030",
@@ -1097,12 +1393,20 @@
         "sku": "23506",
         "barcode": null,
         "attributes": {},
-        "price": 44.0,
+        "price": 44,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6e084577-24c4-5dd3-8709-0525f27db030-tiendanube-a1e06a68f52d4d0a9646e85c09a2c0cfddff9431f8679388620a93e136b167cd",
+        "variantId": null,
+        "altText": "Cerradura para mueble Mod. 21 Cromo",
+        "sortOrder": 0,
+        "url": "/catalog/images/a1e06a68f52d4d0a9646e85c09a2c0cfddff9431f8679388620a93e136b167cd.webp"
+      }
+    ]
   },
   {
     "id": "b5dd806d-ce9b-5f66-bbee-216bd64d1f3d",
@@ -1122,12 +1426,20 @@
         "sku": "23505",
         "barcode": null,
         "attributes": {},
-        "price": 44.0,
+        "price": 44,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b5dd806d-ce9b-5f66-bbee-216bd64d1f3d-tiendanube-60c65f01ae5f7365ec2db2e076011a1c35623969bf880bdf4e6cdb281846f9bc",
+        "variantId": null,
+        "altText": "Cerradura para mueble Mod. 21 Laton",
+        "sortOrder": 0,
+        "url": "/catalog/images/60c65f01ae5f7365ec2db2e076011a1c35623969bf880bdf4e6cdb281846f9bc.webp"
+      }
+    ]
   },
   {
     "id": "07651a66-3d27-532a-9caa-222b131be951",
@@ -1147,11 +1459,19 @@
         "sku": "43559",
         "barcode": null,
         "attributes": {},
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "07651a66-3d27-532a-9caa-222b131be951-tiendanube-1de1ce35aadc7413a966a17bc82538711f137aac1e3d24532db564bdd8d4138e",
+        "variantId": null,
+        "altText": "Cerradura para mueble Mod. 25 Cromo",
+        "sortOrder": 0,
+        "url": "/catalog/images/1de1ce35aadc7413a966a17bc82538711f137aac1e3d24532db564bdd8d4138e.webp"
+      }
+    ]
   }
 ]

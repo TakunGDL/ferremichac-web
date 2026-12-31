@@ -20,7 +20,7 @@
           "Presentación": "Pieza",
           "Medida": "15cm"
         },
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -32,7 +32,7 @@
           "Presentación": "Pieza",
           "Medida": "22cm"
         },
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -44,12 +44,20 @@
           "Presentación": "Pieza",
           "Medida": "27cm"
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "866bba30-2828-583d-8d21-d035b26619d8-tiendanube-5308a3207db0db3736dbdf35822f3d7c7842d6c6ff2985cfc789b0e4f5cf7c90",
+        "variantId": null,
+        "altText": "Varilla de Acero para Flotador",
+        "sortOrder": 0,
+        "url": "/catalog/images/5308a3207db0db3736dbdf35822f3d7c7842d6c6ff2985cfc789b0e4f5cf7c90.webp"
+      }
+    ]
   },
   {
     "id": "80876c26-aaac-503f-b55a-25d766f4b4a5",
@@ -69,12 +77,20 @@
         "sku": "10433",
         "barcode": null,
         "attributes": {},
-        "price": 158.0,
+        "price": 158,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "80876c26-aaac-503f-b55a-25d766f4b4a5-tiendanube-99185e456616dc309be32e38f2cc59e098f6aa50ba8bf3fff4c12610d75cdf49",
+        "variantId": null,
+        "altText": "Varilla de cobre 1m 5/8 Sin conector",
+        "sortOrder": 0,
+        "url": "/catalog/images/99185e456616dc309be32e38f2cc59e098f6aa50ba8bf3fff4c12610d75cdf49.webp"
+      }
+    ]
   },
   {
     "id": "7e3da2a3-edda-5ce8-b0be-77ade9cf8df0",
@@ -94,12 +110,20 @@
         "sku": "10042",
         "barcode": null,
         "attributes": {},
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7e3da2a3-edda-5ce8-b0be-77ade9cf8df0-tiendanube-3641a8cd214a787cff3b5b7c58f59a0a12e4833a905d754490261a92294a0243",
+        "variantId": null,
+        "altText": "visagra para puertas de cocina",
+        "sortOrder": 0,
+        "url": "/catalog/images/3641a8cd214a787cff3b5b7c58f59a0a12e4833a905d754490261a92294a0243.webp"
+      }
+    ]
   },
   {
     "id": "06aa570a-9898-54ba-9cbf-ad048f746952",
@@ -121,12 +145,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 5.0,
+        "price": 5,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "06aa570a-9898-54ba-9cbf-ad048f746952-tiendanube-c5da2e765b6895bb24028752ad2e9c236b63da42e3ef5fa6b2fa7755434d3ef2",
+        "variantId": null,
+        "altText": "Válvula de Aguja para Inflar Balones - Alta Resistencia",
+        "sortOrder": 0,
+        "url": "/catalog/images/c5da2e765b6895bb24028752ad2e9c236b63da42e3ef5fa6b2fa7755434d3ef2.webp"
+      }
+    ]
   },
   {
     "id": "d6732b7b-d112-5b61-8501-c99395e29b61",
@@ -148,12 +180,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 69.0,
+        "price": 69,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d6732b7b-d112-5b61-8501-c99395e29b61-tiendanube-5d8d3dff256c22178135fe221b4d6c28637c8f7bce8e19dbc6534a229fe5ba9b",
+        "variantId": null,
+        "altText": "Válvula de llenado de plástico con flotador para tanque bajo",
+        "sortOrder": 0,
+        "url": "/catalog/images/5d8d3dff256c22178135fe221b4d6c28637c8f7bce8e19dbc6534a229fe5ba9b.webp"
+      }
+    ]
   },
   {
     "id": "474393c9-0525-53ea-bc90-a1a7b946b0c8",
@@ -186,7 +226,7 @@
         "attributes": {
           "Medida": "3/4\""
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -197,12 +237,20 @@
         "attributes": {
           "Medida": "1\""
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "474393c9-0525-53ea-bc90-a1a7b946b0c8-tiendanube-76a1e6d4fdadde678bd8c7da461125a74a00c4dca389a6e580e9c1e5257f7eb4",
+        "variantId": null,
+        "altText": "Válvula esfera de PVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/76a1e6d4fdadde678bd8c7da461125a74a00c4dca389a6e580e9c1e5257f7eb4.webp"
+      }
+    ]
   },
   {
     "id": "e989dc41-889d-5076-998e-02b66d33bd84",
@@ -225,7 +273,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 92.0,
+        "price": 92,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -237,7 +285,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -265,7 +313,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -277,12 +325,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8f158ec0-647d-5d5d-bed3-ae29b9b6f456-tiendanube-d27cbb931718938171884798f22f8c0150df3fabd04d91a86d8ff2d5172bc174",
+        "variantId": null,
+        "altText": "Válvula Plástica para Flotador (Llenado de Tinaco y Cisterna)",
+        "sortOrder": 0,
+        "url": "/catalog/images/d27cbb931718938171884798f22f8c0150df3fabd04d91a86d8ff2d5172bc174.webp"
+      }
+    ]
   },
   {
     "id": "546ee015-2c63-57f0-af4a-a3a5cd183e8f",
@@ -304,12 +360,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "546ee015-2c63-57f0-af4a-a3a5cd183e8f-tiendanube-adaf6062845d89f12a99a1dbf274f5b491ef6685c3d16e3f71f5e4515c98ddff",
+        "variantId": null,
+        "altText": "Y de Inserción 3/8\" de Polipropileno - Conector de Tres Vías",
+        "sortOrder": 0,
+        "url": "/catalog/images/adaf6062845d89f12a99a1dbf274f5b491ef6685c3d16e3f71f5e4515c98ddff.webp"
+      }
+    ]
   },
   {
     "id": "7c8fd778-4178-52e4-9459-33fd7954014b",
@@ -331,7 +395,7 @@
         "attributes": {
           "Medida": "1-1/2\""
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -342,7 +406,7 @@
         "attributes": {
           "Medida": "2\""
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -353,7 +417,7 @@
         "attributes": {
           "Medida": "3\""
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -364,7 +428,7 @@
         "attributes": {
           "Medida": "4\""
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -375,7 +439,7 @@
         "attributes": {
           "Medida": "4\" a 2\""
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -386,7 +450,7 @@
         "attributes": {
           "Medida": "6\""
         },
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -397,12 +461,20 @@
         "attributes": {
           "Medida": "6\" a 4\""
         },
-        "price": 182.0,
+        "price": 182,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7c8fd778-4178-52e4-9459-33fd7954014b-tiendanube-385735155320f76f65664bdd98e1fd775adc80cab49e7df8ab03fa5fd98ecd98",
+        "variantId": null,
+        "altText": "Yee de PVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/385735155320f76f65664bdd98e1fd775adc80cab49e7df8ab03fa5fd98ecd98.webp"
+      }
+    ]
   },
   {
     "id": "0dd5cdee-c0f7-52f4-9725-e2dc7fa1fcd9",
@@ -422,11 +494,19 @@
         "sku": "10329",
         "barcode": null,
         "attributes": {},
-        "price": 160.0,
+        "price": 160,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0dd5cdee-c0f7-52f4-9725-e2dc7fa1fcd9-tiendanube-525da18cc5d2315f695818e00a65a5bb18e4e01f02841c6ba75cbafe11bc2ade",
+        "variantId": null,
+        "altText": "Yeso 40kg",
+        "sortOrder": 0,
+        "url": "/catalog/images/525da18cc5d2315f695818e00a65a5bb18e4e01f02841c6ba75cbafe11bc2ade.webp"
+      }
+    ]
   }
 ]

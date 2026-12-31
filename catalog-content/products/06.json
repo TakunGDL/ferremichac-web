@@ -17,12 +17,20 @@
         "sku": "x-455",
         "barcode": null,
         "attributes": {},
-        "price": 410.0,
+        "price": 410,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "93f0633f-6c5b-5299-9b55-d1e405ad5c58-tiendanube-bd0849b795d30861c1164cdaeebe209a7a15a2f041b9b5174b07c314169e5315",
+        "variantId": null,
+        "altText": "cerradura para perfiles de aluminio",
+        "sortOrder": 0,
+        "url": "/catalog/images/bd0849b795d30861c1164cdaeebe209a7a15a2f041b9b5174b07c314169e5315.webp"
+      }
+    ]
   },
   {
     "id": "c91acafc-24f8-5f2c-9635-683dfc3076a1",
@@ -44,7 +52,7 @@
         "attributes": {
           "LADO": "DERECHA"
         },
-        "price": 710.0,
+        "price": 710,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -55,12 +63,20 @@
         "attributes": {
           "LADO": "IZQUIERDA"
         },
-        "price": 710.0,
+        "price": 710,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c91acafc-24f8-5f2c-9635-683dfc3076a1-tiendanube-c46c5ab3d85dcf311e15b93123600f446123b328e7d1d9d2f8a1ac81c5e08002",
+        "variantId": null,
+        "altText": "Cerradura Sobre poner 625DCIF/AS-627",
+        "sortOrder": 0,
+        "url": "/catalog/images/c46c5ab3d85dcf311e15b93123600f446123b328e7d1d9d2f8a1ac81c5e08002.webp"
+      }
+    ]
   },
   {
     "id": "68f6d4cc-ce64-59f4-adc4-b05cc879060d",
@@ -82,12 +98,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 326.0,
+        "price": 326,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "68f6d4cc-ce64-59f4-adc4-b05cc879060d-tiendanube-c5d081282bcf21754ad8763c3aea5715b3412e89ea920086a65d1f1fffa88ce7",
+        "variantId": null,
+        "altText": "Cerrojo cromo mate, llave-mariposa",
+        "sortOrder": 0,
+        "url": "/catalog/images/c5d081282bcf21754ad8763c3aea5715b3412e89ea920086a65d1f1fffa88ce7.webp"
+      }
+    ]
   },
   {
     "id": "603e3c9f-c24d-5952-a09d-bd60525caa9b",
@@ -109,12 +133,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "603e3c9f-c24d-5952-a09d-bd60525caa9b-tiendanube-498107dfc7b18cba862963d4e428e6d8c9d1ea9634a3c188550ac261a9752ccc",
+        "variantId": null,
+        "altText": "Cespo flexible con contra plastica",
+        "sortOrder": 0,
+        "url": "/catalog/images/498107dfc7b18cba862963d4e428e6d8c9d1ea9634a3c188550ac261a9752ccc.webp"
+      }
+    ]
   },
   {
     "id": "81d0afde-b591-5df0-a426-4999da48ba8f",
@@ -134,12 +166,20 @@
         "sku": "10475",
         "barcode": null,
         "attributes": {},
-        "price": 75.0,
+        "price": 75,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "81d0afde-b591-5df0-a426-4999da48ba8f-tiendanube-0421204032f4b1bea9346ea0521b97fe42fa940a057e965db52e3278c2493991",
+        "variantId": null,
+        "altText": "Cespo para lavabo con bote chico DICA",
+        "sortOrder": 0,
+        "url": "/catalog/images/0421204032f4b1bea9346ea0521b97fe42fa940a057e965db52e3278c2493991.webp"
+      }
+    ]
   },
   {
     "id": "e098e56f-6cc1-513d-bc84-3864e622a6d0",
@@ -161,12 +201,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 195.0,
+        "price": 195,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e098e56f-6cc1-513d-bc84-3864e622a6d0-tiendanube-97e3d8e8d5c516883bd1e659f81763044922001e974c6ac5ba5e322b0251cb51",
+        "variantId": null,
+        "altText": "Cespol bote p/fregadero c/contracanasta, polipr, 1-1/2'",
+        "sortOrder": 0,
+        "url": "/catalog/images/97e3d8e8d5c516883bd1e659f81763044922001e974c6ac5ba5e322b0251cb51.webp"
+      }
+    ]
   },
   {
     "id": "b374cf48-db80-5bcc-88ab-6c92fff62959",
@@ -186,12 +234,20 @@
         "sku": "10111",
         "barcode": null,
         "attributes": {},
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b374cf48-db80-5bcc-88ab-6c92fff62959-tiendanube-644d2c0adcdc01cb781ef275b92fc8bbf0c560017a2665cea81d1ccae12e01bd",
+        "variantId": null,
+        "altText": "Cespol Coflex 55cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/644d2c0adcdc01cb781ef275b92fc8bbf0c560017a2665cea81d1ccae12e01bd.webp"
+      }
+    ]
   },
   {
     "id": "b37f6ea8-b9d8-50c1-8b18-a24cc8612711",
@@ -213,12 +269,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b37f6ea8-b9d8-50c1-8b18-a24cc8612711-tiendanube-76795e5e77a59d73e9ca4492d77834a92b0432e5a6f9bc707bfdf67564bf43d2",
+        "variantId": null,
+        "altText": "Cespol flexible p/fregadero c/contra 2 1/2', polipr, 1-1/2'",
+        "sortOrder": 0,
+        "url": "/catalog/images/76795e5e77a59d73e9ca4492d77834a92b0432e5a6f9bc707bfdf67564bf43d2.webp"
+      }
+    ]
   },
   {
     "id": "d5ece0f4-39e5-5dab-8ca4-64c5c071a913",
@@ -240,12 +304,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 67.0,
+        "price": 67,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d5ece0f4-39e5-5dab-8ca4-64c5c071a913-tiendanube-9b286cbb8aec9a97776b1aaa523bb66eef1ba769f88e5d28db6f18d1b58a7a78",
+        "variantId": null,
+        "altText": "Cespol flexible p/lavabo y fregadero",
+        "sortOrder": 0,
+        "url": "/catalog/images/9b286cbb8aec9a97776b1aaa523bb66eef1ba769f88e5d28db6f18d1b58a7a78.webp"
+      }
+    ]
   },
   {
     "id": "6b7da860-61c1-57cc-a102-e849c7dafef2",
@@ -267,7 +339,7 @@
         "attributes": {
           "Color": "Verde"
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -278,12 +350,20 @@
         "attributes": {
           "Color": "Naranja"
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6b7da860-61c1-57cc-a102-e849c7dafef2-tiendanube-0fd059b6825be97bf4aacf185b43d66c10c4758b34ee0b91e47746abc38c3434",
+        "variantId": null,
+        "altText": "Chaleco de seguridad Alta Visibilidad",
+        "sortOrder": 0,
+        "url": "/catalog/images/0fd059b6825be97bf4aacf185b43d66c10c4758b34ee0b91e47746abc38c3434.webp"
+      }
+    ]
   },
   {
     "id": "861def79-6b22-5eb5-b798-24bea29ec02f",
@@ -303,12 +383,20 @@
         "sku": "13474",
         "barcode": null,
         "attributes": {},
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "861def79-6b22-5eb5-b798-24bea29ec02f-tiendanube-87d18083c970158a86cd39a20c8cc7686166f4fd8ee8736504ce2bab57f960b3",
+        "variantId": null,
+        "altText": "Chaleco de seguridad, alta visibilidad, con cierre, verde",
+        "sortOrder": 0,
+        "url": "/catalog/images/87d18083c970158a86cd39a20c8cc7686166f4fd8ee8736504ce2bab57f960b3.webp"
+      }
+    ]
   },
   {
     "id": "261fe9e5-903e-563e-8757-90fe223b324c",
@@ -328,12 +416,20 @@
         "sku": "1001-pvc2-l-azry",
         "barcode": null,
         "attributes": {},
-        "price": 325.0,
+        "price": 325,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "261fe9e5-903e-563e-8757-90fe223b324c-tiendanube-b288fdea405e1fff62bcbd1c2f9887b4821221410c56ab67a9c560fc644158b7",
+        "variantId": null,
+        "altText": "Chaleco rescatista gabardina",
+        "sortOrder": 0,
+        "url": "/catalog/images/b288fdea405e1fff62bcbd1c2f9887b4821221410c56ab67a9c560fc644158b7.webp"
+      }
+    ]
   },
   {
     "id": "8ba6d033-0f1f-5b4c-945c-5e6eed36f95d",
@@ -355,12 +451,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8ba6d033-0f1f-5b4c-945c-5e6eed36f95d-tiendanube-930d8e55c0f027959786044259faff2326bf74b042070c73ead6e69e7151ca02",
+        "variantId": null,
+        "altText": "Chalupa plastica de 2\" x 4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/930d8e55c0f027959786044259faff2326bf74b042070c73ead6e69e7151ca02.webp"
+      }
+    ]
   },
   {
     "id": "422c073e-167c-50fb-8215-4b4f73a20ae9",
@@ -382,12 +486,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "422c073e-167c-50fb-8215-4b4f73a20ae9-tiendanube-c836df846f0f349c2cd6c5f150265243b80e796faa9cc853ceef09604a042bab",
+        "variantId": null,
+        "altText": "Charola de 12\" plastica para mezcla",
+        "sortOrder": 0,
+        "url": "/catalog/images/c836df846f0f349c2cd6c5f150265243b80e796faa9cc853ceef09604a042bab.webp"
+      }
+    ]
   },
   {
     "id": "ac6024d5-d408-5bc1-af43-528967eff9f2",
@@ -407,12 +519,20 @@
         "sku": "10136",
         "barcode": null,
         "attributes": {},
-        "price": 26.0,
+        "price": 26,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ac6024d5-d408-5bc1-af43-528967eff9f2-tiendanube-d1e4ab1bf2043e27e8077deed0a6013659df35f1a7ebc526c5f4deaac3421816",
+        "variantId": null,
+        "altText": "Charola de 4\" para pintura",
+        "sortOrder": 0,
+        "url": "/catalog/images/d1e4ab1bf2043e27e8077deed0a6013659df35f1a7ebc526c5f4deaac3421816.webp"
+      }
+    ]
   },
   {
     "id": "b146f06c-fe28-506a-a5f3-2613b5176f95",
@@ -432,12 +552,20 @@
         "sku": "20654",
         "barcode": null,
         "attributes": {},
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b146f06c-fe28-506a-a5f3-2613b5176f95-tiendanube-c2b7a867750561e27d30197438275fb0f70760939bbf3e559bfc4cf343588be1",
+        "variantId": null,
+        "altText": "Charola De plastico 14\" para rodillo",
+        "sortOrder": 0,
+        "url": "/catalog/images/c2b7a867750561e27d30197438275fb0f70760939bbf3e559bfc4cf343588be1.webp"
+      }
+    ]
   },
   {
     "id": "7a9f3dd7-aec3-5a35-8f64-321ad3960a52",
@@ -459,12 +587,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7a9f3dd7-aec3-5a35-8f64-321ad3960a52-tiendanube-0666c29d0849019c8ce1235708f8a4f52f5953fa36601e6da34b3c5f23c29fcd",
+        "variantId": null,
+        "altText": "Charola para rodillo 9\" profesional",
+        "sortOrder": 0,
+        "url": "/catalog/images/0666c29d0849019c8ce1235708f8a4f52f5953fa36601e6da34b3c5f23c29fcd.webp"
+      }
+    ]
   },
   {
     "id": "549bad59-0eaf-5391-95b3-7aad404651d8",
@@ -486,12 +622,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 103.0,
+        "price": 103,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "549bad59-0eaf-5391-95b3-7aad404651d8-tiendanube-61610c63b386b0f0362aaddede66d82ec5ab3767fa88ceabbbd77dada088749d",
+        "variantId": null,
+        "altText": "Chiflin 3-1/2' de laton maquinado",
+        "sortOrder": 0,
+        "url": "/catalog/images/61610c63b386b0f0362aaddede66d82ec5ab3767fa88ceabbbd77dada088749d.webp"
+      }
+    ]
   },
   {
     "id": "641f8610-f762-56fa-94b7-62e2bf0a8be2",
@@ -513,12 +657,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "641f8610-f762-56fa-94b7-62e2bf0a8be2-tiendanube-54dd6228486315a47ef6c3012a5dd068cc438740b06bc76eb3738375a47b7346",
+        "variantId": null,
+        "altText": "Chiflon de plastico para manguera 4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/54dd6228486315a47ef6c3012a5dd068cc438740b06bc76eb3738375a47b7346.webp"
+      }
+    ]
   },
   {
     "id": "c33341a6-186c-51cd-8504-5058a2a3968c",
@@ -540,12 +692,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 7.0,
+        "price": 7,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c33341a6-186c-51cd-8504-5058a2a3968c-tiendanube-34fbe0f8af1ee636cf56d87037e5cc99989a3a3665cd7207bfe867f21b263b7f",
+        "variantId": null,
+        "altText": "Chupon de hule negro, 40-32mm",
+        "sortOrder": 0,
+        "url": "/catalog/images/34fbe0f8af1ee636cf56d87037e5cc99989a3a3665cd7207bfe867f21b263b7f.webp"
+      }
+    ]
   },
   {
     "id": "f52fd111-f7a7-5fc8-b365-643760ae4b7a",
@@ -567,12 +727,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f52fd111-f7a7-5fc8-b365-643760ae4b7a-tiendanube-7d7748061700d6306a2e60d0e3889610ee08f1d16441f8d21d6dea492d47df1f",
+        "variantId": null,
+        "altText": "Chupon de hule negro, 50-32mm",
+        "sortOrder": 0,
+        "url": "/catalog/images/7d7748061700d6306a2e60d0e3889610ee08f1d16441f8d21d6dea492d47df1f.webp"
+      }
+    ]
   },
   {
     "id": "03bd5da2-6869-58ae-bcc6-ddf78dcab387",
@@ -594,12 +762,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "03bd5da2-6869-58ae-bcc6-ddf78dcab387-tiendanube-99ef27d1ebcff7e4299e1533976ec9c4f051a8c786f662baeeccf48d337748f6",
+        "variantId": null,
+        "altText": "Chupon de hule negro, 50-40mm",
+        "sortOrder": 0,
+        "url": "/catalog/images/99ef27d1ebcff7e4299e1533976ec9c4f051a8c786f662baeeccf48d337748f6.webp"
+      }
+    ]
   },
   {
     "id": "b06c88d3-0caa-5ea6-b9d8-73709ce435de",
@@ -619,12 +795,20 @@
         "sku": "12277",
         "barcode": null,
         "attributes": {},
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b06c88d3-0caa-5ea6-b9d8-73709ce435de-tiendanube-33f111ef04ab4b7e15e22d3f55ea4fff403b9dc6d55accc3ef9c536a9751b0af",
+        "variantId": null,
+        "altText": "Cincel 7/8\" x8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/33f111ef04ab4b7e15e22d3f55ea4fff403b9dc6d55accc3ef9c536a9751b0af.webp"
+      }
+    ]
   },
   {
     "id": "ae7ef33c-0d35-5851-a4d3-22da80153082",
@@ -646,12 +830,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ae7ef33c-0d35-5851-a4d3-22da80153082-tiendanube-e626feff4bf5b086db7f38a4805b648296c984ec8d8ca4ec34d5841ab37e172e",
+        "variantId": null,
+        "altText": "Cincel de corte frio, 3/4 X 10'",
+        "sortOrder": 0,
+        "url": "/catalog/images/e626feff4bf5b086db7f38a4805b648296c984ec8d8ca4ec34d5841ab37e172e.webp"
+      }
+    ]
   },
   {
     "id": "59c0f83b-7fa6-52a1-a406-be1beb9d8cd1",
@@ -673,12 +865,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "59c0f83b-7fa6-52a1-a406-be1beb9d8cd1-tiendanube-e2a0ce4d8fb803774dcf9e05ceab1fc900b269d6a52ac63289d271f187121d94",
+        "variantId": null,
+        "altText": "Cincel de corte frio, 3/4 X 8'",
+        "sortOrder": 0,
+        "url": "/catalog/images/e2a0ce4d8fb803774dcf9e05ceab1fc900b269d6a52ac63289d271f187121d94.webp"
+      }
+    ]
   },
   {
     "id": "2ec54270-6a78-5f8c-9561-1fd56b534e9c",
@@ -700,12 +900,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 179.0,
+        "price": 179,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2ec54270-6a78-5f8c-9561-1fd56b534e9c-tiendanube-da95b13a0a6fb9d423b621eb27d8433e3f790d2bccc88bdfa1961375f34fd543",
+        "variantId": null,
+        "altText": "Cincel de corte frío 1 x 8\" con grip",
+        "sortOrder": 0,
+        "url": "/catalog/images/da95b13a0a6fb9d423b621eb27d8433e3f790d2bccc88bdfa1961375f34fd543.webp"
+      }
+    ]
   },
   {
     "id": "a3b712af-99c5-5c41-aeb8-965d6641a264",
@@ -725,12 +933,20 @@
         "sku": "44300",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a3b712af-99c5-5c41-aeb8-965d6641a264-tiendanube-1664c1181d3e9c1e28463546b807d36292c2b206ba0f994f6df27710f735e5f0",
+        "variantId": null,
+        "altText": "Cinchos plasticos 10cmx2.5mm, 100pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/1664c1181d3e9c1e28463546b807d36292c2b206ba0f994f6df27710f735e5f0.webp"
+      }
+    ]
   },
   {
     "id": "be40fc12-0e13-53fe-b1bc-c72fea67de0f",
@@ -750,12 +966,20 @@
         "sku": "44303",
         "barcode": null,
         "attributes": {},
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "be40fc12-0e13-53fe-b1bc-c72fea67de0f-tiendanube-0b306f9195a84b618a5e7aee8831eb018b444b3069f85d4d5f70422933811206",
+        "variantId": null,
+        "altText": "Cinchos plasticos 15cm, 50pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/0b306f9195a84b618a5e7aee8831eb018b444b3069f85d4d5f70422933811206.webp"
+      }
+    ]
   },
   {
     "id": "cbf8597b-61d8-5b66-bde6-79c356fb3b52",
@@ -775,12 +999,20 @@
         "sku": "44304",
         "barcode": null,
         "attributes": {},
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cbf8597b-61d8-5b66-bde6-79c356fb3b52-tiendanube-75035c463993e88a70e170ce728caa73b5a66c6c0fad7088a0d6ba174b449b8a",
+        "variantId": null,
+        "altText": "Cinchos plasticos 20cmx3.5mm, 50pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/75035c463993e88a70e170ce728caa73b5a66c6c0fad7088a0d6ba174b449b8a.webp"
+      }
+    ]
   },
   {
     "id": "da09b073-d99e-5c25-a0b5-31379b2a3aea",
@@ -800,12 +1032,20 @@
         "sku": "44305",
         "barcode": null,
         "attributes": {},
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "da09b073-d99e-5c25-a0b5-31379b2a3aea-tiendanube-615c41e1cb991f91ad1b1e49bd24ca4a118795c4fb420ae450ce8d663b0887e9",
+        "variantId": null,
+        "altText": "Cinchos plasticos 25cmx3.5mm, 50pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/615c41e1cb991f91ad1b1e49bd24ca4a118795c4fb420ae450ce8d663b0887e9.webp"
+      }
+    ]
   },
   {
     "id": "98bb6487-52a1-52ec-a802-62d44b644d4c",
@@ -825,12 +1065,20 @@
         "sku": "44308",
         "barcode": null,
         "attributes": {},
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "98bb6487-52a1-52ec-a802-62d44b644d4c-tiendanube-37d9032c17817319412441913a173724cddd69839253d8cd3f55c9029708da00",
+        "variantId": null,
+        "altText": "Cinchos plasticos 30cmx4.5mm, 50pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/37d9032c17817319412441913a173724cddd69839253d8cd3f55c9029708da00.webp"
+      }
+    ]
   },
   {
     "id": "05a32b23-c812-553b-8495-7d044f825534",
@@ -850,12 +1098,20 @@
         "sku": "44310",
         "barcode": null,
         "attributes": {},
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "05a32b23-c812-553b-8495-7d044f825534-tiendanube-e77216b59d86b2ffb9d18aca60bec74032507d2e54e5e9b87a28e8bb4d59d39d",
+        "variantId": null,
+        "altText": "Cinchos plasticos 40cmx4.5mm, 25pz",
+        "sortOrder": 0,
+        "url": "/catalog/images/e77216b59d86b2ffb9d18aca60bec74032507d2e54e5e9b87a28e8bb4d59d39d.webp"
+      }
+    ]
   },
   {
     "id": "12fe93a7-5fda-549c-bcf9-42a614983ee8",
@@ -875,12 +1131,20 @@
         "sku": "10378",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "12fe93a7-5fda-549c-bcf9-42a614983ee8-tiendanube-4a8e9abfe83932fc255a72c8a57c2d2f8aa3136c599e2ed3695568084f24324b",
+        "variantId": null,
+        "altText": "Cinta de aislar 3M, 18 m",
+        "sortOrder": 0,
+        "url": "/catalog/images/4a8e9abfe83932fc255a72c8a57c2d2f8aa3136c599e2ed3695568084f24324b.webp"
+      }
+    ]
   },
   {
     "id": "0e508dfe-e5f9-5b66-b063-1ef4ca7d6cdf",
@@ -900,12 +1164,20 @@
         "sku": "10377",
         "barcode": null,
         "attributes": {},
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0e508dfe-e5f9-5b66-b063-1ef4ca7d6cdf-tiendanube-c66702a5594153678c9f5ff96c33e444679408bab086fc54f51701579489c9d4",
+        "variantId": null,
+        "altText": "Cinta de aislar FOY, 18 m",
+        "sortOrder": 0,
+        "url": "/catalog/images/c66702a5594153678c9f5ff96c33e444679408bab086fc54f51701579489c9d4.webp"
+      }
+    ]
   },
   {
     "id": "48763aa3-9ef7-58f5-9c34-275ceb12e0cb",
@@ -927,12 +1199,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "48763aa3-9ef7-58f5-9c34-275ceb12e0cb-tiendanube-1d65d70c7106a043613677adcb809c8755426d2e2f1245c451d9798f93a62751",
+        "variantId": null,
+        "altText": "Cinta de aislar Negro, 18m.",
+        "sortOrder": 0,
+        "url": "/catalog/images/1d65d70c7106a043613677adcb809c8755426d2e2f1245c451d9798f93a62751.webp"
+      }
+    ]
   },
   {
     "id": "a2304bf4-45a0-5bce-b3eb-696f15bed841",
@@ -952,12 +1232,20 @@
         "sku": "10376",
         "barcode": null,
         "attributes": {},
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a2304bf4-45a0-5bce-b3eb-696f15bed841-tiendanube-4c209183a9fbb1c057bb3084db577a528e8a1324e5a6fc2718133688f4d9239f",
+        "variantId": null,
+        "altText": "Cinta de aislar TUK, 18 m",
+        "sortOrder": 0,
+        "url": "/catalog/images/4c209183a9fbb1c057bb3084db577a528e8a1324e5a6fc2718133688f4d9239f.webp"
+      }
+    ]
   },
   {
     "id": "455999c6-a00f-5edb-beea-6b011fdc3165",
@@ -980,7 +1268,7 @@
           "Presentación": "Pieza",
           "Color": "Amarillo"
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -992,7 +1280,7 @@
           "Presentación": "Pieza",
           "Color": "Azul"
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1004,7 +1292,7 @@
           "Presentación": "Pieza",
           "Color": "Verde"
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1016,7 +1304,7 @@
           "Presentación": "Pieza",
           "Color": "Rojo"
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1028,12 +1316,20 @@
           "Presentación": "Pieza",
           "Color": "Blanco"
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "455999c6-a00f-5edb-beea-6b011fdc3165-tiendanube-6eb251cad0775396278712558454b08177d4578602c3782f5634034f2732b685",
+        "variantId": null,
+        "altText": "Cinta de aislar varios colores",
+        "sortOrder": 0,
+        "url": "/catalog/images/6eb251cad0775396278712558454b08177d4578602c3782f5634034f2732b685.webp"
+      }
+    ]
   },
   {
     "id": "24e0a285-ab36-5a98-8477-31f3db23059f",
@@ -1055,12 +1351,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 229.0,
+        "price": 229,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "24e0a285-ab36-5a98-8477-31f3db23059f-tiendanube-91cf2ab6b15dd3893a582e7c4674eb704809e3c7fa7571fe20954e3f5abbff0d",
+        "variantId": null,
+        "altText": "Cinta de contacto doble, 10 m, negra",
+        "sortOrder": 0,
+        "url": "/catalog/images/91cf2ab6b15dd3893a582e7c4674eb704809e3c7fa7571fe20954e3f5abbff0d.webp"
+      }
+    ]
   },
   {
     "id": "977357dd-38ba-584d-8564-0b90a44099ed",
@@ -1083,7 +1387,7 @@
           "Presentación": "Pieza",
           "Medida": "10m"
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1095,12 +1399,20 @@
           "Presentación": "Pieza",
           "Medida": "150m"
         },
-        "price": 53.0,
+        "price": 53,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "977357dd-38ba-584d-8564-0b90a44099ed-tiendanube-79b32565007b0e9df9cc676e13a54c4a7c70ff034e30f85dc923ab61bef35f5c",
+        "variantId": null,
+        "altText": "Cinta de empaque canela",
+        "sortOrder": 0,
+        "url": "/catalog/images/79b32565007b0e9df9cc676e13a54c4a7c70ff034e30f85dc923ab61bef35f5c.webp"
+      }
+    ]
   },
   {
     "id": "3973d628-5816-5816-9f42-1a01f22426a3",
@@ -1123,7 +1435,7 @@
           "Presentación": "Pieza",
           "Medida": "1.5m"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1135,11 +1447,19 @@
           "Presentación": "Pieza",
           "Medida": "5m"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3973d628-5816-5816-9f42-1a01f22426a3-tiendanube-9097fdc50a3c2e4aa0d732bb135a3e3e08f53c1cd1f33ccca8e8ee3c7d46ca3f",
+        "variantId": null,
+        "altText": "Cinta de montage doble cara",
+        "sortOrder": 0,
+        "url": "/catalog/images/9097fdc50a3c2e4aa0d732bb135a3e3e08f53c1cd1f33ccca8e8ee3c7d46ca3f.webp"
+      }
+    ]
   }
 ]

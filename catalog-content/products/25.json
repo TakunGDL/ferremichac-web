@@ -17,12 +17,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 56.0,
+        "price": 56,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1c11cb00-bfa6-5818-9d07-63599230335c-tiendanube-263383881cbfee9874ddf5904e57349cb5616755b11d06ac9c3b5885c07bfd6a",
+        "variantId": null,
+        "altText": "Recogedor plastico con baston de madera",
+        "sortOrder": 0,
+        "url": "/catalog/images/263383881cbfee9874ddf5904e57349cb5616755b11d06ac9c3b5885c07bfd6a.webp"
+      }
+    ]
   },
   {
     "id": "545896a3-a306-5620-8522-4d53a2d93410",
@@ -44,12 +52,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 4.0,
+        "price": 4,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "545896a3-a306-5620-8522-4d53a2d93410-tiendanube-6dbfa2add643fea3c2d945a95417b9479d9a6315d001a5978ea6496e6a36083f",
+        "variantId": null,
+        "altText": "Reduccion 3/4\"-1/2\" PPR",
+        "sortOrder": 0,
+        "url": "/catalog/images/6dbfa2add643fea3c2d945a95417b9479d9a6315d001a5978ea6496e6a36083f.webp"
+      }
+    ]
   },
   {
     "id": "77a7831e-15d9-5953-8536-dac66808cbb4",
@@ -67,7 +83,7 @@
         "sku": "48775",
         "barcode": null,
         "attributes": {},
-        "price": 29.0,
+        "price": 29,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -95,7 +111,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\" a 1/2\""
         },
-        "price": 3.0,
+        "price": 3,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -107,12 +123,20 @@
           "Presentación": "Pieza",
           "Medida": "1\" a 1/2\""
         },
-        "price": 6.0,
+        "price": 6,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0efba718-d580-5c73-b124-5f62e32bc69d-tiendanube-5bedae6e6fac7170d9c2e90a6869abb63e5ff9cb72dde1e40ee02cd0d84b0088",
+        "variantId": null,
+        "altText": "Reduccion Bushing cpvc",
+        "sortOrder": 0,
+        "url": "/catalog/images/5bedae6e6fac7170d9c2e90a6869abb63e5ff9cb72dde1e40ee02cd0d84b0088.webp"
+      }
+    ]
   },
   {
     "id": "ee7b870d-a08c-5452-aa43-baf593b75817",
@@ -135,7 +159,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\" a 1/2\""
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -147,7 +171,7 @@
           "Presentación": "Pieza",
           "Medida": "1\" a 1/2\""
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -159,7 +183,7 @@
           "Presentación": "Pieza",
           "Medida": "1\" a 3/4\""
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -171,12 +195,20 @@
           "Presentación": "Pieza",
           "Medida": "1-1/4\" a 1/2\""
         },
-        "price": 41.0,
+        "price": 41,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ee7b870d-a08c-5452-aa43-baf593b75817-tiendanube-5b4453b691081cea4709e652fd6dff0952a712f8260b9a01acadceabc5c6bfeb",
+        "variantId": null,
+        "altText": "reduccion bushing de Galvanizado",
+        "sortOrder": 0,
+        "url": "/catalog/images/5b4453b691081cea4709e652fd6dff0952a712f8260b9a01acadceabc5c6bfeb.webp"
+      }
+    ]
   },
   {
     "id": "0ffd6694-66eb-58ab-8aa2-52164b9374cb",
@@ -199,7 +231,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\" a 1/2\""
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -211,7 +243,7 @@
           "Presentación": "Pieza",
           "Medida": "1\" a 3/4\""
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -235,12 +267,20 @@
           "Presentación": "Pieza",
           "Medida": "1-1/4\" a 3/4\""
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0ffd6694-66eb-58ab-8aa2-52164b9374cb-tiendanube-dcb14440fbe1f276b494f3b3ade6b05258419118edeff286f96570426551d13e",
+        "variantId": null,
+        "altText": "Reduccion Campana de galvanizado",
+        "sortOrder": 0,
+        "url": "/catalog/images/dcb14440fbe1f276b494f3b3ade6b05258419118edeff286f96570426551d13e.webp"
+      }
+    ]
   },
   {
     "id": "09b3de71-5e23-5ea6-94de-83e47777b2e7",
@@ -287,7 +327,7 @@
           "Presentación": "Pieza",
           "Medida": "2\" a 1-1/2\""
         },
-        "price": 8.0,
+        "price": 8,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -299,7 +339,7 @@
           "Presentación": "Pieza",
           "Medida": "3\" a 2\""
         },
-        "price": 17.0,
+        "price": 17,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -311,7 +351,7 @@
           "Presentación": "Pieza",
           "Medida": "4\" a 2\""
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -323,7 +363,7 @@
           "Presentación": "Pieza",
           "Medida": "4\" a 3\""
         },
-        "price": 17.0,
+        "price": 17,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -335,12 +375,20 @@
           "Presentación": "Pieza",
           "Medida": "6\" a 4\""
         },
-        "price": 47.0,
+        "price": 47,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "09b3de71-5e23-5ea6-94de-83e47777b2e7-tiendanube-e14e7c6adecfff2bba1bfbf958bd0ea5edd2bdb5e183555dd04056c620747143",
+        "variantId": null,
+        "altText": "Reducción Bushing de PVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/e14e7c6adecfff2bba1bfbf958bd0ea5edd2bdb5e183555dd04056c620747143.jpg"
+      }
+    ]
   },
   {
     "id": "bbf8de7a-7608-548f-9d6a-ee2a5f05262c",
@@ -362,7 +410,7 @@
         "attributes": {
           "Medida": "3\" a 2\""
         },
-        "price": 17.0,
+        "price": 17,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -373,7 +421,7 @@
         "attributes": {
           "Medida": "4\" a 2\""
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -384,7 +432,7 @@
         "attributes": {
           "Medida": "4\" a 3\""
         },
-        "price": 17.0,
+        "price": 17,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -395,12 +443,20 @@
         "attributes": {
           "Medida": "6\" a 4\""
         },
-        "price": 47.0,
+        "price": 47,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bbf8de7a-7608-548f-9d6a-ee2a5f05262c-tiendanube-ae45aa11cd934762ad8fa6c0137a0b9588c00c16de4edc912632e17f3e228a60",
+        "variantId": null,
+        "altText": "Reducción bushing PVC 3\" a 2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/ae45aa11cd934762ad8fa6c0137a0b9588c00c16de4edc912632e17f3e228a60.webp"
+      }
+    ]
   },
   {
     "id": "c0e1db2f-cfc5-53ef-9948-2f58df075026",
@@ -458,7 +514,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c0e1db2f-cfc5-53ef-9948-2f58df075026-tiendanube-3a5b97841cfa8a724ce7426d1398450b9a2bdad1fc01bd5dfb7a8126c0f21523",
+        "variantId": null,
+        "altText": "Reflector delgado de LED luz de día",
+        "sortOrder": 0,
+        "url": "/catalog/images/3a5b97841cfa8a724ce7426d1398450b9a2bdad1fc01bd5dfb7a8126c0f21523.webp"
+      }
+    ]
   },
   {
     "id": "a0675a72-4f9b-5902-a06b-10fa59c497ac",
@@ -478,12 +542,20 @@
         "sku": "28016",
         "barcode": null,
         "attributes": {},
-        "price": 620.0,
+        "price": 620,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a0675a72-4f9b-5902-a06b-10fa59c497ac-tiendanube-0d4312a6891efc684cd87210153a45ddf9b1e54ee4ee09e639a8edd41ed33947",
+        "variantId": null,
+        "altText": "Reflector LED 100W",
+        "sortOrder": 0,
+        "url": "/catalog/images/0d4312a6891efc684cd87210153a45ddf9b1e54ee4ee09e639a8edd41ed33947.webp"
+      }
+    ]
   },
   {
     "id": "20ff61c5-48e7-5e19-8ceb-2f9138e46537",
@@ -503,12 +575,20 @@
         "sku": "22040",
         "barcode": null,
         "attributes": {},
-        "price": 130.0,
+        "price": 130,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "20ff61c5-48e7-5e19-8ceb-2f9138e46537-tiendanube-a7dd462a662bc2a2cac1e802d78a6461e187dca5d1e3d089cb9a2d5b6a8eade9",
+        "variantId": null,
+        "altText": "Reflector LED 10W",
+        "sortOrder": 0,
+        "url": "/catalog/images/a7dd462a662bc2a2cac1e802d78a6461e187dca5d1e3d089cb9a2d5b6a8eade9.webp"
+      }
+    ]
   },
   {
     "id": "b1958cab-345e-5d12-8b64-e37c082cb193",
@@ -526,7 +606,7 @@
         "sku": "22041",
         "barcode": null,
         "attributes": {},
-        "price": 170.0,
+        "price": 170,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -551,12 +631,20 @@
         "sku": "22043",
         "barcode": null,
         "attributes": {},
-        "price": 345.0,
+        "price": 345,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f845e49f-9c6f-54ba-ae30-0afb8aafb1fd-tiendanube-1a136108a45b072b9f3b63c825d10ece46b5208e2d7c53cfa2509247b864f699",
+        "variantId": null,
+        "altText": "Reflector LED 50W",
+        "sortOrder": 0,
+        "url": "/catalog/images/1a136108a45b072b9f3b63c825d10ece46b5208e2d7c53cfa2509247b864f699.webp"
+      }
+    ]
   },
   {
     "id": "5b5a6d12-c125-58e4-a763-047c9916ea9a",
@@ -576,12 +664,20 @@
         "sku": "22042",
         "barcode": null,
         "attributes": {},
-        "price": 240.0,
+        "price": 240,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5b5a6d12-c125-58e4-a763-047c9916ea9a-tiendanube-42c871a1c112b3acd76bc574be7fa0b7d0923629d73e718433accd564d2a0b36",
+        "variantId": null,
+        "altText": "Reflector ultra delgado de LED, 30 W",
+        "sortOrder": 0,
+        "url": "/catalog/images/42c871a1c112b3acd76bc574be7fa0b7d0923629d73e718433accd564d2a0b36.webp"
+      }
+    ]
   },
   {
     "id": "bd9a7c2b-83af-56cf-beeb-08013fa312f3",
@@ -603,12 +699,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 129.0,
+        "price": 129,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bd9a7c2b-83af-56cf-beeb-08013fa312f3-tiendanube-04f6f7858abc2afe1370c538b494e970a98285207785bc2f93b905432649632d",
+        "variantId": null,
+        "altText": "Regadera cuadrada 4\" ABS",
+        "sortOrder": 0,
+        "url": "/catalog/images/04f6f7858abc2afe1370c538b494e970a98285207785bc2f93b905432649632d.webp"
+      }
+    ]
   },
   {
     "id": "03510b0e-8acd-51fc-9d94-8da9666f21ce",
@@ -630,12 +734,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 325.0,
+        "price": 325,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "03510b0e-8acd-51fc-9d94-8da9666f21ce-tiendanube-bb80b3fb468c12593bff8cfb6baea1ae9dc5ebadcc775fe0c91d66051c06250d",
+        "variantId": null,
+        "altText": "Regadera cuadrada 4\", acero inox, con brazo",
+        "sortOrder": 0,
+        "url": "/catalog/images/bb80b3fb468c12593bff8cfb6baea1ae9dc5ebadcc775fe0c91d66051c06250d.webp"
+      }
+    ]
   },
   {
     "id": "e10d51f1-c172-51f2-b9cf-d25e2b9c01ec",
@@ -657,12 +769,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 215.0,
+        "price": 215,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e10d51f1-c172-51f2-b9cf-d25e2b9c01ec-tiendanube-d7cc92c1bd8ef1717b17497c7bc2a585f1f10d40bd39c928b44979d68246a21f",
+        "variantId": null,
+        "altText": "Regadera cuadrada 4', ABS, con brazo, cromo, Aqua",
+        "sortOrder": 0,
+        "url": "/catalog/images/d7cc92c1bd8ef1717b17497c7bc2a585f1f10d40bd39c928b44979d68246a21f.webp"
+      }
+    ]
   },
   {
     "id": "0080c0d5-cf15-5516-9ae7-9d59ca6d474a",
@@ -684,12 +804,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0080c0d5-cf15-5516-9ae7-9d59ca6d474a-tiendanube-8b1714376a3600696475df7b056681274daa21fa751ca480ee02b04c0b2d7bb4",
+        "variantId": null,
+        "altText": "Regadera de 3\" de ABS",
+        "sortOrder": 0,
+        "url": "/catalog/images/8b1714376a3600696475df7b056681274daa21fa751ca480ee02b04c0b2d7bb4.webp"
+      }
+    ]
   },
   {
     "id": "84f3d348-ff4f-5217-8135-8e4998eca780",
@@ -711,12 +839,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "84f3d348-ff4f-5217-8135-8e4998eca780-tiendanube-5448e44d53c00c1bbdebcdff40177e2dbf79662bb263f5f881bc92c23ab39d02",
+        "variantId": null,
+        "altText": "Regadera de cabeza metalica",
+        "sortOrder": 0,
+        "url": "/catalog/images/5448e44d53c00c1bbdebcdff40177e2dbf79662bb263f5f881bc92c23ab39d02.webp"
+      }
+    ]
   },
   {
     "id": "93ac5758-f9a2-5938-afb5-969d19daf6f4",
@@ -738,12 +874,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 415.0,
+        "price": 415,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "93ac5758-f9a2-5938-afb5-969d19daf6f4-tiendanube-028bbcd1f566a16b8675ffcb447487708e87353e08d35c46abaef423221e8086",
+        "variantId": null,
+        "altText": "Regadera electrica, 4 temperaturas",
+        "sortOrder": 0,
+        "url": "/catalog/images/028bbcd1f566a16b8675ffcb447487708e87353e08d35c46abaef423221e8086.webp"
+      }
+    ]
   },
   {
     "id": "c9a303ce-bdda-5086-83c1-ead23c46a7c6",
@@ -765,12 +909,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 129.0,
+        "price": 129,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c9a303ce-bdda-5086-83c1-ead23c46a7c6-tiendanube-349f2a93bf279b5fe6f7cb23c6c445629334b8a2b42cc049871018410877349c",
+        "variantId": null,
+        "altText": "Regadera redonda ABS",
+        "sortOrder": 0,
+        "url": "/catalog/images/349f2a93bf279b5fe6f7cb23c6c445629334b8a2b42cc049871018410877349c.webp"
+      }
+    ]
   },
   {
     "id": "a9df6931-fe91-5fb1-8406-a8ac1bc93590",
@@ -792,12 +944,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 139.0,
+        "price": 139,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a9df6931-fe91-5fb1-8406-a8ac1bc93590-tiendanube-6ccdbc09e0a46290ec57932e9579065fecc7a8fc5b1bb75dbc6ffde139ec7bbc",
+        "variantId": null,
+        "altText": "Regadera redonda de 5 funciones ABS",
+        "sortOrder": 0,
+        "url": "/catalog/images/6ccdbc09e0a46290ec57932e9579065fecc7a8fc5b1bb75dbc6ffde139ec7bbc.webp"
+      }
+    ]
   },
   {
     "id": "36c291d6-744b-554e-b78b-1d1aef3a1fe2",
@@ -819,12 +979,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "36c291d6-744b-554e-b78b-1d1aef3a1fe2-tiendanube-9ce63884a6cc1d11c83a459e1a3b320260b323a5724dc6561ccaacf33810908f",
+        "variantId": null,
+        "altText": "Regadera redonda, cabeza 3-1/2', Aqua, blister",
+        "sortOrder": 0,
+        "url": "/catalog/images/9ce63884a6cc1d11c83a459e1a3b320260b323a5724dc6561ccaacf33810908f.webp"
+      }
+    ]
   },
   {
     "id": "403c906e-2f52-5f70-a7f2-71ac732678f0",
@@ -846,12 +1014,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 165.0,
+        "price": 165,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "403c906e-2f52-5f70-a7f2-71ac732678f0-tiendanube-8f4c684f4477eec40689414492986e5f40f66627d9cecd84ec3b3ba18ab40f2c",
+        "variantId": null,
+        "altText": "Regadera redonda, cabeza ABS, 3', Basic",
+        "sortOrder": 0,
+        "url": "/catalog/images/8f4c684f4477eec40689414492986e5f40f66627d9cecd84ec3b3ba18ab40f2c.webp"
+      }
+    ]
   },
   {
     "id": "1861d120-8835-5df1-a3b5-f250f3952c33",
@@ -873,12 +1049,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1861d120-8835-5df1-a3b5-f250f3952c33-tiendanube-9240a7222d45398f048c5457ca4dc80de51b3f647b23a94853f6778533cc7e8b",
+        "variantId": null,
+        "altText": "Regleta calibradora de tuercas y tornillos, 22 cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/9240a7222d45398f048c5457ca4dc80de51b3f647b23a94853f6778533cc7e8b.webp"
+      }
+    ]
   },
   {
     "id": "02b472d8-1638-58a2-8132-effc8b90508e",
@@ -900,12 +1084,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 180.0,
+        "price": 180,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "02b472d8-1638-58a2-8132-effc8b90508e-tiendanube-59d65f864ed4eac76e3dfdf3a6154acc4132ba9ba0170a8fa1f93741a504606a",
+        "variantId": null,
+        "altText": "REGULADOR DE FLUJO DE AIRE CON MANOMETRO 1/4 NPT",
+        "sortOrder": 0,
+        "url": "/catalog/images/59d65f864ed4eac76e3dfdf3a6154acc4132ba9ba0170a8fa1f93741a504606a.webp"
+      }
+    ]
   },
   {
     "id": "13733b72-5968-5357-8f75-9345ae9bb885",
@@ -927,12 +1119,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 165.0,
+        "price": 165,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "13733b72-5968-5357-8f75-9345ae9bb885-tiendanube-4be28b954baa63af9058a1c301c8c7d853cc5bf0efac683b10f4b4c915a8ae89",
+        "variantId": null,
+        "altText": "Regulador de gas L.P. de 1 vía",
+        "sortOrder": 0,
+        "url": "/catalog/images/4be28b954baa63af9058a1c301c8c7d853cc5bf0efac683b10f4b4c915a8ae89.webp"
+      }
+    ]
   },
   {
     "id": "6dad22d5-f5c2-5ab5-9266-a67ace64f595",
@@ -952,12 +1152,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 365.0,
+        "price": 365,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6dad22d5-f5c2-5ab5-9266-a67ace64f595-tiendanube-b6d4e3d115f6fa8a20dd28e866003cd28e87fc02b5b825259e50737127b0eee9",
+        "variantId": null,
+        "altText": "regulador de voltaje 800VA",
+        "sortOrder": 0,
+        "url": "/catalog/images/b6d4e3d115f6fa8a20dd28e866003cd28e87fc02b5b825259e50737127b0eee9.webp"
+      }
+    ]
   },
   {
     "id": "e070c5fc-43ab-547f-a2d9-6d934f797a5f",
@@ -979,12 +1187,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e070c5fc-43ab-547f-a2d9-6d934f797a5f-tiendanube-c5ebbcda8e4007a81e5616655d313ab4656f4755921665c16c77bd6cdc054391",
+        "variantId": null,
+        "altText": "Rejilla acero inoxidable 5', 3 tornillos",
+        "sortOrder": 0,
+        "url": "/catalog/images/c5ebbcda8e4007a81e5616655d313ab4656f4755921665c16c77bd6cdc054391.webp"
+      }
+    ]
   },
   {
     "id": "c2b1ed1c-6d74-59f1-9340-5d4c9a201e5f",
@@ -1006,12 +1222,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 196.0,
+        "price": 196,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c2b1ed1c-6d74-59f1-9340-5d4c9a201e5f-tiendanube-c66159575404d977d6e3d92859920f7b8173841583aa73473379191a2c85b414",
+        "variantId": null,
+        "altText": "REMACHADORA",
+        "sortOrder": 0,
+        "url": "/catalog/images/c66159575404d977d6e3d92859920f7b8173841583aa73473379191a2c85b414.webp"
+      }
+    ]
   },
   {
     "id": "71da41d0-857e-5a44-87d9-91bde37304ee",
@@ -1029,7 +1253,7 @@
         "sku": "44520",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -1052,7 +1276,7 @@
         "sku": "44538",
         "barcode": null,
         "attributes": {},
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -1077,12 +1301,20 @@
         "sku": "44537",
         "barcode": null,
         "attributes": {},
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1ee990ec-aa58-5c71-a4d7-d70c3f306817-tiendanube-e6f3b31cb97c2e1d9a408ee70fb6b90435d084554182c3d99e7654fb3cdac1a0",
+        "variantId": null,
+        "altText": "Remaches con espiga, 3/16' x 3/8', bolsa con 50 pzas",
+        "sortOrder": 0,
+        "url": "/catalog/images/e6f3b31cb97c2e1d9a408ee70fb6b90435d084554182c3d99e7654fb3cdac1a0.webp"
+      }
+    ]
   },
   {
     "id": "3d61c03b-6f2a-5885-8e48-96312c5e49b0",
@@ -1100,7 +1332,7 @@
         "sku": "44525",
         "barcode": null,
         "attributes": {},
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -1126,7 +1358,7 @@
           "Presentación": "Pieza",
           "Medida": "5/16\""
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1138,7 +1370,7 @@
           "Presentación": "Pieza",
           "Medida": "3/8\""
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1150,7 +1382,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -1178,7 +1410,7 @@
           "Presentación": "Pieza",
           "Medida": "1/4\""
         },
-        "price": 31.0,
+        "price": 31,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1190,7 +1422,7 @@
           "Presentación": "Pieza",
           "Medida": "3/8\""
         },
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1202,12 +1434,20 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "711dbc4e-aed7-5ae3-aa4d-161c86b0596f-tiendanube-c087a1af26623dc22306d3116c8d4c0f25c497e0156a4711559d3ef7239b8669",
+        "variantId": null,
+        "altText": "Remaches con espiga, Diametro 3/16\" ala 3/8\", bolsa con 50 pzas",
+        "sortOrder": 0,
+        "url": "/catalog/images/c087a1af26623dc22306d3116c8d4c0f25c497e0156a4711559d3ef7239b8669.webp"
+      }
+    ]
   },
   {
     "id": "cf08bbb4-fd59-5ffd-82a1-f136327822eb",
@@ -1228,7 +1468,7 @@
           "Presentación": "Pieza",
           "Medida": "3/8\""
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1240,7 +1480,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -1267,12 +1507,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "175c1cee-22b1-5654-8e10-cb9b350fcfde-tiendanube-3c233e058f4b45d18ad509f34977cc9c7b92c350c19e98568a1783e23fe17cd7",
+        "variantId": null,
+        "altText": "Reparador plástico para manguera",
+        "sortOrder": 0,
+        "url": "/catalog/images/3c233e058f4b45d18ad509f34977cc9c7b92c350c19e98568a1783e23fe17cd7.webp"
+      }
+    ]
   },
   {
     "id": "bb3296b7-c3b6-5a3f-a6ec-127e38962df5",
@@ -1294,12 +1542,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bb3296b7-c3b6-5a3f-a6ec-127e38962df5-tiendanube-3cd9f4bf2fb289d5a25ec55889a22af98bd5c871a1ac601aded504699f1ede16",
+        "variantId": null,
+        "altText": "repuesto de conectores macho",
+        "sortOrder": 0,
+        "url": "/catalog/images/3cd9f4bf2fb289d5a25ec55889a22af98bd5c871a1ac601aded504699f1ede16.webp"
+      }
+    ]
   },
   {
     "id": "11bdb5f6-16a9-509e-bb84-0dbc9fa478c3",
@@ -1321,11 +1577,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "11bdb5f6-16a9-509e-bb84-0dbc9fa478c3-tiendanube-eea15c8d4c8dd733983f1323585953b8f1c3faa60cb4a5b3df3b9fc22c1453fb",
+        "variantId": null,
+        "altText": "Repuesto de cuchillas para cortador de tubo COT-16-50, 2pzas",
+        "sortOrder": 0,
+        "url": "/catalog/images/eea15c8d4c8dd733983f1323585953b8f1c3faa60cb4a5b3df3b9fc22c1453fb.webp"
+      }
+    ]
   }
 ]

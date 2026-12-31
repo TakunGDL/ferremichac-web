@@ -19,12 +19,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "98133bfd-e131-59a9-b1a1-118699566a10-tiendanube-71f53d6956b9d43a555d0591b7c8077019d05c6490de45fed5a80477ace742fd",
+        "variantId": null,
+        "altText": "Repuesto de cuchillas para cortador de tubo COT-P, 2 piezas",
+        "sortOrder": 0,
+        "url": "/catalog/images/71f53d6956b9d43a555d0591b7c8077019d05c6490de45fed5a80477ace742fd.webp"
+      }
+    ]
   },
   {
     "id": "441c0fa4-f35a-550e-a2ac-af9a18fb8eaa",
@@ -46,12 +54,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "441c0fa4-f35a-550e-a2ac-af9a18fb8eaa-tiendanube-4c6bacbaa7d68867d721a077f7d7c64eb19facf8b9f43688619f6ea8b2d7668c",
+        "variantId": null,
+        "altText": "Repuesto de maneral para llaves de jardin",
+        "sortOrder": 0,
+        "url": "/catalog/images/4c6bacbaa7d68867d721a077f7d7c64eb19facf8b9f43688619f6ea8b2d7668c.webp"
+      }
+    ]
   },
   {
     "id": "be7ed2d3-ec0e-5105-902d-79518680e7ee",
@@ -73,12 +89,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "be7ed2d3-ec0e-5105-902d-79518680e7ee-tiendanube-13df322449447a666e2024381be845d813d1306203a12e272cc3d4c165876cb0",
+        "variantId": null,
+        "altText": "Repuesto para Exacto profesional, blister con 5 pzas",
+        "sortOrder": 0,
+        "url": "/catalog/images/13df322449447a666e2024381be845d813d1306203a12e272cc3d4c165876cb0.webp"
+      }
+    ]
   },
   {
     "id": "66be0860-4e58-5260-aca4-2a84be4036d5",
@@ -100,12 +124,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "66be0860-4e58-5260-aca4-2a84be4036d5-tiendanube-96bf3e3796781bdbc2335934d0ea9e27867f55b2c6bb93f75e7e02bcb5690abe",
+        "variantId": null,
+        "altText": "Repuesto para mini rodillo p/pintar,felpa de nylon, 4 x 3/8'",
+        "sortOrder": 0,
+        "url": "/catalog/images/96bf3e3796781bdbc2335934d0ea9e27867f55b2c6bb93f75e7e02bcb5690abe.webp"
+      }
+    ]
   },
   {
     "id": "1065c1df-2547-5fa0-b5fa-03620a67f7f1",
@@ -127,12 +159,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1065c1df-2547-5fa0-b5fa-03620a67f7f1-tiendanube-826a6631f84e29d3296639f494da7c733e90aecf4e39d9f841d5b0656c753eb5",
+        "variantId": null,
+        "altText": "Repuesto para mini rodillo p/pintar,felpa,poliester 4 x 3/4'",
+        "sortOrder": 0,
+        "url": "/catalog/images/826a6631f84e29d3296639f494da7c733e90aecf4e39d9f841d5b0656c753eb5.webp"
+      }
+    ]
   },
   {
     "id": "3fda2e8f-6c8c-580a-bf3d-1fef7fca0a6a",
@@ -154,12 +194,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3fda2e8f-6c8c-580a-bf3d-1fef7fca0a6a-tiendanube-efb51df152f0b3267d08d71e3995907d601c0257d491d3747e719db4bd0840c6",
+        "variantId": null,
+        "altText": "Repuesto para portarollo",
+        "sortOrder": 0,
+        "url": "/catalog/images/efb51df152f0b3267d08d71e3995907d601c0257d491d3747e719db4bd0840c6.webp"
+      }
+    ]
   },
   {
     "id": "03932344-ccd8-5937-bb25-741167480f88",
@@ -182,7 +230,7 @@
           "Presentación": "Pieza",
           "Medida": "3/8\""
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -194,7 +242,7 @@
           "Presentación": "Pieza",
           "Medida": "5/8\""
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -206,7 +254,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -218,7 +266,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -230,12 +278,20 @@
           "Presentación": "Pieza",
           "Medida": "1-1/4\""
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "03932344-ccd8-5937-bb25-741167480f88-tiendanube-1b4381208cccd378bf8b78789cdf89c2de10409a1665730b1a0f7c4f8afc949f",
+        "variantId": null,
+        "altText": "Repuesto rodillo p/pintar, 9\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/1b4381208cccd378bf8b78789cdf89c2de10409a1665730b1a0f7c4f8afc949f.webp"
+      }
+    ]
   },
   {
     "id": "b22f1854-29e6-5972-875b-37963e525e1c",
@@ -255,12 +311,20 @@
         "sku": "10125",
         "barcode": null,
         "attributes": {},
-        "price": 40.0,
+        "price": 40,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b22f1854-29e6-5972-875b-37963e525e1c-tiendanube-d40cabf339652aa0196e44fc9c85b6ce46d50b0e9b29431da4ed06baeaef240e",
+        "variantId": null,
+        "altText": "Respaldo para soporte universal de lavabo",
+        "sortOrder": 0,
+        "url": "/catalog/images/d40cabf339652aa0196e44fc9c85b6ce46d50b0e9b29431da4ed06baeaef240e.webp"
+      }
+    ]
   },
   {
     "id": "a79a8310-3885-54cf-b2ea-09b49938046d",
@@ -282,12 +346,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 399.0,
+        "price": 399,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a79a8310-3885-54cf-b2ea-09b49938046d-tiendanube-e442f61b35a4925a148791dddd97e128af2a85d54e398b57a5eb643b62d0740a",
+        "variantId": null,
+        "altText": "Resumidero acero inoxidable, cuadrado, 6x6',Aqua",
+        "sortOrder": 0,
+        "url": "/catalog/images/e442f61b35a4925a148791dddd97e128af2a85d54e398b57a5eb643b62d0740a.webp"
+      }
+    ]
   },
   {
     "id": "51588177-360b-53e2-86d6-ef1ae3c056d9",
@@ -309,12 +381,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 79.0,
+        "price": 79,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "51588177-360b-53e2-86d6-ef1ae3c056d9-tiendanube-e88a2786980703a238e6d053231591181b48a364953b748812ba46b826809f13",
+        "variantId": null,
+        "altText": "Resumidero redondo 3-1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/e88a2786980703a238e6d053231591181b48a364953b748812ba46b826809f13.webp"
+      }
+    ]
   },
   {
     "id": "201d0f14-a246-54f9-b314-5c1137cffdb8",
@@ -336,12 +416,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 57.0,
+        "price": 57,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "201d0f14-a246-54f9-b314-5c1137cffdb8-tiendanube-bc7395b50fda40bce6ac13e820a7d9beff00272659a8234bd95bb812ad9ebd21",
+        "variantId": null,
+        "altText": "Resumidero redondo de 3-3/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/bc7395b50fda40bce6ac13e820a7d9beff00272659a8234bd95bb812ad9ebd21.webp"
+      }
+    ]
   },
   {
     "id": "9f9dad9a-b46a-5fc3-9d18-952990be5d75",
@@ -361,12 +449,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 140.0,
+        "price": 140,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9f9dad9a-b46a-5fc3-9d18-952990be5d75-tiendanube-06acda513d071ffbb4e4936066bab8684cd916b29526a8b91d5fa77b9716cc48",
+        "variantId": null,
+        "altText": "Revolvedor de pintura",
+        "sortOrder": 0,
+        "url": "/catalog/images/06acda513d071ffbb4e4936066bab8684cd916b29526a8b91d5fa77b9716cc48.webp"
+      }
+    ]
   },
   {
     "id": "211fddb9-ab0c-56b6-b8ff-b7d1d5ed1a55",
@@ -388,12 +484,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 188.0,
+        "price": 188,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "211fddb9-ab0c-56b6-b8ff-b7d1d5ed1a55-tiendanube-752746b17545c2ccf84241b73b6b2acb784ae2caeb7d24c32875b40252aae641",
+        "variantId": null,
+        "altText": "Revolvedor para mortero, 120 mm diametro",
+        "sortOrder": 0,
+        "url": "/catalog/images/752746b17545c2ccf84241b73b6b2acb784ae2caeb7d24c32875b40252aae641.webp"
+      }
+    ]
   },
   {
     "id": "000bf6d9-2c66-5150-a7de-14138e46ceec",
@@ -415,12 +519,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "000bf6d9-2c66-5150-a7de-14138e46ceec-tiendanube-19df9b54f5ef4db6b7ef6f972c57eb716e7845367b76fffa673fdeb97c7e6239",
+        "variantId": null,
+        "altText": "Rodaja hule 2', 22mm con buje",
+        "sortOrder": 0,
+        "url": "/catalog/images/19df9b54f5ef4db6b7ef6f972c57eb716e7845367b76fffa673fdeb97c7e6239.webp"
+      }
+    ]
   },
   {
     "id": "0cd5c9a9-d83f-5a05-adb4-bdf32c225403",
@@ -442,12 +554,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0cd5c9a9-d83f-5a05-adb4-bdf32c225403-tiendanube-41a74423916e72ad28fcddb805f2d2fd6ab55197b3455df89cb63bbead9f5d63",
+        "variantId": null,
+        "altText": "Rodilleras Ultraligeras de espuma",
+        "sortOrder": 0,
+        "url": "/catalog/images/41a74423916e72ad28fcddb805f2d2fd6ab55197b3455df89cb63bbead9f5d63.webp"
+      }
+    ]
   },
   {
     "id": "60cc8cec-f7b3-5aae-80a2-39e226320674",
@@ -470,7 +590,7 @@
           "Presentación": "Pieza",
           "Medida": "3/8\""
         },
-        "price": 47.0,
+        "price": 47,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -482,7 +602,7 @@
           "Presentación": "Pieza",
           "Medida": "5/8\""
         },
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -494,7 +614,7 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -506,7 +626,7 @@
           "Presentación": "Pieza",
           "Medida": "1\""
         },
-        "price": 52.0,
+        "price": 52,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -523,7 +643,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "60cc8cec-f7b3-5aae-80a2-39e226320674-tiendanube-b6ebaab6f286bafe89e8988c0a21033f575621b8c6c019f6bef56ea12c6feb6a",
+        "variantId": null,
+        "altText": "Rodillo de 9\" para pintar",
+        "sortOrder": 0,
+        "url": "/catalog/images/b6ebaab6f286bafe89e8988c0a21033f575621b8c6c019f6bef56ea12c6feb6a.webp"
+      }
+    ]
   },
   {
     "id": "080617b4-8b4a-5b23-9609-3ba2701fb96c",
@@ -543,12 +671,20 @@
         "sku": "13921",
         "barcode": null,
         "attributes": {},
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "080617b4-8b4a-5b23-9609-3ba2701fb96c-tiendanube-c02efa51c7e0d17fdf6d402ae62b43b74fa58e7e5d034631867872fb2215f7da",
+        "variantId": null,
+        "altText": "Rodillo microfibra 9\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/c02efa51c7e0d17fdf6d402ae62b43b74fa58e7e5d034631867872fb2215f7da.webp"
+      }
+    ]
   },
   {
     "id": "07d1839b-115e-5625-965b-d0862f3f15c6",
@@ -571,7 +707,7 @@
           "Presentación": "Bolsa",
           "Medida": "1/8\""
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -583,7 +719,7 @@
           "Presentación": "Bolsa",
           "Medida": "5/32\""
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -595,7 +731,7 @@
           "Presentación": "Bolsa",
           "Medida": "3/16\""
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -607,7 +743,7 @@
           "Presentación": "Bolsa",
           "Medida": "1/4\""
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -619,7 +755,7 @@
           "Presentación": "Bolsa",
           "Medida": "5/16\""
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -631,7 +767,7 @@
           "Presentación": "Bolsa",
           "Medida": "3/8\""
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -643,12 +779,20 @@
           "Presentación": "Bolsa",
           "Medida": "1/2\""
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "07d1839b-115e-5625-965b-d0862f3f15c6-tiendanube-dd4cd82824a94b36ae6a5860fecbc10384e7636e00d473475006f48287df7791",
+        "variantId": null,
+        "altText": "Rondana plana especiai galvanizada",
+        "sortOrder": 0,
+        "url": "/catalog/images/dd4cd82824a94b36ae6a5860fecbc10384e7636e00d473475006f48287df7791.webp"
+      }
+    ]
   },
   {
     "id": "2961bbd0-1e52-57e7-889e-89a51837196f",
@@ -669,7 +813,7 @@
           "Presentación": "Pieza",
           "Medida": "1/8\""
         },
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -681,7 +825,7 @@
           "Presentación": "Pieza",
           "Medida": "5/32\""
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -693,7 +837,7 @@
           "Presentación": "Pieza",
           "Medida": "3/16\""
         },
-        "price": 13.0,
+        "price": 13,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -705,7 +849,7 @@
           "Presentación": "Pieza",
           "Medida": "1/4\""
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -717,7 +861,7 @@
           "Presentación": "Pieza",
           "Medida": "5/16\""
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -729,7 +873,7 @@
           "Presentación": "Pieza",
           "Medida": "3/8\""
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -741,12 +885,20 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2961bbd0-1e52-57e7-889e-89a51837196f-tiendanube-060e7d7eb632813d692a6b4c99ca7ec4c45347cd37c7cdfb47ca14bed1f2bd25",
+        "variantId": null,
+        "altText": "Rondana Presion galvanizada",
+        "sortOrder": 0,
+        "url": "/catalog/images/060e7d7eb632813d692a6b4c99ca7ec4c45347cd37c7cdfb47ca14bed1f2bd25.webp"
+      }
+    ]
   },
   {
     "id": "bb44117d-eb3d-5168-af42-5bc5f75a836f",
@@ -768,12 +920,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 925.0,
+        "price": 925,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bb44117d-eb3d-5168-af42-5bc5f75a836f-tiendanube-eae02c30223017c735d15926a56bc5e8213d77421fab5ff1635529c36ea5a05a",
+        "variantId": null,
+        "altText": "Rotomartillo 1/2', profesional, 750 W",
+        "sortOrder": 0,
+        "url": "/catalog/images/eae02c30223017c735d15926a56bc5e8213d77421fab5ff1635529c36ea5a05a.webp"
+      }
+    ]
   },
   {
     "id": "1b369a88-c938-5de7-af65-4eee3ab01fac",
@@ -795,12 +955,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 1350.0,
+        "price": 1350,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1b369a88-c938-5de7-af65-4eee3ab01fac-tiendanube-e1cf8534467c125d9f5e6c4799dd26ae6109cca78c3fd3c0ea232970ecaa5a0c",
+        "variantId": null,
+        "altText": "Rotomartillo 16mm 5/8 Makita",
+        "sortOrder": 0,
+        "url": "/catalog/images/e1cf8534467c125d9f5e6c4799dd26ae6109cca78c3fd3c0ea232970ecaa5a0c.webp"
+      }
+    ]
   },
   {
     "id": "802dbf42-a9a9-5b36-837f-be30cd261c37",
@@ -820,12 +988,20 @@
         "sku": "10159",
         "barcode": null,
         "attributes": {},
-        "price": 137.0,
+        "price": 137,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "802dbf42-a9a9-5b36-837f-be30cd261c37-tiendanube-5fc641ea3d074798bbeab0711b88aa406e5ad3e79b0090a97a1b6db3e9b233ff",
+        "variantId": null,
+        "altText": "Salida Central c/trampa tarja doble",
+        "sortOrder": 0,
+        "url": "/catalog/images/5fc641ea3d074798bbeab0711b88aa406e5ad3e79b0090a97a1b6db3e9b233ff.webp"
+      }
+    ]
   },
   {
     "id": "44d4a4a2-8ccf-5881-afef-c5caf328d5e1",
@@ -845,12 +1021,20 @@
         "sku": "10383",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "44d4a4a2-8ccf-5881-afef-c5caf328d5e1-tiendanube-203b53ad91a22ce854f80a70e6543d12c507a53929ffa82ec70b2c4021ba8148",
+        "variantId": null,
+        "altText": "Sapo conico wc Naranja",
+        "sortOrder": 0,
+        "url": "/catalog/images/203b53ad91a22ce854f80a70e6543d12c507a53929ffa82ec70b2c4021ba8148.webp"
+      }
+    ]
   },
   {
     "id": "9e10bc91-f3a7-5192-827e-6f0b56dd38dd",
@@ -873,7 +1057,7 @@
           "Presentación": "Pieza",
           "Medida": "3\""
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -885,12 +1069,20 @@
           "Presentación": "Pieza",
           "Medida": "2\""
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9e10bc91-f3a7-5192-827e-6f0b56dd38dd-tiendanube-9ff739f5eae5e7f2a7fac039fdaa346b8295a04054f3ac732183e7556e912491",
+        "variantId": null,
+        "altText": "Sapo de PVC para WC, con cadena plastica",
+        "sortOrder": 0,
+        "url": "/catalog/images/9ff739f5eae5e7f2a7fac039fdaa346b8295a04054f3ac732183e7556e912491.webp"
+      }
+    ]
   },
   {
     "id": "ad162384-791c-5663-9825-36d79df900b7",
@@ -910,12 +1102,20 @@
         "sku": "10390",
         "barcode": null,
         "attributes": {},
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ad162384-791c-5663-9825-36d79df900b7-tiendanube-98e729a195c856ad0afdf5c0f2ad78c3585ca10136acf248fe6839b1740d36d7",
+        "variantId": null,
+        "altText": "sapo para wc tipo pera",
+        "sortOrder": 0,
+        "url": "/catalog/images/98e729a195c856ad0afdf5c0f2ad78c3585ca10136acf248fe6839b1740d36d7.webp"
+      }
+    ]
   },
   {
     "id": "963b84b9-12d8-55bc-845a-8951e5fd77b5",
@@ -940,7 +1140,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "963b84b9-12d8-55bc-845a-8951e5fd77b5-tiendanube-4705b99c80a1637aa6ca3577c3169942d7aa0a89f30dd5d11e60a11a41c46130",
+        "variantId": null,
+        "altText": "Segueta bimetalica para arco, 18 dpp",
+        "sortOrder": 0,
+        "url": "/catalog/images/4705b99c80a1637aa6ca3577c3169942d7aa0a89f30dd5d11e60a11a41c46130.webp"
+      }
+    ]
   },
   {
     "id": "b21ffc50-072a-5894-b8d7-fc0a25ef9628",
@@ -960,12 +1168,20 @@
         "sku": "18101",
         "barcode": null,
         "attributes": {},
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b21ffc50-072a-5894-b8d7-fc0a25ef9628-tiendanube-a7074d889f9ca6fa4f8a7b78bf9a0d103bbc77a81bb8b4fbbe8edd0cd84e7fa6",
+        "variantId": null,
+        "altText": "Segueta bimetalica para arco, 24dpp",
+        "sortOrder": 0,
+        "url": "/catalog/images/a7074d889f9ca6fa4f8a7b78bf9a0d103bbc77a81bb8b4fbbe8edd0cd84e7fa6.webp"
+      }
+    ]
   },
   {
     "id": "bcb2b832-3175-5ed1-adf9-13a73ed4fd6a",
@@ -988,7 +1204,7 @@
           "Presentación": "Cartucho 280ml",
           "Color": "Transparente"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1000,7 +1216,7 @@
           "Presentación": "Cartucho 280ml",
           "Color": "Blanco"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1012,7 +1228,7 @@
           "Presentación": "Tubo 85grs",
           "Color": "Transparente"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1024,12 +1240,20 @@
           "Presentación": "Tubo 85grs",
           "Color": "Blanco"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "bcb2b832-3175-5ed1-adf9-13a73ed4fd6a-tiendanube-e5469c1392489711226d554088fd344433d2facb432d59c2d65588d4d3f688bf",
+        "variantId": null,
+        "altText": "Sellador antihongos para baño y cocina",
+        "sortOrder": 0,
+        "url": "/catalog/images/e5469c1392489711226d554088fd344433d2facb432d59c2d65588d4d3f688bf.webp"
+      }
+    ]
   },
   {
     "id": "44755e4b-75e4-5a5c-802d-abedcf33cb35",
@@ -1052,7 +1276,7 @@
           "Presentación": "Pieza",
           "Color": "Rojo"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1064,12 +1288,20 @@
           "Presentación": "Pieza",
           "Color": "Negro"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "44755e4b-75e4-5a5c-802d-abedcf33cb35-tiendanube-2f04f4ed401f854101cf0a2cc9d1ecd25a867074afe575eff1238b87d8b9186d",
+        "variantId": null,
+        "altText": "Sellador para altas temperaturas, silicon 85 gr",
+        "sortOrder": 0,
+        "url": "/catalog/images/2f04f4ed401f854101cf0a2cc9d1ecd25a867074afe575eff1238b87d8b9186d.webp"
+      }
+    ]
   },
   {
     "id": "30cbe552-e376-5482-b0c4-68f4c61cb1de",
@@ -1089,12 +1321,20 @@
         "sku": "17562",
         "barcode": null,
         "attributes": {},
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "30cbe552-e376-5482-b0c4-68f4c61cb1de-tiendanube-bb14a53308377d0f9345b36f84ae5e06798e863bff1d163e2c8425a7b6baa17f",
+        "variantId": null,
+        "altText": "Sellador transparente, 100% de silicon, 85 gr",
+        "sortOrder": 0,
+        "url": "/catalog/images/bb14a53308377d0f9345b36f84ae5e06798e863bff1d163e2c8425a7b6baa17f.webp"
+      }
+    ]
   },
   {
     "id": "4325c326-3ad2-5177-9727-58e4c638d882",
@@ -1117,7 +1357,7 @@
           "Presentación": "Pieza",
           "Medida": "2mm"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1129,7 +1369,7 @@
           "Presentación": "Pieza",
           "Medida": "3mm"
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1141,12 +1381,20 @@
           "Presentación": "Pieza",
           "Medida": "5mm"
         },
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4325c326-3ad2-5177-9727-58e4c638d882-tiendanube-52881d16e30f8c8b0b11ce3a250509ebdc3e995edd9b6f2c10a9264a47bf8b9b",
+        "variantId": null,
+        "altText": "Separadores de losetas bolsa con 100 pzas",
+        "sortOrder": 0,
+        "url": "/catalog/images/52881d16e30f8c8b0b11ce3a250509ebdc3e995edd9b6f2c10a9264a47bf8b9b.webp"
+      }
+    ]
   },
   {
     "id": "08af533e-1953-5d1c-bba1-4ffcdbfe7f22",
@@ -1169,7 +1417,7 @@
           "Presentación": "Pieza",
           "Color": "Blanco Brillante"
         },
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1181,7 +1429,7 @@
           "Presentación": "Pieza",
           "Color": "Azul Claro"
         },
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1193,7 +1441,7 @@
           "Presentación": "Pieza",
           "Color": "Negro Brillante"
         },
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1205,7 +1453,7 @@
           "Presentación": "Pieza",
           "Color": "Negro mate"
         },
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1217,7 +1465,7 @@
           "Presentación": "Pieza",
           "Color": "Verde Oscuro"
         },
-        "price": 60.0,
+        "price": 60,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1229,12 +1477,20 @@
           "Presentación": "Pieza",
           "Color": "Cromo"
         },
-        "price": 80.0,
+        "price": 80,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "08af533e-1953-5d1c-bba1-4ffcdbfe7f22-tiendanube-b91b9570421580ab745b275577adcac9f5d326f001a47be48f13f6761228e674",
+        "variantId": null,
+        "altText": "SEPER Pintura en aerosol de BYP",
+        "sortOrder": 0,
+        "url": "/catalog/images/b91b9570421580ab745b275577adcac9f5d326f001a47be48f13f6761228e674.webp"
+      }
+    ]
   },
   {
     "id": "b76e6c32-9372-5bd9-8fe7-684d07b6bd44",
@@ -1256,12 +1512,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b76e6c32-9372-5bd9-8fe7-684d07b6bd44-tiendanube-4cdd1d07d3af8c145db12113abe9348ce1d0ff8d15d6caafc916cdbc700c125b",
+        "variantId": null,
+        "altText": "Serrucho de 6\" para plafón y muros de yeso",
+        "sortOrder": 0,
+        "url": "/catalog/images/4cdd1d07d3af8c145db12113abe9348ce1d0ff8d15d6caafc916cdbc700c125b.webp"
+      }
+    ]
   },
   {
     "id": "005b2013-fa76-5ed8-8049-722d7f62cf01",
@@ -1284,7 +1548,7 @@
           "Presentación": "Pieza",
           "Medida": "16\""
         },
-        "price": 90.0,
+        "price": 90,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1296,12 +1560,20 @@
           "Presentación": "Pieza",
           "Medida": "20\""
         },
-        "price": 115.0,
+        "price": 115,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "005b2013-fa76-5ed8-8049-722d7f62cf01-tiendanube-b13fd5b902f92e72b39f8b1d48681876bf169e83288b6424ddae7c498bd412af",
+        "variantId": null,
+        "altText": "Serrucho Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/b13fd5b902f92e72b39f8b1d48681876bf169e83288b6424ddae7c498bd412af.webp"
+      }
+    ]
   },
   {
     "id": "c2af2870-d641-547f-a57f-98233e1bbebd",
@@ -1319,7 +1591,7 @@
         "sku": "10102",
         "barcode": null,
         "attributes": {},
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -1344,12 +1616,20 @@
         "sku": "10067",
         "barcode": null,
         "attributes": {},
-        "price": 63.0,
+        "price": 63,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "dbc91989-d2b8-53ec-9a12-d404d30d1c82-tiendanube-ab3b8ee928d4d4a8bb74aa60902e474b881ce7a8ce7908d71f816a6e0e9be81f",
+        "variantId": null,
+        "altText": "Shampoo con cera 1L",
+        "sortOrder": 0,
+        "url": "/catalog/images/ab3b8ee928d4d4a8bb74aa60902e474b881ce7a8ce7908d71f816a6e0e9be81f.webp"
+      }
+    ]
   },
   {
     "id": "d2d7bda7-cf12-5e1f-9d73-a2a3c6de973c",
@@ -1369,12 +1649,20 @@
         "sku": "10107",
         "barcode": null,
         "attributes": {},
-        "price": 78.0,
+        "price": 78,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d2d7bda7-cf12-5e1f-9d73-a2a3c6de973c-tiendanube-44e859993bc14694d02e4c7edd790431a0166174c814bdf8d44cf7ac4a2ed9cc",
+        "variantId": null,
+        "altText": "Shampoo con cera 1L Margrey",
+        "sortOrder": 0,
+        "url": "/catalog/images/44e859993bc14694d02e4c7edd790431a0166174c814bdf8d44cf7ac4a2ed9cc.webp"
+      }
+    ]
   },
   {
     "id": "13f1b84f-3557-59ea-8445-3e5a10cc09ea",
@@ -1394,12 +1682,20 @@
         "sku": "10110",
         "barcode": null,
         "attributes": {},
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "13f1b84f-3557-59ea-8445-3e5a10cc09ea-tiendanube-8998918051c84c67e33c40faeb5fc0a296f2b151df6708ac69410bafe3c001c9",
+        "variantId": null,
+        "altText": "Shampoo para autos 521ml",
+        "sortOrder": 0,
+        "url": "/catalog/images/8998918051c84c67e33c40faeb5fc0a296f2b151df6708ac69410bafe3c001c9.webp"
+      }
+    ]
   },
   {
     "id": "64ffc9b0-964a-5bc9-b982-31de7129aa09",
@@ -1419,12 +1715,20 @@
         "sku": "10156",
         "barcode": null,
         "attributes": {},
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "64ffc9b0-964a-5bc9-b982-31de7129aa09-tiendanube-66378be423e68765d295db2600389cd368b26e34f8a188bfd1324cf228484a27",
+        "variantId": null,
+        "altText": "Shampoo Tapicero 1L",
+        "sortOrder": 0,
+        "url": "/catalog/images/66378be423e68765d295db2600389cd368b26e34f8a188bfd1324cf228484a27.webp"
+      }
+    ]
   },
   {
     "id": "3e1f5773-546e-52b5-baf1-ec47e9d1d91a",
@@ -1444,11 +1748,19 @@
         "sku": "10505",
         "barcode": null,
         "attributes": {},
-        "price": 89.0,
+        "price": 89,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3e1f5773-546e-52b5-baf1-ec47e9d1d91a-tiendanube-14692250b88a6935a631c11186b728df64b3103df2a3a3bf2ba6ce13ccbdf626",
+        "variantId": null,
+        "altText": "SIERRA CIRCULAR 4.1/2\"X7/8\" 24 DIENTES CARBURO DE TUNGSTENO",
+        "sortOrder": 0,
+        "url": "/catalog/images/14692250b88a6935a631c11186b728df64b3103df2a3a3bf2ba6ce13ccbdf626.webp"
+      }
+    ]
   }
 ]

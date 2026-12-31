@@ -17,12 +17,20 @@
         "sku": "10421",
         "barcode": null,
         "attributes": {},
-        "price": 106.0,
+        "price": 106,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f7336588-99a0-5866-8c49-6efe5441481f-tiendanube-bc608cca7a8de26037082aea350ccc18eef757e06ff71d3bcd656d78f880e3d8",
+        "variantId": null,
+        "altText": "Estuco blanco 20kg Calidra",
+        "sortOrder": 0,
+        "url": "/catalog/images/bc608cca7a8de26037082aea350ccc18eef757e06ff71d3bcd656d78f880e3d8.webp"
+      }
+    ]
   },
   {
     "id": "e3a58f1f-87ce-52bf-a969-f4c28e358030",
@@ -42,12 +50,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e3a58f1f-87ce-52bf-a969-f4c28e358030-tiendanube-47d02fdc61a9e96795e5565c482b0949c8775cf5fc5b52a5cee0efe6f3694abd",
+        "variantId": null,
+        "altText": "Exacto 6\" profesional con 5 cuchillas de acero SK2",
+        "sortOrder": 0,
+        "url": "/catalog/images/47d02fdc61a9e96795e5565c482b0949c8775cf5fc5b52a5cee0efe6f3694abd.webp"
+      }
+    ]
   },
   {
     "id": "5be811a0-64a1-5904-9da6-d8de50b7baab",
@@ -69,12 +85,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5be811a0-64a1-5904-9da6-d8de50b7baab-tiendanube-a6c7ffc79cc0f28656dab552347c6922c976807b2c99846c26ae2cd3633dc6ee",
+        "variantId": null,
+        "altText": "Extension de 3' para matraca, para dados cuadro 1/4'",
+        "sortOrder": 0,
+        "url": "/catalog/images/a6c7ffc79cc0f28656dab552347c6922c976807b2c99846c26ae2cd3633dc6ee.webp"
+      }
+    ]
   },
   {
     "id": "54640027-d4f2-514f-93c3-0118aafdfea9",
@@ -94,12 +118,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "54640027-d4f2-514f-93c3-0118aafdfea9-tiendanube-a5fb5a35caab64cb7465bc25e3365001d50567be6d2e18376eeee1a876c28ab1",
+        "variantId": null,
+        "altText": "Extension de 6' para matraca para dados cuadro 3/8'",
+        "sortOrder": 0,
+        "url": "/catalog/images/a5fb5a35caab64cb7465bc25e3365001d50567be6d2e18376eeee1a876c28ab1.webp"
+      }
+    ]
   },
   {
     "id": "be4a7e9e-abc4-5467-86b4-18cf93af9e16",
@@ -119,12 +151,20 @@
         "sku": "10547",
         "barcode": null,
         "attributes": {},
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "be4a7e9e-abc4-5467-86b4-18cf93af9e16-tiendanube-e65f637e07749570f1c50f40b375d6e8d87ffa054fc4cb62c8f7118b1d7e652b",
+        "variantId": null,
+        "altText": "Extension de acero para rodillo, 1.2 m",
+        "sortOrder": 0,
+        "url": "/catalog/images/e65f637e07749570f1c50f40b375d6e8d87ffa054fc4cb62c8f7118b1d7e652b.webp"
+      }
+    ]
   },
   {
     "id": "f29ae8d3-4fd7-5134-9f2d-4493669cbfa6",
@@ -146,12 +186,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f29ae8d3-4fd7-5134-9f2d-4493669cbfa6-tiendanube-af8031966a284e3b492ce4cb511e936182d04696da933bd9ab709f7a83d8bc6a",
+        "variantId": null,
+        "altText": "Extension de acero para rodillo, 3 m",
+        "sortOrder": 0,
+        "url": "/catalog/images/af8031966a284e3b492ce4cb511e936182d04696da933bd9ab709f7a83d8bc6a.webp"
+      }
+    ]
   },
   {
     "id": "9621df95-929e-5eda-a1fe-8f302a70fe0b",
@@ -173,12 +221,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9621df95-929e-5eda-a1fe-8f302a70fe0b-tiendanube-b5f3256761738d84066f5f801a01e7d808119d70388c2ff04a97037764a9b5b1",
+        "variantId": null,
+        "altText": "Extension magnetica 1/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/b5f3256761738d84066f5f801a01e7d808119d70388c2ff04a97037764a9b5b1.webp"
+      }
+    ]
   },
   {
     "id": "6d5a4122-7670-5b96-beab-3fe84cef632b",
@@ -198,12 +254,20 @@
         "sku": "40195",
         "barcode": null,
         "attributes": {},
-        "price": 720.0,
+        "price": 720,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6d5a4122-7670-5b96-beab-3fe84cef632b-tiendanube-5907f091f70fb8642ae4ee0ed321026bc985be01d216f38b7c361e935f9dd84f",
+        "variantId": null,
+        "altText": "Extension reforzada aterrizada 20 m 3x14 AWG",
+        "sortOrder": 0,
+        "url": "/catalog/images/5907f091f70fb8642ae4ee0ed321026bc985be01d216f38b7c361e935f9dd84f.webp"
+      }
+    ]
   },
   {
     "id": "6f0bda40-edc9-512f-83ff-bde2cb0fabae",
@@ -225,12 +289,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 325.0,
+        "price": 325,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6f0bda40-edc9-512f-83ff-bde2cb0fabae-tiendanube-fb1bb53ff1d408617777b87c0b1b520227ed928228e846c2f84565df1278b285",
+        "variantId": null,
+        "altText": "Extension triple uso rudo, tipo abanico, cal. 16, 8 m.",
+        "sortOrder": 0,
+        "url": "/catalog/images/fb1bb53ff1d408617777b87c0b1b520227ed928228e846c2f84565df1278b285.webp"
+      }
+    ]
   },
   {
     "id": "54272bb4-876a-5ce4-b3b8-79e49b0f05b8",
@@ -252,12 +324,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "54272bb4-876a-5ce4-b3b8-79e49b0f05b8-tiendanube-a3072f594bef6851e21911cf0aef709841e3dfc5ee9d574f1e77551d220add17",
+        "variantId": null,
+        "altText": "Extensiones de 70 mm, magnéticas",
+        "sortOrder": 0,
+        "url": "/catalog/images/a3072f594bef6851e21911cf0aef709841e3dfc5ee9d574f1e77551d220add17.webp"
+      }
+    ]
   },
   {
     "id": "3a9cae0b-81c8-5218-84b0-caf534eeba96",
@@ -280,7 +360,7 @@
           "Presentación": "Pieza",
           "Medida": "2 metros"
         },
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -292,7 +372,7 @@
           "Presentación": "Pieza",
           "Medida": "4 metros"
         },
-        "price": 79.0,
+        "price": 79,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -304,7 +384,7 @@
           "Presentación": "Pieza",
           "Medida": "6 metros"
         },
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -316,7 +396,7 @@
           "Presentación": "Pieza",
           "Medida": "8 metros"
         },
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -333,7 +413,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3a9cae0b-81c8-5218-84b0-caf534eeba96-tiendanube-a56f827d17aee7fb647f5b1f48242bfd6ad2595c35e07ecba764ae6c85369f92",
+        "variantId": null,
+        "altText": "Extensión eléctrica de uso rudo 16 AWG, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/a56f827d17aee7fb647f5b1f48242bfd6ad2595c35e07ecba764ae6c85369f92.webp"
+      }
+    ]
   },
   {
     "id": "b67abfb9-f174-5849-bd55-d8c06da9143e",
@@ -356,7 +444,7 @@
           "Medida": "2 metros",
           "Presentación": "Pieza"
         },
-        "price": 38.0,
+        "price": 38,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -368,7 +456,7 @@
           "Medida": "3 metros",
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -380,7 +468,7 @@
           "Medida": "4 metros",
           "Presentación": "Pieza"
         },
-        "price": 59.0,
+        "price": 59,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -392,7 +480,7 @@
           "Medida": "6 metros",
           "Presentación": "Pieza"
         },
-        "price": 72.0,
+        "price": 72,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -404,7 +492,7 @@
           "Medida": "8 metros",
           "Presentación": "Pieza"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -416,12 +504,20 @@
           "Medida": "10 metros",
           "Presentación": "Pieza"
         },
-        "price": 125.0,
+        "price": 125,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b67abfb9-f174-5849-bd55-d8c06da9143e-tiendanube-c7255d6675ee499d42906505629df75a69336def88a89abaaf909cf8e52d3d2f",
+        "variantId": null,
+        "altText": "Extensión eléctrica doméstica blanca con clavija recta",
+        "sortOrder": 0,
+        "url": "/catalog/images/c7255d6675ee499d42906505629df75a69336def88a89abaaf909cf8e52d3d2f.webp"
+      }
+    ]
   },
   {
     "id": "207f2978-9c4f-5795-9c6b-edb51c161ea5",
@@ -501,7 +597,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "207f2978-9c4f-5795-9c6b-edb51c161ea5-tiendanube-773aaaa7f2c6449100225f9996e471f8d01832cc087b7bc9b2803a71d8f03a1b",
+        "variantId": null,
+        "altText": "Extractor Industrial de aire",
+        "sortOrder": 0,
+        "url": "/catalog/images/773aaaa7f2c6449100225f9996e471f8d01832cc087b7bc9b2803a71d8f03a1b.webp"
+      }
+    ]
   },
   {
     "id": "c4324fcb-1c6e-553c-8678-b5acd57b1071",
@@ -524,7 +628,7 @@
           "Presentación": "Pieza",
           "Color": "Dorado"
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -536,12 +640,20 @@
           "Presentación": "Pieza",
           "Color": "Cromo"
         },
-        "price": 109.0,
+        "price": 109,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c4324fcb-1c6e-553c-8678-b5acd57b1071-tiendanube-92e520957eef81dc90b5a8abf11de2fa1b93c9051bd30ebca0c43eede61f61bc",
+        "variantId": null,
+        "altText": "Fija puerta",
+        "sortOrder": 0,
+        "url": "/catalog/images/92e520957eef81dc90b5a8abf11de2fa1b93c9051bd30ebca0c43eede61f61bc.webp"
+      }
+    ]
   },
   {
     "id": "18d9d58a-59d7-59b8-8559-964c9c9d9153",
@@ -561,12 +673,20 @@
         "sku": "14577",
         "barcode": null,
         "attributes": {},
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "18d9d58a-59d7-59b8-8559-964c9c9d9153-tiendanube-1eed8230f45cdf3f5cc7a95c64e4d324806e9702f5c37a7b00e2ec490b1a440a",
+        "variantId": null,
+        "altText": "Flexometro 3m Gripper TRUPER",
+        "sortOrder": 0,
+        "url": "/catalog/images/1eed8230f45cdf3f5cc7a95c64e4d324806e9702f5c37a7b00e2ec490b1a440a.webp"
+      }
+    ]
   },
   {
     "id": "4679661e-1e32-56f0-8505-73767bd7054c",
@@ -584,7 +704,7 @@
         "sku": "14578",
         "barcode": null,
         "attributes": {},
-        "price": 117.0,
+        "price": 117,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -609,12 +729,20 @@
         "sku": "14579",
         "barcode": null,
         "attributes": {},
-        "price": 215.0,
+        "price": 215,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f1e2af02-fbbc-5daf-8068-deffc599924e-tiendanube-3b19a25c149de7a943a0283139d70c15729bd2a7c374d6b1a3638bf205fb1116",
+        "variantId": null,
+        "altText": "Flexometro 8m gripper TRUPER",
+        "sortOrder": 0,
+        "url": "/catalog/images/3b19a25c149de7a943a0283139d70c15729bd2a7c374d6b1a3638bf205fb1116.webp"
+      }
+    ]
   },
   {
     "id": "cf404034-6ca4-51fd-be0b-2b484b6642cb",
@@ -636,7 +764,7 @@
         "attributes": {
           "Medida": "3 metros"
         },
-        "price": 37.0,
+        "price": 37,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -647,7 +775,7 @@
         "attributes": {
           "Medida": "5 metros"
         },
-        "price": 76.0,
+        "price": 76,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -658,12 +786,20 @@
         "attributes": {
           "Medida": "7.5 metros"
         },
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cf404034-6ca4-51fd-be0b-2b484b6642cb-tiendanube-9dbe9df916a91ce6d71b096e61a5ecc084943bc57dc7480b56310e10cac29136",
+        "variantId": null,
+        "altText": "Flexometro byp",
+        "sortOrder": 0,
+        "url": "/catalog/images/9dbe9df916a91ce6d71b096e61a5ecc084943bc57dc7480b56310e10cac29136.webp"
+      }
+    ]
   },
   {
     "id": "e25e398c-4ac9-5aab-9844-78bfc23b25dc",
@@ -681,7 +817,7 @@
         "sku": "102666",
         "barcode": null,
         "attributes": {},
-        "price": 220.0,
+        "price": 220,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -704,7 +840,7 @@
         "sku": "21611",
         "barcode": null,
         "attributes": {},
-        "price": 45.0,
+        "price": 45,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -729,12 +865,20 @@
         "sku": "14577",
         "barcode": null,
         "attributes": {},
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "cbf0e7b2-7540-564c-9f93-758bcb8bae79-tiendanube-be2054d8e8bb4111c8d094c7f647736241849ed3074f276751c9830eedad5c68",
+        "variantId": null,
+        "altText": "Flexómetro Gripper contra impactos 3 m",
+        "sortOrder": 0,
+        "url": "/catalog/images/be2054d8e8bb4111c8d094c7f647736241849ed3074f276751c9830eedad5c68.webp"
+      }
+    ]
   },
   {
     "id": "1f47826b-8242-5e82-9f90-98dbbe04730e",
@@ -756,12 +900,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 93.0,
+        "price": 93,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1f47826b-8242-5e82-9f90-98dbbe04730e-tiendanube-8a99087ccabd6489fbf68246724f448bab3b4f87dceab599e4899a325349ac32",
+        "variantId": null,
+        "altText": "Flota de esponja",
+        "sortOrder": 0,
+        "url": "/catalog/images/8a99087ccabd6489fbf68246724f448bab3b4f87dceab599e4899a325349ac32.webp"
+      }
+    ]
   },
   {
     "id": "c3f9ddf1-b0e6-5e27-9d7f-1d1a6be9db75",
@@ -781,12 +933,20 @@
         "sku": "20180",
         "barcode": null,
         "attributes": {},
-        "price": 139.0,
+        "price": 139,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c3f9ddf1-b0e6-5e27-9d7f-1d1a6be9db75-tiendanube-8dc9fe96b3564a7b973840e6924e11af77071ab6d41293db833a0e14c2b0dfca",
+        "variantId": null,
+        "altText": "Flota Esponja roja",
+        "sortOrder": 0,
+        "url": "/catalog/images/8dc9fe96b3564a7b973840e6924e11af77071ab6d41293db833a0e14c2b0dfca.webp"
+      }
+    ]
   },
   {
     "id": "4ca6d567-888b-557a-921f-44f3a7dcddb3",
@@ -807,12 +967,20 @@
         "sku": "49347",
         "barcode": null,
         "attributes": {},
-        "price": 259.0,
+        "price": 259,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4ca6d567-888b-557a-921f-44f3a7dcddb3-tiendanube-658d69d28db72a4726cb20dfeadbe84b31b35fac8a259fc07dc21238aeee8a9f",
+        "variantId": null,
+        "altText": "Flotador Electrico 3m FOSET",
+        "sortOrder": 0,
+        "url": "/catalog/images/658d69d28db72a4726cb20dfeadbe84b31b35fac8a259fc07dc21238aeee8a9f.webp"
+      }
+    ]
   },
   {
     "id": "4e5ae86e-dcc1-5351-9df6-730a5bdb1fac",
@@ -835,7 +1003,7 @@
           "Presentación": "Pieza",
           "Medida": "#4"
         },
-        "price": 14.0,
+        "price": 14,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -847,7 +1015,7 @@
           "Presentación": "Pieza",
           "Medida": "#5"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -859,12 +1027,20 @@
           "Presentación": "Pieza",
           "Medida": "#6"
         },
-        "price": 37.0,
+        "price": 37,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4e5ae86e-dcc1-5351-9df6-730a5bdb1fac-tiendanube-fb857328dedffa6a7dc3a89c6eb2086b85d2d542f6a8111842ba6b9e4a1156cb",
+        "variantId": null,
+        "altText": "Flotador para cisterna, tinaco y WC",
+        "sortOrder": 0,
+        "url": "/catalog/images/fb857328dedffa6a7dc3a89c6eb2086b85d2d542f6a8111842ba6b9e4a1156cb.webp"
+      }
+    ]
   },
   {
     "id": "7f6784ea-41e0-5bd7-b31f-bccbcac20359",
@@ -886,12 +1062,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 5.0,
+        "price": 5,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7f6784ea-41e0-5bd7-b31f-bccbcac20359-tiendanube-aeeb9e3d4b23a95868de5de2ee75db3449cf15f8f06af67ead2cb4cd1d3534e6",
+        "variantId": null,
+        "altText": "Foco incandescente transparente base E12 7.5W",
+        "sortOrder": 0,
+        "url": "/catalog/images/aeeb9e3d4b23a95868de5de2ee75db3449cf15f8f06af67ead2cb4cd1d3534e6.webp"
+      }
+    ]
   },
   {
     "id": "8fcf5d92-f0d2-5eeb-9dad-dfa89c8a2a29",
@@ -911,12 +1095,20 @@
         "sku": "46990",
         "barcode": null,
         "attributes": {},
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8fcf5d92-f0d2-5eeb-9dad-dfa89c8a2a29-tiendanube-d773a3e7431dd7bff6c65b8653ef55798fd391b60c51543705d45f8447ae3e4a",
+        "variantId": null,
+        "altText": "Foco Led 10W Con Sensor de luz",
+        "sortOrder": 0,
+        "url": "/catalog/images/d773a3e7431dd7bff6c65b8653ef55798fd391b60c51543705d45f8447ae3e4a.webp"
+      }
+    ]
   },
   {
     "id": "bd7fd3c4-4fb5-5486-8753-ea6d3e087c0f",
@@ -934,7 +1126,7 @@
         "sku": "28006",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -957,7 +1149,7 @@
         "sku": "48129",
         "barcode": null,
         "attributes": {},
-        "price": 160.0,
+        "price": 160,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -980,7 +1172,7 @@
         "sku": "24583",
         "barcode": null,
         "attributes": {},
-        "price": 835.0,
+        "price": 835,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -1008,7 +1200,7 @@
           "Medida": "2 Litros",
           "Presentación": "Pieza"
         },
-        "price": 145.0,
+        "price": 145,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -1025,7 +1217,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "68b98edf-ec55-5fba-b2a8-e64ae5a657c1-tiendanube-5242c40c0212ede70e9a9d7e16ab5778306bfe7058f49badefc896535cc244b6",
+        "variantId": null,
+        "altText": "Fumigador de doméstico",
+        "sortOrder": 0,
+        "url": "/catalog/images/5242c40c0212ede70e9a9d7e16ab5778306bfe7058f49badefc896535cc244b6.webp"
+      }
+    ]
   },
   {
     "id": "9f641bfe-7e89-5663-ab0e-e526a620d0cc",
@@ -1045,12 +1245,20 @@
         "sku": "10836",
         "barcode": null,
         "attributes": {},
-        "price": 325.0,
+        "price": 325,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9f641bfe-7e89-5663-ab0e-e526a620d0cc-tiendanube-a755030de4f76247f47e1d44ec0e2705ba71ac446223f28ffe27710427f8bc66",
+        "variantId": null,
+        "altText": "Fumigador jardinero 5 L (1.3 gal)",
+        "sortOrder": 0,
+        "url": "/catalog/images/a755030de4f76247f47e1d44ec0e2705ba71ac446223f28ffe27710427f8bc66.webp"
+      }
+    ]
   },
   {
     "id": "73b8409c-75c5-516a-a215-508b74cc24e2",
@@ -1070,12 +1278,20 @@
         "sku": "24583",
         "barcode": null,
         "attributes": {},
-        "price": 835.0,
+        "price": 835,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "73b8409c-75c5-516a-a215-508b74cc24e2-tiendanube-8886cc3d2de4598440f05dc5c44ab0d8766ab210f92e39990c46457c2bf56bb8",
+        "variantId": null,
+        "altText": "Fumigador manual tipo mochila 15 Litros",
+        "sortOrder": 0,
+        "url": "/catalog/images/8886cc3d2de4598440f05dc5c44ab0d8766ab210f92e39990c46457c2bf56bb8.webp"
+      }
+    ]
   },
   {
     "id": "545395d1-abbf-5331-aa30-5e0b3774d551",
@@ -1095,12 +1311,20 @@
         "sku": "24584",
         "barcode": null,
         "attributes": {},
-        "price": 715.0,
+        "price": 715,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "545395d1-abbf-5331-aa30-5e0b3774d551-tiendanube-f372da7d662597049c8bb2ed2b6775a39f5ec0e9cd4a1382627d7745105a0c15",
+        "variantId": null,
+        "altText": "Fumigador manual tipo mochila 16 litros",
+        "sortOrder": 0,
+        "url": "/catalog/images/f372da7d662597049c8bb2ed2b6775a39f5ec0e9cd4a1382627d7745105a0c15.webp"
+      }
+    ]
   },
   {
     "id": "fc6a6500-db60-54ad-ab91-9ac7b603ad31",
@@ -1120,12 +1344,20 @@
         "sku": "10393",
         "barcode": null,
         "attributes": {},
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "fc6a6500-db60-54ad-ab91-9ac7b603ad31-tiendanube-6015b7b18c40ed32f752798918bf0a2339590c04984c6d3beedb39a78749353a",
+        "variantId": null,
+        "altText": "Fusible 30Amp C/agarradera",
+        "sortOrder": 0,
+        "url": "/catalog/images/6015b7b18c40ed32f752798918bf0a2339590c04984c6d3beedb39a78749353a.webp"
+      }
+    ]
   },
   {
     "id": "e6076a9b-0e5a-5b1e-b045-0d239336a2cc",
@@ -1145,12 +1377,20 @@
         "sku": "10391",
         "barcode": null,
         "attributes": {},
-        "price": 10.0,
+        "price": 10,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e6076a9b-0e5a-5b1e-b045-0d239336a2cc-tiendanube-2baeee4e6f65d60144c2ff11e8013fb424fc4936bb6bd3ffc4576852582b149e",
+        "variantId": null,
+        "altText": "Fusible 30Amp Economico",
+        "sortOrder": 0,
+        "url": "/catalog/images/2baeee4e6f65d60144c2ff11e8013fb424fc4936bb6bd3ffc4576852582b149e.webp"
+      }
+    ]
   },
   {
     "id": "8c7d6201-47f2-5324-b7cb-511c347c0a64",
@@ -1170,12 +1410,20 @@
         "sku": "10392",
         "barcode": null,
         "attributes": {},
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8c7d6201-47f2-5324-b7cb-511c347c0a64-tiendanube-f42cb94e7db1aa7bfe32f94128037e51c7dcc128e696508056c823d6023f6559",
+        "variantId": null,
+        "altText": "Fusible 30Amp reforzado",
+        "sortOrder": 0,
+        "url": "/catalog/images/f42cb94e7db1aa7bfe32f94128037e51c7dcc128e696508056c823d6023f6559.webp"
+      }
+    ]
   },
   {
     "id": "3ec27dca-25c3-53d1-9399-aef4c58d08ec",
@@ -1197,12 +1445,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3ec27dca-25c3-53d1-9399-aef4c58d08ec-tiendanube-486f98d7953f77757f2219e52cc0f7718a58a271aab26f23e5418c268e5c7a6a",
+        "variantId": null,
+        "altText": "Fósforo raticida en polvo",
+        "sortOrder": 0,
+        "url": "/catalog/images/486f98d7953f77757f2219e52cc0f7718a58a271aab26f23e5418c268e5c7a6a.webp"
+      }
+    ]
   },
   {
     "id": "f5a820aa-98cb-56d9-a4af-adf8f0e8d665",
@@ -1224,12 +1480,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 119.0,
+        "price": 119,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f5a820aa-98cb-56d9-a4af-adf8f0e8d665-tiendanube-b4a32fe2749cf4f544e00030c612aa6c51dacd5d0ff77f373e67b7f0ff1b1514",
+        "variantId": null,
+        "altText": "Gabardina impermeable G",
+        "sortOrder": 0,
+        "url": "/catalog/images/b4a32fe2749cf4f544e00030c612aa6c51dacd5d0ff77f373e67b7f0ff1b1514.webp"
+      }
+    ]
   },
   {
     "id": "ad197d6d-21fe-5bbd-bd15-4f8549dcdbdf",
@@ -1249,11 +1513,19 @@
         "sku": "10283",
         "barcode": null,
         "attributes": {},
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ad197d6d-21fe-5bbd-bd15-4f8549dcdbdf-tiendanube-bce04d5c9c3d2731fd2ff499f6bdd9cf7598897bb3b1c91aa5a0f70177af4f66",
+        "variantId": null,
+        "altText": "Gafa de seguridad LICA",
+        "sortOrder": 0,
+        "url": "/catalog/images/bce04d5c9c3d2731fd2ff499f6bdd9cf7598897bb3b1c91aa5a0f70177af4f66.webp"
+      }
+    ]
   }
 ]

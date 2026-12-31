@@ -19,12 +19,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1984d165-17f4-5706-aad2-ffbcdf240c00-tiendanube-56f11dff7bf408d91237311aed74a445ae71ab4b59c5ff35cfba12ce6a810cfd",
+        "variantId": null,
+        "altText": "Porta-lampara de porcelana para MR, base bipin,Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/56f11dff7bf408d91237311aed74a445ae71ab4b59c5ff35cfba12ce6a810cfd.webp"
+      }
+    ]
   },
   {
     "id": "c175b1cf-fd89-59d5-92ad-0c85e34dedd9",
@@ -46,12 +54,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 27.0,
+        "price": 27,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c175b1cf-fd89-59d5-92ad-0c85e34dedd9-tiendanube-cdca28e0035a6195ace63bf3e9c2cef8e00b5cb00d44341ac9544572726fa83a",
+        "variantId": null,
+        "altText": "Portacandado acero zincado 2-1/2'",
+        "sortOrder": 0,
+        "url": "/catalog/images/cdca28e0035a6195ace63bf3e9c2cef8e00b5cb00d44341ac9544572726fa83a.webp"
+      }
+    ]
   },
   {
     "id": "7d1b7632-cc31-5c63-9cf2-99ddef04e842",
@@ -71,12 +87,20 @@
         "sku": "43741",
         "barcode": null,
         "attributes": {},
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7d1b7632-cc31-5c63-9cf2-99ddef04e842-tiendanube-a3a50df25e421926cf3bb8e683c49c7aba5f7596676693a253908a637a53cf95",
+        "variantId": null,
+        "altText": "Portacandado acero zincado 3-1/4'",
+        "sortOrder": 0,
+        "url": "/catalog/images/a3a50df25e421926cf3bb8e683c49c7aba5f7596676693a253908a637a53cf95.webp"
+      }
+    ]
   },
   {
     "id": "eefd7305-1dd6-5f91-be4b-b32efc562a88",
@@ -121,12 +145,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "eeeb8bdb-7823-5010-83b7-ffc59f9248df-tiendanube-7419748cfedae8f41a010e3138bf694f18ec087bbd56a7748da217bf615a13ba",
+        "variantId": null,
+        "altText": "Portalampara de baquelita, 4'",
+        "sortOrder": 0,
+        "url": "/catalog/images/7419748cfedae8f41a010e3138bf694f18ec087bbd56a7748da217bf615a13ba.webp"
+      }
+    ]
   },
   {
     "id": "76ef0afb-6fe5-5554-9a50-147ab4eef7fb",
@@ -148,12 +180,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "76ef0afb-6fe5-5554-9a50-147ab4eef7fb-tiendanube-20d19fdb419890e7941d175e11c6327f113741379e26c82c45e82fa08320f6fc",
+        "variantId": null,
+        "altText": "Portalampara de baquelita, cadena y doble contacto, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/20d19fdb419890e7941d175e11c6327f113741379e26c82c45e82fa08320f6fc.webp"
+      }
+    ]
   },
   {
     "id": "e1c1e2e1-e2a5-5b43-8cce-14987b0447d4",
@@ -173,12 +213,20 @@
         "sku": "46511",
         "barcode": null,
         "attributes": {},
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e1c1e2e1-e2a5-5b43-8cce-14987b0447d4-tiendanube-8ae77be6662511f41ee8292c161f2a284c773947fe0eb8727270d200eefb56d1",
+        "variantId": null,
+        "altText": "Portalampara de baquelita, doble contacto, Volteck",
+        "sortOrder": 0,
+        "url": "/catalog/images/8ae77be6662511f41ee8292c161f2a284c773947fe0eb8727270d200eefb56d1.webp"
+      }
+    ]
   },
   {
     "id": "5924dbaf-08c0-5dbc-bac4-8100a82d2860",
@@ -198,12 +246,20 @@
         "sku": "47040",
         "barcode": null,
         "attributes": {},
-        "price": 12.0,
+        "price": 12,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5924dbaf-08c0-5dbc-bac4-8100a82d2860-tiendanube-86c6fc137923630236ca4cbe7a1739f2e9c84ea542094677c11adf1b30ce8254",
+        "variantId": null,
+        "altText": "Portalampara de baquelita, sencillo a granel",
+        "sortOrder": 0,
+        "url": "/catalog/images/86c6fc137923630236ca4cbe7a1739f2e9c84ea542094677c11adf1b30ce8254.webp"
+      }
+    ]
   },
   {
     "id": "f61c17f4-efdf-58f0-a3db-bd65a6eb7107",
@@ -225,12 +281,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f61c17f4-efdf-58f0-a3db-bd65a6eb7107-tiendanube-1c694f3d0a14a2aa270ac44ada3d4bf0d3a3cb3ca7d2a9989a45f317cbc9a03f",
+        "variantId": null,
+        "altText": "Portalampara de porcelana 4 1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/1c694f3d0a14a2aa270ac44ada3d4bf0d3a3cb3ca7d2a9989a45f317cbc9a03f.webp"
+      }
+    ]
   },
   {
     "id": "50cf7f2e-f366-5216-addb-d3468931a761",
@@ -252,12 +316,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "50cf7f2e-f366-5216-addb-d3468931a761-tiendanube-4e33811fcd47cd820c9d6bf3d046c5a1047ff4de0444b8b4c1e1c61e393a680e",
+        "variantId": null,
+        "altText": "Portalampara de PVC para intemperie a granel",
+        "sortOrder": 0,
+        "url": "/catalog/images/4e33811fcd47cd820c9d6bf3d046c5a1047ff4de0444b8b4c1e1c61e393a680e.webp"
+      }
+    ]
   },
   {
     "id": "5c600faf-a409-582b-8a2c-62a43bcbc964",
@@ -275,7 +347,7 @@
         "sku": "1017.9",
         "barcode": null,
         "attributes": {},
-        "price": 85.0,
+        "price": 85,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -302,12 +374,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 102.0,
+        "price": 102,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9b5250ea-ff54-57ae-b842-f00d7ac789f1-tiendanube-f26f7e79abd1e1b4e3564125924f5c7a46b81ff6e9030d8e36889ad3a8e89f5e",
+        "variantId": null,
+        "altText": "Probador de circuito 1.5 m, con caiman",
+        "sortOrder": 0,
+        "url": "/catalog/images/f26f7e79abd1e1b4e3564125924f5c7a46b81ff6e9030d8e36889ad3a8e89f5e.webp"
+      }
+    ]
   },
   {
     "id": "0a773624-8244-526e-ad00-bfc9cb3e7eee",
@@ -329,12 +409,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0a773624-8244-526e-ad00-bfc9cb3e7eee-tiendanube-422ce580baf46eb1268854a715b97d843f0251d244ec27f1ac33139d8e126257",
+        "variantId": null,
+        "altText": "Probador de circuitos corriente alterna, 14 cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/422ce580baf46eb1268854a715b97d843f0251d244ec27f1ac33139d8e126257.webp"
+      }
+    ]
   },
   {
     "id": "d2f72a19-60a2-58fe-9ce3-765b0506feb9",
@@ -356,12 +444,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 24.0,
+        "price": 24,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d2f72a19-60a2-58fe-9ce3-765b0506feb9-tiendanube-422ce580baf46eb1268854a715b97d843f0251d244ec27f1ac33139d8e126257",
+        "variantId": null,
+        "altText": "Probador de circuitos corriente alterna, 19 cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/422ce580baf46eb1268854a715b97d843f0251d244ec27f1ac33139d8e126257.webp"
+      }
+    ]
   },
   {
     "id": "50c00fce-5228-5826-8830-57cf47129ced",
@@ -383,12 +479,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 117.0,
+        "price": 117,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "50c00fce-5228-5826-8830-57cf47129ced-tiendanube-b5c822bcc800db0d1d15c72ea150cd08bbbd217b8fc013c23428a19eaa7aba78",
+        "variantId": null,
+        "altText": "Probador de tension sin contacto tipo pluma",
+        "sortOrder": 0,
+        "url": "/catalog/images/b5c822bcc800db0d1d15c72ea150cd08bbbd217b8fc013c23428a19eaa7aba78.webp"
+      }
+    ]
   },
   {
     "id": "d79dec15-ee2f-553a-9cf5-ce938f244b0c",
@@ -410,12 +514,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d79dec15-ee2f-553a-9cf5-ce938f244b0c-tiendanube-62cb2ce932238d1d40e903bc8d4b2cb2ce9243fc05b064db13e943e9ea989f04",
+        "variantId": null,
+        "altText": "Probador digital de tension",
+        "sortOrder": 0,
+        "url": "/catalog/images/62cb2ce932238d1d40e903bc8d4b2cb2ce9243fc05b064db13e943e9ea989f04.webp"
+      }
+    ]
   },
   {
     "id": "3a37c2db-cddb-5e32-b561-fc792bb95685",
@@ -437,12 +549,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 155.0,
+        "price": 155,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3a37c2db-cddb-5e32-b561-fc792bb95685-tiendanube-a71d2464b33231a8b6d3456395b2c35d53d22d62271c74689b5fcf3e5ff5a563",
+        "variantId": null,
+        "altText": "Proteccion para soldar, peto de mezclilla",
+        "sortOrder": 0,
+        "url": "/catalog/images/a71d2464b33231a8b6d3456395b2c35d53d22d62271c74689b5fcf3e5ff5a563.webp"
+      }
+    ]
   },
   {
     "id": "f6665fcb-8643-5416-ac31-909c46cfc529",
@@ -462,12 +582,20 @@
         "sku": "10040",
         "barcode": null,
         "attributes": {},
-        "price": 80.0,
+        "price": 80,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f6665fcb-8643-5416-ac31-909c46cfc529-tiendanube-4fb159e74250354b962e2a9ee2f53189cf36f925c34d8a82a3c44980e54b32fc",
+        "variantId": null,
+        "altText": "Pulimento Azul 1/2L",
+        "sortOrder": 0,
+        "url": "/catalog/images/4fb159e74250354b962e2a9ee2f53189cf36f925c34d8a82a3c44980e54b32fc.webp"
+      }
+    ]
   },
   {
     "id": "d8ebb4e7-029e-52b0-b673-308e344aa23d",
@@ -487,12 +615,20 @@
         "sku": "10003",
         "barcode": null,
         "attributes": {},
-        "price": 72.0,
+        "price": 72,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d8ebb4e7-029e-52b0-b673-308e344aa23d-tiendanube-4fb159e74250354b962e2a9ee2f53189cf36f925c34d8a82a3c44980e54b32fc",
+        "variantId": null,
+        "altText": "Pulimento Blanco 1/2L",
+        "sortOrder": 0,
+        "url": "/catalog/images/4fb159e74250354b962e2a9ee2f53189cf36f925c34d8a82a3c44980e54b32fc.webp"
+      }
+    ]
   },
   {
     "id": "476316db-78f0-5d6c-bafb-c5d1c7b62fa5",
@@ -512,12 +648,20 @@
         "sku": "10035",
         "barcode": null,
         "attributes": {},
-        "price": 72.0,
+        "price": 72,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "476316db-78f0-5d6c-bafb-c5d1c7b62fa5-tiendanube-4fb159e74250354b962e2a9ee2f53189cf36f925c34d8a82a3c44980e54b32fc",
+        "variantId": null,
+        "altText": "Pulimento Rojo 1/2L",
+        "sortOrder": 0,
+        "url": "/catalog/images/4fb159e74250354b962e2a9ee2f53189cf36f925c34d8a82a3c44980e54b32fc.webp"
+      }
+    ]
   },
   {
     "id": "96952f4b-6e88-5c0c-aae2-d2d39820b150",
@@ -537,12 +681,20 @@
         "sku": "10036",
         "barcode": null,
         "attributes": {},
-        "price": 72.0,
+        "price": 72,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "96952f4b-6e88-5c0c-aae2-d2d39820b150-tiendanube-4fb159e74250354b962e2a9ee2f53189cf36f925c34d8a82a3c44980e54b32fc",
+        "variantId": null,
+        "altText": "Pulimento Rosa 1/2L",
+        "sortOrder": 0,
+        "url": "/catalog/images/4fb159e74250354b962e2a9ee2f53189cf36f925c34d8a82a3c44980e54b32fc.webp"
+      }
+    ]
   },
   {
     "id": "8b618e8f-cb37-5d1b-909b-71dc40b21660",
@@ -564,12 +716,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8b618e8f-cb37-5d1b-909b-71dc40b21660-tiendanube-ab43039e812cdb09cc67c6cbf8b02923c1e7de941eae34598bdfd0fd3b9121a0",
+        "variantId": null,
+        "altText": "Punta pol 1/4' x 5 cm con rosca y O-ring",
+        "sortOrder": 0,
+        "url": "/catalog/images/ab43039e812cdb09cc67c6cbf8b02923c1e7de941eae34598bdfd0fd3b9121a0.webp"
+      }
+    ]
   },
   {
     "id": "390a8b2e-95f3-5c3b-992a-33e9520f59e1",
@@ -589,12 +749,20 @@
         "sku": "49196",
         "barcode": null,
         "attributes": {},
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "390a8b2e-95f3-5c3b-992a-33e9520f59e1-tiendanube-4b9428315814ec6ae015b525ce072f25503b2cf27c7dc9db0d799e1dc00d84ef",
+        "variantId": null,
+        "altText": "Punta pol roscada 1/4\" X 12",
+        "sortOrder": 0,
+        "url": "/catalog/images/4b9428315814ec6ae015b525ce072f25503b2cf27c7dc9db0d799e1dc00d84ef.webp"
+      }
+    ]
   },
   {
     "id": "e970f837-19e1-5b28-bd43-ed451cb9b8ce",
@@ -614,12 +782,20 @@
         "sku": "49195",
         "barcode": null,
         "attributes": {},
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e970f837-19e1-5b28-bd43-ed451cb9b8ce-tiendanube-50f81fc0a87b862c2de335cdefd59bd7024b212f2ffed50a56ce0b56133bfea7",
+        "variantId": null,
+        "altText": "Punta Pol roscada 1/4\" x 6cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/50f81fc0a87b862c2de335cdefd59bd7024b212f2ffed50a56ce0b56133bfea7.webp"
+      }
+    ]
   },
   {
     "id": "e5907978-ea7b-5d8b-ac83-f71d84dfe399",
@@ -641,12 +817,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 17.0,
+        "price": 17,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e5907978-ea7b-5d8b-ac83-f71d84dfe399-tiendanube-6ed69bb883f2ff328ee4e8481b7ada9407c2052332df58aa14715cbcc56d584f",
+        "variantId": null,
+        "altText": "Puntas de cruz PH2 para muro de yeso",
+        "sortOrder": 0,
+        "url": "/catalog/images/6ed69bb883f2ff328ee4e8481b7ada9407c2052332df58aa14715cbcc56d584f.webp"
+      }
+    ]
   },
   {
     "id": "a5cc263b-8bc8-5256-b8f1-022800d34456",
@@ -668,12 +852,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 17.0,
+        "price": 17,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a5cc263b-8bc8-5256-b8f1-022800d34456-tiendanube-b96aa27cc90db5091bd418f1fe9a9ba22f46bde83a1ad462b09d97c508875d31",
+        "variantId": null,
+        "altText": "Puntas de repuesto para cautin tipo lapiz CAU-30, 2 piezas",
+        "sortOrder": 0,
+        "url": "/catalog/images/b96aa27cc90db5091bd418f1fe9a9ba22f46bde83a1ad462b09d97c508875d31.webp"
+      }
+    ]
   },
   {
     "id": "556157d3-5308-5dfc-b16f-00d970d3997b",
@@ -695,12 +887,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "556157d3-5308-5dfc-b16f-00d970d3997b-tiendanube-258c1d7e48fb3f7b1d031f53b5cea10e80997b9a3da68013f20da0b9c840716f",
+        "variantId": null,
+        "altText": "Puntas de repuesto para cautin tipo lapiz CAU-45, 3 piezas",
+        "sortOrder": 0,
+        "url": "/catalog/images/258c1d7e48fb3f7b1d031f53b5cea10e80997b9a3da68013f20da0b9c840716f.webp"
+      }
+    ]
   },
   {
     "id": "3184eec1-dce8-5a95-8c06-6858677fb60c",
@@ -722,12 +922,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 59.0,
+        "price": 59,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3184eec1-dce8-5a95-8c06-6858677fb60c-tiendanube-ca8e6d34d9f6aab37e57eb06a757b90239fdca0b1a2b32db47f3deebc25818aa",
+        "variantId": null,
+        "altText": "Puntas de repuesto para cautin tipo lapiz CAU-60, 3 piezas",
+        "sortOrder": 0,
+        "url": "/catalog/images/ca8e6d34d9f6aab37e57eb06a757b90239fdca0b1a2b32db47f3deebc25818aa.webp"
+      }
+    ]
   },
   {
     "id": "0a0b52be-2954-5542-8651-8d279c596d80",
@@ -747,12 +955,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 77.0,
+        "price": 77,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0a0b52be-2954-5542-8651-8d279c596d80-tiendanube-b9818e7dd0e552aba441b337fb35aabd78f0bd965008fbeb7f7ec05db69542e9",
+        "variantId": null,
+        "altText": "Puntas de repuesto para cautin tipo lapiz CAU-80, 3 piezas",
+        "sortOrder": 0,
+        "url": "/catalog/images/b9818e7dd0e552aba441b337fb35aabd78f0bd965008fbeb7f7ec05db69542e9.webp"
+      }
+    ]
   },
   {
     "id": "a56986bb-fea5-54c0-a454-3271a9d923ac",
@@ -772,12 +988,20 @@
         "sku": "10105",
         "barcode": null,
         "attributes": {},
-        "price": 41.0,
+        "price": 41,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a56986bb-fea5-54c0-a454-3271a9d923ac-tiendanube-5ff63f89fc38d3ed38af4770d75173a0ea11d0534c30d7a0c22ffa72479d0f13",
+        "variantId": null,
+        "altText": "Quita Gotas 130ml",
+        "sortOrder": 0,
+        "url": "/catalog/images/5ff63f89fc38d3ed38af4770d75173a0ea11d0534c30d7a0c22ffa72479d0f13.webp"
+      }
+    ]
   },
   {
     "id": "1b572290-890e-5162-8ff3-75074196178a",
@@ -799,12 +1023,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "1b572290-890e-5162-8ff3-75074196178a-tiendanube-087d13653f2335c54aaa71835676354d96679db88fd7089e75aecc26f68b4800",
+        "variantId": null,
+        "altText": "Rafia colores surtidos, calibre 2.2 g/m, 230 m",
+        "sortOrder": 0,
+        "url": "/catalog/images/087d13653f2335c54aaa71835676354d96679db88fd7089e75aecc26f68b4800.webp"
+      }
+    ]
   },
   {
     "id": "a3edc918-31a2-58b6-a265-fd87f7e6a187",
@@ -824,12 +1056,20 @@
         "sku": "49149",
         "barcode": null,
         "attributes": {},
-        "price": 90.0,
+        "price": 90,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a3edc918-31a2-58b6-a265-fd87f7e6a187-tiendanube-d32860debb01753030e69ae395b9e0488c34e14f5406f0691fe62b036a485535",
+        "variantId": null,
+        "altText": "raquetas electrica",
+        "sortOrder": 0,
+        "url": "/catalog/images/d32860debb01753030e69ae395b9e0488c34e14f5406f0691fe62b036a485535.webp"
+      }
+    ]
   },
   {
     "id": "725f6ad5-a934-5fdf-b7d5-0d7172ed67eb",
@@ -849,12 +1089,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "725f6ad5-a934-5fdf-b7d5-0d7172ed67eb-tiendanube-ec3e5263b486b1267e59ba062070c817ffb6b83c9f7d7749b23dfb57db357389",
+        "variantId": null,
+        "altText": "Raspador doble bisel",
+        "sortOrder": 0,
+        "url": "/catalog/images/ec3e5263b486b1267e59ba062070c817ffb6b83c9f7d7749b23dfb57db357389.webp"
+      }
+    ]
   },
   {
     "id": "9306bae4-d37b-599c-8251-3b9918c3b07e",
@@ -876,12 +1124,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 135.0,
+        "price": 135,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9306bae4-d37b-599c-8251-3b9918c3b07e-tiendanube-e311745bf34dcf377246bea808458801872ae91761d1e95c60f38d4660a78371",
+        "variantId": null,
+        "altText": "rastrillo de plastico flexible 22 dientes",
+        "sortOrder": 0,
+        "url": "/catalog/images/e311745bf34dcf377246bea808458801872ae91761d1e95c60f38d4660a78371.webp"
+      }
+    ]
   },
   {
     "id": "37e45ad4-4c3b-5e00-a060-a37a94176e50",
@@ -899,7 +1155,7 @@
         "sku": "25054",
         "barcode": null,
         "attributes": {},
-        "price": 195.0,
+        "price": 195,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -924,12 +1180,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 179.0,
+        "price": 179,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0602cbfa-860b-57a2-b3f5-4c1c33c41357-tiendanube-3ae21a41426f156b986259af15b48e6f00797a8c5952571aaff0dc1e1701ebce",
+        "variantId": null,
+        "altText": "rastrillo metalico flexible 22 dientes",
+        "sortOrder": 0,
+        "url": "/catalog/images/3ae21a41426f156b986259af15b48e6f00797a8c5952571aaff0dc1e1701ebce.webp"
+      }
+    ]
   },
   {
     "id": "7eb1cb0f-93ba-54a3-b168-3c3041f4edc8",
@@ -949,12 +1213,20 @@
         "sku": "10482",
         "barcode": null,
         "attributes": {},
-        "price": 21.0,
+        "price": 21,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7eb1cb0f-93ba-54a3-b168-3c3041f4edc8-tiendanube-1f5862dd542dd0c51cd9355c356945db199fb114617283a5587543b877a6fa2e",
+        "variantId": null,
+        "altText": "Raticida pelets 20grs",
+        "sortOrder": 0,
+        "url": "/catalog/images/1f5862dd542dd0c51cd9355c356945db199fb114617283a5587543b877a6fa2e.webp"
+      }
+    ]
   },
   {
     "id": "b93bce00-6a89-5e00-beb0-760b58853b41",
@@ -976,12 +1248,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "b93bce00-6a89-5e00-beb0-760b58853b41-tiendanube-d2f951a16a4badbb6e7f262a43847d9c57f3b277a95502f94ed8ee81737f9836",
+        "variantId": null,
+        "altText": "Ratonera 4', madera, bolsa con 2 pzas",
+        "sortOrder": 0,
+        "url": "/catalog/images/d2f951a16a4badbb6e7f262a43847d9c57f3b277a95502f94ed8ee81737f9836.webp"
+      }
+    ]
   },
   {
     "id": "7d7fad58-4bb7-5873-a205-2086de950b4b",
@@ -1001,12 +1281,20 @@
         "sku": "23710",
         "barcode": null,
         "attributes": {},
-        "price": 42.0,
+        "price": 42,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7d7fad58-4bb7-5873-a205-2086de950b4b-tiendanube-dcd9fa5ad9381a598d08e08ee30a6e68519f0ec6a52dc2089188ec5b54b17d64",
+        "variantId": null,
+        "altText": "Ratonera 7', madera",
+        "sortOrder": 0,
+        "url": "/catalog/images/dcd9fa5ad9381a598d08e08ee30a6e68519f0ec6a52dc2089188ec5b54b17d64.webp"
+      }
+    ]
   },
   {
     "id": "d443986b-b032-5a27-ba37-60b757b9e4b8",
@@ -1026,11 +1314,19 @@
         "sku": "57023",
         "barcode": null,
         "attributes": {},
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d443986b-b032-5a27-ba37-60b757b9e4b8-tiendanube-7c1b950a24493503d5def5799483e0cd65c3d40507d828f4f79f36f20d9b7480",
+        "variantId": null,
+        "altText": "Recogedor de plastico",
+        "sortOrder": 0,
+        "url": "/catalog/images/7c1b950a24493503d5def5799483e0cd65c3d40507d828f4f79f36f20d9b7480.webp"
+      }
+    ]
   }
 ]

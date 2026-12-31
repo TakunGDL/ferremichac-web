@@ -20,7 +20,7 @@
           "Medida": "17 mm",
           "Presentación": "Pieza"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -32,12 +32,20 @@
           "Medida": "10 mm",
           "Presentación": "Pieza"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "da1c34bb-9e5e-5a78-96c8-95922cf2d404-tiendanube-33abf25c42fa888e9abd91e4c2bc080e1c54b6541cc38371eb1ce13da36defe2",
+        "variantId": null,
+        "altText": "Canaleta de 1 vía de 2 metrod con adhesivo",
+        "sortOrder": 0,
+        "url": "/catalog/images/33abf25c42fa888e9abd91e4c2bc080e1c54b6541cc38371eb1ce13da36defe2.webp"
+      }
+    ]
   },
   {
     "id": "eb2fcd6d-4392-574b-81db-07a760ff3a95",
@@ -59,12 +67,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "eb2fcd6d-4392-574b-81db-07a760ff3a95-tiendanube-5bfb766df67f3803bc42bce78ddb6ea3f631fd8f03ca7e4e317a59ce4f4c573a",
+        "variantId": null,
+        "altText": "Canastilla inox para contracanasta 3-1/2\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/5bfb766df67f3803bc42bce78ddb6ea3f631fd8f03ca7e4e317a59ce4f4c573a.webp"
+      }
+    ]
   },
   {
     "id": "7d5792fb-6da5-585f-9256-059cee447bef",
@@ -84,12 +100,20 @@
         "sku": "23520",
         "barcode": null,
         "attributes": {},
-        "price": 44.0,
+        "price": 44,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7d5792fb-6da5-585f-9256-059cee447bef-tiendanube-4b6dea8a79ba61c36f0f3c096115287ee92b7b96d82f50bfc4830f2b86c82100",
+        "variantId": null,
+        "altText": "Candado Basico de Hierro",
+        "sortOrder": 0,
+        "url": "/catalog/images/4b6dea8a79ba61c36f0f3c096115287ee92b7b96d82f50bfc4830f2b86c82100.webp"
+      }
+    ]
   },
   {
     "id": "9974b691-6995-566b-be34-d6a68a31d1d8",
@@ -109,12 +133,20 @@
         "sku": "23521",
         "barcode": null,
         "attributes": {},
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9974b691-6995-566b-be34-d6a68a31d1d8-tiendanube-4b6dea8a79ba61c36f0f3c096115287ee92b7b96d82f50bfc4830f2b86c82100",
+        "variantId": null,
+        "altText": "Candado Basico de Hierro",
+        "sortOrder": 0,
+        "url": "/catalog/images/4b6dea8a79ba61c36f0f3c096115287ee92b7b96d82f50bfc4830f2b86c82100.webp"
+      }
+    ]
   },
   {
     "id": "32d7cbc0-364f-57d0-924f-02302b833449",
@@ -136,12 +168,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "32d7cbc0-364f-57d0-924f-02302b833449-tiendanube-90d4c66d920c26b57963c7545820503ce918ed351c4c4b6b5a318f88c86b41e8",
+        "variantId": null,
+        "altText": "Candado de hierro color latón 30 mm, corto, caja, BASIC",
+        "sortOrder": 0,
+        "url": "/catalog/images/90d4c66d920c26b57963c7545820503ce918ed351c4c4b6b5a318f88c86b41e8.webp"
+      }
+    ]
   },
   {
     "id": "2dda5b08-85a9-5bc3-8c37-b3ca8410776e",
@@ -161,12 +201,20 @@
         "sku": "Mod.110",
         "barcode": null,
         "attributes": {},
-        "price": 140.0,
+        "price": 140,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2dda5b08-85a9-5bc3-8c37-b3ca8410776e-tiendanube-8174a48b4cfcb3606f2b53497462e18d99fe3ef982cce770dfe3acd64e56202c",
+        "variantId": null,
+        "altText": "Candado de Hierro Para Cortinas",
+        "sortOrder": 0,
+        "url": "/catalog/images/8174a48b4cfcb3606f2b53497462e18d99fe3ef982cce770dfe3acd64e56202c.webp"
+      }
+    ]
   },
   {
     "id": "7d04968a-eb86-590d-b5a4-b516dd391e2f",
@@ -186,7 +234,7 @@
         "sku": "102GC",
         "barcode": null,
         "attributes": {},
-        "price": 54.0,
+        "price": 54,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -211,7 +259,7 @@
         "sku": "103GC",
         "barcode": null,
         "attributes": {},
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -236,7 +284,7 @@
         "sku": "104GC",
         "barcode": null,
         "attributes": {},
-        "price": 71.0,
+        "price": 71,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -261,12 +309,20 @@
         "sku": "114GL",
         "barcode": null,
         "attributes": {},
-        "price": 165.0,
+        "price": 165,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a5070338-684c-52eb-9863-2f3636fbf33f-tiendanube-382386d95facd9ff574e526e64840ea2ce3f1562ff819928b4c278826da39e4a",
+        "variantId": null,
+        "altText": "Candado Gancho largo 114GL",
+        "sortOrder": 0,
+        "url": "/catalog/images/382386d95facd9ff574e526e64840ea2ce3f1562ff819928b4c278826da39e4a.webp"
+      }
+    ]
   },
   {
     "id": "8dd01e64-855d-5783-b418-df56eef80083",
@@ -286,7 +342,7 @@
         "sku": "112GL",
         "barcode": null,
         "attributes": {},
-        "price": 98.0,
+        "price": 98,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -311,7 +367,7 @@
         "sku": "113GL",
         "barcode": null,
         "attributes": {},
-        "price": 133.0,
+        "price": 133,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -336,12 +392,20 @@
         "sku": "10109",
         "barcode": null,
         "attributes": {},
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f9da7d0a-bd24-54b6-b482-aa5ce8e97698-tiendanube-284a89c15dd948d8d10a2cec1ae36d59241f024863a5fbc9fe96bf9b9fcb5b33",
+        "variantId": null,
+        "altText": "Car Wash 1L Shampoo",
+        "sortOrder": 0,
+        "url": "/catalog/images/284a89c15dd948d8d10a2cec1ae36d59241f024863a5fbc9fe96bf9b9fcb5b33.webp"
+      }
+    ]
   },
   {
     "id": "2a121db8-b062-5e68-bdc4-5d3d3f53e91e",
@@ -363,12 +427,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 55.0,
+        "price": 55,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2a121db8-b062-5e68-bdc4-5d3d3f53e91e-tiendanube-f8e69597ba8e1be33302b6fa26056b37821118553763b98610987487b5c71be6",
+        "variantId": null,
+        "altText": "Carda circular 3' para taladro",
+        "sortOrder": 0,
+        "url": "/catalog/images/f8e69597ba8e1be33302b6fa26056b37821118553763b98610987487b5c71be6.webp"
+      }
+    ]
   },
   {
     "id": "ea5d4304-7b31-575e-b8d4-75ed20549231",
@@ -388,12 +460,20 @@
         "sku": "10493",
         "barcode": null,
         "attributes": {},
-        "price": 37.0,
+        "price": 37,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ea5d4304-7b31-575e-b8d4-75ed20549231-tiendanube-045871f7398a1638258f2b24ecf249154fc8e405e22f68b0116908aaea7350ee",
+        "variantId": null,
+        "altText": "CARDA CIRCULAR ALAMBRE 3\"X0.30 Z1/4\" FOY",
+        "sortOrder": 0,
+        "url": "/catalog/images/045871f7398a1638258f2b24ecf249154fc8e405e22f68b0116908aaea7350ee.webp"
+      }
+    ]
   },
   {
     "id": "6e640230-c814-51c5-95e0-1bcd1b9f0cc8",
@@ -413,12 +493,20 @@
         "sku": "10492",
         "barcode": null,
         "attributes": {},
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6e640230-c814-51c5-95e0-1bcd1b9f0cc8-tiendanube-4f6c7189f02643d6ffbef2d022b5316a0190a6f5857f2ba302580fff08384dd1",
+        "variantId": null,
+        "altText": "CARDA CIRCULAR ALAMBRE ONDULADO 2\"X0.30MM 1/4\" Surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/4f6c7189f02643d6ffbef2d022b5316a0190a6f5857f2ba302580fff08384dd1.webp"
+      }
+    ]
   },
   {
     "id": "a4fcf8f3-32ad-5701-a1d6-8c53481b9cf3",
@@ -438,12 +526,20 @@
         "sku": "10495",
         "barcode": null,
         "attributes": {},
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a4fcf8f3-32ad-5701-a1d6-8c53481b9cf3-tiendanube-e88e860544652bacc23911e1d1452fd6ccf86dfc44207fdde3e018a2cf92777d",
+        "variantId": null,
+        "altText": "CARDA CIRCULAR ALAMBRE ONDULADO 3\"X0.17MM 1/4\" Surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/e88e860544652bacc23911e1d1452fd6ccf86dfc44207fdde3e018a2cf92777d.webp"
+      }
+    ]
   },
   {
     "id": "66542f20-26e1-5b16-b52c-38b9f9c95f94",
@@ -463,12 +559,20 @@
         "sku": "10494",
         "barcode": null,
         "attributes": {},
-        "price": 40.0,
+        "price": 40,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "66542f20-26e1-5b16-b52c-38b9f9c95f94-tiendanube-1ea7b9b2262a8a29f10530af9799fe860cd0c20b02069f80233cb334234a31ef",
+        "variantId": null,
+        "altText": "CARDA COPA ALAMBRE 1\"X0.30MM 1/4\" Surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/1ea7b9b2262a8a29f10530af9799fe860cd0c20b02069f80233cb334234a31ef.webp"
+      }
+    ]
   },
   {
     "id": "854234ce-5320-547e-8645-c770448bc45b",
@@ -488,12 +592,20 @@
         "sku": "10496",
         "barcode": null,
         "attributes": {},
-        "price": 93.0,
+        "price": 93,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "854234ce-5320-547e-8645-c770448bc45b-tiendanube-2b16122a71da1bef422e6827f26a3d80f79f253576a691b438e311b4f0c3d136",
+        "variantId": null,
+        "altText": "CARDA COPA ALAMBRE ONDULADO 3\"X0.35MM 5/8\" Surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/2b16122a71da1bef422e6827f26a3d80f79f253576a691b438e311b4f0c3d136.webp"
+      }
+    ]
   },
   {
     "id": "ba2787ef-28b6-5e1d-9740-a03ccb05eb90",
@@ -513,12 +625,20 @@
         "sku": "10497",
         "barcode": null,
         "attributes": {},
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ba2787ef-28b6-5e1d-9740-a03ccb05eb90-tiendanube-b735361049dda1bbb5052e51fb4ae46118c85f94d5e4d150e460450aafab1955",
+        "variantId": null,
+        "altText": "CARDA COPA ALAMBRE ONDULADO 4\"X0.35MM 5/8\" Surtek",
+        "sortOrder": 0,
+        "url": "/catalog/images/b735361049dda1bbb5052e51fb4ae46118c85f94d5e4d150e460450aafab1955.webp"
+      }
+    ]
   },
   {
     "id": "80ea20d0-1298-56e9-a6b9-f27c31aaa117",
@@ -540,12 +660,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 72.0,
+        "price": 72,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "80ea20d0-1298-56e9-a6b9-f27c31aaa117-tiendanube-d51624edab4f712a0f448e0d7d9034825e63b9bd21c056edc26b876bd8bd4dbc",
+        "variantId": null,
+        "altText": "Carda de copa, alambre grueso, 2-3/4' para taladro",
+        "sortOrder": 0,
+        "url": "/catalog/images/d51624edab4f712a0f448e0d7d9034825e63b9bd21c056edc26b876bd8bd4dbc.webp"
+      }
+    ]
   },
   {
     "id": "232e1431-958b-55e4-9433-9e3392e2d256",
@@ -568,12 +696,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 245.0,
+        "price": 245,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "232e1431-958b-55e4-9433-9e3392e2d256-tiendanube-1b79076e23937c11135dff293812940ffa26a82953983df35f09e43c07d47aaf",
+        "variantId": null,
+        "altText": "Careta para soldar, ergonomica",
+        "sortOrder": 0,
+        "url": "/catalog/images/1b79076e23937c11135dff293812940ffa26a82953983df35f09e43c07d47aaf.webp"
+      }
+    ]
   },
   {
     "id": "e87a1b3a-2b41-5132-8da9-ca95efff46bd",
@@ -593,12 +729,20 @@
         "sku": "10389",
         "barcode": null,
         "attributes": {},
-        "price": 43.0,
+        "price": 43,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e87a1b3a-2b41-5132-8da9-ca95efff46bd-tiendanube-e8848f7e1b33d5f38e539d37ff9423bb06ca18abb31dfb89ba3740094dfb9ae2",
+        "variantId": null,
+        "altText": "Carrete 100m de hilo azul para pesca 1mm",
+        "sortOrder": 0,
+        "url": "/catalog/images/e8848f7e1b33d5f38e539d37ff9423bb06ca18abb31dfb89ba3740094dfb9ae2.webp"
+      }
+    ]
   },
   {
     "id": "7c1067d2-ea14-55bc-a7b0-3fcc510fa6ec",
@@ -618,12 +762,20 @@
         "sku": "12988",
         "barcode": null,
         "attributes": {},
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7c1067d2-ea14-55bc-a7b0-3fcc510fa6ec-tiendanube-e2fda784d2451531b5ed5df3505cef6a7ce356497dd4890d863a5bb95673251a",
+        "variantId": null,
+        "altText": "Carrete de hilo 65m para albañil",
+        "sortOrder": 0,
+        "url": "/catalog/images/e2fda784d2451531b5ed5df3505cef6a7ce356497dd4890d863a5bb95673251a.webp"
+      }
+    ]
   },
   {
     "id": "213f7164-bcb5-511c-983c-3f101e5fee22",
@@ -645,12 +797,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 2850.0,
+        "price": 2850,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "213f7164-bcb5-511c-983c-3f101e5fee22-tiendanube-4d5c647fd3dfe093004bcc30a58518873309487d256b0a7d7179f2dd3d2d449b",
+        "variantId": null,
+        "altText": "Carro de servicio, 3 charolas, Truper",
+        "sortOrder": 0,
+        "url": "/catalog/images/4d5c647fd3dfe093004bcc30a58518873309487d256b0a7d7179f2dd3d2d449b.webp"
+      }
+    ]
   },
   {
     "id": "9be294ce-f1ea-5a6c-8c69-27f8067ffead",
@@ -672,12 +832,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 49.0,
+        "price": 49,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9be294ce-f1ea-5a6c-8c69-27f8067ffead-tiendanube-6fc389627c652911ae2c7e97eb280965d2c22d76e0c9dcd9a8c57db61a142832",
+        "variantId": null,
+        "altText": "Cartucho de grasa 85grs",
+        "sortOrder": 0,
+        "url": "/catalog/images/6fc389627c652911ae2c7e97eb280965d2c22d76e0c9dcd9a8c57db61a142832.webp"
+      }
+    ]
   },
   {
     "id": "c39dae47-00ce-51a6-83cf-81c1cb57a64f",
@@ -700,7 +868,7 @@
           "Presentación": "Pieza",
           "Color": "Transparente"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -712,7 +880,7 @@
           "Presentación": "Pieza",
           "Color": "Blanco"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -724,12 +892,20 @@
           "Presentación": "Pieza",
           "Color": "Negro"
         },
-        "price": 99.0,
+        "price": 99,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c39dae47-00ce-51a6-83cf-81c1cb57a64f-tiendanube-286a3d0b2c2a28a57a4bc2156f656da7757a13c905f7e760a2965189bf3820b0",
+        "variantId": null,
+        "altText": "Cartucho de Sellador 100% de silicon secado rapido",
+        "sortOrder": 0,
+        "url": "/catalog/images/286a3d0b2c2a28a57a4bc2156f656da7757a13c905f7e760a2965189bf3820b0.webp"
+      }
+    ]
   },
   {
     "id": "5fccdb2a-8f43-5017-9042-c85d25e720aa",
@@ -752,7 +928,7 @@
           "Presentación": "Pieza",
           "Color": "Transparente"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -764,7 +940,7 @@
           "Presentación": "Pieza",
           "Color": "Blanco"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -776,12 +952,20 @@
           "Presentación": "Pieza",
           "Color": "Negro"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5fccdb2a-8f43-5017-9042-c85d25e720aa-tiendanube-2b1ca2b1231b29206c27bb7604e0daf087aafa6d476c88f052b7fa529bdda050",
+        "variantId": null,
+        "altText": "Cartucho de Sellador Acrilico",
+        "sortOrder": 0,
+        "url": "/catalog/images/2b1ca2b1231b29206c27bb7604e0daf087aafa6d476c88f052b7fa529bdda050.webp"
+      }
+    ]
   },
   {
     "id": "9f2a009a-7197-5fe8-8e29-1e5089e2c188",
@@ -804,7 +988,7 @@
           "Presentación": "Pieza",
           "Color": "Gris"
         },
-        "price": 145.0,
+        "price": 145,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -816,7 +1000,7 @@
           "Presentación": "Pieza",
           "Color": "Blanco"
         },
-        "price": 129.0,
+        "price": 129,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -828,12 +1012,20 @@
           "Presentación": "Pieza",
           "Color": "Negro"
         },
-        "price": 145.0,
+        "price": 145,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "9f2a009a-7197-5fe8-8e29-1e5089e2c188-tiendanube-0c3a9d800733b7aff105713e84933b8fddbe430d15e8790d90ef380307a98d37",
+        "variantId": null,
+        "altText": "Cartucho de Sellador de poliuretano",
+        "sortOrder": 0,
+        "url": "/catalog/images/0c3a9d800733b7aff105713e84933b8fddbe430d15e8790d90ef380307a98d37.webp"
+      }
+    ]
   },
   {
     "id": "94134a23-d815-54ba-bcad-bdee244883ce",
@@ -855,12 +1047,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 175.0,
+        "price": 175,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "94134a23-d815-54ba-bcad-bdee244883ce-tiendanube-c210b8ba5c2809d1463f3eace778eb12991d91b459eace9987016e3c9a58f5fe",
+        "variantId": null,
+        "altText": "Casco de seguridad color blanco",
+        "sortOrder": 0,
+        "url": "/catalog/images/c210b8ba5c2809d1463f3eace778eb12991d91b459eace9987016e3c9a58f5fe.webp"
+      }
+    ]
   },
   {
     "id": "d7db233c-6e52-50c9-8f3d-8a1d2c8cf6bf",
@@ -882,12 +1082,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 215.0,
+        "price": 215,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d7db233c-6e52-50c9-8f3d-8a1d2c8cf6bf-tiendanube-f178549cbadc0319f78c5d01621214ba8e75663ba07ae8bc9c1b91ba5ff3ae98",
+        "variantId": null,
+        "altText": "Cautin profesional 40 Watts tipo pistola para electronica",
+        "sortOrder": 0,
+        "url": "/catalog/images/f178549cbadc0319f78c5d01621214ba8e75663ba07ae8bc9c1b91ba5ff3ae98.webp"
+      }
+    ]
   },
   {
     "id": "f302c1b2-3493-5edb-af5c-987b4d421555",
@@ -909,12 +1117,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 105.0,
+        "price": 105,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f302c1b2-3493-5edb-af5c-987b4d421555-tiendanube-4d0ded886d2f5936be609a0276ae00ed0312e6de2639a3b4b2f093e216a95ce3",
+        "variantId": null,
+        "altText": "Cautin profesional para electronica de 25 Watts tipo lapiz",
+        "sortOrder": 0,
+        "url": "/catalog/images/4d0ded886d2f5936be609a0276ae00ed0312e6de2639a3b4b2f093e216a95ce3.webp"
+      }
+    ]
   },
   {
     "id": "7d82d0ca-0b35-53ea-9fbc-be403ef49823",
@@ -936,12 +1152,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 165.0,
+        "price": 165,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7d82d0ca-0b35-53ea-9fbc-be403ef49823-tiendanube-75bec33be7f530ef97532a65164b22486aa1f8f3c492c4a58b62f59d6f8741a4",
+        "variantId": null,
+        "altText": "Cautin tipo lapiz de 30 W",
+        "sortOrder": 0,
+        "url": "/catalog/images/75bec33be7f530ef97532a65164b22486aa1f8f3c492c4a58b62f59d6f8741a4.webp"
+      }
+    ]
   },
   {
     "id": "8b3cd9dc-47e5-50eb-a9ab-418984e91a14",
@@ -963,12 +1187,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 110.0,
+        "price": 110,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8b3cd9dc-47e5-50eb-a9ab-418984e91a14-tiendanube-155aa1e61f6d62bbd54e7efe2c793565df75a9f9599a1fb9ef5350a1cd97df83",
+        "variantId": null,
+        "altText": "Cautin tipo lapiz de 30 W con accesorios, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/155aa1e61f6d62bbd54e7efe2c793565df75a9f9599a1fb9ef5350a1cd97df83.webp"
+      }
+    ]
   },
   {
     "id": "e1b72c17-cd0d-5b9d-90c5-17e70593d1fd",
@@ -988,12 +1220,20 @@
         "sku": "11979",
         "barcode": null,
         "attributes": {},
-        "price": 790.0,
+        "price": 790,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e1b72c17-cd0d-5b9d-90c5-17e70593d1fd-tiendanube-b2279388ad31a37fd846829eb50ff79425f11ce29f2c3d031ee1b6588b818365",
+        "variantId": null,
+        "altText": "Cavador mangos de madera 48\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/b2279388ad31a37fd846829eb50ff79425f11ce29f2c3d031ee1b6588b818365.webp"
+      }
+    ]
   },
   {
     "id": "a5a23d26-f8aa-5d05-9fa7-216f4623dd9e",
@@ -1013,12 +1253,20 @@
         "sku": "42024",
         "barcode": null,
         "attributes": {},
-        "price": 53.0,
+        "price": 53,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a5a23d26-f8aa-5d05-9fa7-216f4623dd9e-tiendanube-038034c2a745e9245f704be4b52399cc519f5496049ddc1e09c24bd85283711c",
+        "variantId": null,
+        "altText": "Cemento azul para PVC Foset, 90 ml",
+        "sortOrder": 0,
+        "url": "/catalog/images/038034c2a745e9245f704be4b52399cc519f5496049ddc1e09c24bd85283711c.webp"
+      }
+    ]
   },
   {
     "id": "f2775685-5869-5f2c-8904-535f0dab697d",
@@ -1038,12 +1286,20 @@
         "sku": "10472",
         "barcode": null,
         "attributes": {},
-        "price": 73.0,
+        "price": 73,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f2775685-5869-5f2c-8904-535f0dab697d-tiendanube-ceede845e64e56fe60e4714c3a76029342b56773e26cf5f907155b57d5e6dba7",
+        "variantId": null,
+        "altText": "Cemento CONTACT para CPVC 120ml Amarillo",
+        "sortOrder": 0,
+        "url": "/catalog/images/ceede845e64e56fe60e4714c3a76029342b56773e26cf5f907155b57d5e6dba7.webp"
+      }
+    ]
   },
   {
     "id": "e3496b85-f924-5d71-8791-fe2fc90e944f",
@@ -1063,12 +1319,20 @@
         "sku": "10474",
         "barcode": null,
         "attributes": {},
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e3496b85-f924-5d71-8791-fe2fc90e944f-tiendanube-8a8abc51a6f8eafa5a3231a0b23defada9c608f5b789be7155b5227c15668841",
+        "variantId": null,
+        "altText": "Cemento CONTACT para PVC 60ml RAIN-R-SHINE OATEY",
+        "sortOrder": 0,
+        "url": "/catalog/images/8a8abc51a6f8eafa5a3231a0b23defada9c608f5b789be7155b5227c15668841.webp"
+      }
+    ]
   },
   {
     "id": "3180f74a-2090-5999-b515-635d92a3e85e",
@@ -1088,12 +1352,20 @@
         "sku": "10350",
         "barcode": null,
         "attributes": {},
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3180f74a-2090-5999-b515-635d92a3e85e-tiendanube-ce28a056f182572e73519812c5ef9ef93f8616c6a96c0941b6b8fc51d4ad35f4",
+        "variantId": null,
+        "altText": "Cemento CPVC 60ml CONTACT",
+        "sortOrder": 0,
+        "url": "/catalog/images/ce28a056f182572e73519812c5ef9ef93f8616c6a96c0941b6b8fc51d4ad35f4.webp"
+      }
+    ]
   },
   {
     "id": "32e8cc41-9fd2-5f02-bc46-a58414673316",
@@ -1115,11 +1387,19 @@
         "attributes": {
           "Marca": "MOCTEZUMA"
         },
-        "price": 132.0,
+        "price": 132,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "32e8cc41-9fd2-5f02-bc46-a58414673316-tiendanube-ac77e761cbfd6383419e6e5f1d8f012c446f11e6c233ea5f6c959606bc9412a0",
+        "variantId": null,
+        "altText": "Cemento gris bulto de 25kg",
+        "sortOrder": 0,
+        "url": "/catalog/images/ac77e761cbfd6383419e6e5f1d8f012c446f11e6c233ea5f6c959606bc9412a0.webp"
+      }
+    ]
   }
 ]

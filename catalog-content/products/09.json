@@ -19,12 +19,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 92.0,
+        "price": 92,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "071149e0-4855-584d-88c7-3ea8f8ec0725-tiendanube-7255c81923c27a5a24f0caad33719700f08bd3a4133ae2b4ba3dad26ed12d207",
+        "variantId": null,
+        "altText": "COPLE MACHO 1/4NPT",
+        "sortOrder": 0,
+        "url": "/catalog/images/7255c81923c27a5a24f0caad33719700f08bd3a4133ae2b4ba3dad26ed12d207.webp"
+      }
+    ]
   },
   {
     "id": "10583be1-3577-5e05-b2f8-5c8578f92f06",
@@ -42,7 +50,7 @@
         "sku": "10362",
         "barcode": null,
         "attributes": {},
-        "price": 13.0,
+        "price": 13,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -69,12 +77,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 4.0,
+        "price": 4,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "740f2e23-884e-518b-8837-dd4ba58ddc6f-tiendanube-97050f09100c55914fcc464a549908473157fb51fc1eba57e8450d710c9e63b9",
+        "variantId": null,
+        "altText": "Cople Reduccion 3/4\"-1/2\" CPVC",
+        "sortOrder": 0,
+        "url": "/catalog/images/97050f09100c55914fcc464a549908473157fb51fc1eba57e8450d710c9e63b9.webp"
+      }
+    ]
   },
   {
     "id": "59de887c-8d33-5f30-9b67-5a9f7c62bd07",
@@ -97,7 +113,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 16.0,
+        "price": 16,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -109,12 +125,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 25.0,
+        "price": 25,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "59de887c-8d33-5f30-9b67-5a9f7c62bd07-tiendanube-98066b55f84ee6603ba22c1c1d720bbeac72b1c4c42ba16bb66a62e96f438d81",
+        "variantId": null,
+        "altText": "Cople reforzado, acero galvanizado",
+        "sortOrder": 0,
+        "url": "/catalog/images/98066b55f84ee6603ba22c1c1d720bbeac72b1c4c42ba16bb66a62e96f438d81.webp"
+      }
+    ]
   },
   {
     "id": "a4b0f454-b5ac-5542-8014-a5d00e473933",
@@ -137,7 +161,7 @@
           "Presentación": "Pieza",
           "Medida": "1/2\""
         },
-        "price": 4.0,
+        "price": 4,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -149,12 +173,20 @@
           "Presentación": "Pieza",
           "Medida": "3/4\""
         },
-        "price": 7.0,
+        "price": 7,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a4b0f454-b5ac-5542-8014-a5d00e473933-tiendanube-4882dd8f761d47628ea9248391665270ce8efb7c8c01aed2c996339b2fd276d7",
+        "variantId": null,
+        "altText": "Cople Tuboplus - PPR",
+        "sortOrder": 0,
+        "url": "/catalog/images/4882dd8f761d47628ea9248391665270ce8efb7c8c01aed2c996339b2fd276d7.webp"
+      }
+    ]
   },
   {
     "id": "2fb7ff39-bf07-5975-8366-70d466a9bafa",
@@ -176,12 +208,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 385.0,
+        "price": 385,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2fb7ff39-bf07-5975-8366-70d466a9bafa-tiendanube-0e7a18dfa8ab0c5285c75c5bc48dd717ade67308e8ade2a42a6760bf2291343b",
+        "variantId": null,
+        "altText": "Corta pernos",
+        "sortOrder": 0,
+        "url": "/catalog/images/0e7a18dfa8ab0c5285c75c5bc48dd717ade67308e8ade2a42a6760bf2291343b.webp"
+      }
+    ]
   },
   {
     "id": "4a12649b-1f1e-5105-9920-c74152fd343c",
@@ -204,12 +244,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 299.0,
+        "price": 299,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "4a12649b-1f1e-5105-9920-c74152fd343c-tiendanube-431698cf6e7aba328678c607a21b876f0d670763ab6cec8afa93186b8a789fb0",
+        "variantId": null,
+        "altText": "Cortador de tubo de cobre, hasta 1-1/4'(32 mm)",
+        "sortOrder": 0,
+        "url": "/catalog/images/431698cf6e7aba328678c607a21b876f0d670763ab6cec8afa93186b8a789fb0.webp"
+      }
+    ]
   },
   {
     "id": "c7d6b418-c7b7-53cb-a5ab-8d462c3657e1",
@@ -232,12 +280,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 149.0,
+        "price": 149,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c7d6b418-c7b7-53cb-a5ab-8d462c3657e1-tiendanube-124f4ebd49a9ec14e2e28276e83c1d9ed2e383a0cd800154b786f47d8c5ecd55",
+        "variantId": null,
+        "altText": "Cortador de tubo de cobre, hasta 1-1/8'(30 mm), Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/124f4ebd49a9ec14e2e28276e83c1d9ed2e383a0cd800154b786f47d8c5ecd55.webp"
+      }
+    ]
   },
   {
     "id": "e0567a5f-7b93-5bdb-b149-9705a1ae89fd",
@@ -257,12 +313,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 65.0,
+        "price": 65,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e0567a5f-7b93-5bdb-b149-9705a1ae89fd-tiendanube-4d64867bc73dd076b4b87d5c8b05a020963993c39bb4e10eb4ebb2f0f1fd6ea0",
+        "variantId": null,
+        "altText": "Cortador de vidrio",
+        "sortOrder": 0,
+        "url": "/catalog/images/4d64867bc73dd076b4b87d5c8b05a020963993c39bb4e10eb4ebb2f0f1fd6ea0.webp"
+      }
+    ]
   },
   {
     "id": "f3a5eb88-0381-5ef4-88a3-35f94e005a21",
@@ -284,12 +348,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "f3a5eb88-0381-5ef4-88a3-35f94e005a21-tiendanube-79137adfed706b2e131dbe79a39040cc4e77fcd30b995033dd7e6c92b361238c",
+        "variantId": null,
+        "altText": "Crayon industrial rojo, 11 cm",
+        "sortOrder": 0,
+        "url": "/catalog/images/79137adfed706b2e131dbe79a39040cc4e77fcd30b995033dd7e6c92b361238c.webp"
+      }
+    ]
   },
   {
     "id": "44863cbe-942f-5db7-b7ef-43423dd721a4",
@@ -309,12 +381,20 @@
         "sku": "10104",
         "barcode": null,
         "attributes": {},
-        "price": 53.0,
+        "price": 53,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "44863cbe-942f-5db7-b7ef-43423dd721a4-tiendanube-8f001b285dae570e095167c2d6944d231a1aae0bf903f56b3a2f2f1da4ff8269",
+        "variantId": null,
+        "altText": "Crema Quita Gotas 300ml",
+        "sortOrder": 0,
+        "url": "/catalog/images/8f001b285dae570e095167c2d6944d231a1aae0bf903f56b3a2f2f1da4ff8269.webp"
+      }
+    ]
   },
   {
     "id": "ce16b656-3c70-5081-8161-25388ecd2299",
@@ -337,7 +417,7 @@
           "Presentación": "Pieza",
           "Medida": "11"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -349,7 +429,7 @@
           "Presentación": "Pieza",
           "Medida": "12"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -361,12 +441,20 @@
           "Presentación": "Pieza",
           "Medida": "Transparente"
         },
-        "price": 20.0,
+        "price": 20,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "ce16b656-3c70-5081-8161-25388ecd2299-tiendanube-f18d17051fed690652cd3fcd04f8215973b8e0043cc33d5149a8b01c064d505d",
+        "variantId": null,
+        "altText": "Cristal sombras para careta",
+        "sortOrder": 0,
+        "url": "/catalog/images/f18d17051fed690652cd3fcd04f8215973b8e0043cc33d5149a8b01c064d505d.webp"
+      }
+    ]
   },
   {
     "id": "3d628bcd-09b8-52e8-b903-81b27b087a45",
@@ -384,7 +472,7 @@
         "sku": "10030",
         "barcode": null,
         "attributes": {},
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -425,7 +513,7 @@
           "Medida": "3/16\"",
           "Presentación": "Por metro"
         },
-        "price": 46.0,
+        "price": 46,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -437,7 +525,7 @@
           "Medida": "1/4\"",
           "Presentación": "Por metro"
         },
-        "price": 80.0,
+        "price": 80,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -466,7 +554,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "62712f5b-4296-5f52-8c8d-ff525262b420-tiendanube-1cf7a65652c19f4dfe77c925af07d0867a63b7e8588a980880b4cf6135af1ff3",
+        "variantId": null,
+        "altText": "Cubeta de Cadena Galvanizada",
+        "sortOrder": 0,
+        "url": "/catalog/images/1cf7a65652c19f4dfe77c925af07d0867a63b7e8588a980880b4cf6135af1ff3.webp"
+      }
+    ]
   },
   {
     "id": "0a3166a6-8a20-5cb0-b169-964f3146faa2",
@@ -489,7 +585,7 @@
           "Medida": "Cubeta #10",
           "Presentación": "Pieza"
         },
-        "price": 40.0,
+        "price": 40,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -501,7 +597,7 @@
           "Medida": "Cubeta #12",
           "Presentación": "Pieza"
         },
-        "price": 31.0,
+        "price": 31,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -513,7 +609,7 @@
           "Medida": "Cubeta #12 Reforzada",
           "Presentación": "Pieza"
         },
-        "price": 48.0,
+        "price": 48,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -525,7 +621,7 @@
           "Medida": "Cubeta #14",
           "Presentación": "Pieza"
         },
-        "price": 54.0,
+        "price": 54,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -537,12 +633,20 @@
           "Medida": "Cubeta #16",
           "Presentación": "Pieza"
         },
-        "price": 50.0,
+        "price": 50,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0a3166a6-8a20-5cb0-b169-964f3146faa2-tiendanube-31564f6f047d4d827edd830a71765083243d073b2ad7b12b75a0390861c00e30",
+        "variantId": null,
+        "altText": "Cubeta Plastica",
+        "sortOrder": 0,
+        "url": "/catalog/images/31564f6f047d4d827edd830a71765083243d073b2ad7b12b75a0390861c00e30.webp"
+      }
+    ]
   },
   {
     "id": "a962a215-e0d2-51c8-9901-859c4a89598f",
@@ -564,12 +668,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 22.0,
+        "price": 22,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "a962a215-e0d2-51c8-9901-859c4a89598f-tiendanube-8d543bf4ebfd5577526b32e5f5b8e753a45f21f58129c03fe7ac52cd2ead0f4f",
+        "variantId": null,
+        "altText": "Cubretaladros 1 3/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/8d543bf4ebfd5577526b32e5f5b8e753a45f21f58129c03fe7ac52cd2ead0f4f.webp"
+      }
+    ]
   },
   {
     "id": "3aff1933-4d74-5ce8-972a-b80c579055e0",
@@ -591,12 +703,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 89.0,
+        "price": 89,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3aff1933-4d74-5ce8-972a-b80c579055e0-tiendanube-939acf30d83d7b4336352832639cfb1eff135a8aedd0abb129aa2952240d69a2",
+        "variantId": null,
+        "altText": "Cuchara para albañil, 9', Pretul, tipo centroamericana",
+        "sortOrder": 0,
+        "url": "/catalog/images/939acf30d83d7b4336352832639cfb1eff135a8aedd0abb129aa2952240d69a2.webp"
+      }
+    ]
   },
   {
     "id": "754c24dd-3d82-514b-ba58-be5c1caa9d3e",
@@ -616,12 +736,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 84.0,
+        "price": 84,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "754c24dd-3d82-514b-ba58-be5c1caa9d3e-tiendanube-bd3260dffe6e274c44665294e53f6e83aff5659b6fd9bbb20ede67eb0986f573",
+        "variantId": null,
+        "altText": "Cuchara para albañil, 9', tipo Merida, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/bd3260dffe6e274c44665294e53f6e83aff5659b6fd9bbb20ede67eb0986f573.webp"
+      }
+    ]
   },
   {
     "id": "6803ab1e-b1a0-595a-a916-9fbc062d24b9",
@@ -641,12 +769,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 82.0,
+        "price": 82,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6803ab1e-b1a0-595a-a916-9fbc062d24b9-tiendanube-90dee55d145916d5e52144cc627b1cdb197ddabd441627511ff011d0f5ab3417",
+        "variantId": null,
+        "altText": "Cuchara para albañil, tipo Filadelfia, 9' Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/90dee55d145916d5e52144cc627b1cdb197ddabd441627511ff011d0f5ab3417.webp"
+      }
+    ]
   },
   {
     "id": "8f6a46cc-6b6f-5bdd-9846-b006fd1f4bf7",
@@ -684,7 +820,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "8f6a46cc-6b6f-5bdd-9846-b006fd1f4bf7-tiendanube-f1d1e18242b89728887890f32c9eecc1c4673c4140d3f04a3565ec5aab0fd48c",
+        "variantId": null,
+        "altText": "Cuchara para jardín",
+        "sortOrder": 0,
+        "url": "/catalog/images/f1d1e18242b89728887890f32c9eecc1c4673c4140d3f04a3565ec5aab0fd48c.webp"
+      }
+    ]
   },
   {
     "id": "e1a79188-a618-533e-a6c3-f9edfb68110a",
@@ -706,12 +850,20 @@
         "attributes": {
           "Presentación": "Blister"
         },
-        "price": 39.0,
+        "price": 39,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e1a79188-a618-533e-a6c3-f9edfb68110a-tiendanube-686ce88b8c51c780bc828b62abe886587d638841384a8ffd1d9c6d26eb20437e",
+        "variantId": null,
+        "altText": "Cuchillas de repuesto para cutter de 18 mm",
+        "sortOrder": 0,
+        "url": "/catalog/images/686ce88b8c51c780bc828b62abe886587d638841384a8ffd1d9c6d26eb20437e.webp"
+      }
+    ]
   },
   {
     "id": "05aa0707-c424-5062-885b-5ed4a418c1d9",
@@ -733,12 +885,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 32.0,
+        "price": 32,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "05aa0707-c424-5062-885b-5ed4a418c1d9-tiendanube-2b0855c1f19cb2c0d3b60a9ac7de84fefdb22331acfb2deb8d97816350686c9f",
+        "variantId": null,
+        "altText": "cuchillo de chef",
+        "sortOrder": 0,
+        "url": "/catalog/images/2b0855c1f19cb2c0d3b60a9ac7de84fefdb22331acfb2deb8d97816350686c9f.webp"
+      }
+    ]
   },
   {
     "id": "e0da401f-e005-5a0a-b77b-96e3b8419eed",
@@ -758,12 +918,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 19.0,
+        "price": 19,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e0da401f-e005-5a0a-b77b-96e3b8419eed-tiendanube-6b188a6303619f46da9aa3e9d558b9303ba47f12fa971db889aafbe74557bd93",
+        "variantId": null,
+        "altText": "cuchillo para asado con sierra",
+        "sortOrder": 0,
+        "url": "/catalog/images/6b188a6303619f46da9aa3e9d558b9303ba47f12fa971db889aafbe74557bd93.webp"
+      }
+    ]
   },
   {
     "id": "7f892caf-e70a-535c-97a8-284c9e144b3a",
@@ -786,7 +954,7 @@
           "Presentación": "Pieza",
           "Talla": "Con Guia"
         },
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       },
@@ -798,12 +966,20 @@
           "Presentación": "Pieza",
           "Talla": "Sin guia"
         },
-        "price": 28.0,
+        "price": 28,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7f892caf-e70a-535c-97a8-284c9e144b3a-tiendanube-b34b9886ac5425b3051b95d5c3f00a33a532611242aa33706c93141d10602165",
+        "variantId": null,
+        "altText": "Cuello de Cera para WC",
+        "sortOrder": 0,
+        "url": "/catalog/images/b34b9886ac5425b3051b95d5c3f00a33a532611242aa33706c93141d10602165.webp"
+      }
+    ]
   },
   {
     "id": "531e6b46-ca7d-5922-a9b4-8342c7763def",
@@ -823,12 +999,20 @@
         "sku": "10438",
         "barcode": null,
         "attributes": {},
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "531e6b46-ca7d-5922-a9b4-8342c7763def-tiendanube-51575afcd57f293c9f93ef971f278c60565bf1657a5006faeeeaf88e330493db",
+        "variantId": null,
+        "altText": "Cuello de cera para WC con guia",
+        "sortOrder": 0,
+        "url": "/catalog/images/51575afcd57f293c9f93ef971f278c60565bf1657a5006faeeeaf88e330493db.webp"
+      }
+    ]
   },
   {
     "id": "a730dc69-50ff-5ab5-8cc7-cc6e2857591d",
@@ -846,7 +1030,7 @@
         "sku": "49821",
         "barcode": null,
         "attributes": {},
-        "price": 180.0,
+        "price": 180,
         "promotionalPrice": null,
         "currency": "MXN"
       }
@@ -872,12 +1056,20 @@
         "sku": "48392",
         "barcode": null,
         "attributes": {},
-        "price": 26.0,
+        "price": 26,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c6ca81e4-7d82-55be-b4f4-841241fcd932-tiendanube-bf8e74dc1242546f6ac7f803b1d968327d5194d3ec4752cb01b15ec99c8ac9c9",
+        "variantId": null,
+        "altText": "Cuerda piola 15m",
+        "sortOrder": 0,
+        "url": "/catalog/images/bf8e74dc1242546f6ac7f803b1d968327d5194d3ec4752cb01b15ec99c8ac9c9.webp"
+      }
+    ]
   },
   {
     "id": "315ee197-c46e-5e57-a82e-fe0cab5d1712",
@@ -915,7 +1107,15 @@
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "315ee197-c46e-5e57-a82e-fe0cab5d1712-tiendanube-35ae9714d48acd4d7188ef6ee46e07a2d1f3387c965a3e2d73a330eebef26505",
+        "variantId": null,
+        "altText": "Cultivador para jardín",
+        "sortOrder": 0,
+        "url": "/catalog/images/35ae9714d48acd4d7188ef6ee46e07a2d1f3387c965a3e2d73a330eebef26505.webp"
+      }
+    ]
   },
   {
     "id": "7a740b9e-84b1-5021-9f61-323b88ef7594",
@@ -935,12 +1135,20 @@
         "sku": "10063",
         "barcode": null,
         "attributes": {},
-        "price": 58.0,
+        "price": 58,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "7a740b9e-84b1-5021-9f61-323b88ef7594-tiendanube-75cb6f340b871f3b7250cabb5233362cb96a519497a2b91e8ed5951d8ffbf0e4",
+        "variantId": null,
+        "altText": "Cut Gras 1L",
+        "sortOrder": 0,
+        "url": "/catalog/images/75cb6f340b871f3b7250cabb5233362cb96a519497a2b91e8ed5951d8ffbf0e4.webp"
+      }
+    ]
   },
   {
     "id": "c50a5aaa-5987-5816-86fb-9f0c5a1c1dfe",
@@ -962,12 +1170,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 62.0,
+        "price": 62,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "c50a5aaa-5987-5816-86fb-9f0c5a1c1dfe-tiendanube-dde2ba74c3c3a20dbfc533aea815c004024a87ef235ab3f143031c7335a1aaea",
+        "variantId": null,
+        "altText": "Cutter 9 mm profesional con alma metálica y grip",
+        "sortOrder": 0,
+        "url": "/catalog/images/dde2ba74c3c3a20dbfc533aea815c004024a87ef235ab3f143031c7335a1aaea.webp"
+      }
+    ]
   },
   {
     "id": "57682b25-4014-5134-9a8b-8078328d15a4",
@@ -987,12 +1203,20 @@
         "sku": "10354",
         "barcode": null,
         "attributes": {},
-        "price": 9.0,
+        "price": 9,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "57682b25-4014-5134-9a8b-8078328d15a4-tiendanube-b66202082eb3af7a9d992a2edf9d134da4afab39563cdde6e44f115285f4df90",
+        "variantId": null,
+        "altText": "Cuña con Mango 4.5\" X 2-3/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/b66202082eb3af7a9d992a2edf9d134da4afab39563cdde6e44f115285f4df90.webp"
+      }
+    ]
   },
   {
     "id": "3e307c63-1f26-59c7-8cc6-266e9f4a1445",
@@ -1012,12 +1236,20 @@
         "sku": "10353",
         "barcode": null,
         "attributes": {},
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "3e307c63-1f26-59c7-8cc6-266e9f4a1445-tiendanube-a21babab1ea4250651652f93a7f8632b8670caaa858e026849c834ac27d91253",
+        "variantId": null,
+        "altText": "Cuña con mango 4.5\" x 5\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/a21babab1ea4250651652f93a7f8632b8670caaa858e026849c834ac27d91253.webp"
+      }
+    ]
   },
   {
     "id": "55fe608d-a36b-5eed-8b36-6be49d0eb072",
@@ -1037,12 +1269,20 @@
         "sku": "21640",
         "barcode": null,
         "attributes": {},
-        "price": 9.0,
+        "price": 9,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "55fe608d-a36b-5eed-8b36-6be49d0eb072-tiendanube-bafbf4d66f70ae405e12cb71ced1671f4c30e9eca114231e3b2b03fb51871129",
+        "variantId": null,
+        "altText": "Cuña de 4 X 3\", sin mango, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/bafbf4d66f70ae405e12cb71ced1671f4c30e9eca114231e3b2b03fb51871129.webp"
+      }
+    ]
   },
   {
     "id": "6d6c2344-5f94-50a4-bdcf-b54dca353a76",
@@ -1062,12 +1302,20 @@
         "sku": "21641",
         "barcode": null,
         "attributes": {},
-        "price": 11.0,
+        "price": 11,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "6d6c2344-5f94-50a4-bdcf-b54dca353a76-tiendanube-717fc8817832b9b2f8d9d2c83a27c7c94c920d6670027f6662f20d2f5ae4a590",
+        "variantId": null,
+        "altText": "Cuña de 4 X 5', sin mango, Pretul",
+        "sortOrder": 0,
+        "url": "/catalog/images/717fc8817832b9b2f8d9d2c83a27c7c94c920d6670027f6662f20d2f5ae4a590.webp"
+      }
+    ]
   },
   {
     "id": "d499b8cb-561a-5264-bcdd-f6580a1a7c52",
@@ -1089,12 +1337,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 34.0,
+        "price": 34,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "d499b8cb-561a-5264-bcdd-f6580a1a7c52-tiendanube-18d6f1f261d7e767e278675016fcce3166118a7b2ed85fc2901f2a01813b901e",
+        "variantId": null,
+        "altText": "Dado 12mm con cuadro de 1/4\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/18d6f1f261d7e767e278675016fcce3166118a7b2ed85fc2901f2a01813b901e.webp"
+      }
+    ]
   },
   {
     "id": "2ee9ca30-0067-5923-be19-d5519fe9d834",
@@ -1116,12 +1372,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 30.0,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "2ee9ca30-0067-5923-be19-d5519fe9d834-tiendanube-841011f1ec03a5495b1ff26365c2c361d07068263ba2aa9af1490ae0e72b4bca",
+        "variantId": null,
+        "altText": "Dado 9/32 para cuadro de 1/4",
+        "sortOrder": 0,
+        "url": "/catalog/images/841011f1ec03a5495b1ff26365c2c361d07068263ba2aa9af1490ae0e72b4bca.webp"
+      }
+    ]
   },
   {
     "id": "112ff7db-db7f-5510-9032-e29800e69c91",
@@ -1143,12 +1407,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 70.0,
+        "price": 70,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "112ff7db-db7f-5510-9032-e29800e69c91-tiendanube-687040d9b11a72199dde2ccaa9c7704a5bf5990248996a54614f3c56523e1e0c",
+        "variantId": null,
+        "altText": "Dado de 7/8\", 6 puntas cuadro de 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/687040d9b11a72199dde2ccaa9c7704a5bf5990248996a54614f3c56523e1e0c.webp"
+      }
+    ]
   },
   {
     "id": "0ede215a-b6eb-5c68-9cd4-5014af6e4294",
@@ -1168,12 +1440,20 @@
         "sku": "100822",
         "barcode": null,
         "attributes": {},
-        "price": 35.0,
+        "price": 35,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "0ede215a-b6eb-5c68-9cd4-5014af6e4294-tiendanube-0a0e839bfe3e49ac4ad631ff37a6b9f618262417ab26e96ea7529bb8bc9893ed",
+        "variantId": null,
+        "altText": "Dado de impacto Magnetico de 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/0a0e839bfe3e49ac4ad631ff37a6b9f618262417ab26e96ea7529bb8bc9893ed.webp"
+      }
+    ]
   },
   {
     "id": "188f46d9-7523-5183-bfe4-dbc96a71f38d",
@@ -1195,12 +1475,20 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 36.0,
+        "price": 36,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "188f46d9-7523-5183-bfe4-dbc96a71f38d-tiendanube-bcecd0e002318f44da405d21b5bb4f00c084bc301da364f5410e080a7f20f0a7",
+        "variantId": null,
+        "altText": "Dado hexagonal 3/8\" cuadro de 3/8\"",
+        "sortOrder": 0,
+        "url": "/catalog/images/bcecd0e002318f44da405d21b5bb4f00c084bc301da364f5410e080a7f20f0a7.webp"
+      }
+    ]
   },
   {
     "id": "5ac3f17f-d2ca-5a17-b0d5-58d8dcf70e0a",
@@ -1222,11 +1510,19 @@
         "attributes": {
           "Presentación": "Pieza"
         },
-        "price": 15.0,
+        "price": 15,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "5ac3f17f-d2ca-5a17-b0d5-58d8dcf70e0a-tiendanube-a34fe48f5515c01342a2f8177b1a1452dfcfd46260e43580d6df95babc6738af",
+        "variantId": null,
+        "altText": "Dado magnetico 10mm",
+        "sortOrder": 0,
+        "url": "/catalog/images/a34fe48f5515c01342a2f8177b1a1452dfcfd46260e43580d6df95babc6738af.webp"
+      }
+    ]
   }
 ]
