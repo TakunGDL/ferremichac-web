@@ -527,18 +527,18 @@
         "sku": "Cloro10",
         "barcode": "7686767",
         "attributes": {},
-        "price": 20,
+        "price": 30,
         "promotionalPrice": null,
         "currency": "MXN"
       }
     ],
     "images": [
       {
-        "id": "1c73f891-2ee9-4cb9-b20d-3f261d0668c0",
+        "id": "1aa585a6-53d3-4213-849e-15189a37c8d4",
         "variantId": null,
         "altText": "pastilla de cloro",
         "sortOrder": 0,
-        "url": "/catalog/images/61b6a463fffd9be708f39cc26d76736a09bf3ebfb655aa2f05dcb74c57df58a8.webp"
+        "url": "/catalog/images/5d5fc3c51ef4af5df5d5216d74cbc397566c6df0646081fbfc959562031c6a7a.webp"
       }
     ],
     "published": true
