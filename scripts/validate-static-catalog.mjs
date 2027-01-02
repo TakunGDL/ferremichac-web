@@ -21,6 +21,6 @@ for (const product of data.products) {
 const files = readdirSync(publicDir, { recursive: true, withFileTypes: true }).filter(file=>file.isFile())
 if (files.length > 19900) throw new Error('Demasiados archivos para Cloudflare Pages Free.')
 for (const file of files) if(statSync(resolve(file.parentPath,file.name)).size > 25*1024*1024) throw new Error('Archivo demasiado grande: '+file.name)
-const xml = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">','<url><loc>https://www.ferremichac.com/</loc></url>',...Array.from(slugs, slug=>'<url><loc>https://www.ferremichac.com/producto/'+encodeURIComponent(slug).replace(/&/g,'&amp;')+'</loc></url>'),'</urlset>'].join('\n')
+const xml = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">','<url><loc>https://ferremichac.com/</loc></url>',...Array.from(slugs, slug=>'<url><loc>https://ferremichac.com/producto/'+encodeURIComponent(slug).replace(/&/g,'&amp;')+'</loc></url>'),'</urlset>'].join('\n')
 writeFileSync(resolve(publicDir,'sitemap.xml'),xml+'\n')
 console.log('Catálogo validado:',data.products.length,'productos; sitemap generado.')
