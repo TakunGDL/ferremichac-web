@@ -35,15 +35,20 @@ async function authorize(req,env){
     stage='email_not_allowed';if(typeof claims.email!=='string'||!emails.includes(claims.email.toLowerCase()))throw Error('claim')
     stage='verification_keys'
     if(keyCache.issuer!==issuer||keyCache.until<=Date.now()||!keyCache.keys.some(k=>k.kid===head.kid)){
-      const r=await fetch(issuer+'/cdn-cgi/access/certs',{redirect:'error'});if(!r.ok)throw Error('keys')
-      const d=await r.json();if(!Array.isArray(d.keys))throw Error('keys')
+      stage='verification_keys_fetch'
+      const r=await fetch(issuer+'/cdn-cgi/access/certs',{redirect:'manual',headers:{Accept:'application/json','User-Agent':'FerreMichac-admin/1.0'}})
+      if(!r.ok){stage='verification_keys_http_'+r.status;throw Error('keys')}
+      stage='verification_keys_json'
+      const d=await r.json()
+      stage='verification_keys_format'
+      if(!Array.isArray(d.keys)||!d.keys.length)throw Error('keys')
       keyCache={issuer,until:Date.now()+300000,keys:d.keys}
     }
     stage='signing_key';const jwk=keyCache.keys.find(k=>k.kid===head.kid&&k.kty==='RSA');if(!jwk)throw Error('key')
     const key=await crypto.subtle.importKey('jwk',jwk,{name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'},false,['verify'])
     stage='signature_invalid';if(!await crypto.subtle.verify('RSASSA-PKCS1-v1_5',key,b64url(s),enc.encode(h+'.'+p)))throw Error('signature')
     return claims.email
-  }catch{console.warn('FM_ADMIN_AUTH: '+stage);fail(403,'Sesión no autorizada o vencida.')}
+  }catch{console.warn('FM_ADMIN_AUTH: '+stage);if(stage.startsWith('verification_keys'))fail(503,'No se pudo verificar la sesión con Cloudflare. Intenta nuevamente.');fail(403,'Sesión no autorizada o vencida.')}
 }
 async function gh(env,path,method='GET',body){
   if(!env.GITHUB_TOKEN)fail(503,'Falta configurar la clave privada de publicación.')
