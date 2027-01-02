@@ -21,23 +21,29 @@ let keyCache = {issuer:'',until:0,keys:[]}
 async function authorize(req,env){
   const issuer=env.ACCESS_ISSUER, aud=env.ACCESS_AUD
   const emails=(env.ADMIN_EMAILS||'').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean)
-  if(!/^https:\/\/[a-z0-9-]+\.cloudflareaccess\.com$/.test(issuer||'')||!aud||!emails.length)fail(503,'Administración aún no configurada. Contacta al propietario.')
+  if(!/^https:\/\/[a-z0-9-]+\.cloudflareaccess\.com$/.test(issuer||'')||!aud||!emails.length){console.warn('FM_ADMIN_AUTH: config_incomplete');fail(503,'Administración aún no configurada. Contacta al propietario.')}
   const jwt=req.headers.get('Cf-Access-Jwt-Assertion')||''
-  if(jwt.length>16000||!/^[-\w]+\.[-\w]+\.[-\w]+$/.test(jwt))fail(403,'Acceso privado. Inicia sesión con Cloudflare Access.')
+  if(jwt.length>16000||!/^[-\w]+\.[-\w]+\.[-\w]+$/.test(jwt)){console.warn('FM_ADMIN_AUTH: token_missing_or_malformed');fail(403,'Acceso privado. Inicia sesión con Cloudflare Access.')}
+  let stage='token_decode'
   try{
     const [h,p,s]=jwt.split('.'),head=JSON.parse(dec.decode(b64url(h))),claims=JSON.parse(dec.decode(b64url(p)))
     const now=Math.floor(Date.now()/1000)
-    if(head.alg!=='RS256'||typeof head.kid!=='string'||claims.iss!==issuer||!(Array.isArray(claims.aud)?claims.aud:[claims.aud]).includes(aud)||!Number.isFinite(claims.exp)||claims.exp<=now||(claims.nbf!==undefined&&(!Number.isFinite(claims.nbf)||claims.nbf>now))||typeof claims.email!=='string'||!emails.includes(claims.email.toLowerCase()))throw Error('claim')
+    stage='algorithm_or_key_id';if(head.alg!=='RS256'||typeof head.kid!=='string')throw Error('claim')
+    stage='issuer_mismatch';if(claims.iss!==issuer)throw Error('claim')
+    stage='audience_mismatch';if(!(Array.isArray(claims.aud)?claims.aud:[claims.aud]).includes(aud))throw Error('claim')
+    stage='token_time';if(!Number.isFinite(claims.exp)||claims.exp<=now||(claims.nbf!==undefined&&(!Number.isFinite(claims.nbf)||claims.nbf>now)))throw Error('claim')
+    stage='email_not_allowed';if(typeof claims.email!=='string'||!emails.includes(claims.email.toLowerCase()))throw Error('claim')
+    stage='verification_keys'
     if(keyCache.issuer!==issuer||keyCache.until<=Date.now()||!keyCache.keys.some(k=>k.kid===head.kid)){
       const r=await fetch(issuer+'/cdn-cgi/access/certs',{redirect:'error'});if(!r.ok)throw Error('keys')
       const d=await r.json();if(!Array.isArray(d.keys))throw Error('keys')
       keyCache={issuer,until:Date.now()+300000,keys:d.keys}
     }
-    const jwk=keyCache.keys.find(k=>k.kid===head.kid&&k.kty==='RSA');if(!jwk)throw Error('key')
+    stage='signing_key';const jwk=keyCache.keys.find(k=>k.kid===head.kid&&k.kty==='RSA');if(!jwk)throw Error('key')
     const key=await crypto.subtle.importKey('jwk',jwk,{name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'},false,['verify'])
-    if(!await crypto.subtle.verify('RSASSA-PKCS1-v1_5',key,b64url(s),enc.encode(h+'.'+p)))throw Error('signature')
+    stage='signature_invalid';if(!await crypto.subtle.verify('RSASSA-PKCS1-v1_5',key,b64url(s),enc.encode(h+'.'+p)))throw Error('signature')
     return claims.email
-  }catch{fail(403,'Sesión no autorizada o vencida.')}
+  }catch{console.warn('FM_ADMIN_AUTH: '+stage);fail(403,'Sesión no autorizada o vencida.')}
 }
 async function gh(env,path,method='GET',body){
   if(!env.GITHUB_TOKEN)fail(503,'Falta configurar la clave privada de publicación.')
