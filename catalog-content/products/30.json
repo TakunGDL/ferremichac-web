@@ -508,5 +508,31 @@
         "url": "/catalog/images/525da18cc5d2315f695818e00a65a5bb18e4e01f02841c6ba75cbafe11bc2ade.webp"
       }
     ]
+  },
+  {
+    "id": "72001211-f7c2-40ac-9c76-1d8b33bb4255",
+    "name": "pastilla de cloro",
+    "slug": "pastilla-de-cloro-72001211",
+    "brand": "cloros 1",
+    "description": "la astilla de lcoro es una",
+    "seoTitle": null,
+    "seoDescription": null,
+    "freeShipping": false,
+    "categoryIds": [
+      "b69c05c0-c82f-56be-afc3-8319e9412111"
+    ],
+    "variants": [
+      {
+        "id": "ec8e41c7-8e82-4862-baa7-bee53f5d19b7",
+        "sku": "Cloro10",
+        "barcode": "7686767",
+        "attributes": {},
+        "price": 20,
+        "promotionalPrice": null,
+        "currency": "MXN"
+      }
+    ],
+    "images": [],
+    "published": true
   }
 ]
