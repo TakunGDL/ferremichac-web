@@ -52,11 +52,27 @@ async function authorize(req,env){
 }
 async function gh(env,path,method='GET',body){
   if(!env.GITHUB_TOKEN)fail(503,'Falta configurar la clave privada de publicación.')
-  const r=await fetch(`https://api.github.com/repos/${REPO}/${path}`,{method,redirect:'error',headers:{Authorization:`Bearer ${env.GITHUB_TOKEN}`,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'FerreMichac-admin','Content-Type':'application/json'},...(body?{body:JSON.stringify(body)}:{})})
-  if(!r.ok){if(r.status===409||r.status===422)fail(409,'El catálogo cambió mientras editabas. Recarga y vuelve a intentar.');fail(502,'GitHub no respondió correctamente. Revisa permisos y conexión.')}
-  return await r.json()
+  const operation=path.startsWith('contents/')?'contents':path.startsWith('git/')?'git':'other'
+  const log=reason=>console.warn('FM_ADMIN_GITHUB: '+method+' '+operation+' '+reason)
+  let r
+  try{
+    r=await fetch(`https://api.github.com/repos/${REPO}/${path}`,{method,redirect:'manual',headers:{Authorization:`Bearer ${env.GITHUB_TOKEN}`,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'FerreMichac-admin/1.0',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})})
+  }catch{log('network_error');fail(502,'No se pudo establecer conexión con GitHub. Intenta nuevamente.')}
+  if(!r.ok){
+    log('http_'+r.status)
+    if(r.status===401||r.status===403||r.status===404)fail(502,'GitHub rechazó la solicitud (HTTP '+r.status+'). Revisa el token, permisos y acceso al repositorio.')
+    if(r.status===409||r.status===422)fail(409,'El catálogo cambió mientras editabas o GitHub rechazó la escritura. Recarga y vuelve a intentar.')
+    fail(502,'GitHub no respondió correctamente (HTTP '+r.status+').')
+  }
+  try{return await r.json()}catch{log('invalid_json');fail(502,'GitHub devolvió una respuesta inválida.')}
 }
-async function readFile(env,path,ref=BRANCH){const r=await gh(env,`contents/${path}?ref=${encodeURIComponent(ref)}`);return {sha:r.sha,data:JSON.parse(dec.decode(bytes64(r.content)))}}
+async function readFile(env,path,ref=BRANCH){
+  const r=await gh(env,`contents/${path}?ref=${encodeURIComponent(ref)}`)
+  try{
+    if(typeof r?.sha!=='string'||typeof r?.content!=='string'||!r.content.trim()||(r.encoding&&r.encoding!=='base64'))throw Error('file')
+    return {sha:r.sha,data:JSON.parse(dec.decode(bytes64(r.content)))}
+  }catch{console.warn('FM_ADMIN_GITHUB: GET contents invalid_file');fail(502,'No se pudo leer el archivo del catálogo en GitHub.')}
+}
 async function head(env){const r=await gh(env,`git/ref/heads/${BRANCH}`);const c=await gh(env,`git/commits/${r.object.sha}`);return {sha:r.object.sha,tree:c.tree.sha}}
 async function save(env,base,path,data,attachment,message){
   const entries=[{path,mode:'100644',type:'blob',content:JSON.stringify(data,null,2)+'\n'}]
@@ -101,7 +117,7 @@ function productFields(input,old,categories){
 }
 async function api(req,env,path,email){
   if(req.method==='GET'){
-    if(path==='/admin/api/parts'){const list=await gh(env,`contents/catalog-content/products?ref=${encodeURIComponent(BRANCH)}`);return json({email,parts:list.filter(x=>x.type==='file'&&/^\d{2,3}\.json$/.test(x.name)).map(x=>x.name.slice(0,-5)).sort(),categories:(await readFile(env,CAT)).data})}
+    if(path==='/admin/api/parts'){const response=await gh(env,`contents/catalog-content/products?ref=${encodeURIComponent(BRANCH)}`);const list=Array.isArray(response)?response:response?.entries;if(!Array.isArray(list)){console.warn('FM_ADMIN_GITHUB: GET contents invalid_directory');fail(502,'GitHub no devolvió la lista de archivos del catálogo.')}return json({email,parts:list.filter(x=>x.type==='file'&&/^\d{2,3}\.json$/.test(x.name)).map(x=>x.name.slice(0,-5)).sort(),categories:(await readFile(env,CAT)).data})}
     if(path==='/admin/api/banner')return json(await readFile(env,BANNER))
     const part=path.match(/^\/admin\/api\/part\/(\d{2,3})$/)?.[1];if(part)return json(await readFile(env,partPath(part)))
   }
@@ -136,5 +152,5 @@ export default {async fetch(req,env){
       const asset=await env.ASSETS.fetch(new Request(new URL('/',req.url),req));const headers=new Headers(asset.headers);for(const [k,v] of Object.entries(noCache))headers.set(k,v);return new Response(asset.body,{status:asset.status,headers})
     }
     fail(404,'Ruta no encontrada.')
-  }catch(e){return json({error:e instanceof HttpError?e.message:'Ocurrió un error interno. No se guardaron cambios confirmados.'},e instanceof HttpError?e.status:500)}
+  }catch(e){if(!(e instanceof HttpError))console.warn('FM_ADMIN_API: unexpected_error');return json({error:e instanceof HttpError?e.message:'Ocurrió un error interno. No se guardaron cambios confirmados.'},e instanceof HttpError?e.status:500)}
 }}
