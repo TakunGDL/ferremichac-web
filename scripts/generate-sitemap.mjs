@@ -10,8 +10,8 @@ const API_URL =
 const API_KEY = process.env.FERREMICHAC_API_KEY
 const SITE_URL = (
   process.env.FERREMICHAC_PUBLIC_SITE_URL ??
-  'https://www.ferremichac.com'
-).replace(/\/$/, '')
+  'https://ferremichac.com'
+).replace(/\/$/, '').replace(/^https?:\/\/www\.ferremichac\.com(?=\/|$)/i, 'https://ferremichac.com')
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url))
 const outputPath = path.resolve(
