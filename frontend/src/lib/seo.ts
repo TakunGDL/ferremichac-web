@@ -2,8 +2,8 @@ import type { ProductDetail } from './ferremichacApi'
 
 const SITE_URL = (
   import.meta.env.VITE_PUBLIC_SITE_URL?.trim() ||
-  'https://www.ferremichac.com'
-).replace(/\/$/, '')
+  'https://ferremichac.com'
+).replace(/\/$/, '').replace(/^https?:\/\/www\.ferremichac\.com(?=\/|$)/i, 'https://ferremichac.com')
 
 const DEFAULT_TITLE = 'FerreMichac | Ferretería y materiales'
 const DEFAULT_DESCRIPTION =
